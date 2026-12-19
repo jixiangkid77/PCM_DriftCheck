@@ -1,0 +1,14 @@
+[2026-12-20 02:33:43 JST] INFO E8.2 run 20261220_0233 starting; variants [('online_checker', 6, 339, 2.30007711264994), ('online_array', 6, 383, 2.4465337044266597), ('online_checker_l1', 6, 184, 2.8827191621999857), ('online_checker', 10, 332, 2.278075895999586), ('online_array', 10, 383, 2.4447923023784814), ('online_checker_l1', 10, 183, 2.855144726333956)]
+[2026-12-20 02:33:43 JST] INFO Phase F online_checker_s6: 0 mismatches of 4000 vectors, alarms rtl 107 / ref 107 -> PASS
+[2026-12-20 02:33:44 JST] INFO Phase F online_array_s6: 0 mismatches of 4000 vectors, alarms rtl 755 / ref 755 -> PASS
+[2026-12-20 02:33:45 JST] INFO Phase F online_checker_l1_s6: 0 mismatches of 4000 vectors, alarms rtl 133 / ref 133 -> PASS
+[2026-12-20 02:33:45 JST] INFO Phase F online_checker_s10: 0 mismatches of 4000 vectors, alarms rtl 113 / ref 113 -> PASS
+[2026-12-20 02:33:46 JST] INFO Phase F online_array_s10: 0 mismatches of 4000 vectors, alarms rtl 754 / ref 754 -> PASS
+[2026-12-20 02:33:47 JST] INFO Phase F online_checker_l1_s10: 0 mismatches of 4000 vectors, alarms rtl 124 / ref 124 -> PASS
+[2026-12-20 02:33:49 JST] INFO Phase S online_checker_8_4_s6: cells 2154, area 17481.7664 um2, 4657.3 GE, 4657.3 GE per 16-column group
+[2026-12-20 02:34:03 JST] INFO Phase S online_array_8_4_s6: cells 10295, area 91312.5760 um2, 24326.7 GE, 3040.8 GE per 16-column group
+[2026-12-20 02:34:05 JST] INFO Phase S online_checker_l1_8_4_s6: cells 979, area 8644.5408 um2, 2303.0 GE, 2303.0 GE per 16-column group
+[2026-12-20 02:34:07 JST] INFO Phase S online_checker_8_4_s10: cells 2137, area 16852.4128 um2, 4489.7 GE, 4489.7 GE per 16-column group
+[2026-12-20 02:34:21 JST] INFO Phase S online_array_8_4_s10: cells 10334, area 91445.2032 um2, 24362.0 GE, 3045.2 GE per 16-column group
+[2026-12-20 02:34:23 JST] INFO Phase S online_checker_l1_8_4_s10: cells 1243, area 10552.6208 um2, 2811.3 GE, 2811.3 GE per 16-column group
+[2026-12-20 02:34:23 JST] INFO E8.2 run 20261220_0233 complete in 40.2 s; every number above traces to results/E8.2/20261220_0233

@@ -1,0 +1,88 @@
+OpenSTA 3.2.0 cff148051c Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning 441: sta_checker_top_8_4_nsl5.tcl line 1, set_input_delay relative to a clock defined on the same port/pin not allowed.
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: u_chk/_932_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ input external delay
+   0.000    0.000 ^ rst_n (in)
+   0.000    0.000 ^ u_chk/_932_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+            0.000   data arrival time
+
+  10.000   10.000   clock clk (rise edge)
+   0.000   10.000   clock network delay (ideal)
+   0.000   10.000   clock reconvergence pessimism
+           10.000 ^ u_chk/_932_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.228   10.228   library recovery time
+           10.228   data required time
+-----------------------------------------------------------
+           10.228   data required time
+           -0.000   data arrival time
+-----------------------------------------------------------
+           10.228   slack (MET)
+
+
+Startpoint: y_flat[57] (input port clocked by clk)
+Endpoint: u_chk/_932_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ input external delay
+   0.000    0.000 ^ y_flat[57] (in)
+   0.407    0.407 v u_chk/_490_/X (sky130_fd_sc_hd__xor3_1)
+   0.379    0.786 v u_chk/_492_/X (sky130_fd_sc_hd__xnor3_1)
+   0.368    1.153 v u_chk/_497_/X (sky130_fd_sc_hd__xnor3_1)
+   0.374    1.528 v u_chk/_782_/X (sky130_fd_sc_hd__maj3_1)
+   0.402    1.930 ^ u_chk/_794_/X (sky130_fd_sc_hd__xnor3_1)
+   0.241    2.170 v u_chk/_797_/X (sky130_fd_sc_hd__xor3_1)
+   0.263    2.433 v u_chk/_798_/X (sky130_fd_sc_hd__lpflow_inputiso1p_1)
+   0.400    2.833 v u_chk/_800_/X (sky130_fd_sc_hd__maj3_1)
+   0.375    3.208 ^ u_chk/_801_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.313    3.521 ^ u_chk/_803_/X (sky130_fd_sc_hd__maj3_1)
+   0.120    3.641 v u_chk/_804_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.235    3.876 v u_chk/_805_/X (sky130_fd_sc_hd__o21a_1)
+   0.408    4.285 v u_chk/_806_/X (sky130_fd_sc_hd__maj3_1)
+   0.340    4.624 ^ u_chk/_809_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.173    4.797 v u_chk/_810_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.375    5.172 v u_chk/_821_/X (sky130_fd_sc_hd__xor3_1)
+   0.276    5.448 ^ u_chk/_856_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.168    5.615 v u_chk/_857_/Y (sky130_fd_sc_hd__nor2_1)
+   0.149    5.764 v u_chk/_867_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.110    5.874 ^ u_chk/_868_/Y (sky130_fd_sc_hd__nor2_1)
+   0.177    6.052 ^ u_chk/_869_/X (sky130_fd_sc_hd__xor2_1)
+   0.122    6.173 v u_chk/_913_/Y (sky130_fd_sc_hd__o221ai_1)
+   0.186    6.360 v u_chk/_916_/X (sky130_fd_sc_hd__a22o_1)
+   0.340    6.699 v u_chk/_917_/X (sky130_fd_sc_hd__maj3_1)
+   0.069    6.768 ^ u_chk/_926_/Y (sky130_fd_sc_hd__nand4_1)
+   0.138    6.906 ^ u_chk/_931_/X (sky130_fd_sc_hd__a41o_1)
+   0.000    6.906 ^ u_chk/_932_/D (sky130_fd_sc_hd__dfrtp_1)
+            6.906   data arrival time
+
+  10.000   10.000   clock clk (rise edge)
+   0.000   10.000   clock network delay (ideal)
+   0.000   10.000   clock reconvergence pessimism
+           10.000 ^ u_chk/_932_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.066    9.934   library setup time
+            9.934   data required time
+-----------------------------------------------------------
+            9.934   data required time
+           -6.906   data arrival time
+-----------------------------------------------------------
+            3.028   slack (MET)
+
+
+worst slack max 3.028

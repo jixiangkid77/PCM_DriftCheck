@@ -8,7 +8,7 @@ Usage (formal records):
         --e1 results\\E1\\20260829_1239 --e2 results\\E2\\20260829_1344 ^
         --e3 results\\E3\\20260830_0124 --e4 results\\E4\\20260830_0150 ^
         --e5 results\\E5\\20260830_0349 --e6 results\\E6\\20260830_1309 ^
-        --e81 results\\E8.1\\20261011_0459
+        --e81 results\\E8.1\\20261220_0233
 
 One figure only (fig1_construction needs no record; it is a schematic):
     python figures\\make_paper_figs.py --only fig1_construction
@@ -52,6 +52,8 @@ RC = {
     "xtick.major.size": 2.2, "ytick.major.size": 2.2,
     "xtick.major.width": 0.5, "ytick.major.width": 0.5,
     "xtick.major.pad": 1.8, "ytick.major.pad": 1.8,
+    # Embed TrueType (Type 42) instead of Type 3 fonts in the PDFs.
+    "pdf.fonttype": 42, "ps.fonttype": 42,
 }
 MAIN = dict(encoding="b", sigma_nu=0.02, m=16)
 
@@ -73,12 +75,13 @@ def _save(fig, out, name):
 def fig1_construction(out):
     """Fig. 1: the column-group checksum construction and the checker datapath.
 
-    Data free. Panel (a) illustrates the checksum construction: one checksum column per
-    group of m data columns, storing u_i = clip(lambda * sum_j w_ij).
-    Panel (b) is the post-ADC datapath: adder tree, right
-    shift realizing lambda = 1/m, subtraction, absolute value and comparison
-    against the band, alarm register; the piecewise-linear evaluator of
-    f(ln t) is the only approximation in the checker.
+    Data free. Panel (a) illustrates the checksum construction: one checksum
+    column per group of m data columns, storing u_i = clip(lambda * sum_j w_ij).
+    Panel (b) is the post-ADC datapath as written in rtl/drift_checker.v
+    (c = 1): adder tree, left shift of the checksum output by log2 m, so that
+    m r = m y_ck - sum_j y_j is formed exactly, absolute value and comparison
+    with m f(t), alarm register; the piecewise-linear evaluator of f over
+    ln t is the only approximation in the checker.
 
     Geometry is computed from named constants so that nothing is placed by
     trial and error; every element is kept inside the axes box.
@@ -140,9 +143,9 @@ def fig1_construction(out):
     # ---------------- (b) post-ADC checker datapath -----------------------
     # Braced sums keep the limits inline so the glyphs stay inside the boxes.
     steps = [r"adder tree ${\sum}_{j\in S}\, y_j$",
-             r"shift $\gg \log_2 m$",
-             r"$r = y_{\mathrm{ck}} - \lambda\,{\sum}_{j\in S} y_j$",
-             r"$|r| > f(t)\;$?"]
+             r"shift $y_{\mathrm{ck}} \ll \log_2 m$",
+             r"$m r = m\,y_{\mathrm{ck}} - {\sum}_{j\in S}\, y_j$",
+             r"$|m r| > m f(t)\;$?"]
     BOX_W, BOX_H = 62.0, 13.0
     BOX_X = 30.0                          # centre of the chain
     TOP, GAP = 84.0, 8.0                  # first box centre, gap between boxes
@@ -485,7 +488,7 @@ def fig2_residual_law(e1, out):
     ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0])
     ax.set_xlabel(r"$t/t_0$")
     ax.set_ylabel(r"$\sigma_r$")
-    ax.set_title("(a) dispersion, encoding b", fontsize=7)
+    ax.set_title("(a) residual spread, encoding b", fontsize=7)
 
     for i, s in enumerate(sig):
         for enc, ls in [("a", "-"), ("b", "--")]:
@@ -518,10 +521,10 @@ def fig2_residual_law(e1, out):
 def fig8_transition(e5, out):
     """Fig. 8: the sign-flip confusability edge (E5 formal record).
 
-    (a) Lawful per-cell flip probability C(t). (b) Per-group contamination
-    against the share kappa * FPR0 that the budget allows it to consume;
-    the analytic edge t_c is where the two meet, so both the threshold and
-    the edge are drawn and the panel explains itself.
+    (a) Fault-free flip probability p_flip(t) of one sign cell. (b) Group
+    contamination C(t), the probability that a group readout holds at least
+    one flipped sign cell, against the share kappa * FPR0 of the budget; the
+    analytic edge t_c is where the two meet.
 
     Axis note: both panels are logarithmic and the record contains exact
     zeros (26 of the 68 simulation points saw no flip) plus model values as
@@ -553,8 +556,8 @@ def fig8_transition(e5, out):
     ax.set_xticks([1e0, 1e2, 1e4, 1e6, 1e8])
     ax.set_yticks([1e-7, 1e-5, 1e-3, 1e-1])
     ax.set_xlabel(r"$t/t_0$")
-    ax.set_ylabel(r"$C(t)$ per cell")
-    ax.set_title("(a) lawful flip rate", fontsize=7)
+    ax.set_ylabel(r"$p_{\mathrm{flip}}(t)$")
+    ax.set_title("(a) flip probability per cell", fontsize=7)
 
     for i, s in enumerate(sig):
         d = df[df.sigma_nu == s].sort_values("t_rel")
@@ -573,7 +576,7 @@ def fig8_transition(e5, out):
     bx.set_xticks([1e0, 1e2, 1e4, 1e6, 1e8])
     bx.set_yticks([1e-4, 1e-2, 1e0])
     bx.set_xlabel(r"$t/t_0$")
-    bx.set_ylabel("contamination")
+    bx.set_ylabel(r"$C(t)$")
     bx.set_title(r"(b) group contamination", fontsize=7)
 
     handles, labels = ax.get_legend_handles_labels()

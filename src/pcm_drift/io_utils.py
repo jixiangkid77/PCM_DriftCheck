@@ -10,6 +10,7 @@ from __future__ import annotations
 import dataclasses
 import json
 import logging
+import os
 import platform
 import sys
 from datetime import datetime, timedelta, timezone
@@ -93,11 +94,25 @@ class _JSTFormatter(logging.Formatter):
         return dt.strftime(datefmt or "%Y-%m-%d %H:%M:%S JST")
 
 
+class _RelPathFilter(logging.Filter):
+    """Write paths under the working directory relative to it, so logs stay portable."""
+
+    def filter(self, record):
+        prefix = os.getcwd().rstrip("/\\") + os.sep
+        msg = record.getMessage()
+        if prefix in msg:
+            record.msg = msg.replace(prefix, "")
+            record.args = None
+        return True
+
+
 def get_logger(name: str, log_path: Path) -> logging.Logger:
     """File + console logger with JST-stamped lines."""
     logger = logging.getLogger(name)
     logger.setLevel(logging.INFO)
     logger.handlers.clear()
+    logger.filters.clear()
+    logger.addFilter(_RelPathFilter())
     fmt = _JSTFormatter("[%(asctime)s] %(levelname)s %(message)s")
     fh = logging.FileHandler(log_path, encoding="utf-8")
     fh.setFormatter(fmt)

@@ -19,7 +19,7 @@ healthy stream.
 
 Run from the project root:
 
-    python experiments/E8_1_transient.py --e8 results/E8/20261011_0440
+    python experiments/E8_1_transient.py --e8 results/E8/20261220_0231
 
 Outputs per run: results/E8.1/<runstamp>/{config.json, transient.csv,
 excess_traj.npz (per-inference excess alarm rate of every series)},

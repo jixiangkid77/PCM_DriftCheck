@@ -12,7 +12,7 @@ so needs no squarer (hardware cost only; its detection is not simulated).
 
 Run from the project root (EDA tools on PATH, liberty in synth/):
 
-    python experiments/E8_2_online_hw.py --e8 results/E8/20261011_0440
+    python experiments/E8_2_online_hw.py --e8 results/E8/20261220_0231
 
 Outputs per run: results/E8.2/<runstamp>/{config.json, area.json, bittrue.json},
 tb/vectors_online_*.hex, synth/gen_online_*.ys, synth/out/online_*.v,

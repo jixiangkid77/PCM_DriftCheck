@@ -35,7 +35,7 @@ desktop.ini
 docs/
 
 # per-experiment diagnostic figures stay local
-figures/E?/
+figures/E*/
 
 # run records: every execution writes results/E{n}/<runstamp>/ locally,
 # and those directories are not published here

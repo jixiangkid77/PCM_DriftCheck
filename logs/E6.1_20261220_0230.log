@@ -1,0 +1,9 @@
+[2026-12-20 02:30:55 JST] INFO E6.1 run 20261220_0230 starting; Yosys 0.33 (git sha1 2584903a060); eda=native; sta available
+[2026-12-20 02:30:57 JST] INFO Phase S checker_top_8_4_nsl4: cells 736, area 6944.1600 um2, 1850.0 GE, 115.6 GE per column; netlist seg width 4 bits (16 PWL entries)
+[2026-12-20 02:30:59 JST] INFO Phase S checker_top_8_4_nsl5: cells 790, area 7333.2832 um2, 1953.7 GE, 122.1 GE per column; netlist seg width 5 bits (32 PWL entries)
+[2026-12-20 02:30:59 JST] INFO control (E6 call, no NSL) vs E6 record 736 cells / 6944.16 um2: MATCH
+[2026-12-20 02:30:59 JST] INFO NSL check: control netlist 4 bits, corrected netlist 5 bits (expected 5): PASS
+[2026-12-20 02:30:59 JST] INFO corrected self-contained checker: 1953.7 GE (+5.6 % vs the E6 netlist)
+[2026-12-20 02:30:59 JST] INFO Timing checker_top_8_4_nsl4: worst setup slack 3.028 ns at 10 ns -> Fmax 143.4 MHz (typical corner, ideal clock, no parasitics, zero I/O delay)
+[2026-12-20 02:30:59 JST] INFO Timing checker_top_8_4_nsl5: worst setup slack 3.028 ns at 10 ns -> Fmax 143.4 MHz (typical corner, ideal clock, no parasitics, zero I/O delay)
+[2026-12-20 02:30:59 JST] INFO E6.1 run 20261220_0230 complete in 4.3 s; every number above traces to results/E6.1/20261220_0230
