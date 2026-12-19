@@ -1,0 +1,28 @@
+# E2.1 protocol: the residual variance law against the 500-array record of E1.1
+
+Plan: `experiments/E2_1_config.py`; code: `experiments/E2_1_model_scale.py`; independent check: `experiments/E2_1_independent/e21_check.py`. Input: the E1.1 formal run `results/E1.1/20261220_0404` (`config.json`, `summary.csv`, `thresholds.csv`, `per_array_a.npz`, `per_array_b.npz`). The model is `pcm_drift.model` with the physics of that run's `config.json`; the BCa helper is that of `experiments/E3_1_backtest_scale.py`.
+
+## Why
+- E2 compared the closed-form residual moments with E1's residuals on 20 arrays per configuration, against fixed tolerances (10 % on the spread, 0.08 absolute on the rate). Those tolerances were not tied to the sampling error of the data.
+- E1.1 gives the same quantities on 500 arrays with intervals over arrays. This step compares the unchanged model with them, so the question becomes whether the model lies inside the interval of the data, and by how much it misses where it does not.
+
+## Definitions
+- **Rows**: encodings a and b (the model's scope, as E2), sigma_nu in {0.005, 0.01, 0.02, 0.04}, m in {8, 16, 32}, direct and ratio readout, the nine t/t0 = 10^0 ... 10^8: 432 rows.
+- **Data** (from the E1.1 record): the pooled mean, standard deviation and false-alarm rate of r over 500 arrays x 1000 inferences x K groups, at the theta of E1.1 (`thresholds.csv`). The per-array sums and exceedances in `per_array_<enc>.npz` must reproduce the E1.1 rows (R2).
+- **Intervals** (95 %): mean and spread, the BCa intervals of E1.1 (`mean_boot_lo/hi`, `sigma_boot_lo/hi`). False-alarm rate at the fixed theta: BCa over arrays, 2000 replicates, weights = counts of n_arrays integers drawn per replicate from `SeedSequence([20260821, 12, enc, si, mi, ratio_norm])` (enc 0, 1 for a, b; si, mi the indices in the sigma_nu and m grids), acceleration from the leave-one-array-out jackknife. (E1.1's own rate interval recalibrates theta on every replicate; at a fixed theta, as the model is evaluated, the evaluation-only interval is the matching one.)
+- **Model** (as E2): mu_model, sigma_model = `model.r_moments(enc, m, ln t, sigma_nu, p, ratio_norm)`; fpr_model = `model.predict_fpr(mu_model, sigma_model, theta)` (Gaussian residual). For the ratio readout also the spread conditional on the 500 realised reference scales s_a(t) of E1.1 (`s_ratio`): with mu0, sigma0 the direct-readout model, sigma_cond = sqrt(mean(s^2)(sigma0^2 + mu0^2) - (mean(s) mu0)^2), and fpr_cond the Gaussian rate with mean mean(s) mu0 and that spread. E2 estimated the scales from one time point and a power law; here they are the exact ones.
+- **Per row**: whether the model lies inside each interval (bounds included); the relative error of the spread, sigma_model / sigma_data - 1, with its interval (sigma_model / sigma_hi - 1, sigma_model / sigma_lo - 1); the error of the rate, fpr_model - fpr_data; E2's tolerance flags, kept for continuity: `SIGMA` when |sigma_model / sigma_data - 1| > 0.10, `FPR` when |fpr_model - fpr_data| > 0.08, `MU` (encoding a only) when |mu_data| > 0.05 and |mu_model / mu_data - 1| > 0.15, joined by `+`.
+- **What the numbers are for**: they replace E2's 20-array comparison in the paper. A model value outside the interval is reported with the size of the miss; the model is not refitted.
+
+## What is done
+- One deterministic pass over the E1.1 record (no simulation). Output `model_vs_data.csv` (one row per configuration, readout and t with the columns above) and the log, which summarises per encoding and readout how many rows have the model inside the intervals and the largest errors.
+
+## Checks
+- **R0** (`--e2`): the model columns (mu_model, sigma_model) equal those of E2's `model_vs_data.csv` in all 432 rows, value for value (the model and the physics are unchanged; E2's model columns do not depend on its data).
+- **R2**: the per-array record reproduces every E1.1 row: exceedances exactly, mean and spread to relative 1e-12.
+- **R3**: independent check (`experiments/E2_1_independent/e21_check.py`), written without reading `E2_1_model_scale.py`: from the E1.1 record and `pcm_drift.model` it recomputes every column of `model_vs_data.csv` (the fixed-theta rate interval with its own BCa from this protocol and the E3.1 protocol) and compares them.
+- **R4**: the code, plan, protocol, check script, BCa helper, library modules and the E1.1 input files have the same hashes at the end of the run as at the start; a formal run refuses to start while one of them is missing.
+
+## Known before the freeze
+- A trial run in a scratch folder (2026-12-20 04:46, before the check script existed) against an E2 record regenerated on 2026-12-20 from the E1 rerun whose log matches E1's record line for line: R0 (432 rows, none differing), R2 and R4 passed. Results: sigma_model inside the spread interval in 92, 97, 88 and 91 of 108 rows (encoding a direct, a ratio, b direct, b ratio), median |relative error| 0.6 % to 1.2 %, largest 2.6 % (direct) and 8.3 % (ratio); conditional on the realised reference scales, the ratio readout has the model inside in 99 and 92 of 108 rows, largest error 3.1 % and 6.4 %. The Gaussian rate lies inside the fixed-theta rate interval for t > t0 in 91 and 81 of 96 rows with the direct readout but in only 50 and 49 of 96 with the ratio readout (48 to 51 conditional on the realised scales): with the ratio readout the residual is a scale mixture whose tail a Gaussian with the right variance does not reproduce. The mean of encoding a lies inside its interval in 107 of 108 rows for both readouts. No row exceeds E2's tolerances.
+- The independent check passed on that trial run and on a second one (04:58), and 24 planted errors (one per copy of the run) each made it fail.
