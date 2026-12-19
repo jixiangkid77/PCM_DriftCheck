@@ -1,0 +1,67 @@
+{
+  "config": {
+    "encodings": [
+      "a",
+      "b"
+    ],
+    "tol_sigma_rel": 0.1,
+    "tol_mu_rel": 0.15,
+    "mu_floor": 0.05,
+    "tol_fpr_abs": 0.08,
+    "n_boot": 2000,
+    "seed_base": 20260821,
+    "branch_bootstrap": 12,
+    "ci_level": 0.95
+  },
+  "cli_args": {
+    "run": "results/E1.1/20261220_0404",
+    "e2": "results/E2/20261220_0445",
+    "out": "results/E2.1",
+    "trial": false
+  },
+  "generated_jst": "2026-12-20 05:23:28 JST",
+  "runstamp": "20261220_0523",
+  "source_runstamp": "20261220_0404",
+  "model_params": {
+    "R": 128,
+    "C": 128,
+    "g_min": 0.05,
+    "g_max": 1.0,
+    "nu_hi": 0.1,
+    "nu_lo": 0.02,
+    "nu_clip": [
+      0.001,
+      0.2
+    ],
+    "prog_spread": true,
+    "sigma_p": 0.02,
+    "g0_floor": 0.001,
+    "w_sigma": 0.5,
+    "ref_g0": 0.5,
+    "fpr0": 0.01,
+    "sign_g_hi": 0.8,
+    "sign_g_lo": 0.2
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E2_1_model_scale.py": "8600a2aa9d87e97c297f9736e11d2702f0725c7bd2a77e0425ce1ce078beffc2",
+    "experiments/E2_1_config.py": "41d970f8e45b242a40903abb8ed937f5b1487c1e25fdea5266879d78f38b49b9",
+    "experiments/E2_1_protocol.md": "040804ed2048d3dae61023ff42d0e898a3c015c2c122352de5b4a60b912b9570",
+    "experiments/E2_1_independent/e21_check.py": "bdf053987957b6a3b6c73ea4385a06eda892003831ff756171fdf8a53311c0e7",
+    "experiments/E3_1_backtest_scale.py": "3b4e3e60da8c99d2acab9879a5533886450e13db5857019e40e128dc8824cddc",
+    "src/pcm_drift/__init__.py": "b3b90f187502bec2f58a726cf1b90c26c94e2166f51443812f846022518f0779",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "e60b65aa7bd24d74892b52d62057186677c8857bbada5f064682e070f6dc68db",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790",
+    "results/E1.1/20261220_0404/config.json": "e692e8e75ed52ee5b033b49f575a5b27e568b1f9673d270c6e9fa513327b0003",
+    "results/E1.1/20261220_0404/summary.csv": "f36a83e398bc90b479acb68e9a3f0c27ab9aafd54271a8d653a74653bb8a83d1",
+    "results/E1.1/20261220_0404/thresholds.csv": "9c9e535cf0372d753c9636b9eb587dde04744ce57d42b258a2d1ae97785a83d4",
+    "results/E1.1/20261220_0404/per_array_a.npz": "3dfd4403cb17c4e0e42e41dc2c8164bb8d79cb0d4a94aaa3fd8b5b55f86ae801",
+    "results/E1.1/20261220_0404/per_array_b.npz": "cf6bd31614d6e5197d61484d4ad8d8ee46f96934d47ba16c589c3468ed8a8b41"
+  }
+}

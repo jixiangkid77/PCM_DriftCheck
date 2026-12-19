@@ -1,0 +1,7 @@
+[2026-12-20 05:16:26 JST] INFO E9 G1 run 20261220_0516 starting
+[2026-12-20 05:16:26 JST] INFO aihwkit files: hermes.py 9f9da7f4d8da6b14, pcm.py 2d5621763b19e62d
+[2026-12-20 05:16:26 JST] INFO G1 hermes1: 294336 values over 219 targets x 64 draws x 7 passes; differing: programmed 0, drift exponent 0, read 0: PASS
+[2026-12-20 05:16:26 JST] INFO G1 hermes2: 294336 values over 219 targets x 64 draws x 7 passes; differing: programmed 0, drift exponent 0, read 0: PASS
+[2026-12-20 05:16:26 JST] INFO G1 pcmlike: 294336 values over 219 targets x 64 draws x 7 passes; differing: programmed 0, drift exponent 0, read 0: PASS
+[2026-12-20 05:16:26 JST] INFO G1 device models against the aihwkit source: PASS
+[2026-12-20 05:16:26 JST] INFO E9 G1 run 20261220_0516 complete; every number above traces to results/E9_G1/20261220_0516

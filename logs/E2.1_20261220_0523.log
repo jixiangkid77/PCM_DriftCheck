@@ -1,0 +1,13 @@
+[2026-12-20 05:23:28 JST] INFO E2.1 run 20261220_0523 starting; source E1.1 run 20261220_0404
+[2026-12-20 05:23:40 JST] INFO encoding a done
+[2026-12-20 05:24:09 JST] INFO encoding b done
+[2026-12-20 05:24:09 JST] INFO written: model_vs_data.csv (432 rows)
+[2026-12-20 05:24:09 JST] INFO encoding a, direct readout: sigma_model inside the interval in 92 of 108 rows (|rel err| median 0.0057, max 0.0255); FPR model inside the fixed-theta interval in 91 of 96 rows with t > t0; mean inside in 107 of 108
+[2026-12-20 05:24:09 JST] INFO encoding a, ratio readout: sigma_model inside the interval in 97 of 108 rows (|rel err| median 0.0065, max 0.0828); FPR model inside the fixed-theta interval in 50 of 96 rows with t > t0; conditional on the realised reference scales: sigma inside in 99 of 108 (|rel err| median 0.0051, max 0.0312), FPR inside in 51 of 96; mean inside in 107 of 108
+[2026-12-20 05:24:09 JST] INFO encoding b, direct readout: sigma_model inside the interval in 88 of 108 rows (|rel err| median 0.0106, max 0.0272); FPR model inside the fixed-theta interval in 81 of 96 rows with t > t0
+[2026-12-20 05:24:09 JST] INFO encoding b, ratio readout: sigma_model inside the interval in 91 of 108 rows (|rel err| median 0.0122, max 0.0794); FPR model inside the fixed-theta interval in 49 of 96 rows with t > t0; conditional on the realised reference scales: sigma inside in 92 of 108 (|rel err| median 0.0122, max 0.0635), FPR inside in 48 of 96
+[2026-12-20 05:24:09 JST] INFO E2 tolerance flags: 0 of 432 rows
+[2026-12-20 05:24:09 JST] INFO R2 per-array record reproduces every E1.1 row (exceedances exactly, mean and spread to 1e-12): PASS
+[2026-12-20 05:24:09 JST] INFO R0 model columns against E2 20261220_0445: 432 rows compared, 0 differ: PASS
+[2026-12-20 05:24:09 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 05:24:09 JST] INFO E2.1 run 20261220_0523 complete in 40.2 s; every number above traces to results/E2.1/20261220_0523

@@ -1,0 +1,300 @@
+{
+  "config": {
+    "R": 128,
+    "C": 128,
+    "w_sigma": 0.5,
+    "n_mvm": 2000,
+    "g_ref": 0.5,
+    "horizon_s": 200000000.0,
+    "n_cal": 500,
+    "n_eval": 500,
+    "n_eval_main": 2000,
+    "main": [
+      "hermes1",
+      16,
+      1
+    ],
+    "fpr0": 0.01,
+    "readouts": [
+      "direct",
+      "ratio"
+    ],
+    "read_modes": [
+      "per_time",
+      "per_inference",
+      "off"
+    ],
+    "seed_base": 20261220,
+    "branch_cal": 31,
+    "branch_eval": 41,
+    "branch_bootstrap": 51,
+    "branch_contrast": 52,
+    "law_seed": 20261221,
+    "n_boot": 2000,
+    "hist_lo": 0.25,
+    "hist_hi": 4.0,
+    "hist_bins": 2048,
+    "window_lo": 0.9,
+    "window_hi": 1.1,
+    "ci_level": 0.95,
+    "fpr_budget_ucb": 0.015,
+    "law_rows": 400000,
+    "law_tol_rel": 0.05
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E9",
+    "resume": null
+  },
+  "generated_jst": "2026-12-20 05:18:18 JST",
+  "runstamp": "20261220_0518",
+  "plan": {
+    "e9": {
+      "R": 128,
+      "C": 128,
+      "w_sigma": 0.5,
+      "n_mvm": 2000,
+      "g_ref": 0.5,
+      "horizon_s": 200000000.0,
+      "n_cal": 500,
+      "n_eval": 500,
+      "n_eval_main": 2000,
+      "main": [
+        "hermes1",
+        16,
+        1
+      ],
+      "fpr0": 0.01,
+      "readouts": [
+        "direct",
+        "ratio"
+      ],
+      "read_modes": [
+        "per_time",
+        "per_inference",
+        "off"
+      ],
+      "seed_base": 20261220,
+      "branch_cal": 31,
+      "branch_eval": 41,
+      "branch_bootstrap": 51,
+      "branch_contrast": 52,
+      "law_seed": 20261221,
+      "n_boot": 2000,
+      "hist_lo": 0.25,
+      "hist_hi": 4.0,
+      "hist_bins": 2048,
+      "window_lo": 0.9,
+      "window_hi": 1.1,
+      "ci_level": 0.95,
+      "fpr_budget_ucb": 0.015,
+      "law_rows": 400000,
+      "law_tol_rel": 0.05
+    },
+    "variants": [
+      [
+        "hermes1",
+        "hermes1",
+        0.05,
+        [
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            32,
+            1
+          ],
+          [
+            32,
+            2
+          ],
+          [
+            32,
+            3
+          ]
+        ]
+      ],
+      [
+        "hermes2",
+        "hermes2",
+        0.05,
+        [
+          [
+            16,
+            1
+          ]
+        ]
+      ],
+      [
+        "pcmlike",
+        "pcmlike",
+        0.05,
+        [
+          [
+            16,
+            1
+          ]
+        ]
+      ],
+      [
+        "hermes1_gmin0",
+        "hermes1",
+        0.0,
+        [
+          [
+            16,
+            1
+          ]
+        ]
+      ]
+    ],
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E9_measured_statistics.py": "f436db73e5e4e8d6f7ba1a19f74bfadccb86ca735139e5169688c33b453988b5",
+    "experiments/E9_config.py": "e2c57350b6831734d10549d33a999fa0ece497261fb31278935b94b00e2bfd5c",
+    "experiments/E9_protocol.md": "f4e6b2341c1bccdf6bede4fce027290739aa479d5df17eadbfaf98b5319621f9",
+    "experiments/E9_g1_aihwkit.py": "1bbfe62cc91d764db1a46d4066089630f7fa7af79fdf7456f76f6cd27bdefe0d",
+    "experiments/E9_independent/e9_check.py": "5a0a3d27d0806abc32f2088f85727985d68e37de6ef3e880ec87cbc0e8d39faf",
+    "experiments/E3_1_backtest_scale.py": "3b4e3e60da8c99d2acab9879a5533886450e13db5857019e40e128dc8824cddc",
+    "experiments/E3_1_config.py": "b75df4477073949455e5ab7f321f733cc6088bcee028b8540507e4859fd9b499",
+    "experiments/E3_config.py": "03685dc4f68f53dd857e912df16c3aac56e392beffd41a7f2368e66845d8f52b",
+    "experiments/E3_validity_domain_scan.py": "19bfa364a63e885e59b1fecac80af653c738edb6a18af4800698e1b0ba2bbb04",
+    "experiments/E1_config.py": "7eb5d6b42acb23c9adb5e24b499c3bbd2ca34afa4c98a94a6dc54e58d120fef6",
+    "src/pcm_drift/__init__.py": "b3b90f187502bec2f58a726cf1b90c26c94e2166f51443812f846022518f0779",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "e60b65aa7bd24d74892b52d62057186677c8857bbada5f064682e070f6dc68db",
+    "src/pcm_drift/measured_model.py": "e4ba7874c28f683722ecce7b76b2721775090ec844d348153691dda485451f7e",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790",
+    "third_party/aihwkit_1_2_0_noise/LICENSE.txt": "9648647d2f1301b3505d6757b16584b47fa1f4088b416054198cec830c7c77e6",
+    "third_party/aihwkit_1_2_0_noise/MANIFEST.md": "d59b38d7bc8e13ba095cc737f0d8140dc69336606295d9e7d4ea75feda04de1f",
+    "third_party/aihwkit_1_2_0_noise/hermes.py": "9f9da7f4d8da6b1457ae04145ef4f69c3e49488261dc75404609002d1388fd99",
+    "third_party/aihwkit_1_2_0_noise/pcm.py": "2d5621763b19e62de96f9a3f42f82da2afb083e380685bbbe21bb48e559ea2cc"
+  },
+  "cells": [
+    [
+      0,
+      "hermes1",
+      "hermes1",
+      0.05,
+      8,
+      1
+    ],
+    [
+      0,
+      "hermes1",
+      "hermes1",
+      0.05,
+      8,
+      2
+    ],
+    [
+      0,
+      "hermes1",
+      "hermes1",
+      0.05,
+      8,
+      3
+    ],
+    [
+      0,
+      "hermes1",
+      "hermes1",
+      0.05,
+      16,
+      1
+    ],
+    [
+      0,
+      "hermes1",
+      "hermes1",
+      0.05,
+      16,
+      2
+    ],
+    [
+      0,
+      "hermes1",
+      "hermes1",
+      0.05,
+      16,
+      3
+    ],
+    [
+      0,
+      "hermes1",
+      "hermes1",
+      0.05,
+      32,
+      1
+    ],
+    [
+      0,
+      "hermes1",
+      "hermes1",
+      0.05,
+      32,
+      2
+    ],
+    [
+      0,
+      "hermes1",
+      "hermes1",
+      0.05,
+      32,
+      3
+    ],
+    [
+      1,
+      "hermes2",
+      "hermes2",
+      0.05,
+      16,
+      1
+    ],
+    [
+      2,
+      "pcmlike",
+      "pcmlike",
+      0.05,
+      16,
+      1
+    ],
+    [
+      3,
+      "hermes1_gmin0",
+      "hermes1",
+      0.0,
+      16,
+      1
+    ]
+  ]
+}

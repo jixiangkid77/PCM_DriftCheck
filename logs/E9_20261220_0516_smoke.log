@@ -1,0 +1,18 @@
+[2026-12-20 05:16:26 JST] INFO E9 run 20261220_0516_smoke starting (smoke=True, 5 cells)
+[2026-12-20 05:16:36 JST] INFO cell hermes1 m=8 c=3: n_cal 20, n_eval 20, t/t0 up to 1e+06; largest |law error| 0.075; ratio/per-time band FPR 0.0084..0.0208 (largest upper bound 0.0447); cells exact True, factors inside the stored cells True, ratio scale finite True; 9.9 s
+[2026-12-20 05:16:45 JST] INFO cell hermes1 m=16 c=1: n_cal 20, n_eval 30, t/t0 up to 1e+06; largest |law error| 0.078; ratio/per-time band FPR 0.0073..0.0193 (largest upper bound 0.0350); cells exact True, factors inside the stored cells True, ratio scale finite True; 8.9 s
+[2026-12-20 05:16:54 JST] INFO cell hermes2 m=16 c=1: n_cal 20, n_eval 20, t/t0 up to 1e+06; largest |law error| 0.068; ratio/per-time band FPR 0.0063..0.0213 (largest upper bound 0.0460); cells exact True, factors inside the stored cells True, ratio scale finite True; 8.6 s
+[2026-12-20 05:17:01 JST] INFO cell pcmlike m=16 c=1: n_cal 20, n_eval 20, t/t0 up to 1e+07; largest |law error| 0.107; ratio/per-time band FPR 0.0055..0.0116 (largest upper bound 0.0328); cells exact True, factors inside the stored cells True, ratio scale finite True; 7.7 s
+[2026-12-20 05:17:10 JST] INFO cell hermes1_gmin0 m=16 c=1: n_cal 20, n_eval 20, t/t0 up to 1e+06; largest |law error| 0.058; ratio/per-time band FPR 0.0058..0.0195 (largest upper bound 0.0434); cells exact True, factors inside the stored cells True, ratio scale finite True; 8.1 s
+[2026-12-20 05:18:03 JST] INFO written: fpr.csv (216 rows), contrasts.csv (936), main_first_arrays.csv (42), variant_contrasts.csv (504), sigma.csv (216), calibration.csv (30), composition.csv (29), device_table.csv, device_drift.csv
+[2026-12-20 05:18:03 JST] INFO law check (G2): |sigma_model / sigma_sim - 1| median 0.0293 / p90 0.0685 / max 0.1068; 59 of 216 cells above 0.05; |error| / standard error median 0.77, max 2.96
+[2026-12-20 05:18:03 JST] INFO R2 stored cells exact at the band and the constant tolerance, every threshold factor inside the stored cells, ratio scale finite: PASS
+[2026-12-20 05:18:03 JST] INFO budget criterion, ratio readout, read noise per_time (largest two-stage upper bound of the band rate <= 0.015): 0 of 5 cells (BCa), 0 with the larger of the BCa and percentile bounds
+[2026-12-20 05:18:03 JST] INFO budget criterion, direct readout, read noise per_time (largest two-stage upper bound of the band rate <= 0.015): 0 of 5 cells (BCa), 0 with the larger of the BCa and percentile bounds
+[2026-12-20 05:18:03 JST] INFO budget criterion, ratio readout, read noise per_inference (largest two-stage upper bound of the band rate <= 0.015): 0 of 5 cells (BCa), 0 with the larger of the BCa and percentile bounds
+[2026-12-20 05:18:03 JST] INFO budget criterion, direct readout, read noise per_inference (largest two-stage upper bound of the band rate <= 0.015): 1 of 5 cells (BCa), 1 with the larger of the BCa and percentile bounds
+[2026-12-20 05:18:03 JST] INFO budget criterion, ratio readout, read noise off (largest two-stage upper bound of the band rate <= 0.015): 0 of 5 cells (BCa), 0 with the larger of the BCa and percentile bounds
+[2026-12-20 05:18:03 JST] INFO budget criterion, direct readout, read noise off (largest two-stage upper bound of the band rate <= 0.015): 0 of 5 cells (BCa), 0 with the larger of the BCa and percentile bounds
+[2026-12-20 05:18:03 JST] INFO coverage at t0 (target exactly 0.010): 0 of 15 intervals above it (P(X >= 0) = 1.000), 0 below it (P = 1.000), 0.4 expected on each side
+[2026-12-20 05:18:03 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 05:18:03 JST] INFO E9 run 20261220_0516_smoke complete in 97.2 s; every number above traces to results/E9/20261220_0516_smoke

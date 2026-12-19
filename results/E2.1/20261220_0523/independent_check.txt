@@ -1,0 +1,55 @@
+E2.1 run results/E2.1/20261220_0523  (runstamp 20261220_0523)
+E1.1 source results/E1.1/20261220_0404
+plan in the run's config.json equals E2_1_config and the protocol  max dev         -  ok
+source runstamp matches the E1.1 record                            max dev         -  ok
+model parameters in the run's config.json equal E1.1's             max dev         -  ok
+E1.1 inputs and model modules match the run's hashes (7 files)     max dev         0  ok
+grids of the E1.1 record equal the protocol's                      max dev         -  ok
+R2 E1.1 rows present (432 phase-A rows of a and b)                 max dev         0  ok
+R2 n and exceedances from the per-array record (exact)             max dev         0  ok
+R2 rate from the per-array record (rel 1e-12)                      max dev  0.00e+00  ok
+R2 mean from the per-array record (rel 1e-12)                      max dev  1.05e-13  ok
+R2 sigma from the per-array record (rel 1e-12)                     max dev  2.84e-15  ok
+model_vs_data.csv columns                                          max dev         -  ok
+row set (432 rows; 432 expected)                                   max dev         0  ok
+column theta (432 rows, rel 1e-12)                                 max dev  0.00e+00  ok
+column mu_data (432 rows, rel 1e-12)                               max dev  4.20e-14  ok
+column mu_lo (432 rows, rel 1e-12)                                 max dev  0.00e+00  ok
+column mu_hi (432 rows, rel 1e-12)                                 max dev  0.00e+00  ok
+column mu_model (432 rows, rel 1e-12)                              max dev  0.00e+00  ok
+column sigma_data (432 rows, rel 1e-12)                            max dev  4.68e-15  ok
+column sigma_lo (432 rows, rel 1e-12)                              max dev  0.00e+00  ok
+column sigma_hi (432 rows, rel 1e-12)                              max dev  0.00e+00  ok
+column sigma_model (432 rows, rel 1e-12)                           max dev  0.00e+00  ok
+column sigma_rel_err (432 rows, rel 1e-12 of 1 + err)              max dev  4.61e-15  ok
+column sigma_rel_err_lo (432 rows, rel 1e-12)                      max dev  0.00e+00  ok
+column sigma_rel_err_hi (432 rows, rel 1e-12)                      max dev  0.00e+00  ok
+column sigma_model_cond (432 rows, rel 1e-12)                      max dev  3.12e-15  ok
+column sigma_cond_rel_err (432 rows, rel 1e-12 of 1 + err)         max dev  2.83e-15  ok
+column fpr_data (432 rows, rel 1e-12)                              max dev  0.00e+00  ok
+column fpr_lo (432 rows, rel 1e-12)                                max dev  4.00e-15  ok
+column fpr_hi (432 rows, rel 1e-12)                                max dev  2.38e-15  ok
+column fpr_model (432 rows, rel 1e-12)                             max dev  0.00e+00  ok
+column fpr_abs_err (432 rows, rel 1e-12)                           max dev  0.00e+00  ok
+column fpr_model_cond (432 rows, rel 1e-12)                        max dev  8.33e-16  ok
+column n_arrays (432 rows, exact)                                  max dev         0  ok
+column n_per_array (432 rows, exact)                               max dev         0  ok
+column mu_in (432 rows, exact)                                     max dev         0  ok
+column sigma_in (432 rows, exact)                                  max dev         0  ok
+column sigma_cond_in (432 rows, exact)                             max dev         0  ok
+column fpr_in (432 rows, exact)                                    max dev         0  ok
+column fpr_cond_in (432 rows, exact)                               max dev         0  ok
+column flag (432 rows, exact string)                               max dev         0  ok
+(info) largest error / E2 tolerance: sigma 0.828, mu (encoding a) 0.310, fpr 0.514
+log logs/E2.1_20261220_0523.log
+log: rows written equal the rows in model_vs_data.csv              max dev         0  ok
+log: encoding a, direct readout: 6 counts (exact)                  max dev         0  ok
+log: encoding a, direct readout: 2 |rel err| to the printed digits max dev  3.78e-05  ok
+log: encoding a, ratio readout: 10 counts (exact)                  max dev         0  ok
+log: encoding a, ratio readout: 4 |rel err| to the printed digits  max dev  2.65e-05  ok
+log: encoding b, direct readout: 4 counts (exact)                  max dev         0  ok
+log: encoding b, direct readout: 2 |rel err| to the printed digits max dev  2.65e-05  ok
+log: encoding b, ratio readout: 8 counts (exact)                   max dev         0  ok
+log: encoding b, ratio readout: 4 |rel err| to the printed digits  max dev  4.58e-05  ok
+log: E2 tolerance flag count                                       max dev         0  ok
+R3 independent check: PASS

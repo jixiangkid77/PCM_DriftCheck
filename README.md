@@ -45,6 +45,7 @@ experiments so that every comparison runs on the same code. Each script under
 | E1 | `E1_naive_checksum_failure.py` | how does a fixed threshold fail under drift, and how do the three encodings differ | `20260829_1239` |
 | E1.1 | `E1_1_residual_scale.py` | E1's fault-free residual statistics and constant-threshold rate on 500 arrays, with intervals over arrays | `20261220_0404` |
 | E2 | `E2_residual_model_validation.py` | does the closed-form residual variance law match simulation | `20260829_1344` |
+| E2.1 | `E2_1_model_scale.py` | the same law against the 500-array record of E1.1, with intervals over arrays | `20261220_0523` |
 | E3 | `E3_validity_domain_scan.py` | detection limits, the segmentation and scale criteria, budget backtest | `20260830_0124` |
 | E3.1 | `E3_1_backtest_scale.py` | E3's budget backtest with an independent calibration ensemble (500 arrays) and 500 evaluation arrays (2000 for the main configuration): two-stage intervals, spread over groups and arrays, system-level alarm rates | `20261220_0404` |
 | E4 | `E4_baseline_comparison.py` | the three decision rules against each other | `20260830_0150` |
@@ -54,6 +55,7 @@ experiments so that every comparison runs on the same code. Each script under
 | E8 | `E8_published_baselines.py` | the band against the published decision rules (exact equality, constant tolerance, mean tracking, online variance-adaptive thresholds) on the E3 ensembles and the E4 fault set | `20261220_0231` |
 | E8.1 | `E8_1_transient.py` | exploratory: excess alarms after a fault appears, band vs online estimators | `20261220_0233` |
 | E8.2 | `E8_2_online_hw.py` | RTL, bit-true check and synthesis of the online estimators as a cost reference | `20261220_0233` |
+| E9 | `E9_measured_statistics.py` | the band under measurement-fitted PCM statistics (HERMES one and two devices, the earlier IBM model, RESET at 0) with read noise: law check, false-alarm rates with two-stage intervals, paired contrasts (check G1 against the aihwkit source: `E9_g1_aihwkit.py`, `20261220_0516`) | `20261220_0518` |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
@@ -66,9 +68,10 @@ clock, no parasitics). The E6 code and record are left as they were run.
 
 E1.1 and E3.1 reproduce E1 and E3 value for value on their arrays and seeds
 (check R0 in `experiments/E1_1_protocol.md` and `experiments/E3_1_protocol.md`)
-and replace their 20-array numbers; each protocol was committed before its
+and replace their 20-array numbers, and E2.1 repeats E2 on the E1.1 record; each protocol was committed before its
 formal run, and each run is checked by an independent script written from the
-protocol alone (`experiments/E*_independent/`). The results are summarised at
+protocol alone (`experiments/E*_independent/`; its output is saved as
+`independent_check.txt` in the run directory). The results are summarised at
 the end of each protocol.
 
 E8 reproduces the E4 rows bit for bit (gates G1, G2) and the E3 encoding-a band

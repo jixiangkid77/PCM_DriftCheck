@@ -1,0 +1,99 @@
+# E9 R3 independent check of results/E9/20261220_0518 (12 cells, smoke=False)
+# device models compared (0.0 s)
+# cell hermes1_m8_c1: law and records checked (9.6 s)
+# cell hermes1_m8_c2: law and records checked (9.1 s)
+# cell hermes1_m8_c3: law and records checked (8.7 s)
+# cell hermes1_m16_c1: law and records checked (19.7 s)
+# cell hermes1_m16_c2: law and records checked (10.1 s)
+# cell hermes1_m16_c3: law and records checked (9.9 s)
+# cell hermes1_m32_c1: law and records checked (11.6 s)
+# cell hermes1_m32_c2: law and records checked (11.3 s)
+# cell hermes1_m32_c3: law and records checked (12.3 s)
+# cell hermes2_m16_c1: law and records checked (10.1 s)
+# cell pcmlike_m16_c1: law and records checked (12.0 s)
+# cell hermes1_gmin0_m16_c1: law and records checked (11.1 s)
+# first arrays of the main cell and variant contrasts checked (7.7 s)
+# rebuilt hermes1_m16_c1: 500 calibration arrays (4.5 s), 2000 of 2000 evaluation arrays (227.0 s, 0.114 s per array)
+# rebuilt pcmlike_m16_c1: 500 calibration arrays (8.1 s), 500 of 500 evaluation arrays (105.0 s, 0.210 s per array)
+#
+devices: sigma_p, mu_nu, sigma_nu, q, F vs devices.py          max dev 0.0e+00 (tol 1e-12, n=2791)          ok
+devices: programmed conductance vs devices.py                  max dev 0.0e+00 (tol 1e-12, n=44160)         ok
+devices: drift exponent vs devices.py                          max dev 0.0e+00 (tol 1e-12, n=44160)         ok
+devices: read conductance vs devices.py                        max dev 0.0e+00 (tol 1e-12, n=912640)        ok
+csv: fpr.csv and sigma.csv row counts                          0 of 2 differ                                ok
+csv: calibration.csv row count                                 0 of 1 differ                                ok
+records: time grid t/t0                                        0 of 85 differ                               ok
+records: array counts (n_cal, n_eval)                          0 of 24 differ                               ok
+records: log-spaced edges                                      max dev 0.0e+00 (tol 1e-12, n=24588)         ok
+R2: ratio scales finite                                        0 of 12 fail                                 ok
+R2: ratio scale at t0 is 1                                     0 of 12 fail                                 ok
+law: sigma_law vs records                                      max dev 3.3e-15 (tol 1e-06, n=510)           ok
+law: rho vs records                                            max dev 1.9e-15 (tol 1e-06, n=510)           ok
+law: rho_off vs records                                        max dev 5.9e-16 (tol 1e-06, n=510)           ok
+law: rho vs fpr.csv                                            max dev 1.9e-15 (tol 1e-06, n=510)           ok
+law: rho_off vs fpr.csv                                        max dev 5.9e-16 (tol 1e-06, n=340)           ok
+law: sigma_law vs sigma.csv                                    max dev 3.3e-15 (tol 1e-06, n=510)           ok
+records: bootstrap weights (calibration)                       0 of 12000000 differ                         ok
+records: bootstrap weights (evaluation)                        0 of 15000000 differ                         ok
+records: calibration histograms equal for both readouts        0 of 36900000 differ                         ok
+records: calibration histogram totals                          0 of 18000 differ                            ok
+records: q* of the replicates                                  max dev 0.0e+00 (tol 1e-12, n=144000)        ok
+records: q of the calibration jackknife                        max dev 0.0e+00 (tol 1e-12, n=36000)         ok
+records: stored cells span the window                          0 of 288 differ                              ok
+records: theta0 equal for both readouts                        0 of 72 differ                               ok
+R2: stored cells give the exceedance counts (band, constant)   0 of 636000 differ                           ok
+R2: stored cells give the alarmed inferences (band, constant)  0 of 636000 differ                           ok
+R2: stored cells hold at most N K values (N for the maxima)    0 of 288 fail                                ok
+R2: every factor used inside the stored cells                  0 of 384 fail                                ok
+records: bootstrap replicates                                  max dev 1.6e-14 (tol 1e-12, n=5440000)       ok
+records: calibration jackknife                                 max dev 2.7e-14 (tol 1e-12, n=1360000)       ok
+records: evaluation jackknife                                  max dev 0.0e+00 (tol 1e-12, n=1696000)       ok
+R2: stored cells cover [0.9, 1.1] and every factor used        0 of 72 fail                                 ok
+calibration.csv: theta0 (= records)                            0 of 72 differ                               ok
+calibration.csv: n_cal, n_eval                                 0 of 144 differ                              ok
+calibration.csv: theta0 interval                               max dev 2.4e-16 (tol 1e-12, n=144)           ok
+calibration.csv: range of factors used                         max dev 0.0e+00 (tol 1e-12, n=144)           ok
+calibration.csv: range covered by the stored cells             max dev 0.0e+00 (tol 1e-12, n=144)           ok
+fpr.csv: theta0, rho, rho_off (= records)                      0 of 1360 differ                             ok
+fpr.csv: t_s, n_cal, n_eval                                    0 of 1530 differ                             ok
+fpr.csv: band f = theta0 rho                                   max dev 0.0e+00 (tol 1e-12, n=510)           ok
+fpr.csv: point estimates                                       max dev 0.0e+00 (tol 1e-12, n=2720)          ok
+fpr.csv: BCa intervals                                         max dev 1.5e-14 (tol 1e-12, n=5440)          ok
+fpr.csv: BCa intervals from the stored replicates              max dev 6.3e-15 (tol 1e-12, n=5440)          ok
+fpr.csv: percentile interval of the band rate                  max dev 1.1e-14 (tol 1e-12, n=1020)          ok
+fpr.csv: group and array spread                                max dev 0.0e+00 (tol 1e-12, n=7140)          ok
+fpr.csv: system-level alarm statistics                         max dev 0.0e+00 (tol 1e-12, n=1020)          ok
+fpr.csv: frozen share and array part                           max dev 0.0e+00 (tol 1e-12, n=510)           ok
+fpr.csv: frozen array part (1e-10)                             max dev 0.0e+00 (tol 1e-10, n=510)           ok
+sigma.csv: sigma_sim                                           max dev 1.5e-15 (tol 1e-12, n=510)           ok
+sigma.csv: sigma_sim_se, mean_sim (1e-10)                      max dev 3.1e-13 (tol 1e-10, n=1020)          ok
+sigma.csv: sigma_model (= records)                             0 of 510 differ                              ok
+sigma.csv: rel_err (absolute)                                  max dev 1.6e-15 (tol 1e-12, n=510)           ok
+sigma.csv: LAW flag                                            0 of 510 fail                                ok
+fpr.csv: band_off columns empty for read noise off             0 of 340 fail                                ok
+contrasts.csv: a, b, diff                                      max dev 0.0e+00 (tol 1e-12, n=6630)          ok
+contrasts.csv: BCa interval of the difference                  max dev 2.3e-12 (tol 1e-12, n=4420)          MISMATCH  [worst at hermes1_m16_c1 off-per_time|ratio fpr t=10000]
+contrasts.csv: BCa interval from the stored replicates         max dev 8.7e-14 (tol 1e-12, n=4420)          ok
+csv: contrasts.csv rows not matched                            0 of 1 differ                                ok
+main_first_arrays.csv: n_eval                                  0 of 42 differ                               ok
+main_first_arrays.csv: rates                                   max dev 0.0e+00 (tol 1e-12, n=168)           ok
+main_first_arrays.csv: BCa intervals                           max dev 3.8e-15 (tol 1e-12, n=336)           ok
+main_first_arrays.csv: spread, system-level, frozen share      max dev 0.0e+00 (tol 1e-12, n=714)           ok
+main_first_arrays.csv: frozen array part (1e-10)               max dev 0.0e+00 (tol 1e-10, n=42)            ok
+variant_contrasts.csv: n_eval                                  0 of 504 differ                              ok
+variant_contrasts.csv: a, b, diff                              max dev 0.0e+00 (tol 1e-12, n=1512)          ok
+variant_contrasts.csv: BCa interval of the difference          max dev 1.4e-12 (tol 1e-12, n=1008)          MISMATCH  [worst at hermes1_gmin0 ratio_off band alarm t=10]
+csv: variant_contrasts.csv rows not matched                    0 of 1 differ                                ok
+csv: main_first_arrays.csv row count                           0 of 1 differ                                ok
+rebuild: theta0                                                0 of 12 differ                               ok
+rebuild: calibration histograms                                0 of 12300000 differ                         ok
+rebuild: exceedance counts (band, const, band_off)             0 of 2304000 differ                          ok
+rebuild: alarmed inferences (band, const, band_off)            0 of 288000 differ                           ok
+rebuild: stored cells and counts above them                    0 of 68624000 differ                         ok
+rebuild: sums of u and u^2 (own scale)                         max dev 0.0e+00 (tol 1e-12, n=1728000)       ok
+rebuild: ratio scales (read, off)                              max dev 0.0e+00 (tol 1e-12, n=36000)         ok
+rebuild: rates from the rebuilt counts vs fpr.csv              max dev 0.0e+00 (tol 1e-12, n=480)           ok
+R5 recount                                                     coverage at t0 (target exactly 0.010): 0 of 36 intervals above it (P(X >= 0) = 1.000), 0 below it (P = 1.000), 0.9 expected on each side
+R5: coverage at t0 vs run log                                  0 of 1 fail                                  ok
+# 488.0 s
+R3 independent check: FAIL
