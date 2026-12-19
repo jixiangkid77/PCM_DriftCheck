@@ -26,9 +26,12 @@ PCM_DriftCheck/
 ```
 
 Running an experiment writes its outputs to `results/E{n}/<runstamp>/`, one
-directory per execution, never overwriting an earlier one. Those record
-directories are produced locally and are not part of this repository; the log
-of each run is, so the gate verdicts stay visible.
+directory per execution, never overwriting an earlier one. The record
+directories of E1 to E8 are produced locally and are not part of this
+repository; the log of each run is, so the gate verdicts stay visible. From
+E1.1 and E3.1 on, the tables and the configuration of each formal run are in
+`results/`, and its per-array records (`.npz`) are attached to the releases of
+this repository.
 
 `src/pcm_drift` holds the drift model and the crossbar simulator, shared by all
 experiments so that every comparison runs on the same code. Each script under
@@ -39,8 +42,10 @@ experiments so that every comparison runs on the same code. Each script under
 | id | script | question | formal runstamp |
 |---|---|---|---|
 | E1 | `E1_naive_checksum_failure.py` | how does a fixed threshold fail under drift, and how do the three encodings differ | `20260829_1239` |
+| E1.1 | `E1_1_residual_scale.py` | E1's fault-free residual statistics and constant-threshold rate on 500 arrays, with intervals over arrays | `20261220_0404` |
 | E2 | `E2_residual_model_validation.py` | does the closed-form residual variance law match simulation | `20260829_1344` |
 | E3 | `E3_validity_domain_scan.py` | detection limits, the segmentation and scale criteria, budget backtest | `20260830_0124` |
+| E3.1 | `E3_1_backtest_scale.py` | E3's budget backtest with an independent calibration ensemble (500 arrays) and 500 evaluation arrays (2000 for the main configuration): two-stage intervals, spread over groups and arrays, system-level alarm rates | `20261220_0404` |
 | E4 | `E4_baseline_comparison.py` | the three decision rules against each other | `20260830_0150` |
 | E5 | `E5_fault_class_coverage.py` | coverage by fault class and the sign-flip confusability edge | `20260830_0349` |
 | E6 | `E6_checker_flow.py` | RTL of the digitized checker, bit-true behaviour, area and timing | `20260830_1309` |
@@ -57,6 +62,13 @@ through the same flow (790 cells, 7333.28 um2, 1953.7 GE), reproduces the E6
 netlist as a control (736 cells, 6944.16 um2), and reports the worst setup slack
 of both netlists with OpenSTA (3.028 ns at a 10 ns clock, typical corner, ideal
 clock, no parasitics). The E6 code and record are left as they were run.
+
+E1.1 and E3.1 reproduce E1 and E3 value for value on their arrays and seeds
+(check R0 in `experiments/E1_1_protocol.md` and `experiments/E3_1_protocol.md`)
+and replace their 20-array numbers; each protocol was committed before its
+formal run, and each run is checked by an independent script written from the
+protocol alone (`experiments/E*_independent/`). The results are summarised at
+the end of each protocol.
 
 E8 reproduces the E4 rows bit for bit (gates G1, G2) and the E3 encoding-a band
 rows (gate G4); its gate verdicts are in its log. E7 is a reserved number

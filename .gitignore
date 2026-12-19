@@ -44,3 +44,6 @@ results/E[1-8]/
 results/E6.1/
 results/E8.*/
 results/**/*_smoke/
+# per-array records (.npz) are not kept in the history; the records of each formal
+# run are attached to the releases of this repository
+results/**/*.npz

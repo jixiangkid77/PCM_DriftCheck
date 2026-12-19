@@ -28,3 +28,10 @@ Plan: `experiments/E1_1_config.py`; code: `experiments/E1_1_residual_scale.py`; 
 - A trial run of one full configuration (encoding c, sigma_nu 0.04, m 8) in a scratch folder: 33.6 s and 965 MB peak; interval half-widths 0.97 to 1.04 times 1.96 array standard errors over t.
 - At t0 the rate interval collapses on FPR0 because theta is recalibrated on every replicate; the theta interval is the informative t0 quantity.
 - Smoke runs in a scratch folder (03:15, 03:26, 03:39, 03:48): R2 and R4 passed; the independent check passed on the 03:48 run, and 17 planted errors (one per copy of the run) each made it fail.
+
+## Record
+- Formal run `20261220_0404` (frozen at commit 683f2f0): 72 configurations, 500 arrays x 1000 inferences, 2000 replicates; 1100 s. R2 PASS, R4 PASS; R3 (`e11_check.py`, four rebuilt configurations, intervals of all 72) PASS. Outputs in `results/E1.1/20261220_0404/`, log `logs/E1.1_20261220_0404.log`.
+- The interval over arrays of the constant-threshold rate is a median 18 times (up to 48 times) wider than the Wilson interval for t > t0; the BCa interval of sigma_r has a median half-width of 2.1 % of sigma_r (1.1 % to 36 %; the widest for encoding c at late t, where a few sign flips dominate); theta has a half-width of 1.4 % to 3.4 %.
+- Encoding b, sigma_nu = 0.02, m = 16: sigma_r(t0) = 0.02754 (BCa 0.02707 to 0.02801); constant-threshold rate with the ratio readout 0.629, 0.801, 0.864 at 10^2, 10^4, 10^6 t0 (BCa 0.618 to 0.640, 0.794 to 0.808, 0.858 to 0.869).
+- The conditional rate of encoding c has no interval in 32 rows (t >= 10^4), where some or all replicates keep no group; at 10^8 no configuration of encoding c keeps a group.
+

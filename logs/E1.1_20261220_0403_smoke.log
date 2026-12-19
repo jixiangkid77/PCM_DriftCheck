@@ -1,0 +1,9 @@
+[2026-12-20 04:03:57 JST] INFO E1.1 run 20261220_0403_smoke starting (smoke=True, replicate=False, arrays=8, inferences=64)
+[2026-12-20 04:03:57 JST] INFO selftest PASS: max |r(t0)| = 1.332e-15 (< 1e-9, spread off), min over cases of max |r(1e8)| = 3.764e-01 (> 1e-4)
+[2026-12-20 04:03:57 JST] INFO phase A: enc=a sigma_nu=0.02 m=16 done (theta off/on = 0.1898 / 0.1898), record checks PASS, 0.1 s
+[2026-12-20 04:03:57 JST] INFO phase A: enc=b sigma_nu=0.02 m=16 done (theta off/on = 0.06663 / 0.06663), record checks PASS, 0.1 s
+[2026-12-20 04:03:57 JST] INFO phase A: enc=c sigma_nu=0.02 m=16 done (theta off/on = 0.05735 / 0.05735), record checks PASS, 0.1 s
+[2026-12-20 04:03:57 JST] INFO written: summary.csv (30 rows), thresholds.csv (6), slope_ranking.csv (6)
+[2026-12-20 04:03:57 JST] INFO R2 per-array record reproduces every pooled row, and the unweighted histogram quantile lies in the cells of the two order statistics around theta: PASS
+[2026-12-20 04:03:57 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 04:03:57 JST] INFO E1.1 run 20261220_0403_smoke complete in 0.3 s; every number above traces to results/E1.1/20261220_0403_smoke

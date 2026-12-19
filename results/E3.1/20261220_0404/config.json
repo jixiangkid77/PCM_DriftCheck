@@ -1,0 +1,522 @@
+{
+  "config": {
+    "n_cal": 500,
+    "n_eval": 500,
+    "n_eval_main": 2000,
+    "main": [
+      "b",
+      0.02,
+      16,
+      1,
+      true
+    ],
+    "n_mvm": 2000,
+    "branch_cal_device": 15,
+    "branch_cal_inputs": 16,
+    "branch_eval_device": 25,
+    "branch_eval_inputs": 26,
+    "branch_bootstrap": 27,
+    "n_boot": 2000,
+    "hist_lo": 0.25,
+    "hist_hi": 4.0,
+    "hist_bins": 2048,
+    "ci_level": 0.95,
+    "window_lo": 0.9,
+    "window_hi": 1.1,
+    "fpr_budget_ucb": 0.015
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E3.1",
+    "replicate_e3": null,
+    "resume": null
+  },
+  "generated_jst": "2026-12-20 04:04:12 JST",
+  "runstamp": "20261220_0404",
+  "e3": {
+    "fpr0": 0.01,
+    "n_star_grid": [
+      5,
+      20,
+      100
+    ],
+    "n_star_primary": 20,
+    "sigma_nu_grid": [
+      0.005,
+      0.01,
+      0.02,
+      0.04
+    ],
+    "m_grid": [
+      8,
+      16,
+      32
+    ],
+    "c_grid": [
+      1,
+      2,
+      3
+    ],
+    "t_rel_grid": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0,
+      10000000.0,
+      100000000.0
+    ],
+    "off_slice": [
+      0.02,
+      16,
+      1
+    ],
+    "sa_slice": [
+      0.02,
+      16,
+      1
+    ],
+    "delta_model_grid_lo": 0.005,
+    "delta_ceiling": 0.95,
+    "n_delta_model": 16,
+    "sim_delta_factors": [
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.25
+    ],
+    "closed_probe": [
+      0.3,
+      0.6,
+      0.95
+    ],
+    "n_arrays": 20,
+    "n_mvm": 2000,
+    "n_trials": 4000,
+    "seed_base": 20260821,
+    "tol_dmin_rel": 0.15,
+    "tol_p1_abs": 0.05,
+    "fpr_gate": [
+      0.005,
+      0.02
+    ],
+    "fpr_gate_hi_sigma_on": [
+      0.003,
+      0.04
+    ],
+    "mc_tol_rel": 0.02,
+    "mc_seed": 20260829
+  },
+  "physics": {
+    "R": 128,
+    "C": 128,
+    "m_grid": [
+      8,
+      16,
+      32
+    ],
+    "g_min": 0.05,
+    "g_max": 1.0,
+    "t0_s": 1.0,
+    "nu_hi": 0.1,
+    "nu_lo": 0.02,
+    "nu_clip": [
+      0.001,
+      0.2
+    ],
+    "sigma_nu_grid": [
+      0.005,
+      0.01,
+      0.02,
+      0.04
+    ],
+    "t_rel_grid": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0,
+      10000000.0,
+      100000000.0
+    ],
+    "t_rel_grid_dense": [
+      1.0,
+      3.1622776601683795,
+      10.0,
+      31.622776601683793,
+      100.0,
+      316.22776601683796,
+      1000.0,
+      3162.2776601683795,
+      10000.0,
+      31622.776601683792,
+      100000.0,
+      316227.7660168379,
+      1000000.0,
+      3162277.6601683795,
+      10000000.0,
+      31622776.60168379,
+      100000000.0
+    ],
+    "prog_spread": true,
+    "sigma_p": 0.02,
+    "g0_floor": 0.001,
+    "encodings": [
+      "a",
+      "b",
+      "c"
+    ],
+    "bias_mode": "column",
+    "sign_ref": "pcm_ref",
+    "fixed_sign_th": 0.5,
+    "sign_g_lo": 0.2,
+    "sign_g_hi": 0.8,
+    "ref_g0": 0.5,
+    "ratio_norm_modes": [
+      false,
+      true
+    ],
+    "n_arrays": 20,
+    "n_mvm": 1000,
+    "seed_base": 20260821,
+    "w_sigma": 0.5,
+    "fpr0": 0.01,
+    "quantile_levels": [
+      1,
+      5,
+      25,
+      50,
+      75,
+      95,
+      99
+    ],
+    "slope_t_min": 100.0,
+    "b_sigma_nu": 0.02,
+    "b_m": 16,
+    "b_fault_kinds": [
+      "sa0",
+      "sa1",
+      "soft"
+    ],
+    "b_soft_d_grid": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "b_n_trials": 200,
+    "b_n_mvm": 100
+  },
+  "pcm_drift_version": "0.3.2",
+  "configurations": [
+    [
+      "b",
+      0.005,
+      8,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.005,
+      8,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.005,
+      8,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.005,
+      16,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.005,
+      16,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.005,
+      16,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.005,
+      32,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.005,
+      32,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.005,
+      32,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.01,
+      8,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.01,
+      8,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.01,
+      8,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.01,
+      16,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.01,
+      16,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.01,
+      16,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.01,
+      32,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.01,
+      32,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.01,
+      32,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.02,
+      8,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.02,
+      8,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.02,
+      8,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.02,
+      16,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.02,
+      16,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.02,
+      16,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.02,
+      32,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.02,
+      32,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.02,
+      32,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.04,
+      8,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.04,
+      8,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.04,
+      8,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.04,
+      16,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.04,
+      16,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.04,
+      16,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.04,
+      32,
+      1,
+      true
+    ],
+    [
+      "b",
+      0.04,
+      32,
+      2,
+      true
+    ],
+    [
+      "b",
+      0.04,
+      32,
+      3,
+      true
+    ],
+    [
+      "b",
+      0.02,
+      16,
+      1,
+      false
+    ],
+    [
+      "a",
+      0.005,
+      16,
+      1,
+      true
+    ],
+    [
+      "a",
+      0.01,
+      16,
+      1,
+      true
+    ],
+    [
+      "a",
+      0.02,
+      16,
+      1,
+      true
+    ],
+    [
+      "a",
+      0.04,
+      16,
+      1,
+      true
+    ]
+  ],
+  "input_sha256": {
+    "experiments/E3_1_backtest_scale.py": "3b4e3e60da8c99d2acab9879a5533886450e13db5857019e40e128dc8824cddc",
+    "experiments/E3_1_config.py": "b75df4477073949455e5ab7f321f733cc6088bcee028b8540507e4859fd9b499",
+    "experiments/E3_1_protocol.md": "dc6afd8d1daac84399db45fab012922605898d979d743fa1faf6b7a51b4fef2e",
+    "experiments/E3_config.py": "03685dc4f68f53dd857e912df16c3aac56e392beffd41a7f2368e66845d8f52b",
+    "experiments/E1_config.py": "7eb5d6b42acb23c9adb5e24b499c3bbd2ca34afa4c98a94a6dc54e58d120fef6",
+    "experiments/E3_validity_domain_scan.py": "19bfa364a63e885e59b1fecac80af653c738edb6a18af4800698e1b0ba2bbb04",
+    "experiments/E3_1_independent/e31_check.py": "4069a6ffd0c9b6932ea105c5585b4e2725cb3710c9230644eb5fe317f2a44ba5",
+    "src/pcm_drift/__init__.py": "b3b90f187502bec2f58a726cf1b90c26c94e2166f51443812f846022518f0779",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "e60b65aa7bd24d74892b52d62057186677c8857bbada5f064682e070f6dc68db",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790"
+  }
+}

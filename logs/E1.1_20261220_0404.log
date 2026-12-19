@@ -1,0 +1,42 @@
+[2026-12-20 04:04:12 JST] INFO E1.1 run 20261220_0404 starting (smoke=False, replicate=False, arrays=500, inferences=1000)
+[2026-12-20 04:04:12 JST] INFO selftest PASS: max |r(t0)| = 1.332e-15 (< 1e-9, spread off), min over cases of max |r(1e8)| = 3.764e-01 (> 1e-4)
+[2026-12-20 04:05:13 JST] INFO phase A: enc=a sigma_nu=0.005 m=8 done (theta off/on = 0.1932 / 0.1932), record checks PASS, 61.4 s
+[2026-12-20 04:05:47 JST] INFO phase A: enc=a sigma_nu=0.005 m=16 done (theta off/on = 0.1865 / 0.1865), record checks PASS, 33.9 s
+[2026-12-20 04:06:07 JST] INFO phase A: enc=a sigma_nu=0.005 m=32 done (theta off/on = 0.1837 / 0.1837), record checks PASS, 20.1 s
+[2026-12-20 04:06:38 JST] INFO phase A: enc=a sigma_nu=0.01 m=8 done (theta off/on = 0.1929 / 0.1929), record checks PASS, 30.6 s
+[2026-12-20 04:06:59 JST] INFO phase A: enc=a sigma_nu=0.01 m=16 done (theta off/on = 0.187 / 0.187), record checks PASS, 21.2 s
+[2026-12-20 04:07:23 JST] INFO phase A: enc=a sigma_nu=0.01 m=32 done (theta off/on = 0.1807 / 0.1807), record checks PASS, 23.9 s
+[2026-12-20 04:08:06 JST] INFO phase A: enc=a sigma_nu=0.02 m=8 done (theta off/on = 0.1913 / 0.1913), record checks PASS, 42.9 s
+[2026-12-20 04:08:50 JST] INFO phase A: enc=a sigma_nu=0.02 m=16 done (theta off/on = 0.1832 / 0.1832), record checks PASS, 43.6 s
+[2026-12-20 04:09:24 JST] INFO phase A: enc=a sigma_nu=0.02 m=32 done (theta off/on = 0.1813 / 0.1813), record checks PASS, 34.5 s
+[2026-12-20 04:10:04 JST] INFO phase A: enc=a sigma_nu=0.04 m=8 done (theta off/on = 0.1952 / 0.1952), record checks PASS, 40.3 s
+[2026-12-20 04:10:30 JST] INFO phase A: enc=a sigma_nu=0.04 m=16 done (theta off/on = 0.1841 / 0.1841), record checks PASS, 25.5 s
+[2026-12-20 04:10:52 JST] INFO phase A: enc=a sigma_nu=0.04 m=32 done (theta off/on = 0.1788 / 0.1788), record checks PASS, 22.1 s
+[2026-12-20 04:11:31 JST] INFO phase A: enc=b sigma_nu=0.005 m=8 done (theta off/on = 0.09263 / 0.09263), record checks PASS, 38.8 s
+[2026-12-20 04:12:07 JST] INFO phase A: enc=b sigma_nu=0.005 m=16 done (theta off/on = 0.06877 / 0.06877), record checks PASS, 36.0 s
+[2026-12-20 04:12:37 JST] INFO phase A: enc=b sigma_nu=0.005 m=32 done (theta off/on = 0.05505 / 0.05505), record checks PASS, 29.9 s
+[2026-12-20 04:13:15 JST] INFO phase A: enc=b sigma_nu=0.01 m=8 done (theta off/on = 0.09288 / 0.09288), record checks PASS, 37.7 s
+[2026-12-20 04:13:41 JST] INFO phase A: enc=b sigma_nu=0.01 m=16 done (theta off/on = 0.06927 / 0.06927), record checks PASS, 26.9 s
+[2026-12-20 04:14:02 JST] INFO phase A: enc=b sigma_nu=0.01 m=32 done (theta off/on = 0.0545 / 0.0545), record checks PASS, 20.8 s
+[2026-12-20 04:14:38 JST] INFO phase A: enc=b sigma_nu=0.02 m=8 done (theta off/on = 0.09305 / 0.09305), record checks PASS, 35.3 s
+[2026-12-20 04:15:02 JST] INFO phase A: enc=b sigma_nu=0.02 m=16 done (theta off/on = 0.0711 / 0.0711), record checks PASS, 24.0 s
+[2026-12-20 04:15:26 JST] INFO phase A: enc=b sigma_nu=0.02 m=32 done (theta off/on = 0.05442 / 0.05442), record checks PASS, 24.0 s
+[2026-12-20 04:16:01 JST] INFO phase A: enc=b sigma_nu=0.04 m=8 done (theta off/on = 0.09228 / 0.09228), record checks PASS, 35.6 s
+[2026-12-20 04:16:28 JST] INFO phase A: enc=b sigma_nu=0.04 m=16 done (theta off/on = 0.06967 / 0.06967), record checks PASS, 26.8 s
+[2026-12-20 04:16:50 JST] INFO phase A: enc=b sigma_nu=0.04 m=32 done (theta off/on = 0.05395 / 0.05395), record checks PASS, 21.9 s
+[2026-12-20 04:17:27 JST] INFO phase A: enc=c sigma_nu=0.005 m=8 done (theta off/on = 0.09146 / 0.09146), record checks PASS, 36.7 s
+[2026-12-20 04:17:51 JST] INFO phase A: enc=c sigma_nu=0.005 m=16 done (theta off/on = 0.06835 / 0.06835), record checks PASS, 24.0 s
+[2026-12-20 04:18:15 JST] INFO phase A: enc=c sigma_nu=0.005 m=32 done (theta off/on = 0.0525 / 0.0525), record checks PASS, 24.2 s
+[2026-12-20 04:18:54 JST] INFO phase A: enc=c sigma_nu=0.01 m=8 done (theta off/on = 0.09068 / 0.09068), record checks PASS, 39.4 s
+[2026-12-20 04:19:22 JST] INFO phase A: enc=c sigma_nu=0.01 m=16 done (theta off/on = 0.06712 / 0.06712), record checks PASS, 27.1 s
+[2026-12-20 04:19:44 JST] INFO phase A: enc=c sigma_nu=0.01 m=32 done (theta off/on = 0.05168 / 0.05168), record checks PASS, 22.4 s
+[2026-12-20 04:20:22 JST] INFO phase A: enc=c sigma_nu=0.02 m=8 done (theta off/on = 0.09034 / 0.09034), record checks PASS, 38.4 s
+[2026-12-20 04:20:49 JST] INFO phase A: enc=c sigma_nu=0.02 m=16 done (theta off/on = 0.06765 / 0.06765), record checks PASS, 26.6 s
+[2026-12-20 04:21:12 JST] INFO phase A: enc=c sigma_nu=0.02 m=32 done (theta off/on = 0.052 / 0.052), record checks PASS, 23.2 s
+[2026-12-20 04:21:45 JST] INFO phase A: enc=c sigma_nu=0.04 m=8 done (theta off/on = 0.0916 / 0.0916), record checks PASS, 32.5 s
+[2026-12-20 04:22:10 JST] INFO phase A: enc=c sigma_nu=0.04 m=16 done (theta off/on = 0.06701 / 0.06701), record checks PASS, 25.2 s
+[2026-12-20 04:22:31 JST] INFO phase A: enc=c sigma_nu=0.04 m=32 done (theta off/on = 0.05052 / 0.05052), record checks PASS, 21.6 s
+[2026-12-20 04:22:32 JST] INFO written: summary.csv (648 rows), thresholds.csv (72), slope_ranking.csv (72)
+[2026-12-20 04:22:32 JST] INFO R2 per-array record reproduces every pooled row, and the unweighted histogram quantile lies in the cells of the two order statistics around theta: PASS
+[2026-12-20 04:22:32 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 04:22:32 JST] INFO E1.1 run 20261220_0404 complete in 1100.0 s; every number above traces to results/E1.1/20261220_0404

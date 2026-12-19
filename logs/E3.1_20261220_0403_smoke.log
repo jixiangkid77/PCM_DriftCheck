@@ -1,0 +1,13 @@
+[2026-12-20 04:03:49 JST] INFO E3.1 run 20261220_0403_smoke starting (smoke=True, replicate=False)
+[2026-12-20 04:03:49 JST] INFO R1 model selftests: cell 5.40e-04, fault 5.03e-03 (tol 2.00e-02): PASS
+[2026-12-20 04:03:52 JST] INFO config b_s0.02_m16_c1_ratio: n_cal 20, n_eval 40, theta0 0.0662881 (in-sample 0.0684837); pooled FPR 0.0099..0.0201, largest upper bound 0.0430; array alarm 0.0783..0.1355; histogram exact True; replicates inside the stored window True; 2.9 s
+[2026-12-20 04:03:55 JST] INFO config b_s0.04_m8_c3_ratio: n_cal 20, n_eval 20, theta0 1.01142 (in-sample 0.920752); pooled FPR 0.0049..0.0133, largest upper bound 0.0289; array alarm 0.0765..0.1900; histogram exact True; replicates inside the stored window True; 2.8 s
+[2026-12-20 04:03:56 JST] INFO config a_s0.02_m16_c1_ratio: n_cal 20, n_eval 20, theta0 0.172871 (in-sample 0.215974); pooled FPR 0.0246..0.0535, largest upper bound 0.1465; array alarm 0.1555..0.1743; histogram exact True; replicates inside the stored window True; 1.5 s
+[2026-12-20 04:03:56 JST] INFO written: fpr_scale.csv (12 rows), calibration.csv (3 rows), counts/ (3 files)
+[2026-12-20 04:03:56 JST] INFO R2 histogram exact at the band, and every replicate inside the stored cells, in every configuration and time: PASS
+[2026-12-20 04:03:56 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 04:03:56 JST] INFO budget criterion (largest two-stage upper bound over t <= 0.015): 0 of 3 configurations
+[2026-12-20 04:03:56 JST] INFO coverage at t0 (target exactly 0.010): 0 of 3 intervals above it (P(X >= 0) = 1.000), 0 below it (P = 1.000), 0.1 expected on each side
+[2026-12-20 04:03:56 JST] INFO E3 gate on the pooled rate: 7 of 12 cells inside
+[2026-12-20 04:03:56 JST] INFO pooled FPR over all cells: min 0.0049 / median 0.0132 / max 0.0535
+[2026-12-20 04:03:56 JST] INFO E3.1 run 20261220_0403_smoke complete in 7.4 s; every number above traces to results/E3.1/20261220_0403_smoke

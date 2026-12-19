@@ -1,0 +1,254 @@
+{
+  "config": {
+    "R": 128,
+    "C": 128,
+    "m_grid": [
+      8,
+      16,
+      32
+    ],
+    "g_min": 0.05,
+    "g_max": 1.0,
+    "t0_s": 1.0,
+    "nu_hi": 0.1,
+    "nu_lo": 0.02,
+    "nu_clip": [
+      0.001,
+      0.2
+    ],
+    "sigma_nu_grid": [
+      0.005,
+      0.01,
+      0.02,
+      0.04
+    ],
+    "t_rel_grid": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0,
+      10000000.0,
+      100000000.0
+    ],
+    "t_rel_grid_dense": [
+      1.0,
+      3.1622776601683795,
+      10.0,
+      31.622776601683793,
+      100.0,
+      316.22776601683796,
+      1000.0,
+      3162.2776601683795,
+      10000.0,
+      31622.776601683792,
+      100000.0,
+      316227.7660168379,
+      1000000.0,
+      3162277.6601683795,
+      10000000.0,
+      31622776.60168379,
+      100000000.0
+    ],
+    "prog_spread": true,
+    "sigma_p": 0.02,
+    "g0_floor": 0.001,
+    "encodings": [
+      "a",
+      "b",
+      "c"
+    ],
+    "bias_mode": "column",
+    "sign_ref": "pcm_ref",
+    "fixed_sign_th": 0.5,
+    "sign_g_lo": 0.2,
+    "sign_g_hi": 0.8,
+    "ref_g0": 0.5,
+    "ratio_norm_modes": [
+      false,
+      true
+    ],
+    "n_arrays": 500,
+    "n_mvm": 1000,
+    "seed_base": 20260821,
+    "w_sigma": 0.5,
+    "fpr0": 0.01,
+    "quantile_levels": [
+      1,
+      5,
+      25,
+      50,
+      75,
+      95,
+      99
+    ],
+    "slope_t_min": 100.0,
+    "b_sigma_nu": 0.02,
+    "b_m": 16,
+    "b_fault_kinds": [
+      "sa0",
+      "sa1",
+      "soft"
+    ],
+    "b_soft_d_grid": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "b_n_trials": 200,
+    "b_n_mvm": 100
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E1.1",
+    "replicate_e1": null,
+    "resume": null,
+    "backend": "numpy"
+  },
+  "generated_jst": "2026-12-20 04:04:12 JST",
+  "runstamp": "20261220_0404",
+  "e11": {
+    "n_arrays": 500,
+    "n_boot": 2000,
+    "branch_bootstrap": 11,
+    "hist_lo": 0.25,
+    "hist_hi": 4.0,
+    "hist_bins": 2048,
+    "ci_level": 0.95
+  },
+  "plan": {
+    "config": {
+      "R": 128,
+      "C": 128,
+      "m_grid": [
+        8,
+        16,
+        32
+      ],
+      "g_min": 0.05,
+      "g_max": 1.0,
+      "t0_s": 1.0,
+      "nu_hi": 0.1,
+      "nu_lo": 0.02,
+      "nu_clip": [
+        0.001,
+        0.2
+      ],
+      "sigma_nu_grid": [
+        0.005,
+        0.01,
+        0.02,
+        0.04
+      ],
+      "t_rel_grid": [
+        1.0,
+        10.0,
+        100.0,
+        1000.0,
+        10000.0,
+        100000.0,
+        1000000.0,
+        10000000.0,
+        100000000.0
+      ],
+      "t_rel_grid_dense": [
+        1.0,
+        3.1622776601683795,
+        10.0,
+        31.622776601683793,
+        100.0,
+        316.22776601683796,
+        1000.0,
+        3162.2776601683795,
+        10000.0,
+        31622.776601683792,
+        100000.0,
+        316227.7660168379,
+        1000000.0,
+        3162277.6601683795,
+        10000000.0,
+        31622776.60168379,
+        100000000.0
+      ],
+      "prog_spread": true,
+      "sigma_p": 0.02,
+      "g0_floor": 0.001,
+      "encodings": [
+        "a",
+        "b",
+        "c"
+      ],
+      "bias_mode": "column",
+      "sign_ref": "pcm_ref",
+      "fixed_sign_th": 0.5,
+      "sign_g_lo": 0.2,
+      "sign_g_hi": 0.8,
+      "ref_g0": 0.5,
+      "ratio_norm_modes": [
+        false,
+        true
+      ],
+      "n_arrays": 500,
+      "n_mvm": 1000,
+      "seed_base": 20260821,
+      "w_sigma": 0.5,
+      "fpr0": 0.01,
+      "quantile_levels": [
+        1,
+        5,
+        25,
+        50,
+        75,
+        95,
+        99
+      ],
+      "slope_t_min": 100.0,
+      "b_sigma_nu": 0.02,
+      "b_m": 16,
+      "b_fault_kinds": [
+        "sa0",
+        "sa1",
+        "soft"
+      ],
+      "b_soft_d_grid": [
+        0.1,
+        0.25,
+        0.5
+      ],
+      "b_n_trials": 200,
+      "b_n_mvm": 100
+    },
+    "e11": {
+      "n_arrays": 500,
+      "n_boot": 2000,
+      "branch_bootstrap": 11,
+      "hist_lo": 0.25,
+      "hist_hi": 4.0,
+      "hist_bins": 2048,
+      "ci_level": 0.95
+    },
+    "smoke": false,
+    "replicate": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E1_1_residual_scale.py": "dccd7aa8ce06fb6a72486a98bfe79c8012e4c0577d14975b5141758ab8672830",
+    "experiments/E1_1_config.py": "8055b1f5ce00f23dd384cdba144760f9f0a09c2d95256cc50fbabf6e94352ded",
+    "experiments/E1_1_protocol.md": "74773dbca68cc4db0de820063c5e584a1146353f50bb94eede31d20fa68dfda2",
+    "experiments/E1_config.py": "7eb5d6b42acb23c9adb5e24b499c3bbd2ca34afa4c98a94a6dc54e58d120fef6",
+    "experiments/E1_naive_checksum_failure.py": "cb53ce3459c54580e6bbe0969102039be81b113ac0e2dba8f57516492f25ce05",
+    "experiments/E3_1_backtest_scale.py": "3b4e3e60da8c99d2acab9879a5533886450e13db5857019e40e128dc8824cddc",
+    "experiments/E1_1_independent/e11_check.py": "d9445b260209a0d34f7c2af5855ccf7e9ae00c77bfa25ffaa44b87667855efe9",
+    "src/pcm_drift/__init__.py": "b3b90f187502bec2f58a726cf1b90c26c94e2166f51443812f846022518f0779",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "e60b65aa7bd24d74892b52d62057186677c8857bbada5f064682e070f6dc68db",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790"
+  }
+}
