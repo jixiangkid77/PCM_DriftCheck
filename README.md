@@ -22,7 +22,8 @@ PCM_DriftCheck/
 ├── figures/           make_paper_figs.py and the figures it produces
 ├── rtl/               E6 design files; E8.2 cost references (online_*.v)
 ├── tb/                E6 and E8.2 testbenches and vectors
-└── synth/             yosys and OpenSTA scripts
+├── synth/             yosys and OpenSTA scripts
+└── third_party/       unmodified aihwkit 1.2.0 noise-model files (MIT), read by the E9 check G1
 ```
 
 Running an experiment writes its outputs to `results/E{n}/<runstamp>/`, one
