@@ -37,6 +37,10 @@ docs/
 # per-experiment diagnostic figures stay local
 figures/E*/
 
-# run records: every execution writes results/E{n}/<runstamp>/ locally,
-# and those directories are not published here
-results/
+# run records: every execution writes results/<experiment>/<runstamp>/. The run
+# directories of E1 to E8 (E6.1, E8.1 and E8.2 included) and all smoke runs stay
+# local; the formal runs of the later experiments are published with their records
+results/E[1-8]/
+results/E6.1/
+results/E8.*/
+results/**/*_smoke/
