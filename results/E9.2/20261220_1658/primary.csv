@@ -1,0 +1,11 @@
+claim,read_noise,readout,rule,quantity,t_rel,diff,diff_lo,diff_hi,p_bca,interval,p_holm
+P1,per_time,both (equal at t0),cusum_probe (onset) minus probe (onset),"window power at n = 10, checksum_offset_0.3",1.0,0.1423366118279697,0.1397246607383143,0.14467101786107756,0.0005806377251434958,eval_only_thresholds_fixed,0.005
+P2,per_time,ratio,cusum_probe minus band,false-alarm rate,1000000.0,-0.004208374999999999,-0.006674857131029923,-0.0019052968310529306,0.0007474189408811505,two_stage,0.005
+P4,per_time,ratio,const_age minus band,false-alarm rate,1000000.0,-0.004672812499999998,-0.007895558795227287,-0.0013998779470454155,0.0012497098224706349,two_stage,0.005
+P2,per_time,direct,cusum_probe minus band,false-alarm rate,1000000.0,-0.0010593124999999995,-0.0030478543946352112,0.0009397026586013506,0.3070962718306831,two_stage,0.8951448693046601
+P4,per_time,direct,const_age minus band,false-alarm rate,1000000.0,0.001093562499999999,-0.0010576967992899171,0.0034016435588147555,0.29838162310155336,two_stage,0.8951448693046601
+P1,per_inference,both (equal at t0),cusum_probe (onset) minus probe (onset),"window power at n = 10, checksum_offset_0.3",1.0,-0.030471759798925867,-0.03529608019733173,-0.026515049748347702,0.0005,eval_only_thresholds_fixed,0.005
+P2,per_inference,ratio,cusum_probe minus band,false-alarm rate,1000000.0,-0.0092274375,-0.011659108503847168,-0.006927574278585609,0.0005,two_stage,0.005
+P4,per_inference,ratio,const_age minus band,false-alarm rate,1000000.0,-0.004924375,-0.00764033765752103,-0.002168895720860713,0.0005,two_stage,0.005
+P2,per_inference,direct,cusum_probe minus band,false-alarm rate,1000000.0,-0.003560375,-0.005393350079376723,-0.0017034959789115362,0.0006898751003452386,two_stage,0.005
+P4,per_inference,direct,const_age minus band,false-alarm rate,1000000.0,-4.45625000000012e-05,-0.0019336848605405025,0.001912799150566178,0.9739843944810191,two_stage,0.9739843944810191

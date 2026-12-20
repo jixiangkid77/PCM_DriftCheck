@@ -1,0 +1,161 @@
+# E9.2 independent check of results/E9.2/20261220_1658
+#
+plan: rules equal the protocol's table and E9_2_config.RULES                                                                                0 of 1 fail                                      ok
+plan: faults equal the protocol's list and E9_2_config.FAULTS                                                                               0 of 1 fail                                      ok
+plan: readouts ratio and direct, read-noise treatments per_time and per_inference (E9_2, E11)                                               0 of 1 fail                                      ok
+plan: E9_2_config.ENSEMBLES and CONFIGURATIONS equal the protocol's                                                                         0 of 1 fail                                      ok
+plan: configurations of config.json, each ensemble with both read-noise treatments                                                          0 of 1 fail                                      ok
+plan: E11's main model (hermes1, g_min 0.05, branch 41, the laws of hermes1)                                                                0 of 1 fail                                      ok
+plan: geometry R = C = 128, m = 16, c = 1, K = 8                                                                                            0 of 1 fail                                      ok
+plan: e92 of config.json equals its config module (smoke sizes aside)                                                                       0 of 1 fail                                      ok
+plan: e9 of config.json equals its config module (smoke sizes aside)                                                                        0 of 1 fail                                      ok
+plan: e11 of config.json equals its config module (smoke sizes aside)                                                                       0 of 1 fail                                      ok
+plan: config.json 'config' equals the plan's e92                                                                                            0 of 1 fail                                      ok
+plan: E9.2 constants of the protocol                                                                                                        0 of 24 fail                                     ok
+plan: E9 constants of the protocol (geometry, FPR0, branches, cells, level, budget)                                                         0 of 12 fail                                     ok
+plan: E11 constants of the protocol (m, c, FPR0, extra-draw branches, faults of group 0)                                                    0 of 6 fail                                      ok
+plan: E9.2 sizes of the protocol (full run)                                                                                                 0 of 4 fail                                      ok
+plan: E9 sizes of the protocol (full run: N = 2000, 2000 replicates)                                                                        0 of 2 fail                                      ok
+plan: time grid 10^0 ... 10^6 (E9's grid of hermes1)                                                                                        0 of 1 fail                                      ok
+plan: ensembles equal the protocol's (hermes1 branch 41, 500; hermes1_new branch 44, 1000)                                                  0 of 1 fail                                      ok
+plan: fault times on the time grid, t0 first                                                                                                0 of 1 fail                                      ok
+plan: the windows divide the stream (N multiple of every n)                                                                                 0 of 1 fail                                      ok
+plan: primary claims on the second ensemble (hermes1_new)                                                                                   0 of 1 fail                                      ok
+files: hashed inputs of the run (plan, protocol, E8.3/E11/E10/E9/E3.2/E3.1/E3/E1 modules, library) equal the files now                      0 of 1 fail                                      ok
+files: the inputs used here are among the run's hashed inputs                                                                               0 of 12 fail                                     ok
+files: the experiment code and the E8.3 module are among the run's hashed inputs                                                            0 of 2 fail                                      ok
+(note) check script hash at the start of the run                                                                                            equal to this script
+files: every output present (config.json and the six CSV files)                                                                             0 of 1 fail                                      ok
+files: records/<configuration>.npz and partial/<configuration>.json of every configuration                                                  0 of 4 fail                                      ok
+tables: no duplicate keys                                                                                                                   0 of 5 fail                                      ok
+tables: row set of every CSV (configurations x rules x readouts x t, faults x states, classes)                                              0 of 5 fail                                      ok
+tables: primary.csv has the ten claims in the protocol's order                                                                              0 of 1 fail                                      ok
+files: partial/<configuration>.json rows equal the CSV rows                                                                                 0 of 20 fail                                     ok
+laws: rho and rho_p equal 1 at t0                                                                                                           0 of 4 fail                                      ok
+statistics: array_stats gives z = s r (band_ratio) and s u (probe_ratio), the laws as factors                                               0 of 14 fail                                     ok
+R1: r - u equals x-bar (E9's input stream) times one value per group (rebuilt arrays, relative)                                             max dev 9.6e-13 (tol 1e-09, n=2)                 ok
+records: t_rel equals the time grid                                                                                                         max dev 0.0e+00 (tol 1e-12, n=28)                ok
+records: log_edges equal E3.1's cells with E9's settings (log of edges_of)                                                                  max dev 0.0e+00 (tol 1e-12, n=8196)              ok
+records: h grid, 41 log-spaced factors on [0.8, 1.25]                                                                                       max dev 0.0e+00 (tol 1e-12, n=164)               ok
+records: matched h grid, 2^(j/4), j = -8 ... 24                                                                                             max dev 0.0e+00 (tol 1e-12, n=132)               ok
+records: sigma_p0 = the t0 law value of probe_direct (build_laws)                                                                           max dev 0.0e+00 (tol 1e-12, n=4)                 ok
+laws: sigma_p0 equals the protocol's value (0.186 per time point, 0.241 per inference) to three decimals                                    0 of 4 fail                                      ok
+records: the h grid and the matched grid hold the factor 1                                                                                  0 of 4 fail                                      ok
+records: bootstrap weights regenerated (SeedSequence([seed_base, 92, ensemble index]), blocks)                                              0 of 10000000 differ                             ok
+calibration: age-table histograms of every calibration array and t (rebuilt)                                                                0 of 57400000 differ                             ok
+calibration: age table theta(t) per readout (rebuilt, numpy quantile)                                                                       max dev 0.0e+00 (tol 1e-12, n=56)                ok
+calibration: theta0 equal for both readouts at t0 (s(t0) = 1 on the calibration arrays)                                                     max dev 0.0e+00 (tol 0e+00, n=8)                 ok
+calibration: s(t0) = 1 on every calibration array                                                                                           0 of 4 fail                                      ok
+calibration: class histograms of every calibration array (rebuilt)                                                                          0 of 24600000 differ                             ok
+calibration: theta0, theta_p and the EWMA k (rebuilt; k at 1e-12 relative)                                                                  max dev 9.7e-16 (tol 1e-12, n=24)                ok
+calibration: CUSUM h, bisection in log h on [h_min, h_max], 50 steps (k = 0.35, 1, 0.1)                                                     max dev 0.0e+00 (tol 1e-09, n=12)                ok
+calibration: [h_min, h_max] brackets FPR0 (rate above at h_min, at most at h_max)                                                           0 of 12 fail                                     ok
+calibration: CUSUM calibration counts on the h grid (rebuilt)                                                                               0 of 246000 differ                               ok
+calibration.csv: values (theta0, theta_p, k, theta(t), h, sigma_p0)                                                                         max dev 9.7e-16 (tol 1e-12, n=96)                ok
+calibration.csv: percentile intervals (value times the replicate factors; h replicates; none for sigma_p0)                                  max dev 9.7e-16 (tol 1e-10, n=192)               ok
+records: width of the stored cells (E3.2's window rule over the entries used)                                                               0 of 88 differ                                   ok
+R2: every replicate and jackknife factor inside the stored cells                                                                            0 of 88 fail                                     ok
+R2: stored cells exact at every rule's threshold                                                                                            0 of 924000 differ                               ok
+records: replicate rates of the threshold rules from the stored cells                                                                       max dev 7.5e-15 (tol 1e-12, n=2464000)           ok
+records: calibration jackknife rates of the threshold rules                                                                                 max dev 1.6e-14 (tol 1e-12, n=616000)            ok
+records: pooled cells hold every evaluation value                                                                                           0 of 616 differ                                  ok
+R2: pooled cells exact at the threshold                                                                                                     0 of 616 differ                                  ok
+records: window-count histograms cover every window and every alarm                                                                         0 of 3584 differ                                 ok
+fpr.csv: labels (ensemble, read_noise, m, c, kind, n_cal, n_eval, interval, cusum_k)                                                        0 of 896 fail                                    ok
+fpr.csv: threshold of every rule (theta, theta0 rho, theta_p rho_p, k, h)                                                                   max dev 9.7e-16 (tol 1e-12, n=896)               ok
+fpr.csv: point estimates (exact counts over the evaluation ensemble)                                                                        max dev 0.0e+00 (tol 1e-12, n=1792)              ok
+fpr.csv: BCa intervals (two-stage: both jackknives)                                                                                         0 of 1792 fail                                   ok
+fpr.csv: percentile intervals                                                                                                               max dev 7.3e-15 (tol 1e-10, n=3584)              ok
+fpr.csv: group and array spreads, frozen share (E3.1's spreads of the records)                                                              max dev 0.0e+00 (tol 1e-10, n=16128)             ok
+fpr.csv: matched factor (pooled cells or CUSUM matched grid; empty outside)                                                                 max dev 2.2e-15 (tol 1e-12, n=896)               ok
+fpr.csv: k*(n) from the stored window-count histograms                                                                                      0 of 1792 differ                                 ok
+fpr.csv: gamma(n) and share(>= k*) of the randomized count rule                                                                             max dev 4.5e-15 (tol 1e-12, n=3584)              ok
+records: replicate h from the calibration counts on the h grid (log-linear)                                                                 max dev 5.5e-16 (tol 1e-12, n=80000)             ok
+records: jackknife h from the calibration counts on the h grid                                                                              max dev 5.2e-16 (tol 1e-12, n=20000)             ok
+R2: every replicate and jackknife h inside the h grid                                                                                       0 of 40 fail                                     ok
+R2: CUSUM grid at h reproduces the exact counts (exceedances and alarmed inferences)                                                        0 of 420000 differ                               ok
+records: replicate rates of the CUSUM rules (evaluation counts interpolated in log h)                                                       max dev 1.4e-14 (tol 1e-12, n=1120000)           ok
+records: calibration jackknife rates of the CUSUM rules                                                                                     max dev 1.9e-14 (tol 1e-12, n=280000)            ok
+records: pooled cells empty for the CUSUM rules                                                                                             0 of 574000 differ                               ok
+records: pooled CUSUM counts at h on the matched grid equal the exact counts                                                                0 of 280 differ                                  ok
+fpr.csv: CUSUM scale factor (1, rho, rho_p)                                                                                                 max dev 0.0e+00 (tol 1e-12, n=280)               ok
+contrasts.csv: base and interval labels (band, two_stage)                                                                                   0 of 1680 fail                                   ok
+contrasts.csv: a, b and the difference                                                                                                      max dev 0.0e+00 (tol 1e-12, n=5040)              ok
+contrasts.csv: BCa intervals of the paired differences                                                                                      0 of 1680 fail                                   ok
+contrasts.csv: p values (E11's bca_p)                                                                                                       0 of 1680 fail                                   ok
+evaluation: s(t0) = 1 on the rebuilt arrays, the ratio scale equal to the records                                                           0 of 4 fail                                      ok
+evaluation: exceedances per array, group and t of every rule and readout (cnt)                                                              0 of 143360 differ                               ok
+evaluation: alarmed inferences per array and t of every rule and readout (any)                                                              0 of 17920 differ                                ok
+evaluation: sums of the signed statistic over its threshold, CUSUM input (s1)                                                               max dev 3.8e-15 (tol 1e-10, n=143360)            ok
+evaluation: sums of its square (s2)                                                                                                         max dev 9.0e-15 (tol 1e-10, n=143360)            ok
+evaluation: stored cells and the counts above them (hb, hb_above, mb, mb_above)                                                             0 of 3745280 differ                              ok
+evaluation: CUSUM counts on the h grid per array, group-summed (hcnt, hany)                                                                 0 of 459200 differ                               ok
+faults: trial arrays and groups (positions regenerated, SeedSequence([seed_base, 93, ensemble index]); E11's faults: every array, group 0)  0 of 446400 differ                               ok
+faults: per-trial detection and fault-free rates (pf, ph)                                                                                   max dev 0.0e+00 (tol 1e-12, n=446400)            ok
+faults: first alarms of the faulty and the fault-free stream (ff, fh)                                                                       0 of 446400 differ                               ok
+faults: randomized window power, n = 10, 100, faulty and fault-free (wf, wh)                                                                max dev 6.4e-15 (tol 1e-12, n=892800)            ok
+faults: matched-rate records present exactly where a matched factor exists                                                                  0 of 8640 fail                                   ok
+faults: matched-rate detection and fault-free rates (pmf, pmh)                                                                              max dev 0.0e+00 (tol 1e-12, n=446400)            ok
+evaluation: pooled cells, matched-grid counts and window histograms bound the rebuilt arrays                                                0 of 384 fail                                    ok
+R2: interpolated CUSUM counts within r2_tol of direct runs (first r2_arrays arrays, every t)                                                0 of 4 fail                                      ok
+(info) hermes1__per_time: R2 direct CUSUM runs on 20 arrays, largest |interp - direct| / direct                                             0.0060
+detection: per-trial records and a detection.csv row for every fault, rule, state, readout and t                                            0 of 8640 fail                                   ok
+detection: trial arrays and groups of every rule equal the regenerated positions                                                            0 of 15360000 differ                             ok
+detection.csv: trial count and interval label (eval_only_thresholds_fixed)                                                                  0 of 8640 fail                                   ok
+detection.csv: every column from the per-trial records (rates, latencies, randomized window power, k*, gamma, matched)                      max dev 2.9e-15 (tol 1e-12, n=172800)            ok
+det_contrasts.csv: interval label                                                                                                           0 of 8640 fail                                   ok
+det_contrasts.csv: values and stage-2 percentile intervals (detection, excess, randomized window power)                                     max dev 1.0e-14 (tol 1e-10, n=103680)            ok
+det_contrasts.csv: paired excess minus the band's (integer counts / N, same trials)                                                         max dev 0.0e+00 (tol 1e-12, n=8280)              ok
+det_contrasts.csv: BCa intervals of the excess minus the band's (jackknife over the arrays holding trials)                                  0 of 8280 fail                                   ok
+det_contrasts.csv: p values of the excess minus the band's                                                                                  0 of 8280 fail                                   ok
+det_contrasts.csv: the band's own row has no contrast                                                                                       0 of 360 fail                                    ok
+R0: identities at t0 (const_t0 = const_age = band, the CUSUM rules with k = 0.35)                                                           0 of 64 fail                                     ok
+R0: both readouts equal at t0 for every rule with a t0 threshold (all but const_eol, const_age_next)                                        0 of 112 fail                                    ok
+R0: s(t0) = 1 on every evaluation array (records)                                                                                           0 of 4 fail                                      ok
+(info) hermes1__per_inference: R2 direct CUSUM runs on 20 arrays, largest |interp - direct| / direct                                        0.0030
+(info) hermes1_new__per_time: R2 direct CUSUM runs on 20 arrays, largest |interp - direct| / direct                                         0.0038
+(info) hermes1_new__per_inference: R2 direct CUSUM runs on 20 arrays, largest |interp - direct| / direct                                    0.0033
+(note) calibration rebuilt from every calibration array                                                                                     500 arrays, both read-noise treatments
+(note) evaluation arrays rebuilt at every t, with their fault trials                                                                        hermes1__per_time 20 of 500; hermes1__per_inference 20 of 500; hermes1_new__per_time 20 of 1000; hermes1_new__per_inference 20 of 1000
+(info) fault trials rebuilt                                                                                                                 9300 trials over faults, readouts, t and configurations; 8640 fault, readout, t, rule and state blocks compared
+primary.csv: all ten claims present with finite values                                                                                      0 of 1 fail                                      ok
+primary: P1 per trial equal for both readouts at t0                                                                                         0 of 2 fail                                      ok
+primary.csv: P2 and P4 equal their contrasts.csv rows (difference, interval, p, label)                                                      0 of 8 fail                                      ok
+primary.csv: labels (claim, read noise, readout, rule, quantity, t, interval)                                                               0 of 10 fail                                     ok
+primary.csv: differences (P1 from the per-trial records, P2 and P4 from the rates)                                                          max dev 0.0e+00 (tol 1e-12, n=10)                ok
+primary.csv: BCa intervals of the ten claims                                                                                                0 of 10 fail                                     ok
+primary.csv: p values (bca_p)                                                                                                               0 of 10 fail                                     ok
+primary.csv: Holm over the ten claims (of the reproduced p values)                                                                          max dev 0.0e+00 (tol 1e-12, n=10)                ok
+primary: P1 of the partial file equals primary.csv (difference, interval, p)                                                                0 of 2 fail                                      ok
+R0: E11's time grid equals the run's                                                                                                        0 of 1 fail                                      ok
+R0: the ratio scale of the evaluation arrays equals E11's (one reference cell)                                                              0 of 2 fail                                      ok
+R0: band and probe of both readouts equal E11 (counts per array, group and t, alarmed inferences)                                           0 of 16 fail                                     ok
+R0: thresholds equal E11's (theta, theta times the law)                                                                                     0 of 8 fail                                      ok
+R0: detection rates of E11's four faults equal E11's (band static, probe steady)                                                            0 of 160 fail                                    ok
+(note) R0 against E11's records                                                                                                             186 comparisons, E11 run 20261220_1107
+files: partial 'ok' (cells exact, factors inside, identities, inputs) as found here                                                         0 of 4 fail                                      ok
+files: partial 'ok', largest relative difference of the R2 direct runs                                                                      max dev 9.5e-14 (tol 1e-12, n=4)                 ok
+files: partial 'ok', R2 direct runs within r2_tol                                                                                           0 of 4 fail                                      ok
+(note) run log                                                                                                                              logs/E9.2_20261220_1658.log
+log: budget criterion lines (configurations within budget)                                                                                  0 of 32 fail                                     ok
+log: budget lines, rate at the last time point (four decimals)                                                                              0 of 32 fail                                     ok
+log: a budget line for every rule and readout                                                                                               0 of 1 fail                                      ok
+log: primary claim lines (difference, interval, p, Holm)                                                                                    0 of 10 fail                                     ok
+log: ten primary claim lines                                                                                                                0 of 1 fail                                      ok
+log: 'primary claims: 10 of 10 present with finite values: PASS'                                                                            0 of 1 fail                                      ok
+log: calibration line of every configuration (sigma_p0, theta0, theta_p, k, h, theta(t))                                                    0 of 4 fail                                      ok
+log: a calibration line for every configuration                                                                                             0 of 1 fail                                      ok
+log: per-configuration lines, largest upper bound of every rule and readout (four decimals)                                                 0 of 4 fail                                      ok
+log: per-configuration lines, cells exact, factors inside, identities, inputs as found here                                                 0 of 4 fail                                      ok
+log: R2 direct CUSUM runs, largest relative difference per configuration (rebuilt arrays)                                                   0 of 4 fail                                      ok
+log: a per-configuration line for every configuration                                                                                       0 of 1 fail                                      ok
+log: 'written:' line with the row count of every CSV                                                                                        0 of 1 fail                                      ok
+log: R2 statement agrees with this check (cells, factors, h grid, direct runs)                                                              0 of 1 fail                                      ok
+log: R2 statement, largest relative difference of the direct runs over the configurations                                                   0 of 1 fail                                      ok
+log: R1 statement agrees with this check (inputs regenerated, x-bar P)                                                                      0 of 1 fail                                      ok
+log: R0 identities statement agrees with the records                                                                                        0 of 1 fail                                      ok
+log: R0 reproduction statement agrees with this check                                                                                       0 of 1 fail                                      ok
+log: R4 statement PASS                                                                                                                      0 of 1 fail                                      ok
+det_contrasts.csv: a paired excess minus the band's that is 0 is exactly 0 (integer counts)                                                 0 of 1 fail                                      ok
+(info) BCa rows reproduced only with a near-tie resolution / tie-dominated / of                                                             0 / 0 / 11762
+R3 independent check: PASS

@@ -56,3 +56,29 @@ Plan: `experiments/E9_2_config.py`; code: `experiments/E9_2_measured_rules.py`; 
 - A trial run with 100 calibration arrays and 100 evaluation arrays of branches 41 and 43 (the trial branch in place of the primary ensemble; 200 trials per offset fault, otherwise full settings) passed R1, R2 and the t0 identities. The replicate h of the CUSUM rules spread over 0.86 to 1.16 times h with a new read per inference and 0.98 to 1.02 with one read state per time point. At the quantities of the primary claims on branch 43: P1 +0.144 (one read state per time point) and -0.035 (a new read per inference); P2 -0.007 and -0.003 (one read state, ratio and direct), -0.014 and -0.008 (new reads); P4 -0.008 and +0.002 (one read state), -0.008 and +0.000 (new reads). At 10^6 t0 the constant tolerance of t0 with the ratio readout reached 13 to 15 %, and the CUSUM with the stored t0 reference 4 to 8 % with new reads and 16 to 30 % with one read state. The primary ensemble (branch 44) has not been used.
 - A run with the 500 calibration arrays and the first 20 evaluation arrays of `hermes1` passed R0: thresholds, counts, alarmed inferences and the detection of E11's four faults equal to E11 for both rules, both readouts and both read-noise treatments.
 - Expected run time about 1.9 hours on one core (calibration about 7 minutes per configuration, evaluation about 3 minutes per 100 arrays), peak memory about 1.5 GB.
+
+## Record
+- Formal run `20261220_1658` (frozen at commit 80bc71c), 7476 s in one segment (the segment's time limit was lifted 3 minutes before it would have stopped the last configuration). Outputs in `results/E9.2/20261220_1658/`, log `logs/E9.2_20261220_1658.log`, output of the independent check in `independent_check.txt`. The smoke run of the frozen code (`20261220_1656_smoke`) and its check passed.
+- R0: band and probe of both readouts and both read-noise treatments equal to E11 (thresholds, counts, alarmed inferences, detection of E11's four faults; 8 comparisons) and the identities at t0: PASS. R1 PASS. R2 PASS (interpolated CUSUM counts within 0.0060 of direct runs). R4 PASS. R3 (`e92_check.py`, about 7 minutes): PASS, 147 items, no difference.
+- Primary claims (`hermes1_new`, Holm over ten):
+  - P1, `cusum_probe` minus `probe` (onset), window power at n = 10, `checksum_offset_0.3`, t0: +0.142 (+0.140 to +0.145) with one read state per time point, -0.030 (-0.035 to -0.027) with a new read per inference; Holm p 0.005 for both.
+  - P2, `cusum_probe` minus `band`, false-alarm rate at 10^6 t0: one read state, ratio -0.0042 (-0.0067 to -0.0019), Holm p 0.005; direct -0.0011 (-0.0031 to +0.0009), Holm p 0.90. New reads: ratio -0.0092 (-0.0117 to -0.0069), direct -0.0036 (-0.0054 to -0.0017), Holm p 0.005 for both.
+  - P4, `const_age` minus `band` at 10^6 t0: one read state, ratio -0.0047 (-0.0079 to -0.0014), Holm p 0.005; direct +0.0011 (-0.0011 to +0.0034), Holm p 0.90. New reads: ratio -0.0049 (-0.0076 to -0.0022), Holm p 0.005; direct -0.0000 (-0.0019 to +0.0019), Holm p 0.97.
+- False-alarm rates at 10^6 t0 (both ensembles, both read-noise treatments):
+  - `band`: ratio 1.66 to 1.85 %, outside the budget criterion everywhere; direct 1.11 to 1.13 %, within it everywhere.
+  - `probe`: direct 0.96 to 1.01 %, within the budget everywhere; ratio 1.57 to 1.78 %, outside it.
+  - `cusum_probe` (k = 0.35) and `cusum_probe_k01` within the budget with both readouts everywhere (0.75 to 1.33 %); `cusum_probe_k1` with the direct readout everywhere, with the ratio readout only with new reads per inference.
+  - `const_age` (the same entry as `const_eol` at the last time point): direct 1.11 to 1.23 %, within the budget everywhere; ratio 1.19 to 1.36 %, within it only on `hermes1_new` with new reads.
+  - `const_t0`: ratio 11.7 to 12.0 %; direct 0.04 to 0.05 %, within the budget (the direct residual shrinks with t under the measured statistics).
+  - `cusum_t0` 4.8 to 28.9 %, `cusum_band` 4.4 to 25.0 %; the EWMA rules 0.95 to 0.99 %.
+- Detection on `hermes1_new`, direct readout (per-inference rate / window power at n = 10), t0 and 10^6 t0:
+  - One read state per time point:
+    - `checksum_offset_0.3`: band 0.020 / 0.023 and 0.030 / 0.031; probe (onset) 0.055 / 0.121 and 0.112 / 0.328; `cusum_probe` (onset) 0.101 / 0.264 and 0.152 / 0.545.
+    - `checksum_offset_1`: probe 0.520 / 0.993 and 0.655 / 1.000; `cusum_probe` 0.375 / 0.995 and 0.497 / 1.000.
+    - `checksum_column_open`: band 0.199 / 0.268 and 0.155 / 0.179; probe 0.545 / 0.912 and 0.383 / 0.803; `cusum_probe` 0.407 / 0.844 and 0.274 / 0.720.
+    - `data_offset_3`: window power at most 0.185 for every rule at these two time points; `data_column_open` at most 0.282.
+  - A new read per inference: the probe's own read noise is a stale offset for the CUSUM (h = 12.7 for k = 0.35, 4.6 with one read state), and the CUSUM loses its advantage:
+    - `checksum_offset_1`: probe 0.381 / 0.904 and 0.577 / 0.995; `cusum_probe` 0.123 / 0.371 and 0.185 / 0.769.
+    - `checksum_column_open`: probe 0.429 / 0.766 and 0.291 / 0.639; `cusum_probe` 0.137 / 0.431 and 0.089 / 0.271.
+- Records (`records/*.npz`, 387 MB) are not in the history; they are attached to the releases of this repository.
+
