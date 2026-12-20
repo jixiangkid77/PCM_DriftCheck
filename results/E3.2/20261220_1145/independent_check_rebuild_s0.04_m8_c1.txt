@@ -1,0 +1,107 @@
+# E3.2 R3 independent check of results/E3.2/20261220_1145 (runstamp 20261220_1145, smoke=False; 36 configurations, 11 rules, 9 time points)
+#
+plan: config of config.json equal to the plan's E3.2 parameters                                                0 of 1 fail                                      ok
+plan: E3.2 constants of the protocol (seeds, branches, K, mixture, primary)                                    0 of 13 fail                                     ok
+plan: E3.1 constants of the protocol (branches, cells, intervals, budget)                                      0 of 9 fail                                      ok
+plan: rules equal E3_2_config.RULES and the protocol's table                                                   0 of 1 fail                                      ok
+plan: E3Config grid, seed and FPR0 equal the protocol                                                          0 of 1 fail                                      ok
+plan: E3.2 parameters equal E3_2_config (full run)                                                             0 of 1 fail                                      ok
+plan: E3.1 parameters equal E3_1_config (full run)                                                             0 of 1 fail                                      ok
+plan: full sizes of the protocol                                                                               0 of 5 fail                                      ok
+plan: the 36 configurations of encoding b in E3's order                                                        0 of 1 fail                                      ok
+plan: time grid 10^0 ... 10^8                                                                                  0 of 1 fail                                      ok
+files: hashed inputs of the run (library, configs, protocol, E3.1/E3/E1/E9 modules) equal the files used here  0 of 1 fail                                      ok
+files: the inputs used here are among the run's hashed inputs                                                  0 of 6 fail                                      ok
+(note) check script hash at the start of the run                                                               equal to this script
+files: every output file present                                                                               0 of 1 fail                                      ok
+files: primary.csv present exactly when the primary configuration is in the run                                0 of 1 fail                                      ok
+files: partial/<configuration>.json and records/<configuration>.npz present                                    0 of 36 fail                                     ok
+files: the run's own R2 flags in partial/<configuration>.json true                                             0 of 36 fail                                     ok
+files: partial rows equal fpr.csv rows                                                                         0 of 1 fail                                      ok
+files: partial rows equal contrasts.csv rows                                                                   0 of 1 fail                                      ok
+files: partial rows equal laws.csv rows                                                                        0 of 1 fail                                      ok
+files: partial rows equal calibration.csv rows                                                                 0 of 1 fail                                      ok
+csv: row set of fpr.csv                                                                                        0 of 1 fail                                      ok
+csv: row set of contrasts.csv                                                                                  0 of 1 fail                                      ok
+csv: row set of laws.csv                                                                                       0 of 1 fail                                      ok
+csv: row set of calibration.csv                                                                                0 of 1 fail                                      ok
+csv: row set of primary.csv                                                                                    0 of 1 fail                                      ok
+(info) laws.csv: label of the reference-cell rows                                                              reference_cells
+laws: c(t) of both mixq rules inside the bracket from the stored calibration histograms                        0 of 72 fail                                     ok
+laws: rho(t) of every band and probe rule against the records (base_factor)                                    max dev 2.2e-16 (tol 1e-09, n=2916)              ok
+fpr.csv: base_factor equals the records                                                                        max dev 0.0e+00 (tol 1e-12, n=3564)              ok
+laws.csv: es2_quadrature (model.ref_scale_moments)                                                             max dev 0.0e+00 (tol 1e-09, n=324)               ok
+laws.csv: es2_mc_K* (Monte Carlo of the protocol, exact reproduction)                                          max dev 0.0e+00 (tol 1e-09, n=1944)              ok
+laws.csv: es2_mc_se_K* (ddof 0 or 1)                                                                           max dev 0.0e+00 (tol 1e-09, n=1944)              ok
+laws.csv: mix_factor_* equals base_factor of the mixq rule (records)                                           max dev 0.0e+00 (tol 1e-12, n=648)               ok
+laws.csv: mix_target_* = G0(1)                                                                                 max dev 5.6e-15 (tol 1e-12, n=648)               ok
+laws.csv: mix_at_bound_* (c at an end of the bisection range)                                                  0 of 648 fail                                    ok
+laws.csv: reference-cell rows carry no sigma columns                                                           0 of 324 fail                                    ok
+laws.csv: sigma_law of every band and probe rule (recomputed law)                                              max dev 0.0e+00 (tol 1e-09, n=2916)              ok
+laws.csv: sigma_sim and mean_sim from the stored sums                                                          max dev 3.3e-13 (tol 1e-09, n=5832)              ok
+laws.csv: sigma_sim_se (array jackknife)                                                                       max dev 4.4e-13 (tol 1e-06, n=2916)              ok
+laws.csv: rel_err = sigma_law / sigma_sim - 1                                                                  max dev 4.4e-11 (tol 1e-07, n=2916)              ok
+laws.csv: flag LAW where |rel_err| > 5 %                                                                       0 of 2916 fail                                   ok
+laws.csv: rule rows carry no es2 or mix columns                                                                0 of 2916 fail                                   ok
+records: keys and shapes of the plan's sizes                                                                   0 of 36 fail                                     ok
+records: t_rel equal the time grid of the plan                                                                 max dev 0.0e+00 (tol 1e-12, n=324)               ok
+records: log_edges equal the E3.1 cells (log of edges_of)                                                      max dev 0.0e+00 (tol 1e-12, n=73764)             ok
+records: scales at t0 equal 1                                                                                  0 of 108000 differ                               ok
+records: one theta per class (every rule of the class)                                                         max dev 0.0e+00 (tol 0e+00, n=396)               ok
+records: calibration histograms hold N K values per array                                                      0 of 36000 differ                                ok
+records: theta is the linear (1 - FPR0) quantile: values above it in the histograms                            1 of 72 differ, max |diff| 1                     MISMATCH  [worst at b_s0.04_m8_c1_ratio plain (0,): 159999 vs 160000]
+records: bootstrap weights regenerated (both stages)                                                           0 of 72000000 differ                             ok
+records: q* and the calibration-jackknife quantiles from the stored histograms                                 max dev 0.0e+00 (tol 1e-12, n=180000)            ok
+records: stored-cell window per class (E3.1 / E9 rule on q* and q_jk)                                          0 of 144 differ                                  ok
+records: every threshold factor used inside the stored cells                                                   0 of 864 fail                                    ok
+calibration.csv: theta, interval, factors used, window                                                         max dev 0.0e+00 (tol 1e-12, n=504)               ok
+calibration.csv: n_cal                                                                                         0 of 72 fail                                     ok
+records: stored cells give exactly the exceedances at the rule's threshold (R2 type)                           0 of 3564000 differ                              ok
+records: bootstrap replicates recomputed from the stored cells                                                 max dev 0.0e+00 (tol 1e-12, n=14256000)          ok
+records: calibration and evaluation jackknives recomputed                                                      max dev 0.0e+00 (tol 1e-12, n=7128000)           ok
+fpr.csv: BCa bounds of the rate from the replicates recomputed here                                            max dev 0.0e+00 (tol 1e-10, n=7128)              ok
+records: at t0 every rule of a class has the same counts and cells                                             0 of 50922000 differ                             ok
+fpr.csv: rates, BCa and percentile intervals from the stored records                                           max dev 0.0e+00 (tol 1e-12, n=35640)             ok
+fpr.csv: spread columns (E3.1 spreads) from the stored records                                                 max dev 0.0e+00 (tol 1e-10, n=60588)             ok
+fpr.csv: frozen_array_part (on the unit scale of a share)                                                      max dev 0.0e+00 (tol 1e-10, n=3564)              ok
+fpr.csv: descriptive columns (encoding, readout, cells, kind, sizes)                                           0 of 3564 fail                                   ok
+fpr.csv: theta equals the records                                                                              max dev 0.0e+00 (tol 1e-12, n=3564)              ok
+contrasts.csv: a, b, diff from the stored counts                                                               max dev 0.0e+00 (tol 1e-12, n=38880)             ok
+contrasts.csv: BCa interval of the difference from the shared replicates and jackknives                        max dev 0.0e+00 (tol 1e-12, n=12960)             ok
+laws: c(t) of both mixq rules from the exact empirical G0 (rebuilt calibration ensemble)                       max dev 1.9e-11 (tol 1e-06, n=18)                ok
+laws: G0(1) of the stored histograms equals that of the rebuilt pool                                           max dev 0.0e+00 (tol 1e-12, n=2)                 ok
+rebuild: ratio scales s_K of every evaluation array and K against the records                                  max dev 8.6e-16 (tol 1e-12, n=27000)             ok
+rebuild: exceedances per group (cnt) of every rule                                                             0 of 15840 differ                                ok
+rebuild: alarmed inferences (any) of every rule                                                                0 of 990 differ                                  ok
+rebuild: sums of u / b and (u / b)^2 per group (s1, s2)                                                        max dev 1.9e-11 (tol 1e-10, n=31680)             ok
+rebuild: stored cells hb, mb and the counts above them                                                         0 of 300960 differ                               ok
+rebuild: theta of both classes from every calibration array (numpy quantile, linear)                           max dev 0.0e+00 (tol 1e-12, n=2)                 ok
+rebuild: calibration histograms of both classes and every calibration array                                    0 of 2050000 differ                              ok
+(note) configurations rebuilt from the seeds                                                                   b_s0.04_m8_c1_ratio; every calibration array at t0, the first 10 evaluation arrays at every t, the ratio scales of all 500
+(info) readings resolved on the records                                                                        bootstrap seed and order: grid index, blocked; standard errors with ddof 1, sigma_sim with ddof 0
+(info) bracket of c(t) from the stored histograms                                                              largest relative width 4.2e-02
+contrasts.csv: p_bca, two-sided p from inverting the BCa interval at 0, at least 1/B                           max dev 0.0e+00 (tol 1e-12, n=12960)             ok
+(info) p_bca: bootstrap level of 0 in the inversion                                                            mid-ties, clipped as z0; the other readings differ on this run
+primary.csv: columns of the protocol (rule, p_bca, p_holm, bounds over t, budget flags)                        0 of 1 fail                                      ok
+(info) primary.csv columns                                                                                     sigma_nu, m, c, rule, base, t_rel, diff, diff_lo, diff_hi, p_bca, p_holm, lower_than_base_at_5pct, largest_upper_bound_over_t, largest_upper_bound_bca_or_percentile, smallest_lower_bound_over_t, within_budget, within_budget_and_not_below
+primary.csv: p_bca recomputed                                                                                  max dev 0.0e+00 (tol 1e-12, n=4)                 ok
+primary.csv: p_holm recomputed                                                                                 max dev 0.0e+00 (tol 1e-12, n=4)                 ok
+primary.csv: largest_upper_bound_over_t recomputed                                                             max dev 0.0e+00 (tol 1e-12, n=4)                 ok
+primary.csv: largest_upper_bound_bca_or_percentile recomputed                                                  max dev 0.0e+00 (tol 1e-12, n=4)                 ok
+primary.csv: smallest_lower_bound_over_t recomputed                                                            max dev 0.0e+00 (tol 1e-12, n=4)                 ok
+primary.csv: within_budget (largest BCa upper bound over t <= budget)                                          0 of 4 fail                                      ok
+primary.csv: within_budget_and_not_below (and smallest BCa lower bound over t >= fpr_lo)                       0 of 4 fail                                      ok
+primary.csv: difference and its interval equal the recomputed contrast                                         max dev 0.0e+00 (tol 1e-12, n=12)                ok
+primary.csv: base band_ratio, metric fpr, last time point                                                      0 of 4 fail                                      ok
+coverage at t0: one interval per class and configuration                                                       0 of 1 differ                                    ok
+(info) coverage at t0 (target exactly FPR0)                                                                    3 of 72 intervals above it (P(X >= 3) = 0.269), 1 below it (P = 0.838)
+run log: coverage at t0 (counts and binomial tails) recomputed                                                 0 of 1 fail                                      ok
+run log: budget criterion per rule (count, per sigma_nu, larger bound, lower bound) recomputed                 0 of 11 fail                                     ok
+(info) run log: the lower-bound count refers to                                                                within budget (BCa bound) or within budget with the larger bound
+run log: law-check summary (median, max, rows above 5 %) recomputed                                            0 of 1 fail                                      ok
+run log: largest upper bound per rule and configuration                                                        0 of 36 fail                                     ok
+R0 type: band_ratio counts per array, group and t equal E3.1                                                   0 of 1512000 differ                              ok
+R0 type: band_ratio alarmed inferences equal E3.1                                                              0 of 162000 differ                               ok
+R0 type: theta0 and the band equal E3.1                                                                        max dev 0.0e+00 (tol 1e-12, n=360)               ok
+(note) R0 type against E3.1 counts                                                                             results/E3.1/20261220_0404: 36 of 36 configurations
+R3 independent check: FAIL

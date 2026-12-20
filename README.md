@@ -48,6 +48,7 @@ experiments so that every comparison runs on the same code. Each script under
 | E2.1 | `E2_1_model_scale.py` | the same law against the 500-array record of E1.1, with intervals over arrays | `20261220_0523` |
 | E3 | `E3_validity_domain_scan.py` | detection limits, the segmentation and scale criteria, budget backtest | `20260830_0124` |
 | E3.1 | `E3_1_backtest_scale.py` | E3's budget backtest with an independent calibration ensemble (500 arrays) and 500 evaluation arrays (2000 for the main configuration): two-stage intervals, spread over groups and arrays, system-level alarm rates | `20261220_0404` |
+| E3.2 | `E3_2_ratio_robustness.py` | false-alarm control on the provisional grid: reference cells, a scale-mixture threshold, the check before the ratio scaling and an all-ones probe, against E3.1's band, with two-stage intervals | `20261220_1145` |
 | E4 | `E4_baseline_comparison.py` | the three decision rules against each other | `20260830_0150` |
 | E5 | `E5_fault_class_coverage.py` | coverage by fault class and the sign-flip confusability edge | `20260830_0349` |
 | E6 | `E6_checker_flow.py` | RTL of the digitized checker, bit-true behaviour, area and timing | `20260830_1309` |

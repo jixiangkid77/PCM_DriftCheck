@@ -1,0 +1,8 @@
+configuration: encoding b, sigma_nu 0.04, m 8, c 1, ratio readout, plain class, t0
+pooled values n = 16000000; theta (numpy quantile, linear, level 0.99) = 0.09433742612600327
+rank k = floor(level (n - 1)) = 15839999; without ties n - k - 1 = 160000 values lie above theta
+sorted value at rank 15839998: 0.09433740377426147
+sorted value at rank 15839999: 0.09433742612600327
+sorted value at rank 15840000: 0.09433742612600327
+sorted value at rank 15840001: 0.09433746337890625
+values strictly above theta: 159999; values equal to theta: 2
