@@ -1,0 +1,90 @@
+[2026-12-21 02:03:47 JST] INFO E12 run 20261221_0203 starting (smoke=False): 500 calibration and 1000 evaluation arrays, 2000 inferences, 7 time points
+[2026-12-21 02:05:28 JST] INFO tolerances from 500 calibration arrays (101 s)
+[2026-12-21 02:05:42 JST] INFO evaluation arrays 100 of 1000 (14 s)
+[2026-12-21 02:05:56 JST] INFO evaluation arrays 200 of 1000 (28 s)
+[2026-12-21 02:06:10 JST] INFO evaluation arrays 300 of 1000 (42 s)
+[2026-12-21 02:06:25 JST] INFO evaluation arrays 400 of 1000 (57 s)
+[2026-12-21 02:06:39 JST] INFO evaluation arrays 500 of 1000 (71 s)
+[2026-12-21 02:06:54 JST] INFO evaluation arrays 600 of 1000 (86 s)
+[2026-12-21 02:07:08 JST] INFO evaluation arrays 700 of 1000 (100 s)
+[2026-12-21 02:07:22 JST] INFO evaluation arrays 800 of 1000 (114 s)
+[2026-12-21 02:07:36 JST] INFO evaluation arrays 900 of 1000 (128 s)
+[2026-12-21 02:07:50 JST] INFO evaluation arrays 1000 of 1000 (142 s)
+[2026-12-21 02:07:50 JST] INFO evaluation arrays done (142 s)
+[2026-12-21 02:07:50 JST] INFO R0: alarms of every group and of every fault equal E11's records: False (10 comparisons)
+[2026-12-21 02:07:50 JST] INFO R2: array 0 recomputed, alarm and verification counts equal: True
+[2026-12-21 02:07:58 JST] INFO fault-free per_time t/t0 1: group fpr 0.0113, verifications per 1000 inferences 90.0 (p90 280.7), alarms failing verification 2.00e-02 (weights) and 7.27e-04 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_time t/t0 10: group fpr 0.0116, verifications per 1000 inferences 93.0 (p90 274.6), alarms failing verification 2.12e-02 (weights) and 1.24e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_time t/t0 100: group fpr 0.0114, verifications per 1000 inferences 91.0 (p90 255.2), alarms failing verification 9.57e-03 (weights) and 1.18e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_time t/t0 1000: group fpr 0.0112, verifications per 1000 inferences 89.8 (p90 275.3), alarms failing verification 1.63e-02 (weights) and 4.19e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_time t/t0 10000: group fpr 0.0107, verifications per 1000 inferences 85.7 (p90 219.6), alarms failing verification 1.39e-02 (weights) and 3.03e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_time t/t0 100000: group fpr 0.0111, verifications per 1000 inferences 88.9 (p90 265.4), alarms failing verification 1.15e-02 (weights) and 3.36e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_time t/t0 1e+06: group fpr 0.0106, verifications per 1000 inferences 84.5 (p90 247.6), alarms failing verification 1.71e-02 (weights) and 6.43e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_inference t/t0 1: group fpr 0.0113, verifications per 1000 inferences 90.2 (p90 241.0), alarms failing verification 1.18e-02 (weights) and 1.51e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_inference t/t0 10: group fpr 0.0113, verifications per 1000 inferences 90.7 (p90 251.5), alarms failing verification 1.11e-02 (weights) and 1.41e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_inference t/t0 100: group fpr 0.0113, verifications per 1000 inferences 90.5 (p90 242.1), alarms failing verification 1.22e-02 (weights) and 1.52e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_inference t/t0 1000: group fpr 0.0112, verifications per 1000 inferences 89.3 (p90 242.6), alarms failing verification 1.25e-02 (weights) and 1.87e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_inference t/t0 10000: group fpr 0.0110, verifications per 1000 inferences 87.9 (p90 231.2), alarms failing verification 1.30e-02 (weights) and 2.57e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_inference t/t0 100000: group fpr 0.0108, verifications per 1000 inferences 86.3 (p90 234.5), alarms failing verification 1.27e-02 (weights) and 3.53e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO fault-free per_inference t/t0 1e+06: group fpr 0.0106, verifications per 1000 inferences 85.0 (p90 228.6), alarms failing verification 1.30e-02 (weights) and 4.74e-03 (readback)
+[2026-12-21 02:07:58 JST] INFO weights checksum_column_open t/t0 1: p1 0.2030, verified given alarm 0.358, found in 2000: 0.888 alarm-then-verify, 0.370 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_column_open t/t0 1: p1 0.2030, verified given alarm 0.891, found in 2000: 0.998 alarm-then-verify, 0.967 blind
+[2026-12-21 02:07:58 JST] INFO weights data_column_open t/t0 1: p1 0.0239, verified given alarm 0.649, found in 2000: 0.433 alarm-then-verify, 0.988 blind
+[2026-12-21 02:07:58 JST] INFO readback data_column_open t/t0 1: p1 0.0239, verified given alarm 0.740, found in 2000: 0.458 alarm-then-verify, 0.999 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_device_stuck t/t0 1: p1 0.1301, verified given alarm 0.170, found in 2000: 0.523 alarm-then-verify, 0.165 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_device_stuck t/t0 1: p1 0.1301, verified given alarm 0.596, found in 2000: 0.872 alarm-then-verify, 0.923 blind
+[2026-12-21 02:07:58 JST] INFO weights data_device_stuck t/t0 1: p1 0.0128, verified given alarm 0.026, found in 2000: 0.039 alarm-then-verify, 0.028 blind
+[2026-12-21 02:07:58 JST] INFO readback data_device_stuck t/t0 1: p1 0.0128, verified given alarm 0.007, found in 2000: 0.037 alarm-then-verify, 0.074 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_column_open t/t0 10: p1 0.2306, verified given alarm 0.349, found in 2000: 0.922 alarm-then-verify, 0.408 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_column_open t/t0 10: p1 0.2306, verified given alarm 0.875, found in 2000: 0.999 alarm-then-verify, 0.972 blind
+[2026-12-21 02:07:58 JST] INFO weights data_column_open t/t0 10: p1 0.0267, verified given alarm 0.639, found in 2000: 0.429 alarm-then-verify, 0.979 blind
+[2026-12-21 02:07:58 JST] INFO readback data_column_open t/t0 10: p1 0.0267, verified given alarm 0.708, found in 2000: 0.446 alarm-then-verify, 0.998 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_device_stuck t/t0 10: p1 0.1793, verified given alarm 0.230, found in 2000: 0.690 alarm-then-verify, 0.284 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_device_stuck t/t0 10: p1 0.1793, verified given alarm 0.722, found in 2000: 0.942 alarm-then-verify, 0.976 blind
+[2026-12-21 02:07:58 JST] INFO weights data_device_stuck t/t0 10: p1 0.0142, verified given alarm 0.020, found in 2000: 0.041 alarm-then-verify, 0.038 blind
+[2026-12-21 02:07:58 JST] INFO readback data_device_stuck t/t0 10: p1 0.0142, verified given alarm 0.004, found in 2000: 0.029 alarm-then-verify, 0.052 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_column_open t/t0 100: p1 0.2352, verified given alarm 0.289, found in 2000: 0.869 alarm-then-verify, 0.360 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_column_open t/t0 100: p1 0.2352, verified given alarm 0.848, found in 2000: 0.999 alarm-then-verify, 0.969 blind
+[2026-12-21 02:07:58 JST] INFO weights data_column_open t/t0 100: p1 0.0208, verified given alarm 0.570, found in 2000: 0.369 alarm-then-verify, 0.922 blind
+[2026-12-21 02:07:58 JST] INFO readback data_column_open t/t0 100: p1 0.0208, verified given alarm 0.645, found in 2000: 0.405 alarm-then-verify, 0.991 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_device_stuck t/t0 100: p1 0.2226, verified given alarm 0.241, found in 2000: 0.782 alarm-then-verify, 0.372 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_device_stuck t/t0 100: p1 0.2226, verified given alarm 0.784, found in 2000: 0.977 alarm-then-verify, 0.993 blind
+[2026-12-21 02:07:58 JST] INFO weights data_device_stuck t/t0 100: p1 0.0113, verified given alarm 0.004, found in 2000: 0.024 alarm-then-verify, 0.020 blind
+[2026-12-21 02:07:58 JST] INFO readback data_device_stuck t/t0 100: p1 0.0113, verified given alarm 0.020, found in 2000: 0.022 alarm-then-verify, 0.037 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_column_open t/t0 1000: p1 0.2266, verified given alarm 0.309, found in 2000: 0.878 alarm-then-verify, 0.380 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_column_open t/t0 1000: p1 0.2266, verified given alarm 0.779, found in 2000: 0.999 alarm-then-verify, 0.892 blind
+[2026-12-21 02:07:58 JST] INFO weights data_column_open t/t0 1000: p1 0.0216, verified given alarm 0.439, found in 2000: 0.328 alarm-then-verify, 0.786 blind
+[2026-12-21 02:07:58 JST] INFO readback data_column_open t/t0 1000: p1 0.0216, verified given alarm 0.503, found in 2000: 0.352 alarm-then-verify, 0.907 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_device_stuck t/t0 1000: p1 0.2531, verified given alarm 0.374, found in 2000: 0.898 alarm-then-verify, 0.555 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_device_stuck t/t0 1000: p1 0.2531, verified given alarm 0.770, found in 2000: 0.985 alarm-then-verify, 0.985 blind
+[2026-12-21 02:07:58 JST] INFO weights data_device_stuck t/t0 1000: p1 0.0127, verified given alarm 0.004, found in 2000: 0.027 alarm-then-verify, 0.024 blind
+[2026-12-21 02:07:58 JST] INFO readback data_device_stuck t/t0 1000: p1 0.0127, verified given alarm 0.004, found in 2000: 0.018 alarm-then-verify, 0.033 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_column_open t/t0 10000: p1 0.2083, verified given alarm 0.316, found in 2000: 0.863 alarm-then-verify, 0.340 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_column_open t/t0 10000: p1 0.2083, verified given alarm 0.697, found in 2000: 0.993 alarm-then-verify, 0.783 blind
+[2026-12-21 02:07:58 JST] INFO weights data_column_open t/t0 10000: p1 0.0195, verified given alarm 0.282, found in 2000: 0.254 alarm-then-verify, 0.613 blind
+[2026-12-21 02:07:58 JST] INFO readback data_column_open t/t0 10000: p1 0.0195, verified given alarm 0.330, found in 2000: 0.280 alarm-then-verify, 0.724 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_device_stuck t/t0 10000: p1 0.2730, verified given alarm 0.505, found in 2000: 0.965 alarm-then-verify, 0.722 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_device_stuck t/t0 10000: p1 0.2730, verified given alarm 0.760, found in 2000: 0.993 alarm-then-verify, 0.979 blind
+[2026-12-21 02:07:58 JST] INFO weights data_device_stuck t/t0 10000: p1 0.0140, verified given alarm 0.013, found in 2000: 0.032 alarm-then-verify, 0.013 blind
+[2026-12-21 02:07:58 JST] INFO readback data_device_stuck t/t0 10000: p1 0.0140, verified given alarm 0.005, found in 2000: 0.018 alarm-then-verify, 0.015 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_column_open t/t0 100000: p1 0.1786, verified given alarm 0.309, found in 2000: 0.816 alarm-then-verify, 0.308 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_column_open t/t0 100000: p1 0.1786, verified given alarm 0.632, found in 2000: 0.975 alarm-then-verify, 0.672 blind
+[2026-12-21 02:07:58 JST] INFO weights data_column_open t/t0 100000: p1 0.0150, verified given alarm 0.224, found in 2000: 0.191 alarm-then-verify, 0.427 blind
+[2026-12-21 02:07:58 JST] INFO readback data_column_open t/t0 100000: p1 0.0150, verified given alarm 0.263, found in 2000: 0.196 alarm-then-verify, 0.518 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_device_stuck t/t0 100000: p1 0.2806, verified given alarm 0.610, found in 2000: 0.983 alarm-then-verify, 0.817 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_device_stuck t/t0 100000: p1 0.2806, verified given alarm 0.770, found in 2000: 0.995 alarm-then-verify, 0.986 blind
+[2026-12-21 02:07:58 JST] INFO weights data_device_stuck t/t0 100000: p1 0.0109, verified given alarm 0.004, found in 2000: 0.026 alarm-then-verify, 0.016 blind
+[2026-12-21 02:07:58 JST] INFO readback data_device_stuck t/t0 100000: p1 0.0109, verified given alarm 0.005, found in 2000: 0.016 alarm-then-verify, 0.016 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_column_open t/t0 1e+06: p1 0.1539, verified given alarm 0.307, found in 2000: 0.778 alarm-then-verify, 0.273 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_column_open t/t0 1e+06: p1 0.1539, verified given alarm 0.560, found in 2000: 0.917 alarm-then-verify, 0.539 blind
+[2026-12-21 02:07:58 JST] INFO weights data_column_open t/t0 1e+06: p1 0.0138, verified given alarm 0.118, found in 2000: 0.136 alarm-then-verify, 0.262 blind
+[2026-12-21 02:07:58 JST] INFO readback data_column_open t/t0 1e+06: p1 0.0138, verified given alarm 0.147, found in 2000: 0.132 alarm-then-verify, 0.340 blind
+[2026-12-21 02:07:58 JST] INFO weights checksum_device_stuck t/t0 1e+06: p1 0.2925, verified given alarm 0.705, found in 2000: 0.994 alarm-then-verify, 0.913 blind
+[2026-12-21 02:07:58 JST] INFO readback checksum_device_stuck t/t0 1e+06: p1 0.2925, verified given alarm 0.777, found in 2000: 0.996 alarm-then-verify, 0.981 blind
+[2026-12-21 02:07:58 JST] INFO weights data_device_stuck t/t0 1e+06: p1 0.0102, verified given alarm 0.007, found in 2000: 0.026 alarm-then-verify, 0.011 blind
+[2026-12-21 02:07:58 JST] INFO readback data_device_stuck t/t0 1e+06: p1 0.0102, verified given alarm 0.003, found in 2000: 0.015 alarm-then-verify, 0.016 blind
+[2026-12-21 02:07:58 JST] INFO P1 share found in 2000 inferences, alarm-then-verify minus blind, checksum_column_open, golden weights, per_time, t/t0 1e+06: +0.5050 (+0.4730 to +0.5360), p 0.0005, Holm 0.0020
+[2026-12-21 02:07:58 JST] INFO P2 share found in 2000 inferences, alarm-then-verify minus blind, checksum_device_stuck, golden weights, per_time, t/t0 1e+06: +0.0810 (+0.0650 to +0.1000), p 0.0005, Holm 0.0020
+[2026-12-21 02:07:58 JST] INFO P3 share found in 2000 inferences, alarm-then-verify minus blind, data_column_open, golden readback, per_time, t/t0 1e+06: -0.2080 (-0.2395 to -0.1780), p 0.0005, Holm 0.0020
+[2026-12-21 02:07:58 JST] INFO P4 share found in 2000 inferences, alarm-then-verify, data_column_open, golden readback minus weights, per_time, t/t0 1e+06: -0.0040 (-0.0140 to +0.0060), p 0.4505, Holm 0.4505
+[2026-12-21 02:07:58 JST] INFO E12 run 20261221_0203 finished (250 s)

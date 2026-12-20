@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p,p_holm
+P1,"share found in 2000 inferences, alarm-then-verify minus blind, checksum_column_open, golden weights, per_time, t/t0 1e+06",0.505,0.473,0.536,0.0005438363608376573,0.002
+P2,"share found in 2000 inferences, alarm-then-verify minus blind, checksum_device_stuck, golden weights, per_time, t/t0 1e+06",0.08099999999999996,0.06499999999999995,0.09999999999999998,0.0005,0.002
+P3,"share found in 2000 inferences, alarm-then-verify minus blind, data_column_open, golden readback, per_time, t/t0 1e+06",-0.20800000000000002,-0.23946861924047264,-0.178,0.0005,0.002
+P4,"share found in 2000 inferences, alarm-then-verify, data_column_open, golden readback minus weights, per_time, t/t0 1e+06",-0.0040000000000000036,-0.014000000000000012,0.006000000000000005,0.4504973167549129,0.4504973167549129

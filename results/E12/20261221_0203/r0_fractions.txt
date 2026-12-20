@@ -1,0 +1,12 @@
+# E12 R0 against E11's records of hermes1 (20261221_0203, 1000 arrays, 2000 inferences)
+per_time: fault-free alarm counts of every group equal E11's counts: True
+per_time checksum_column_open: alarm counts of group 0 / 2000 equal E11's shares: True
+per_time data_column_open: alarm counts of group 0 / 2000 equal E11's shares: True
+per_time checksum_device_stuck: alarm counts of group 0 / 2000 equal E11's shares: True
+per_time data_device_stuck: alarm counts of group 0 / 2000 equal E11's shares: True
+per_inference: fault-free alarm counts of every group equal E11's counts: True
+per_inference checksum_column_open: alarm counts of group 0 / 2000 equal E11's shares: True
+per_inference data_column_open: alarm counts of group 0 / 2000 equal E11's shares: True
+per_inference checksum_device_stuck: alarm counts of group 0 / 2000 equal E11's shares: True
+per_inference data_device_stuck: alarm counts of group 0 / 2000 equal E11's shares: True
+R0 (shares): PASS
