@@ -30,3 +30,25 @@ Plan: `experiments/E6_4_config.py`; code: `experiments/E6_4_mixed_width.py`; ind
 - A smoke run (20 calibration and 12 evaluation arrays, 300 inferences) passed R1 and R4. Largest |bit-true - float|: `b8_pwl` 0.0085, `b10_register` and `b10_pwl` 0.0044, `ck10_d8_pwl` and `ck10_d8_register` 0.0032; theta0_code 14 (8 bits) and 40 (10-bit checksum columns, both variants); the threshold at t0 over the float band 1.48 at 8 bits and 1.05 with 10-bit checksum columns.
 - The independent check, written from this protocol, reproduced the smoke run with no difference and found each of 22 errors planted in the records, the tables and the log. It takes about 3 to 5 minutes on a full run.
 - Expected run time about 3 minutes on one core.
+
+## Record
+- Formal run `20261220_1914` (frozen at commit 3521dd8), 77 s. Outputs in `results/E6.4/20261220_1914/`, log `logs/E6.4_20261220_1914.log`, output of the independent check in `independent_check.txt`. The smoke run of the frozen code (`20261220_1907_smoke`) and its check passed.
+- R0: theta0, FS, the float counts, the 8-bit PWL coefficients and counts, theta0_code at 8 and 10 bits and the 10-bit register counts equal to E6.2: PASS. R1 PASS. R4 PASS (the PWL coefficients of every variant fit W_R).
+- R3 (`e64_check.py`, about 3 minutes): 107 items agree; 1 differs. The check reads the first progress line of the log ("100 of 500 evaluation arrays") as the last; the log ends the progress lines with "500 of 500 evaluation arrays". Every recomputed number equals the run's.
+- Gate of E6 (largest |bit-true - float| over t):
+  - `b8_pwl` 0.0136: FAIL, as in E6.2.
+  - `b10_register` and `b10_pwl` 0.0008: PASS.
+  - `ck10_d8_pwl` and `ck10_d8_register` 0.0033: PASS.
+  - The PWL and register thresholds give the same counts at 10 bits and with 10-bit checksum columns.
+- `ck10_d8_pwl`:
+  - Bit-true rate against float, difference with its interval: t0 0.89 % against 1.10 % (-0.22, -0.28 to -0.16 percentage points); 10 t0 1.33 % against 1.07 %; 10^2 t0 the largest difference, +0.33 (+0.30 to +0.36) percentage points; 10^3 t0 1.53 % against 1.22 %; 10^8 t0 2.05 % against 1.89 %.
+  - Threshold at t0 1.085 times the float band, 0.968 to 0.983 times it from 10 t0 on.
+  - theta0_code 36; W_R 19 bits; residual 15 bits; data sum shifted by 2 bits; largest PWL error 3.6 %.
+- `b10_pwl`:
+  - Differences from -0.07 to +0.08 percentage points.
+  - Threshold at t0 1.055 times the float band.
+  - Largest PWL error 4.1 %.
+- `b8_pwl`: the threshold at t0 is 1.57 times the float band.
+- At 10^8 t0 the float band itself exceeds the budget criterion with the ratio readout (E3.1), and the 10-bit variants follow it.
+- Records (`records/counts.npz`) are not in the history; they are attached to the releases of this repository.
+

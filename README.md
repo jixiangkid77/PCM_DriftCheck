@@ -56,6 +56,7 @@ experiments so that every comparison runs on the same code. Each script under
 | E6 | `E6_checker_flow.py` | RTL of the digitized checker, bit-true behaviour, area and timing | `20260830_1309` |
 | E6.1 | `E6_1_synth_fix.py` | synthesis of the self-contained checker with the 32-interval band evaluator, area and timing | `20261220_0230` |
 | E6.2 | `E6_2_bittrue_scale.py` | E6's design procedure and bit-true backtest at ensemble scale (500 calibration and 500 evaluation arrays): digitized against float false-alarm rates at 6, 8 and 10 bits with intervals | `20261220_1350` |
+| E6.4 | `E6_4_mixed_width.py` | the digitized checker with 10-bit checksum columns and 8-bit data columns, and with every column at 10 bits, through E6's design procedure and the PWL band evaluator, backtested on E3.1's arrays against the float band | `20261220_1914` |
 | E8 | `E8_published_baselines.py` | the band against the published decision rules (exact equality, constant tolerance, mean tracking, online variance-adaptive thresholds) on the E3 ensembles and the E4 fault set | `20261220_0231` |
 | E8.1 | `E8_1_transient.py` | exploratory: excess alarms after a fault appears, band vs online estimators | `20261220_0233` |
 | E8.2 | `E8_2_online_hw.py` | RTL, bit-true check and synthesis of the online estimators as a cost reference | `20261220_0233` |

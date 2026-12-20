@@ -1,0 +1,61 @@
+[2026-12-20 19:14:42 JST] INFO E6.4 run 20261220_1914 starting (smoke=False, 500 calibration and 500 evaluation arrays, 2000 inferences, 5 variants)
+[2026-12-20 19:15:20 JST] INFO calibration: theta0 0.06946698658, full scale 34.3101, q {8: 0.134024, 10: 0.033506}; theta0_code {'b8_pwl': 13.0, 'b10_register': 35.0, 'b10_pwl': 35.0, 'ck10_d8_pwl': 36.0, 'ck10_d8_register': 36.0}; threshold at t0 over the float band {'b8_pwl': 1.5676, 'b10_register': 1.0551, 'b10_pwl': 1.0551, 'ck10_d8_pwl': 1.0852, 'ck10_d8_register': 1.0852}; PWL band error max {'b8_pwl': 0.0142, 'b10_pwl': 0.0408, 'ck10_d8_pwl': 0.0358}; coefficients in range True
+[2026-12-20 19:15:27 JST] INFO 100 of 500 evaluation arrays (44.6 s)
+[2026-12-20 19:15:34 JST] INFO 200 of 500 evaluation arrays (51.6 s)
+[2026-12-20 19:15:42 JST] INFO 300 of 500 evaluation arrays (59.6 s)
+[2026-12-20 19:15:52 JST] INFO 400 of 500 evaluation arrays (69.7 s)
+[2026-12-20 19:15:59 JST] INFO 500 of 500 evaluation arrays (76.8 s)
+[2026-12-20 19:15:59 JST] INFO b8_pwl, t/t0 1: bit-true 0.01002 [0.00932, 0.01077], float 0.01105, difference -0.00103 [-0.00205, -0.00003], threshold over the float band 1.5676
+[2026-12-20 19:15:59 JST] INFO b10_register, t/t0 1: bit-true 0.01039 [0.00909, 0.01178], float 0.01105, difference -0.00066 [-0.00097, -0.00035], threshold over the float band 1.0551
+[2026-12-20 19:15:59 JST] INFO b10_pwl, t/t0 1: bit-true 0.01039 [0.00909, 0.01178], float 0.01105, difference -0.00066 [-0.00097, -0.00035], threshold over the float band 1.0551
+[2026-12-20 19:15:59 JST] INFO ck10_d8_pwl, t/t0 1: bit-true 0.00886 [0.00782, 0.00995], float 0.01105, difference -0.00218 [-0.00277, -0.00161], threshold over the float band 1.0852
+[2026-12-20 19:15:59 JST] INFO ck10_d8_register, t/t0 1: bit-true 0.00886 [0.00782, 0.00995], float 0.01105, difference -0.00218 [-0.00277, -0.00161], threshold over the float band 1.0852
+[2026-12-20 19:15:59 JST] INFO b8_pwl, t/t0 10: bit-true 0.02390 [0.02192, 0.02599], float 0.01068, difference +0.01322 [+0.01245, +0.01397], threshold over the float band 0.9866
+[2026-12-20 19:15:59 JST] INFO b10_register, t/t0 10: bit-true 0.01151 [0.00987, 0.01335], float 0.01068, difference +0.00083 [+0.00076, +0.00090], threshold over the float band 0.9984
+[2026-12-20 19:15:59 JST] INFO b10_pwl, t/t0 10: bit-true 0.01151 [0.00987, 0.01335], float 0.01068, difference +0.00083 [+0.00076, +0.00090], threshold over the float band 0.9984
+[2026-12-20 19:15:59 JST] INFO ck10_d8_pwl, t/t0 10: bit-true 0.01331 [0.01156, 0.01529], float 0.01068, difference +0.00263 [+0.00242, +0.00284], threshold over the float band 0.9827
+[2026-12-20 19:15:59 JST] INFO ck10_d8_register, t/t0 10: bit-true 0.01331 [0.01156, 0.01529], float 0.01068, difference +0.00263 [+0.00242, +0.00284], threshold over the float band 0.9827
+[2026-12-20 19:15:59 JST] INFO b8_pwl, t/t0 100: bit-true 0.02287 [0.02042, 0.02537], float 0.01124, difference +0.01162 [+0.01070, +0.01253], threshold over the float band 0.9110
+[2026-12-20 19:15:59 JST] INFO b10_register, t/t0 100: bit-true 0.01183 [0.01006, 0.01390], float 0.01124, difference +0.00059 [+0.00052, +0.00066], threshold over the float band 0.9920
+[2026-12-20 19:15:59 JST] INFO b10_pwl, t/t0 100: bit-true 0.01183 [0.01006, 0.01390], float 0.01124, difference +0.00059 [+0.00052, +0.00066], threshold over the float band 0.9920
+[2026-12-20 19:15:59 JST] INFO ck10_d8_pwl, t/t0 100: bit-true 0.01455 [0.01257, 0.01685], float 0.01124, difference +0.00331 [+0.00298, +0.00364], threshold over the float band 0.9719
+[2026-12-20 19:15:59 JST] INFO ck10_d8_register, t/t0 100: bit-true 0.01455 [0.01257, 0.01685], float 0.01124, difference +0.00331 [+0.00298, +0.00364], threshold over the float band 0.9719
+[2026-12-20 19:15:59 JST] INFO b8_pwl, t/t0 1000: bit-true 0.02575 [0.02269, 0.02884], float 0.01217, difference +0.01358 [+0.01231, +0.01478], threshold over the float band 0.8911
+[2026-12-20 19:15:59 JST] INFO b10_register, t/t0 1000: bit-true 0.01285 [0.01081, 0.01507], float 0.01217, difference +0.00068 [+0.00060, +0.00076], threshold over the float band 0.9905
+[2026-12-20 19:15:59 JST] INFO b10_pwl, t/t0 1000: bit-true 0.01285 [0.01081, 0.01507], float 0.01217, difference +0.00068 [+0.00060, +0.00076], threshold over the float band 0.9901
+[2026-12-20 19:15:59 JST] INFO ck10_d8_pwl, t/t0 1000: bit-true 0.01531 [0.01305, 0.01772], float 0.01217, difference +0.00315 [+0.00280, +0.00349], threshold over the float band 0.9695
+[2026-12-20 19:15:59 JST] INFO ck10_d8_register, t/t0 1000: bit-true 0.01531 [0.01305, 0.01772], float 0.01217, difference +0.00315 [+0.00280, +0.00349], threshold over the float band 0.9700
+[2026-12-20 19:15:59 JST] INFO b8_pwl, t/t0 10000: bit-true 0.02621 [0.02276, 0.02973], float 0.01340, difference +0.01281 [+0.01151, +0.01412], threshold over the float band 0.8871
+[2026-12-20 19:15:59 JST] INFO b10_register, t/t0 10000: bit-true 0.01417 [0.01181, 0.01671], float 0.01340, difference +0.00077 [+0.00067, +0.00086], threshold over the float band 0.9901
+[2026-12-20 19:15:59 JST] INFO b10_pwl, t/t0 10000: bit-true 0.01417 [0.01181, 0.01671], float 0.01340, difference +0.00077 [+0.00067, +0.00086], threshold over the float band 0.9901
+[2026-12-20 19:15:59 JST] INFO ck10_d8_pwl, t/t0 10000: bit-true 0.01628 [0.01371, 0.01903], float 0.01340, difference +0.00288 [+0.00254, +0.00322], threshold over the float band 0.9688
+[2026-12-20 19:15:59 JST] INFO ck10_d8_register, t/t0 10000: bit-true 0.01628 [0.01371, 0.01903], float 0.01340, difference +0.00288 [+0.00254, +0.00322], threshold over the float band 0.9688
+[2026-12-20 19:15:59 JST] INFO b8_pwl, t/t0 100000: bit-true 0.02742 [0.02354, 0.03141], float 0.01481, difference +0.01261 [+0.01121, +0.01403], threshold over the float band 0.8836
+[2026-12-20 19:15:59 JST] INFO b10_register, t/t0 100000: bit-true 0.01558 [0.01286, 0.01844], float 0.01481, difference +0.00077 [+0.00060, +0.00091], threshold over the float band 0.9901
+[2026-12-20 19:15:59 JST] INFO b10_pwl, t/t0 100000: bit-true 0.01558 [0.01286, 0.01844], float 0.01481, difference +0.00077 [+0.00060, +0.00091], threshold over the float band 0.9901
+[2026-12-20 19:15:59 JST] INFO ck10_d8_pwl, t/t0 100000: bit-true 0.01768 [0.01472, 0.02077], float 0.01481, difference +0.00287 [+0.00250, +0.00323], threshold over the float band 0.9685
+[2026-12-20 19:15:59 JST] INFO ck10_d8_register, t/t0 100000: bit-true 0.01768 [0.01472, 0.02077], float 0.01481, difference +0.00287 [+0.00250, +0.00323], threshold over the float band 0.9685
+[2026-12-20 19:15:59 JST] INFO b8_pwl, t/t0 1e+06: bit-true 0.02913 [0.02480, 0.03364], float 0.01630, difference +0.01283 [+0.01133, +0.01435], threshold over the float band 0.8806
+[2026-12-20 19:15:59 JST] INFO b10_register, t/t0 1e+06: bit-true 0.01676 [0.01379, 0.01998], float 0.01630, difference +0.00047 [+0.00015, +0.00069], threshold over the float band 0.9899
+[2026-12-20 19:15:59 JST] INFO b10_pwl, t/t0 1e+06: bit-true 0.01676 [0.01379, 0.01998], float 0.01630, difference +0.00047 [+0.00015, +0.00069], threshold over the float band 0.9897
+[2026-12-20 19:15:59 JST] INFO ck10_d8_pwl, t/t0 1e+06: bit-true 0.01879 [0.01555, 0.02220], float 0.01630, difference +0.00249 [+0.00211, +0.00287], threshold over the float band 0.9681
+[2026-12-20 19:15:59 JST] INFO ck10_d8_register, t/t0 1e+06: bit-true 0.01879 [0.01555, 0.02220], float 0.01630, difference +0.00249 [+0.00211, +0.00287], threshold over the float band 0.9683
+[2026-12-20 19:15:59 JST] INFO b8_pwl, t/t0 1e+07: bit-true 0.02967 [0.02512, 0.03441], float 0.01765, difference +0.01202 [+0.01058, +0.01349], threshold over the float band 0.8808
+[2026-12-20 19:15:59 JST] INFO b10_register, t/t0 1e+07: bit-true 0.01779 [0.01452, 0.02125], float 0.01765, difference +0.00014 [-0.00040, +0.00052], threshold over the float band 0.9899
+[2026-12-20 19:15:59 JST] INFO b10_pwl, t/t0 1e+07: bit-true 0.01779 [0.01452, 0.02125], float 0.01765, difference +0.00014 [-0.00040, +0.00052], threshold over the float band 0.9899
+[2026-12-20 19:15:59 JST] INFO ck10_d8_pwl, t/t0 1e+07: bit-true 0.01987 [0.01633, 0.02360], float 0.01765, difference +0.00221 [+0.00164, +0.00270], threshold over the float band 0.9682
+[2026-12-20 19:15:59 JST] INFO ck10_d8_register, t/t0 1e+07: bit-true 0.01987 [0.01633, 0.02360], float 0.01765, difference +0.00221 [+0.00164, +0.00270], threshold over the float band 0.9682
+[2026-12-20 19:15:59 JST] INFO b8_pwl, t/t0 1e+08: bit-true 0.03028 [0.02537, 0.03519], float 0.01888, difference +0.01140 [+0.00992, +0.01289], threshold over the float band 0.8792
+[2026-12-20 19:15:59 JST] INFO b10_register, t/t0 1e+08: bit-true 0.01842 [0.01500, 0.02218], float 0.01888, difference -0.00046 [-0.00130, +0.00014], threshold over the float band 0.9897
+[2026-12-20 19:15:59 JST] INFO b10_pwl, t/t0 1e+08: bit-true 0.01842 [0.01500, 0.02218], float 0.01888, difference -0.00046 [-0.00130, +0.00014], threshold over the float band 0.9895
+[2026-12-20 19:15:59 JST] INFO ck10_d8_pwl, t/t0 1e+08: bit-true 0.02048 [0.01674, 0.02449], float 0.01888, difference +0.00160 [+0.00079, +0.00221], threshold over the float band 0.9679
+[2026-12-20 19:15:59 JST] INFO ck10_d8_register, t/t0 1e+08: bit-true 0.02048 [0.01674, 0.02449], float 0.01888, difference +0.00160 [+0.00079, +0.00221], threshold over the float band 0.9681
+[2026-12-20 19:15:59 JST] INFO gate of E6 (|bit-true - float| <= 0.005 at every t), b8_pwl: largest 0.01358: FAIL
+[2026-12-20 19:15:59 JST] INFO gate of E6 (|bit-true - float| <= 0.005 at every t), b10_register: largest 0.00083: PASS
+[2026-12-20 19:15:59 JST] INFO gate of E6 (|bit-true - float| <= 0.005 at every t), b10_pwl: largest 0.00083: PASS
+[2026-12-20 19:15:59 JST] INFO gate of E6 (|bit-true - float| <= 0.005 at every t), ck10_d8_pwl: largest 0.00331: PASS
+[2026-12-20 19:15:59 JST] INFO gate of E6 (|bit-true - float| <= 0.005 at every t), ck10_d8_register: largest 0.00331: PASS
+[2026-12-20 19:15:59 JST] INFO R1 the mixed-width rounding variance reduces to E6's for equal steps: PASS
+[2026-12-20 19:15:59 JST] INFO R0 against E6.2 run 20261220_1350 (float counts, 8-bit PWL and 10-bit register counts, theta0, full scale, theta0_code, PWL coefficients): PASS
+[2026-12-20 19:15:59 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 19:15:59 JST] INFO E6.4 run 20261220_1914 complete in 77.1 s; every number above traces to results/E6.4/20261220_1914
