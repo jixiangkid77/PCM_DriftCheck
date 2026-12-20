@@ -1,0 +1,25 @@
+rule,readout,reference_cells_per_array,words_stored_at_t0,words_per_time_point_or_weights,macs_per_inference,t0_measurement_inferences,probe_inferences_per_time_point,law_per_time_point
+band_direct,direct,0,0,0,0,0,0,rho(t)
+band_ratio,ratio,1,0,0,0,0,0,rho(t)
+band_ratio_K2,ratio,2,0,0,0,0,0,rho(t)
+band_ratio_K4,ratio,4,0,0,0,0,0,rho(t)
+band_ratio_K8,ratio,8,0,0,0,0,0,rho(t)
+band_ratio_K16,ratio,16,0,0,0,0,0,rho(t)
+band_ratio_K32,ratio,32,0,0,0,0,0,rho(t)
+mixq_ratio,ratio,1,0,0,0,0,0,c(t) from the law of s and the t0 law of the class
+innorm_direct,direct,0,0,0,128,0,0,rho(t)
+innorm_ratio,ratio,1,0,0,128,0,0,rho(t)
+group_direct,direct,0,8 (theta_g),0,0,2000,0,rho(t)
+group_ratio,ratio,1,8 (theta_g),0,0,2000,0,rho(t)
+mean_direct,direct,0,0,1024 (mu) or the weights (16384),1024,0,0,rho(t); mu_i(t) per row and group
+mean_ratio,ratio,1,0,1024 (mu) or the weights (16384),1024,0,0,rho(t); mu_i(t) per row and group
+ref_direct,direct,0,1024 (D^ - mu(t0)),"2048 (mu, beta) or the weights (16384)",1024,128,0,"rho(t); mu_i(t), beta_i(t) per row and group"
+ref_ratio,ratio,1,1024 (D^ - mu(t0)),"2048 (mu, beta) or the weights (16384)",1024,128,0,"rho(t); mu_i(t), beta_i(t) per row and group"
+mixq_ref_ratio,ratio,1,1024 (D^ - mu(t0)),"2048 (mu, beta) or the weights (16384)",1024,128,0,"c(t) from the law of s and the t0 law of the class; mu_i(t), beta_i(t) per row and group"
+probe_direct,direct,0,0,0,136,0,1,rho(t)
+probe_ratio,ratio,1,0,0,136,0,1,rho(t)
+mixq_probe_ratio,ratio,1,0,0,136,0,1,c(t) from the law of s and the t0 law of the class
+refprobe_direct,direct,0,1024 (D^ - mu(t0)),"2048 (mu, beta) or the weights (16384)",1160,128,1,"rho(t); mu_i(t), beta_i(t) per row and group"
+refprobe_ratio,ratio,1,1024 (D^ - mu(t0)),"2048 (mu, beta) or the weights (16384)",1160,128,1,"rho(t); mu_i(t), beta_i(t) per row and group"
+mixq_refprobe_ratio,ratio,1,1024 (D^ - mu(t0)),"2048 (mu, beta) or the weights (16384)",1160,128,1,"c(t) from the law of s and the t0 law of the class; mu_i(t), beta_i(t) per row and group"
+digital_direct,direct,0,0,1024 (sum of h) or the weights (16384),1024,0,0,"rho(t); (c/m) sum_j h(w_ij, t) per row and group"

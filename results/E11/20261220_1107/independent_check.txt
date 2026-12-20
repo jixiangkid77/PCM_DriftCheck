@@ -1,0 +1,117 @@
+# E11 R3 independent check of results/E11/20261220_1107 (runstamp 20261220_1107, smoke=False; 6 variants, 24 rules, read treatments per_time, per_inference)
+#
+plan: config of config.json equal to the plan's E11 parameters                                           0 of 1 fail                                      ok
+plan: E11 constants of the protocol (seeds, branches, K, FPR0, faults, mixture, primary)                 0 of 19 fail                                     ok
+plan: E9 constants of the protocol (array, seeds, cells, intervals, budget)                              0 of 17 fail                                     ok
+plan: rules equal E11_config.RULES                                                                       0 of 1 fail                                      ok
+plan: read treatments equal E11_config.READS and the protocol                                            0 of 1 fail                                      ok
+plan: variants (name, data model, g_min, branch, law model) of E11_config and the protocol               0 of 1 fail                                      ok
+plan: 24 rules, every kind known                                                                         0 of 1 fail                                      ok
+plan: E11 parameters equal E11_config (full run)                                                         0 of 1 fail                                      ok
+plan: E9 parameters equal E9_config (full run)                                                           0 of 1 fail                                      ok
+plan: variants equal E11_config.VARIANTS and the protocol (full run)                                     0 of 1 fail                                      ok
+plan: full sizes of the protocol                                                                         0 of 7 fail                                      ok
+files: every output file present                                                                         0 of 1 fail                                      ok
+files: partial/<variant>.json and records/<variant>.npz present                                          0 of 6 fail                                      ok
+files: the run's own R2 flags in partial/<variant>.json true                                             0 of 6 fail                                      ok
+files: partial rows equal fpr.csv rows                                                                   0 of 1 fail                                      ok
+files: partial rows equal contrasts.csv rows                                                             0 of 1 fail                                      ok
+files: partial rows equal detection.csv rows                                                             0 of 1 fail                                      ok
+files: partial rows equal laws.csv rows                                                                  0 of 1 fail                                      ok
+files: partial rows equal calibration.csv rows                                                           0 of 1 fail                                      ok
+csv: row set of fpr.csv                                                                                  0 of 1 fail                                      ok
+csv: row set of contrasts.csv                                                                            0 of 1 fail                                      ok
+csv: row set of detection.csv                                                                            0 of 1 fail                                      ok
+csv: row set of laws.csv                                                                                 0 of 1 fail                                      ok
+csv: row set of calibration.csv                                                                          0 of 1 fail                                      ok
+csv: row set of overhead.csv                                                                             0 of 1 fail                                      ok
+csv: row set of primary.csv                                                                              0 of 1 fail                                      ok
+overhead.csv: columns from the protocol                                                                  0 of 168 fail                                    ok
+records: t_rel equal the time grid of the protocol                                                       max dev 0.0e+00 (tol 1e-12, n=43)                ok
+records: log_edges equal the E9 cells (log of edges_of)                                                  max dev 0.0e+00 (tol 1e-12, n=12294)             ok
+rebuild: read states equal E9 residuals_at (first array of each ensemble, both treatments)               0 of 352011 differ                               ok
+laws: the run's c(t) solves the mixture equation with the exact empirical G0 (sign change within 1e-12)  0 of 16 fail                                     ok
+calibration: histograms of every class, treatment and calibration array (full rebuild)                   0 of 32800000 differ                             ok
+laws: c(t) of every mixture rule and treatment against the records (exact empirical G0)                  max dev 1.7e-16 (tol 1e-06, n=112)               ok
+(info) hermes1: c(t), largest relative difference to the run                                             exact empirical G0 1.7e-16
+laws.csv: es2_quadrature (E9 law of the law model)                                                       max dev 0.0e+00 (tol 1e-09, n=43)                ok
+laws.csv: es2_mc_K* (Monte Carlo, exact reproduction)                                                    max dev 0.0e+00 (tol 1e-09, n=258)               ok
+laws.csv: es2_mc_se_K* (ddof 0 or 1)                                                                     max dev 0.0e+00 (tol 1e-09, n=258)               ok
+laws.csv: mix_factor_<rule>_<read> recomputed                                                            max dev 3.0e-06 (tol 1e-06, n=344)               ok
+laws.csv: mix_factor_<rule>_<read> equals the base_factor of the records                                 max dev 0.0e+00 (tol 1e-12, n=344)               ok
+laws.csv: mix_target_<rule>_<read> = G0(1)                                                               max dev 8.7e-16 (tol 1e-09, n=344)               ok
+laws.csv: mix_at_bound_<rule>_<read> (the factor at either end of the range)                             0 of 344 fail                                    ok
+laws.csv: reference-cell rows carry no sigma columns, rule rows no es2 columns                           0 of 1419 fail                                   ok
+laws.csv: t_s = t0 t_rel of the data model                                                               0 of 1419 fail                                   ok
+(info) hermes1: es2_mc_se reproduced with                                                                ddof 1
+laws.csv: sigma_law                                                                                      max dev 2.9e-16 (tol 1e-09, n=1376)              ok
+laws.csv: sigma_sim, sigma_sim_se, mean_sim, rms_sim from the stored sums                                max dev 6.4e-12 (tol 1e-08, n=5504)              ok
+laws.csv: rel_err                                                                                        max dev 5.2e-11 (tol 1e-08, n=1376)              ok
+laws.csv: tolerance (2 % for the probe classes, 5 % otherwise)                                           max dev 0.0e+00 (tol 1e-12, n=1376)              ok
+laws.csv: flag LAW where |rel_err| > tolerance                                                           0 of 1376 fail                                   ok
+laws.csv: shape_err = (sigma_law(t) / sigma_law(t0)) / (sigma_sim(t) / sigma_sim(t0)) - 1                0 of 1376 fail                                   ok
+laws.csv: flag_shape SHAPE where |shape_err| > tolerance                                                 0 of 1376 fail                                   ok
+rebuild: ratio scales s_K of every K against the records                                                 max dev 6.7e-16 (tol 1e-12, n=1362)              ok
+rebuild: exceedances per group (cnt) of every rule and treatment                                         0 of 87168 differ                                ok
+rebuild: alarmed inferences (any) of every rule and treatment                                            0 of 10896 differ                                ok
+rebuild: sums of u/b and (u/b)^2 per group (s1, s2)                                                      max dev 1.5e-15 (tol 1e-10, n=174336)            ok
+rebuild: stored cells hb, mb and the counts above them                                                   0 of 3312384 differ                              ok
+rebuild: detection shares of the four faults (det_<fault>)                                               max dev 0.0e+00 (tol 1e-12, n=43584)             ok
+records: bootstrap weights regenerated (both stages)                                                     0 of 14000000 differ                             ok
+records: q* and the calibration-jackknife quantiles from the stored histograms                           max dev 0.0e+00 (tol 1e-12, n=240000)            ok
+records: stored-cell window per class (E9 rule)                                                          0 of 192 differ                                  ok
+records: every threshold factor used inside the stored cells                                             0 of 672 fail                                    ok
+calibration: theta is the (1 - FPR0) quantile of the merged stored histogram                             0 of 96 fail                                     ok
+calibration.csv: theta, interval, factors used, window                                                   max dev 0.0e+00 (tol 1e-12, n=672)               ok
+calibration.csv: rules of the class and n_cal                                                            0 of 96 fail                                     ok
+records: theta of every rule equals its class's theta                                                    max dev 0.0e+00 (tol 1e-12, n=288)               ok
+records: base_factor of every rule recomputed from the laws                                              max dev 4.1e-16 (tol 1e-09, n=1720)              ok
+records: stored cells give exactly the exceedances at theta (R2 type, all arrays)                        0 of 2736000 differ                              ok
+records: bootstrap replicates recomputed from the stored cells                                           max dev 0.0e+00 (tol 1e-12, n=8256000)           ok
+records: calibration and evaluation jackknives recomputed                                                max dev 0.0e+00 (tol 1e-12, n=4800000)           ok
+fpr.csv: BCa bounds of the rate from the replicates recomputed here                                      max dev 0.0e+00 (tol 1e-10, n=4128)              ok
+records: pool0 equals the summed cells and counts above, totals N K n_eval                               0 of 315792 differ                               ok
+records: poolf above theta equals the detection shares, totals N n_eval                                  0 of 16512 differ                                ok
+fpr.csv: rates, BCa and percentile intervals from the stored records                                     max dev 0.0e+00 (tol 1e-12, n=20640)             ok
+fpr.csv: spread columns (E3.1 spreads) from the stored records                                           max dev 0.0e+00 (tol 1e-10, n=37152)             ok
+fpr.csv: theta and base_factor                                                                           max dev 0.0e+00 (tol 1e-12, n=4128)              ok
+fpr.csv: descriptive columns (models, g_min, m, c, readout, cells, kind, sizes, t_s)                     0 of 2064 fail                                   ok
+contrasts.csv: a, b, diff from the stored counts                                                         max dev 0.0e+00 (tol 1e-12, n=23736)             ok
+contrasts.csv: p_bca, the BCa interval inverted at 0 (shared replicates and jackknives)                  max dev 0.0e+00 (tol 1e-10, n=7912)              ok
+contrasts.csv: BCa interval of the difference from the shared replicates and jackknives                  max dev 0.0e+00 (tol 1e-12, n=7912)              ok
+contrasts.csv and detection.csv: t_s = t0 t_rel                                                          0 of 16168 fail                                  ok
+detection.csv: detection, group-0 rate, paired excess with intervals, matched rate, latencies            max dev 0.0e+00 (tol 1e-10, n=165120)            ok
+detection.csv: matched_factor_inside (strictly inside the edges); matched columns empty outside          0 of 8256 fail                                   ok
+detection.csv: applicable (0 for the digital rule with a checksum fault)                                 0 of 8256 fail                                   ok
+(info) hermes1_fresh: c(t), largest relative difference to the run                                       exact empirical G0 1.7e-16
+(info) hermes1_fresh: es2_mc_se reproduced with                                                          ddof 1
+calibration: histogram rows of the first calibration arrays at the stored theta                          0 of 393600 differ                               ok
+laws: c(t) of every mixture rule and treatment against the records (stored histograms)                   max dev 3.0e-06 (tol 5e-04, n=232)               ok
+(info) hermes2: c(t), largest relative difference to the run                                             stored histograms 2.8e-06
+(info) hermes2: es2_mc_se reproduced with                                                                ddof 1
+(info) pcmlike: c(t), largest relative difference to the run                                             stored histograms 3.0e-06
+(info) pcmlike: es2_mc_se reproduced with                                                                ddof 1
+(info) hermes1_gmin0: c(t), largest relative difference to the run                                       stored histograms 1.5e-06
+(info) hermes1_gmin0: es2_mc_se reproduced with                                                          ddof 1
+(info) hermes2_data_hermes1_laws: c(t), largest relative difference to the run                           stored histograms 2.2e-06
+(info) hermes2_data_hermes1_laws: es2_mc_se reproduced with                                              ddof 1
+(note) arrays rebuilt (both treatments)                                                                  evaluation, every t: hermes1 10 of 1000; hermes1_fresh 10 of 1000; hermes2 3 of 500; pcmlike 3 of 500; hermes1_gmin0 3 of 500; hermes2_data_hermes1_laws 3 of 500. calibration, t0: hermes1 all 500; hermes1_fresh all 500; hermes2 first 3; pcmlike first 3; hermes1_gmin0 first 3; hermes2_data_hermes1_laws first 3
+(info) contrasts.csv rows with every replicate on one side of 0 (p_bca rests on the clipped share)       2294 of 7912; their p_bca 0.0005 to 0.004303 (1/B = 0.0005)
+(info) laws.csv shape error |shape_err|, laws of the data model / of another model                       max 0.0192 / 0.1477; rows above tolerance 0 / 103
+primary.csv: diff, BCa interval, bounds over t (BCa, larger of BCa and percentile, smallest lower)       max dev 0.0e+00 (tol 1e-12, n=48)                ok
+primary.csv: p_bca and its Holm adjustment over the eight tests                                          max dev 0.0e+00 (tol 1e-10, n=16)                ok
+primary.csv: p_holm = Holm adjustment of the file's own p_bca                                            max dev 0.0e+00 (tol 1e-12, n=8)                 ok
+primary.csv: lower_than_base_at_5pct, within_budget, within_budget_and_not_below                         0 of 8 fail                                      ok
+primary.csv: variant, base and last time point                                                           0 of 8 fail                                      ok
+run log: budget criterion per variant and treatment recomputed                                           0 of 12 fail                                     ok
+run log: coverage at t0 per variant (every class and treatment) recomputed                               0 of 6 fail                                      ok
+run log: law-check summaries (level and shape: median, max, rows above tolerance) recomputed             0 of 2 fail                                      ok
+run log: largest |E[s^2] Monte Carlo - quadrature| / standard error (K = 1) recomputed                   0 of 1 fail                                      ok
+run log: a primary-claim line for every primary rule and read treatment                                  0 of 8 fail                                      ok
+(info) K = 1: |E[s^2] Monte Carlo - quadrature| / standard error                                         max 2.44 over the variants and t > t0
+(note) R0 type against E9 records                                                                        results/E9/20261220_0518
+R0 type: ratio scale s_1 equals E9                                                                       max dev 0.0e+00 (tol 1e-12, n=18000)             ok
+R0 type: band_direct/band_ratio counts per array, group and t equal E9 (both treatments)                 0 of 576000 differ                               ok
+R0 type: band_direct/band_ratio alarmed inferences equal E9                                              0 of 72000 differ                                ok
+R0 type: theta0 and rho equal E9                                                                         max dev 0.0e+00 (tol 1e-12, n=132)               ok
+R3 independent check: PASS

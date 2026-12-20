@@ -1,0 +1,365 @@
+{
+  "config": {
+    "m": 16,
+    "c": 1,
+    "n_cal": 500,
+    "fpr0": 0.01,
+    "seed_base": 20261225,
+    "branch_extra_cal": 71,
+    "branch_extra_eval": 81,
+    "k_max": 32,
+    "n_group_cal": 2000,
+    "branch_bootstrap": 91,
+    "law_seed_ref": 20261226,
+    "n_ref_mc": 200000,
+    "mix_c_lo": 0.05,
+    "mix_c_hi": 1000.0,
+    "mix_steps": 60,
+    "law_rows": 400000,
+    "law_tol_probe": 0.02,
+    "faults": [
+      "checksum_column_open",
+      "data_column_open",
+      "checksum_device_stuck",
+      "data_device_stuck"
+    ],
+    "latency_n": [
+      10,
+      100,
+      1000
+    ],
+    "contrast_bases": [
+      "band_ratio",
+      "band_direct"
+    ],
+    "primary_rules": [
+      "mixq_ratio",
+      "band_ratio_K8",
+      "probe_direct",
+      "refprobe_direct"
+    ],
+    "primary_variant": "hermes1_fresh",
+    "fpr_lo": 0.005
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E11",
+    "resume": null
+  },
+  "generated_jst": "2026-12-20 11:07:16 JST",
+  "runstamp": "20261220_1107",
+  "plan": {
+    "e9": {
+      "R": 128,
+      "C": 128,
+      "w_sigma": 0.5,
+      "n_mvm": 2000,
+      "g_ref": 0.5,
+      "horizon_s": 200000000.0,
+      "n_cal": 500,
+      "n_eval": 500,
+      "n_eval_main": 2000,
+      "main": [
+        "hermes1",
+        16,
+        1
+      ],
+      "fpr0": 0.01,
+      "readouts": [
+        "direct",
+        "ratio"
+      ],
+      "read_modes": [
+        "per_time",
+        "per_inference",
+        "off"
+      ],
+      "seed_base": 20261220,
+      "branch_cal": 31,
+      "branch_eval": 41,
+      "branch_bootstrap": 51,
+      "branch_contrast": 52,
+      "law_seed": 20261221,
+      "n_boot": 2000,
+      "hist_lo": 0.25,
+      "hist_hi": 4.0,
+      "hist_bins": 2048,
+      "window_lo": 0.9,
+      "window_hi": 1.1,
+      "ci_level": 0.95,
+      "fpr_budget_ucb": 0.015,
+      "law_rows": 400000,
+      "law_tol_rel": 0.05
+    },
+    "e11": {
+      "m": 16,
+      "c": 1,
+      "n_cal": 500,
+      "fpr0": 0.01,
+      "seed_base": 20261225,
+      "branch_extra_cal": 71,
+      "branch_extra_eval": 81,
+      "k_max": 32,
+      "n_group_cal": 2000,
+      "branch_bootstrap": 91,
+      "law_seed_ref": 20261226,
+      "n_ref_mc": 200000,
+      "mix_c_lo": 0.05,
+      "mix_c_hi": 1000.0,
+      "mix_steps": 60,
+      "law_rows": 400000,
+      "law_tol_probe": 0.02,
+      "faults": [
+        "checksum_column_open",
+        "data_column_open",
+        "checksum_device_stuck",
+        "data_device_stuck"
+      ],
+      "latency_n": [
+        10,
+        100,
+        1000
+      ],
+      "contrast_bases": [
+        "band_ratio",
+        "band_direct"
+      ],
+      "primary_rules": [
+        "mixq_ratio",
+        "band_ratio_K8",
+        "probe_direct",
+        "refprobe_direct"
+      ],
+      "primary_variant": "hermes1_fresh",
+      "fpr_lo": 0.005
+    },
+    "variants": [
+      [
+        "hermes1",
+        "hermes1",
+        0.05,
+        1000,
+        41,
+        "hermes1"
+      ],
+      [
+        "hermes1_fresh",
+        "hermes1",
+        0.05,
+        1000,
+        42,
+        "hermes1"
+      ],
+      [
+        "hermes2",
+        "hermes2",
+        0.05,
+        500,
+        41,
+        "hermes2"
+      ],
+      [
+        "pcmlike",
+        "pcmlike",
+        0.05,
+        500,
+        41,
+        "pcmlike"
+      ],
+      [
+        "hermes1_gmin0",
+        "hermes1",
+        0.0,
+        500,
+        41,
+        "hermes1"
+      ],
+      [
+        "hermes2_data_hermes1_laws",
+        "hermes2",
+        0.05,
+        500,
+        41,
+        "hermes1"
+      ]
+    ],
+    "rules": [
+      [
+        "band_direct",
+        "direct",
+        0,
+        "band"
+      ],
+      [
+        "band_ratio",
+        "ratio",
+        1,
+        "band"
+      ],
+      [
+        "band_ratio_K2",
+        "ratio",
+        2,
+        "band"
+      ],
+      [
+        "band_ratio_K4",
+        "ratio",
+        4,
+        "band"
+      ],
+      [
+        "band_ratio_K8",
+        "ratio",
+        8,
+        "band"
+      ],
+      [
+        "band_ratio_K16",
+        "ratio",
+        16,
+        "band"
+      ],
+      [
+        "band_ratio_K32",
+        "ratio",
+        32,
+        "band"
+      ],
+      [
+        "mixq_ratio",
+        "ratio",
+        1,
+        "mixq"
+      ],
+      [
+        "innorm_direct",
+        "direct",
+        0,
+        "innorm"
+      ],
+      [
+        "innorm_ratio",
+        "ratio",
+        1,
+        "innorm"
+      ],
+      [
+        "group_direct",
+        "direct",
+        0,
+        "group"
+      ],
+      [
+        "group_ratio",
+        "ratio",
+        1,
+        "group"
+      ],
+      [
+        "mean_direct",
+        "direct",
+        0,
+        "mean"
+      ],
+      [
+        "mean_ratio",
+        "ratio",
+        1,
+        "mean"
+      ],
+      [
+        "ref_direct",
+        "direct",
+        0,
+        "ref"
+      ],
+      [
+        "ref_ratio",
+        "ratio",
+        1,
+        "ref"
+      ],
+      [
+        "mixq_ref_ratio",
+        "ratio",
+        1,
+        "mixq_ref"
+      ],
+      [
+        "probe_direct",
+        "direct",
+        0,
+        "probe"
+      ],
+      [
+        "probe_ratio",
+        "ratio",
+        1,
+        "probe"
+      ],
+      [
+        "mixq_probe_ratio",
+        "ratio",
+        1,
+        "mixq_probe"
+      ],
+      [
+        "refprobe_direct",
+        "direct",
+        0,
+        "refprobe"
+      ],
+      [
+        "refprobe_ratio",
+        "ratio",
+        1,
+        "refprobe"
+      ],
+      [
+        "mixq_refprobe_ratio",
+        "ratio",
+        1,
+        "mixq_refprobe"
+      ],
+      [
+        "digital_direct",
+        "direct",
+        0,
+        "digital"
+      ]
+    ],
+    "reads": [
+      "per_time",
+      "per_inference"
+    ],
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E11_false_alarm_control.py": "8a8b63d2215a81ad2d13b92471c4da66e47efe8a14953d228eede41f56de3dbf",
+    "experiments/E11_config.py": "bb2898168d8a9803575dd7b0fc41727be1007413707f0a34f1565484f0cd5c54",
+    "experiments/E11_protocol.md": "6da53c24bf8e2db5fb8a96dc2276f7b8a2959d92561fe04fef93229537b341b6",
+    "experiments/E11_independent/e11_check.py": "708227c91e52a0c5f8ed3ac84a506f4911cc4de73dac3d18c7eb08cc7ca138e2",
+    "experiments/E9_measured_statistics.py": "f436db73e5e4e8d6f7ba1a19f74bfadccb86ca735139e5169688c33b453988b5",
+    "experiments/E9_config.py": "e2c57350b6831734d10549d33a999fa0ece497261fb31278935b94b00e2bfd5c",
+    "experiments/E10_detection_bound.py": "b1847ad4883b61ee49cd407605bb8776d669c4e9ea901a43b72d7432ec73a8ce",
+    "experiments/E10_config.py": "1da24b083b92f6323fd8b9659481d1730d7626f8fc6fd359a7f2786a464162b2",
+    "experiments/E3_1_backtest_scale.py": "3b4e3e60da8c99d2acab9879a5533886450e13db5857019e40e128dc8824cddc",
+    "experiments/E3_1_config.py": "b75df4477073949455e5ab7f321f733cc6088bcee028b8540507e4859fd9b499",
+    "experiments/E3_config.py": "03685dc4f68f53dd857e912df16c3aac56e392beffd41a7f2368e66845d8f52b",
+    "experiments/E3_validity_domain_scan.py": "19bfa364a63e885e59b1fecac80af653c738edb6a18af4800698e1b0ba2bbb04",
+    "experiments/E1_config.py": "7eb5d6b42acb23c9adb5e24b499c3bbd2ca34afa4c98a94a6dc54e58d120fef6",
+    "src/pcm_drift/__init__.py": "b3b90f187502bec2f58a726cf1b90c26c94e2166f51443812f846022518f0779",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "e60b65aa7bd24d74892b52d62057186677c8857bbada5f064682e070f6dc68db",
+    "src/pcm_drift/measured_model.py": "e4ba7874c28f683722ecce7b76b2721775090ec844d348153691dda485451f7e",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790"
+  }
+}
