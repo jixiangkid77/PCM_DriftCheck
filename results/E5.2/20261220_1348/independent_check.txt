@@ -1,0 +1,187 @@
+R3 independent check of E5.2 run 20261220_1348 (results/E5.2/20261220_1348)
+written from experiments/E5_2_protocol.md and the frozen plan; the experiment code is not used
+
+[plan]
+  E5_2_config: rules, n_eps, eps_sd_span, n_tc_grid, family_alpha ['pcm_ref', 'fixed_th_raw', 'fixed_th_norm', 'time_aware'], 4001, 6, 61, 0.01  ok
+  E5_config: sigma_nu grid, arrays, seed branch, m           [0.005, 0.01, 0.02, 0.04], 1600, 10, 16  ok
+  E5_config: kappa FPR0, R2 events (observed flips)          0.5 x 0.01 = 0.005; 20  ok
+  E1_config: R = C = 128, sign levels, ref, fixed th, seed   128, 128; 0.8/0.2; 0.5; 0.5; 20260821  ok
+  E1_config: dense grid t/t0 = 10^(k/2), k = 0 ... 16        17 points, max rel diff 0.0e+00  ok
+  config.json: config section equals E5_2_config             rules, n_eps, family_alpha, eps_sd_span, n_tc_grid  ok
+  config.json: dense time grid as the protocol               17 points, max rel diff 0.0e+00  ok
+  config.json: 1600 flip arrays for each of the four sigma_nu 1600 arrays, sigma_nu [0.005, 0.01, 0.02, 0.04]  ok
+
+[files]
+  flip_rate.csv and t_c.csv present                          results/E5.2/20261220_1348/flip_rate.csv, results/E5.2/20261220_1348/t_c.csv  ok
+  flip_rate.csv columns                                      sigma_nu, t_rel, rule, pflip_sim, contam_sim, pflip_model, contam_model, n_cells, n_groups, z_pflip  ok
+  t_c.csv columns                                            sigma_nu, rule, t_c_model, t_c_empirical, contam_sim_last, pflip_sim_last  ok
+  flip_rate.csv: one row per (sigma_nu, rule, t)             272 rows, 272 expected, 0 missing, 0 extra, 0 duplicate or unreadable  ok
+  t_c.csv: one row per (sigma_nu, rule)                      16 rows, 16 expected  ok
+
+[sigma_nu 0.005] sigma index 0, 1600 arrays, 17 times, 27852800 sign cells, 12800 groups
+  array 0: own draws of the documented order = encodings.build sign cells, magnitude cells, both reference cells; max |diff| 0.0e+00  ok
+  layout: K = C/m groups, R x (C + K) sign cells             K 8  ok
+  pcm_ref: n_cells, n_groups columns                         27852800, 12800  ok
+  pcm_ref: flipped sign cells (rate x n_cells)               17 t, counts 0 ... 3, max |diff| 4.4e-16 cells  ok
+  pcm_ref: contaminated groups (share x n_groups)            17 t, counts 0 ... 3, max |diff| 0.0e+00 groups  ok
+  pcm_ref: model flip rate and contamination (E5's model.p_flip_model) max rel diff 0.0e+00 / 0.0e+00  ok
+  pcm_ref: z_pflip blank (not a deterministic threshold)     17 rows  ok
+  pcm_ref: t_c empirical (running maximum, log t)            here inf, run inf  ok
+  pcm_ref: t_c model (61 log points, curve monotone True)    here inf, run inf  ok
+  pcm_ref: contamination and flip rate at the last t         0.000234375, 1.07709e-07  ok
+  R0: pcm_ref t_c model = E5's log (4 significant digits)    here inf, run inf, E5 inf  ok
+  R0: pcm_ref t_c empirical = E5's log (4 significant digits) here inf, run inf, E5 inf  ok
+  fixed_th_raw: n_cells, n_groups columns                    27852800, 12800  ok
+  fixed_th_raw: flipped sign cells (rate x n_cells)          17 t, counts 0 ... 7447308, max |diff| 8.4e-09 cells  ok
+  fixed_th_raw: contaminated groups (share x n_groups)       17 t, counts 0 ... 12800, max |diff| 0.0e+00 groups  ok
+  fixed_th_raw: model flip rate and contamination (closed form, 4001 spread nodes) max rel diff 3.1e-15 / 0.0e+00  ok
+  fixed_th_raw: z_pflip at the 9 countable points            max |z| 1.541, max rel diff 1.2e-10  ok
+  fixed_th_raw: t_c empirical (running maximum, log t)       here 7170.60097, run 7170.60097  ok
+  fixed_th_raw: t_c model (61 log points, curve monotone True) here 9154.993596, run 9154.993596  ok
+  fixed_th_raw: contamination and flip rate at the last t    1, 0.267381  ok
+  fixed_th_norm: n_cells, n_groups columns                   27852800, 12800  ok
+  fixed_th_norm: flipped sign cells (rate x n_cells)         17 t, counts 0 ... 0, max |diff| 0.0e+00 cells  ok
+  fixed_th_norm: contaminated groups (share x n_groups)      17 t, counts 0 ... 0, max |diff| 0.0e+00 groups  ok
+  fixed_th_norm: no model (columns blank)                    17 rows  ok
+  fixed_th_norm: z_pflip blank (not a deterministic threshold) 17 rows  ok
+  fixed_th_norm: t_c empirical (running maximum, log t)      here inf, run inf  ok
+  fixed_th_norm: no model t_c (blank)                        ''  ok
+  fixed_th_norm: contamination and flip rate at the last t   0, 0  ok
+  time_aware: n_cells, n_groups columns                      27852800, 12800  ok
+  time_aware: flipped sign cells (rate x n_cells)            17 t, counts 0 ... 0, max |diff| 0.0e+00 cells  ok
+  time_aware: contaminated groups (share x n_groups)         17 t, counts 0 ... 0, max |diff| 0.0e+00 groups  ok
+  time_aware: model flip rate and contamination (closed form, 4001 spread nodes) max rel diff 2.2e-12 / 0.0e+00  ok
+  time_aware: z_pflip at the 0 countable points              max |z| 0.000, max rel diff 0.0e+00  ok
+  time_aware: t_c empirical (running maximum, log t)         here inf, run inf  ok
+  time_aware: t_c model (61 log points, curve monotone True) here inf, run inf  ok
+  time_aware: contamination and flip rate at the last t      0, 0  ok
+
+[sigma_nu 0.01] sigma index 1, 1600 arrays, 17 times, 27852800 sign cells, 12800 groups
+  array 0: own draws of the documented order = encodings.build sign cells, magnitude cells, both reference cells; max |diff| 0.0e+00  ok
+  layout: K = C/m groups, R x (C + K) sign cells             K 8  ok
+  pcm_ref: n_cells, n_groups columns                         27852800, 12800  ok
+  pcm_ref: flipped sign cells (rate x n_cells)               17 t, counts 0 ... 62752, max |diff| 2.8e-10 cells  ok
+  pcm_ref: contaminated groups (share x n_groups)            17 t, counts 0 ... 4037, max |diff| 4.5e-13 groups  ok
+  pcm_ref: model flip rate and contamination (E5's model.p_flip_model) max rel diff 0.0e+00 / 0.0e+00  ok
+  pcm_ref: z_pflip blank (not a deterministic threshold)     17 rows  ok
+  pcm_ref: t_c empirical (running maximum, log t)            here 10277.90885, run 10277.90885  ok
+  pcm_ref: t_c model (61 log points, curve monotone True)    here 12398.41634, run 12398.41634  ok
+  pcm_ref: contamination and flip rate at the last t         0.315391, 0.00225299  ok
+  R0: pcm_ref t_c model = E5's log (4 significant digits)    here 1.24e+04, run 1.24e+04, E5 1.24e+04  ok
+  R0: pcm_ref t_c empirical = E5's log (4 significant digits) here 1.028e+04, run 1.028e+04, E5 1.028e+04  ok
+  fixed_th_raw: n_cells, n_groups columns                    27852800, 12800  ok
+  fixed_th_raw: flipped sign cells (rate x n_cells)          17 t, counts 0 ... 7212915, max |diff| 9.3e-09 cells  ok
+  fixed_th_raw: contaminated groups (share x n_groups)       17 t, counts 0 ... 12800, max |diff| 0.0e+00 groups  ok
+  fixed_th_raw: model flip rate and contamination (closed form, 4001 spread nodes) max rel diff 4.4e-15 / 0.0e+00  ok
+  fixed_th_raw: z_pflip at the 11 countable points           max |z| 3.466, max rel diff 1.4e-11  ok
+  fixed_th_raw: t_c empirical (running maximum, log t)       here 367.9272922, run 367.9272922  ok
+  fixed_th_raw: t_c model (61 log points, curve monotone True) here 595.1859617, run 595.1859617  ok
+  fixed_th_raw: contamination and flip rate at the last t    1, 0.258966  ok
+  fixed_th_norm: n_cells, n_groups columns                   27852800, 12800  ok
+  fixed_th_norm: flipped sign cells (rate x n_cells)         17 t, counts 0 ... 51067, max |diff| 2.5e-10 cells  ok
+  fixed_th_norm: contaminated groups (share x n_groups)      17 t, counts 0 ... 4155, max |diff| 0.0e+00 groups  ok
+  fixed_th_norm: no model (columns blank)                    17 rows  ok
+  fixed_th_norm: z_pflip blank (not a deterministic threshold) 17 rows  ok
+  fixed_th_norm: t_c empirical (running maximum, log t)      here 13996.44362, run 13996.44362  ok
+  fixed_th_norm: no model t_c (blank)                        ''  ok
+  fixed_th_norm: contamination and flip rate at the last t   0.324609, 0.00183346  ok
+  time_aware: n_cells, n_groups columns                      27852800, 12800  ok
+  time_aware: flipped sign cells (rate x n_cells)            17 t, counts 0 ... 0, max |diff| 0.0e+00 cells  ok
+  time_aware: contaminated groups (share x n_groups)         17 t, counts 0 ... 0, max |diff| 0.0e+00 groups  ok
+  time_aware: model flip rate and contamination (closed form, 4001 spread nodes) max rel diff 3.5e-10 / 0.0e+00  ok
+  time_aware: z_pflip at the 0 countable points              max |z| 0.000, max rel diff 0.0e+00  ok
+  time_aware: t_c empirical (running maximum, log t)         here inf, run inf  ok
+  time_aware: t_c model (61 log points, curve monotone True) here inf, run inf  ok
+  time_aware: contamination and flip rate at the last t      0, 0  ok
+
+[sigma_nu 0.02] sigma index 2, 1600 arrays, 17 times, 27852800 sign cells, 12800 groups
+  array 0: own draws of the documented order = encodings.build sign cells, magnitude cells, both reference cells; max |diff| 0.0e+00  ok
+  layout: K = C/m groups, R x (C + K) sign cells             K 8  ok
+  pcm_ref: n_cells, n_groups columns                         27852800, 12800  ok
+  pcm_ref: flipped sign cells (rate x n_cells)               17 t, counts 0 ... 1268742, max |diff| 2.0e-09 cells  ok
+  pcm_ref: contaminated groups (share x n_groups)            17 t, counts 0 ... 12795, max |diff| 0.0e+00 groups  ok
+  pcm_ref: model flip rate and contamination (E5's model.p_flip_model) max rel diff 0.0e+00 / 0.0e+00  ok
+  pcm_ref: z_pflip blank (not a deterministic threshold)     17 rows  ok
+  pcm_ref: t_c empirical (running maximum, log t)            here 66.79474067, run 66.79474067  ok
+  pcm_ref: t_c model (61 log points, curve monotone True)    here 86.72524396, run 86.72524396  ok
+  pcm_ref: contamination and flip rate at the last t         0.999609, 0.0455517  ok
+  R0: pcm_ref t_c model = E5's log (4 significant digits)    here 86.73, run 86.73, E5 86.73  ok
+  R0: pcm_ref t_c empirical = E5's log (4 significant digits) here 66.79, run 66.79, E5 66.79  ok
+  fixed_th_raw: n_cells, n_groups columns                    27852800, 12800  ok
+  fixed_th_raw: flipped sign cells (rate x n_cells)          17 t, counts 0 ... 7088857, max |diff| 1.3e-08 cells  ok
+  fixed_th_raw: contaminated groups (share x n_groups)       17 t, counts 0 ... 12800, max |diff| 0.0e+00 groups  ok
+  fixed_th_raw: model flip rate and contamination (closed form, 4001 spread nodes) max rel diff 4.9e-15 / 0.0e+00  ok
+  fixed_th_raw: z_pflip at the 13 countable points           max |z| 1.754, max rel diff 3.0e-11  ok
+  fixed_th_raw: t_c empirical (running maximum, log t)       here 33.28054334, run 33.28054334  ok
+  fixed_th_raw: t_c model (61 log points, curve monotone True) here 52.63007652, run 52.63007652  ok
+  fixed_th_raw: contamination and flip rate at the last t    1, 0.254511  ok
+  fixed_th_norm: n_cells, n_groups columns                   27852800, 12800  ok
+  fixed_th_norm: flipped sign cells (rate x n_cells)         17 t, counts 0 ... 1277416, max |diff| 2.1e-09 cells  ok
+  fixed_th_norm: contaminated groups (share x n_groups)      17 t, counts 0 ... 12795, max |diff| 7.1e-15 groups  ok
+  fixed_th_norm: no model (columns blank)                    17 rows  ok
+  fixed_th_norm: z_pflip blank (not a deterministic threshold) 17 rows  ok
+  fixed_th_norm: t_c empirical (running maximum, log t)      here 100.8104833, run 100.8104833  ok
+  fixed_th_norm: no model t_c (blank)                        ''  ok
+  fixed_th_norm: contamination and flip rate at the last t   0.999609, 0.0458631  ok
+  time_aware: n_cells, n_groups columns                      27852800, 12800  ok
+  time_aware: flipped sign cells (rate x n_cells)            17 t, counts 0 ... 71167, max |diff| 1.7e-10 cells  ok
+  time_aware: contaminated groups (share x n_groups)         17 t, counts 0 ... 12752, max |diff| 0.0e+00 groups  ok
+  time_aware: model flip rate and contamination (closed form, 4001 spread nodes) max rel diff 7.7e-15 / 0.0e+00  ok
+  time_aware: z_pflip at the 8 countable points              max |z| 2.481, max rel diff 1.3e-11  ok
+  time_aware: t_c empirical (running maximum, log t)         here 15037.14385, run 15037.14385  ok
+  time_aware: t_c model (61 log points, curve monotone True) here 17299.264, run 17299.264  ok
+  time_aware: contamination and flip rate at the last t      0.99625, 0.00255511  ok
+
+[sigma_nu 0.04] sigma index 3, 1600 arrays, 17 times, 27852800 sign cells, 12800 groups
+  array 0: own draws of the documented order = encodings.build sign cells, magnitude cells, both reference cells; max |diff| 0.0e+00  ok
+  layout: K = C/m groups, R x (C + K) sign cells             K 8  ok
+  pcm_ref: n_cells, n_groups columns                         27852800, 12800  ok
+  pcm_ref: flipped sign cells (rate x n_cells)               17 t, counts 0 ... 4253093, max |diff| 4.2e-09 cells  ok
+  pcm_ref: contaminated groups (share x n_groups)            17 t, counts 0 ... 12800, max |diff| 3.6e-15 groups  ok
+  pcm_ref: model flip rate and contamination (E5's model.p_flip_model) max rel diff 0.0e+00 / 0.0e+00  ok
+  pcm_ref: z_pflip blank (not a deterministic threshold)     17 rows  ok
+  pcm_ref: t_c empirical (running maximum, log t)            here 10.09530828, run 10.09530828  ok
+  pcm_ref: t_c model (61 log points, curve monotone True)    here 10.31220495, run 10.31220495  ok
+  pcm_ref: contamination and flip rate at the last t         1, 0.152699  ok
+  R0: pcm_ref t_c model = E5's log (4 significant digits)    here 10.31, run 10.31, E5 10.31  ok
+  R0: pcm_ref t_c empirical = E5's log (4 significant digits) here 10.1, run 10.1, E5 10.1  ok
+  fixed_th_raw: n_cells, n_groups columns                    27852800, 12800  ok
+  fixed_th_raw: flipped sign cells (rate x n_cells)          17 t, counts 0 ... 7025638, max |diff| 1.3e-08 cells  ok
+  fixed_th_raw: contaminated groups (share x n_groups)       17 t, counts 0 ... 12800, max |diff| 0.0e+00 groups  ok
+  fixed_th_raw: model flip rate and contamination (closed form, 4001 spread nodes) max rel diff 4.0e-15 / 0.0e+00  ok
+  fixed_th_raw: z_pflip at the 15 countable points           max |z| 2.606, max rel diff 1.8e-10  ok
+  fixed_th_raw: t_c empirical (running maximum, log t)       here 9.345192146, run 9.345192146  ok
+  fixed_th_raw: t_c model (61 log points, curve monotone True) here 9.026048331, run 9.026048331  ok
+  fixed_th_raw: contamination and flip rate at the last t    1, 0.252242  ok
+  fixed_th_norm: n_cells, n_groups columns                   27852800, 12800  ok
+  fixed_th_norm: flipped sign cells (rate x n_cells)         17 t, counts 0 ... 4251458, max |diff| 5.6e-09 cells  ok
+  fixed_th_norm: contaminated groups (share x n_groups)      17 t, counts 0 ... 12800, max |diff| 0.0e+00 groups  ok
+  fixed_th_norm: no model (columns blank)                    17 rows  ok
+  fixed_th_norm: z_pflip blank (not a deterministic threshold) 17 rows  ok
+  fixed_th_norm: t_c empirical (running maximum, log t)      here 10.12078296, run 10.12078296  ok
+  fixed_th_norm: no model t_c (blank)                        ''  ok
+  fixed_th_norm: contamination and flip rate at the last t   1, 0.15264  ok
+  time_aware: n_cells, n_groups columns                      27852800, 12800  ok
+  time_aware: flipped sign cells (rate x n_cells)            17 t, counts 0 ... 2239240, max |diff| 3.3e-09 cells  ok
+  time_aware: contaminated groups (share x n_groups)         17 t, counts 0 ... 12800, max |diff| 0.0e+00 groups  ok
+  time_aware: model flip rate and contamination (closed form, 4001 spread nodes) max rel diff 7.1e-15 / 0.0e+00  ok
+  time_aware: z_pflip at the 13 countable points             max |z| 1.419, max rel diff 6.2e-12  ok
+  time_aware: t_c empirical (running maximum, log t)         here 49.29139216, run 49.29139216  ok
+  time_aware: t_c model (61 log points, curve monotone True) here 80.41724586, run 80.41724586  ok
+  time_aware: contamination and flip rate at the last t      1, 0.0803955  ok
+
+[run]
+  fixed_th_raw, sigma_nu 0.005: R2 |z| <= 3.800              9 points, max |z| 1.541, 0 outside  gate PASS
+  time_aware, sigma_nu 0.005: R2 |z| <= 3.800                0 points, max |z| 0.000, 0 outside  gate PASS
+  fixed_th_raw, sigma_nu 0.01: R2 |z| <= 3.800               11 points, max |z| 3.466, 0 outside  gate PASS
+  time_aware, sigma_nu 0.01: R2 |z| <= 3.800                 0 points, max |z| 0.000, 0 outside  gate PASS
+  fixed_th_raw, sigma_nu 0.02: R2 |z| <= 3.800               13 points, max |z| 1.754, 0 outside  gate PASS
+  time_aware, sigma_nu 0.02: R2 |z| <= 3.800                 8 points, max |z| 2.481, 0 outside  gate PASS
+  fixed_th_raw, sigma_nu 0.04: R2 |z| <= 3.800               15 points, max |z| 2.606, 0 outside  gate PASS
+  time_aware, sigma_nu 0.04: R2 |z| <= 3.800                 13 points, max |z| 1.419, 0 outside  gate PASS
+  R2 over all deterministic-threshold points                 69 points, max |z| 3.466, Bonferroni gate 3.7996 (family-wise 0.01), 0 outside  gate PASS
+  R2 line of the run's log: verdict, max |z|, gate, points   log PASS, 3.47, 3.8, 69; here PASS, 3.466, 3.7996, 69  ok
+  R0 line of the run's log agrees                            log PASS; here PASS  ok
+  input files recorded in config.json unchanged since the run 19 files, 0 differ  ok
+
+PASS: 160 checks ok, 0 mismatches

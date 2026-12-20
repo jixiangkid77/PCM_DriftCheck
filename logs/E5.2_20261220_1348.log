@@ -1,0 +1,30 @@
+[2026-12-20 13:48:02 JST] INFO E5.2 run 20261220_1348 starting (smoke=False, 1600 flip arrays per sigma_nu, rules pcm_ref, fixed_th_raw, fixed_th_norm, time_aware)
+[2026-12-20 13:48:14 JST] INFO sigma_nu 0.005, pcm_ref: t_c model inf, empirical inf; at 10^8 t0 flip rate 1.08e-07, contamination 0.000234
+[2026-12-20 13:48:15 JST] INFO sigma_nu 0.005, fixed_th_raw: t_c model 9155, empirical 7171; at 10^8 t0 flip rate 0.267, contamination 1
+[2026-12-20 13:48:15 JST] INFO sigma_nu 0.005, fixed_th_norm: t_c model -, empirical inf; at 10^8 t0 flip rate 0, contamination 0
+[2026-12-20 13:48:16 JST] INFO sigma_nu 0.005, time_aware: t_c model inf, empirical inf; at 10^8 t0 flip rate 0, contamination 0
+[2026-12-20 13:48:16 JST] INFO sigma_nu 0.005 done (14.2 s)
+[2026-12-20 13:48:29 JST] INFO sigma_nu 0.01, pcm_ref: t_c model 1.24e+04, empirical 1.028e+04; at 10^8 t0 flip rate 0.00225, contamination 0.315
+[2026-12-20 13:48:31 JST] INFO sigma_nu 0.01, fixed_th_raw: t_c model 595.2, empirical 367.9; at 10^8 t0 flip rate 0.259, contamination 1
+[2026-12-20 13:48:31 JST] INFO sigma_nu 0.01, fixed_th_norm: t_c model -, empirical 1.4e+04; at 10^8 t0 flip rate 0.00183, contamination 0.325
+[2026-12-20 13:48:32 JST] INFO sigma_nu 0.01, time_aware: t_c model inf, empirical inf; at 10^8 t0 flip rate 0, contamination 0
+[2026-12-20 13:48:32 JST] INFO sigma_nu 0.01 done (16.2 s)
+[2026-12-20 13:48:47 JST] INFO sigma_nu 0.02, pcm_ref: t_c model 86.73, empirical 66.79; at 10^8 t0 flip rate 0.0456, contamination 1
+[2026-12-20 13:48:48 JST] INFO sigma_nu 0.02, fixed_th_raw: t_c model 52.63, empirical 33.28; at 10^8 t0 flip rate 0.255, contamination 1
+[2026-12-20 13:48:48 JST] INFO sigma_nu 0.02, fixed_th_norm: t_c model -, empirical 100.8; at 10^8 t0 flip rate 0.0459, contamination 1
+[2026-12-20 13:48:49 JST] INFO sigma_nu 0.02, time_aware: t_c model 1.73e+04, empirical 1.504e+04; at 10^8 t0 flip rate 0.00256, contamination 0.996
+[2026-12-20 13:48:49 JST] INFO sigma_nu 0.02 done (17.0 s)
+[2026-12-20 13:49:02 JST] INFO sigma_nu 0.04, pcm_ref: t_c model 10.31, empirical 10.1; at 10^8 t0 flip rate 0.153, contamination 1
+[2026-12-20 13:49:02 JST] INFO sigma_nu 0.04, fixed_th_raw: t_c model 9.026, empirical 9.345; at 10^8 t0 flip rate 0.252, contamination 1
+[2026-12-20 13:49:02 JST] INFO sigma_nu 0.04, fixed_th_norm: t_c model -, empirical 10.12; at 10^8 t0 flip rate 0.153, contamination 1
+[2026-12-20 13:49:03 JST] INFO sigma_nu 0.04, time_aware: t_c model 80.42, empirical 49.29; at 10^8 t0 flip rate 0.0804, contamination 1
+[2026-12-20 13:49:03 JST] INFO sigma_nu 0.04 done (14.1 s)
+[2026-12-20 13:49:03 JST] INFO written: flip_rate.csv (272 rows), t_c.csv (16 rows)
+[2026-12-20 13:49:03 JST] INFO R2 model against simulation, deterministic thresholds (points with at least 20 observed flips, binomial z): 69 points, max |z| 3.47 (Bonferroni gate 3.80, family-wise 0.01): PASS
+[2026-12-20 13:49:03 JST] INFO R0 sigma_nu 0.005: t_c model inf against E5 inf, empirical inf against E5 inf: PASS
+[2026-12-20 13:49:03 JST] INFO R0 sigma_nu 0.01: t_c model 12398.4 against E5 1.24e+04, empirical 10277.9 against E5 1.028e+04: PASS
+[2026-12-20 13:49:03 JST] INFO R0 sigma_nu 0.02: t_c model 86.7252 against E5 86.73, empirical 66.7947 against E5 66.79: PASS
+[2026-12-20 13:49:03 JST] INFO R0 sigma_nu 0.04: t_c model 10.3122 against E5 10.31, empirical 10.0953 against E5 10.1: PASS
+[2026-12-20 13:49:03 JST] INFO R0 reproduction of E5's t_c: PASS
+[2026-12-20 13:49:03 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 13:49:03 JST] INFO E5.2 run 20261220_1348 complete in 61.5 s; every number above traces to results/E5.2/20261220_1348

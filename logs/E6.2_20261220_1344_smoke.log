@@ -1,0 +1,34 @@
+[2026-12-20 13:44:36 JST] INFO E6.2 run 20261220_1344_smoke starting (smoke=True, 20 calibration and 12 evaluation arrays, 300 inferences)
+[2026-12-20 13:45:22 JST] INFO calibration: theta0 0.06628805391, full scale 28.6415, q {6: 0.44752, 8: 0.11188, 10: 0.02797}, theta0_code {6: 10.0, 8: 14.0, 10: 40.0}; PWL band error max 0.0196 (target 0.020); coefficients in range True; 62 coefficient values differ from rtl/pwl_case.vh (synthesized from the 20-array calibration of E6)
+[2026-12-20 13:45:22 JST] INFO 12 of 12 evaluation arrays (45.5 s)
+[2026-12-20 13:45:22 JST] INFO b_y 6, t/t0 1 (register): bit-true 0.00385 [0.00326, 0.00448], float 0.01434, difference -0.01049 [-0.02507, -0.00090]
+[2026-12-20 13:45:22 JST] INFO b_y 8, t/t0 1 (pwl): bit-true 0.01087 [0.00680, 0.01657], float 0.01434, difference -0.00347 [-0.01228, +0.00295], analog law after the ADC 0.01087
+[2026-12-20 13:45:22 JST] INFO b_y 10, t/t0 1 (register): bit-true 0.01264 [0.00402, 0.02518], float 0.01434, difference -0.00170 [-0.00486, +0.00024]
+[2026-12-20 13:45:22 JST] INFO b_y 6, t/t0 10 (register): bit-true 0.01656 [0.01287, 0.02101], float 0.00535, difference +0.01122 [+0.00871, +0.01420]
+[2026-12-20 13:45:22 JST] INFO b_y 8, t/t0 10 (pwl): bit-true 0.01233 [0.00701, 0.01856], float 0.00535, difference +0.00698 [+0.00517, +0.00931], analog law after the ADC 0.00003
+[2026-12-20 13:45:22 JST] INFO b_y 10, t/t0 10 (register): bit-true 0.00479 [0.00146, 0.00921], float 0.00535, difference -0.00056 [-0.00115, +0.00007]
+[2026-12-20 13:45:22 JST] INFO b_y 6, t/t0 100 (register): bit-true 0.03115 [0.02201, 0.04462], float 0.00962, difference +0.02153 [+0.01562, +0.02793]
+[2026-12-20 13:45:22 JST] INFO b_y 8, t/t0 100 (pwl): bit-true 0.01552 [0.00594, 0.03101], float 0.00962, difference +0.00590 [+0.00295, +0.00979], analog law after the ADC 0.00007
+[2026-12-20 13:45:22 JST] INFO b_y 10, t/t0 100 (register): bit-true 0.00875 [0.00256, 0.01948], float 0.00962, difference -0.00087 [-0.00174, -0.00021]
+[2026-12-20 13:45:22 JST] INFO b_y 6, t/t0 1000 (register): bit-true 0.03736 [0.02181, 0.05800], float 0.01306, difference +0.02431 [+0.01694, +0.03334]
+[2026-12-20 13:45:22 JST] INFO b_y 8, t/t0 1000 (pwl): bit-true 0.02083 [0.00766, 0.04176], float 0.01306, difference +0.00778 [+0.00406, +0.01344], analog law after the ADC 0.00031
+[2026-12-20 13:45:22 JST] INFO b_y 10, t/t0 1000 (register): bit-true 0.01285 [0.00316, 0.02969], float 0.01306, difference -0.00021 [-0.00063, +0.00004]
+[2026-12-20 13:45:22 JST] INFO b_y 6, t/t0 10000 (register): bit-true 0.04045 [0.02155, 0.06668], float 0.01642, difference +0.02403 [+0.01627, +0.03473]
+[2026-12-20 13:45:22 JST] INFO b_y 8, t/t0 10000 (pwl): bit-true 0.02486 [0.00783, 0.05061], float 0.01642, difference +0.00844 [+0.00371, +0.01476], analog law after the ADC 0.00059
+[2026-12-20 13:45:22 JST] INFO b_y 10, t/t0 10000 (register): bit-true 0.01583 [0.00295, 0.03661], float 0.01642, difference -0.00059 [-0.00104, -0.00021]
+[2026-12-20 13:45:22 JST] INFO b_y 6, t/t0 100000 (register): bit-true 0.04483 [0.02093, 0.07799], float 0.02021, difference +0.02462 [+0.01534, +0.03577]
+[2026-12-20 13:45:22 JST] INFO b_y 8, t/t0 100000 (pwl): bit-true 0.02875 [0.00857, 0.05880], float 0.02021, difference +0.00854 [+0.00385, +0.01557], analog law after the ADC 0.00094
+[2026-12-20 13:45:22 JST] INFO b_y 10, t/t0 100000 (register): bit-true 0.01885 [0.00399, 0.04302], float 0.02021, difference -0.00135 [-0.00327, -0.00021]
+[2026-12-20 13:45:22 JST] INFO b_y 6, t/t0 1e+06 (register): bit-true 0.04708 [0.02076, 0.08506], float 0.02351, difference +0.02358 [+0.01267, +0.03639]
+[2026-12-20 13:45:22 JST] INFO b_y 8, t/t0 1e+06 (pwl): bit-true 0.02997 [0.00805, 0.06227], float 0.02351, difference +0.00646 [+0.00284, +0.01177], analog law after the ADC 0.00156
+[2026-12-20 13:45:22 JST] INFO b_y 10, t/t0 1e+06 (register): bit-true 0.02163 [0.00436, 0.04942], float 0.02351, difference -0.00187 [-0.00397, -0.00049]
+[2026-12-20 13:45:22 JST] INFO b_y 6, t/t0 1e+07 (register): bit-true 0.04545 [0.01826, 0.08590], float 0.02635, difference +0.01910 [+0.00924, +0.03028]
+[2026-12-20 13:45:22 JST] INFO b_y 8, t/t0 1e+07 (pwl): bit-true 0.03299 [0.00937, 0.06695], float 0.02635, difference +0.00663 [+0.00271, +0.01167], analog law after the ADC 0.00174
+[2026-12-20 13:45:22 JST] INFO b_y 10, t/t0 1e+07 (register): bit-true 0.02319 [0.00461, 0.05309], float 0.02635, difference -0.00316 [-0.00703, -0.00055]
+[2026-12-20 13:45:22 JST] INFO b_y 6, t/t0 1e+08 (register): bit-true 0.04750 [0.01902, 0.09044], float 0.02889, difference +0.01861 [+0.00902, +0.03080]
+[2026-12-20 13:45:22 JST] INFO b_y 8, t/t0 1e+08 (pwl): bit-true 0.03337 [0.00909, 0.06886], float 0.02889, difference +0.00448 [+0.00111, +0.00858], analog law after the ADC 0.00205
+[2026-12-20 13:45:22 JST] INFO b_y 10, t/t0 1e+08 (register): bit-true 0.02444 [0.00465, 0.05552], float 0.02889, difference -0.00444 [-0.01002, -0.00083]
+[2026-12-20 13:45:22 JST] INFO gate of E6 (|bit-true - float| <= 0.005 at b_y in (8, 10)): largest 0.00854: FAIL
+[2026-12-20 13:45:22 JST] INFO R0 reproduction of E3.1: not applicable to a smoke run
+[2026-12-20 13:45:22 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 13:45:22 JST] INFO E6.2 run 20261220_1344_smoke complete in 45.5 s; every number above traces to results/E6.2/20261220_1344_smoke

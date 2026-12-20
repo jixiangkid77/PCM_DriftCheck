@@ -1,0 +1,11 @@
+[2026-12-20 13:44:32 JST] INFO E5.2 run 20261220_1344_smoke starting (smoke=True, 60 flip arrays per sigma_nu, rules pcm_ref, fixed_th_raw, fixed_th_norm, time_aware)
+[2026-12-20 13:44:33 JST] INFO sigma_nu 0.02, pcm_ref: t_c model 86.73, empirical 63.1; at 10^8 t0 flip rate 0.0386, contamination 1
+[2026-12-20 13:44:35 JST] INFO sigma_nu 0.02, fixed_th_raw: t_c model 52.63, empirical 32.64; at 10^8 t0 flip rate 0.255, contamination 1
+[2026-12-20 13:44:35 JST] INFO sigma_nu 0.02, fixed_th_norm: t_c model -, empirical 103; at 10^8 t0 flip rate 0.0549, contamination 1
+[2026-12-20 13:44:36 JST] INFO sigma_nu 0.02, time_aware: t_c model 1.73e+04, empirical 1.259e+04; at 10^8 t0 flip rate 0.00259, contamination 0.994
+[2026-12-20 13:44:36 JST] INFO sigma_nu 0.02 done (4.2 s)
+[2026-12-20 13:44:36 JST] INFO written: flip_rate.csv (68 rows), t_c.csv (4 rows)
+[2026-12-20 13:44:36 JST] INFO R2 model against simulation, deterministic thresholds (points with at least 20 observed flips, binomial z): 20 points, max |z| 1.15 (Bonferroni gate 3.48, family-wise 0.01): PASS
+[2026-12-20 13:44:36 JST] INFO R0 reproduction of E5's t_c: not applicable to a smoke run
+[2026-12-20 13:44:36 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 13:44:36 JST] INFO E5.2 run 20261220_1344_smoke complete in 4.2 s; every number above traces to results/E5.2/20261220_1344_smoke

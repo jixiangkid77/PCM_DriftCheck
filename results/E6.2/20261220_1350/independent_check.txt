@@ -1,0 +1,79 @@
+R3 independent check of E6.2 run 20261220_1350 (results/E6.2/20261220_1350)
+written from experiments/E6_2_protocol.md and the frozen plan; the experiment code is not used
+
+[plan]
+  E6_2_config: n_cal, n_eval, bootstrap branch, replicates, level 500, 500, 62, 2000, 0.95  ok
+  E6_config: slice sigma_nu, m, c; bit widths; main            0.02, 16, 1; [6, 8, 10]; 8  ok
+  E6_config: PWL 2^5 segments, 8 interpolation bits, f = 3     5, 8, 3  ok
+  E6_config: FPR0, gate 0.005 at b in (8, 10)                  0.01, 0.005, [8, 10]  ok
+  E3_config: t/t0 = 10^0 ... 10^8, seed base                   9 points, 20260821  ok
+  E3_1_config: N, branches (cal 15/16, eval 25/26)             2000, 15/16, 25/26  ok
+  E1_config: R = C = 128                                       128, 128  ok
+  config.json: config = E6_2_config, e6 = E6_config            all fields  ok
+  config.json: n_cal, n_eval, N as the protocol                500, 500, 2000  ok
+
+[files]
+  design.json, fpr_bittrue.csv, band_error.csv, records/counts.npz present  ok
+  fpr_bittrue.csv columns                                      by, t_rel, mode, f_int, fpr_bittrue, fpr_bittrue_lo, fpr_bittrue_hi, fpr_float_ref, fpr_float_lo, fpr_float_hi, diff, diff_lo, diff_hi, clipped_code_share, f_int_wrong_rho, fpr_wrong_rho, fpr_wrong_rho_lo, fpr_wrong_rho_hi  ok
+  band_error.csv columns                                       L, t_rel, f_exact, f_hw, eps_f  ok
+  fpr_bittrue.csv: one row per (b, t)                          27 rows, 27 expected  ok
+  records/counts.npz: arrays present                           11 arrays, missing []  ok
+  records: counts (arrays, t), groups (arrays, t, K), weights (replicates, arrays) (500, 9), (500, 9, 8), (2000, 500); t_rel = E3's grid True  ok
+
+[calibration] 500 calibration arrays, N 2000
+  theta0: 99 % of |s r| at t0 (calibration arrays)             0.06946698658168314; design.json 0.06946698658168314  ok
+  FS = 2 max |s y| at t0                                       34.31010420080029; design.json 34.31010420080029  ok
+  q_b = FS / 2^b                                               6: 0.53609538, 8: 0.13402384, 10: 0.033505961  ok
+  theta0_code(b): 99 % of the RTL residual at t0               {6: 10.0, 8: 13.0, 10: 35.0}; design.json {'6': 10.0, '8': 13.0, '10': 35.0}  ok
+  PWL coefficients (32 segments, base and end rounded)         base 104 ... 1338, dlt 8 ... 57  ok
+  register widths: n_seg, u_bits, f, WR; coefficients fit      32, 8, 3, 17; fit True; design.json True  ok
+  coefficient values differing from rtl/pwl_case.vh            64 of 64; design.json 64  ok
+  band error curve on 481 points of L (band_error.csv)         481 rows; max eps 0.014158; max rel diff f_exact 7.2e-16  ok
+  eps_max of design.json                                       0.014157518999485698 vs 0.014157518999485698  ok
+  thresholds f_int per (b, t): PWL at 8 bits, register at 6 and 10 6: 80 ... 328; 8: 104 ... 1394; 10: 280 ... 6277  ok
+  control threshold (analog law after the ADC, 8 bits)         104 ... 2486  ok
+
+[evaluation] 500 evaluation arrays, 500 rebuilt, 9 times, K 8
+  cnt_float_groups: arrays 0 ... 499 (rebuilt)                 36000 values, 0 differ; sum here 1009469, stored 1009469  ok
+  cnt_bittrue_6: arrays 0 ... 499 (rebuilt)                    4500 values, 0 differ; sum here 2263729, stored 2263729  ok
+  cnt_bittrue_8: arrays 0 ... 499 (rebuilt)                    4500 values, 0 differ; sum here 1801929, stored 1801929  ok
+  cnt_bittrue_10: arrays 0 ... 499 (rebuilt)                   4500 values, 0 differ; sum here 1034458, stored 1034458  ok
+  cnt_wrong_rho: arrays 0 ... 499 (rebuilt)                    4500 values, 0 differ; sum here 110019, stored 110019  ok
+  clipped_6: arrays 0 ... 499 (rebuilt)                        4500 values, 0 differ; sum here 904421, stored 904421  ok
+  clipped_8: arrays 0 ... 499 (rebuilt)                        4500 values, 0 differ; sum here 771414, stored 771414  ok
+  clipped_10: arrays 0 ... 499 (rebuilt)                       4500 values, 0 differ; sum here 742240, stored 742240  ok
+  codes the clip changed (stricter reading of 'clipped')       6 bits: 737772 of 1224000000 (at a range end 904421); 8 bits: 733492 of 1224000000 (at a range end 771414); 10 bits: 733036 of 1224000000 (at a range end 742240)  note
+  cnt_float = stored group counts summed (all arrays)          4500 values  ok
+  stored counts within [0, N K] (clipped within [0, N (C + K)]) all arrays  ok
+
+[rates] 2000 bootstrap replicates
+  bootstrap weights regenerated = stored                       (2000, 500), sums [500]  ok
+  b 6: bit-true rate and interval                              0.00236 ... 0.04165; max rel diff 0.0e+00 / 0.0e+00 / 0.0e+00  ok
+  b 6: float rate and interval                                 0.01068 ... 0.01888; max rel diff 0.0e+00  ok
+  b 6: paired difference bit-true - float and interval         -0.00869 ... +0.02684; max |diff| 3.5e-18  ok
+  b 6: clipped code share                                      3.741e-03 at most  ok
+  b 6: no control columns                                      9 rows  ok
+  b 8: bit-true rate and interval                              0.01002 ... 0.03028; max rel diff 0.0e+00 / 0.0e+00 / 0.0e+00  ok
+  b 8: float rate and interval                                 0.01068 ... 0.01888; max rel diff 0.0e+00  ok
+  b 8: paired difference bit-true - float and interval         -0.00103 ... +0.01358; max |diff| 1.7e-18  ok
+  b 8: clipped code share                                      3.259e-03 at most  ok
+  b 8: control rate and interval (analog law after the ADC)    0.00022 ... 0.01002  ok
+  b 10: bit-true rate and interval                             0.01039 ... 0.01842; max rel diff 0.0e+00 / 0.0e+00 / 0.0e+00  ok
+  b 10: float rate and interval                                0.01068 ... 0.01888; max rel diff 0.0e+00  ok
+  b 10: paired difference bit-true - float and interval        -0.00066 ... +0.00083; max |diff| 2.6e-18  ok
+  b 10: clipped code share                                     3.152e-03 at most  ok
+  b 10: no control columns                                     9 rows  ok
+  gate of E6: |bit-true - float| <= 0.005 at b in (8, 10)      largest 0.01358 at b 8, t/t0 1000  gate FAIL
+  R0: theta0 = E3.1                                            0.06946698658168314, E3.1 0.06946698658168314 (results/E3.1/20261220_0404/counts/b_s0.02_m16_c1_ratio.npz)  ok
+  R0: float band = E3.1 f_band                                 max rel diff 7.6e-16  ok
+  R0: float counts per array, group and t, arrays 0 ... 499 = E3.1 36000 values, 0 differ  ok
+
+[run]
+  calibration line of the run's log                            theta0 0.06946698658, FS 34.3101, band error 0.0142, 64 differ  ok
+  per-row lines of the run's log = fpr_bittrue.csv             27 lines, 0 differ  ok
+  gate line of the run's log                                   log largest 0.01358 FAIL; here 0.01358 FAIL  ok
+  R0 line of the run's log agrees                              log PASS, 0 counts differing; here PASS, 0 differing  ok
+  input files recorded in config.json unchanged since the run  22 files, 0 differ  ok
+
+PASS: 60 checks ok, 0 mismatches
+the gate of E6 fails as recomputed here; the verdict above is the agreement of the run with the recomputation

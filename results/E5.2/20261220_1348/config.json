@@ -1,0 +1,69 @@
+{
+  "config": {
+    "rules": [
+      "pcm_ref",
+      "fixed_th_raw",
+      "fixed_th_norm",
+      "time_aware"
+    ],
+    "n_eps": 4001,
+    "family_alpha": 0.01,
+    "eps_sd_span": 6.0,
+    "n_tc_grid": 61
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E5.2"
+  },
+  "generated_jst": "2026-12-20 13:48:02 JST",
+  "runstamp": "20261220_1348",
+  "n_flip": 1600,
+  "sigmas": [
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "t_dense": [
+    1.0,
+    3.1622776601683795,
+    10.0,
+    31.622776601683793,
+    100.0,
+    316.22776601683796,
+    1000.0,
+    3162.2776601683795,
+    10000.0,
+    31622.776601683792,
+    100000.0,
+    316227.7660168379,
+    1000000.0,
+    3162277.6601683795,
+    10000000.0,
+    31622776.60168379,
+    100000000.0
+  ],
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E5_2_sign_reference.py": "a5ce65f1c65112d5031d889e25a2782b6bdc07f251131bc6425ed7aeb807965d",
+    "experiments/E5_2_config.py": "c7094136a7396723c2e0a02d03ce767f766227b748bc758de83869a9b3b311bb",
+    "experiments/E5_2_protocol.md": "6090c6e916f9f306b494f0026ede8d8d938d7aed13972616c1a9eced48c5139f",
+    "experiments/E5_2_independent/e52_check.py": "5044d24a87cf82c71098405924e5092e8a4a54b209a5f7bdac9e585f593f5297",
+    "experiments/E5_config.py": "3a20cfdcad3ca96bf6dbd9ddb3bfe3923706101486b5325dcd19db9389c991ce",
+    "experiments/E3_config.py": "03685dc4f68f53dd857e912df16c3aac56e392beffd41a7f2368e66845d8f52b",
+    "experiments/E1_config.py": "7eb5d6b42acb23c9adb5e24b499c3bbd2ca34afa4c98a94a6dc54e58d120fef6",
+    "experiments/E3_validity_domain_scan.py": "19bfa364a63e885e59b1fecac80af653c738edb6a18af4800698e1b0ba2bbb04",
+    "src/pcm_drift/__init__.py": "b3b90f187502bec2f58a726cf1b90c26c94e2166f51443812f846022518f0779",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "e60b65aa7bd24d74892b52d62057186677c8857bbada5f064682e070f6dc68db",
+    "src/pcm_drift/measured_model.py": "e4ba7874c28f683722ecce7b76b2721775090ec844d348153691dda485451f7e",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790",
+    "logs/E5_20260830_0349.log": "c4c1805efde8a94d1ef4f045658914533f6458d230ab6f7f8e79b0c975890125"
+  }
+}

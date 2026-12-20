@@ -51,8 +51,10 @@ experiments so that every comparison runs on the same code. Each script under
 | E3.2 | `E3_2_ratio_robustness.py` | false-alarm control on the provisional grid: reference cells, a scale-mixture threshold, the check before the ratio scaling and an all-ones probe, against E3.1's band, with two-stage intervals | `20261220_1145` |
 | E4 | `E4_baseline_comparison.py` | the three decision rules against each other | `20260830_0150` |
 | E5 | `E5_fault_class_coverage.py` | coverage by fault class and the sign-flip confusability edge | `20260830_0349` |
+| E5.2 | `E5_2_sign_reference.py` | the sign reference of encoding c: E5's PCM reference cell against two fixed thresholds and a time-aware threshold, the edge t_c in model and simulation | `20261220_1348` |
 | E6 | `E6_checker_flow.py` | RTL of the digitized checker, bit-true behaviour, area and timing | `20260830_1309` |
 | E6.1 | `E6_1_synth_fix.py` | synthesis of the self-contained checker with the 32-interval band evaluator, area and timing | `20261220_0230` |
+| E6.2 | `E6_2_bittrue_scale.py` | E6's design procedure and bit-true backtest at ensemble scale (500 calibration and 500 evaluation arrays): digitized against float false-alarm rates at 6, 8 and 10 bits with intervals | `20261220_1350` |
 | E8 | `E8_published_baselines.py` | the band against the published decision rules (exact equality, constant tolerance, mean tracking, online variance-adaptive thresholds) on the E3 ensembles and the E4 fault set | `20261220_0231` |
 | E8.1 | `E8_1_transient.py` | exploratory: excess alarms after a fault appears, band vs online estimators | `20261220_0233` |
 | E8.2 | `E8_2_online_hw.py` | RTL, bit-true check and synthesis of the online estimators as a cost reference | `20261220_0233` |
