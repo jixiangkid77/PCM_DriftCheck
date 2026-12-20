@@ -1,0 +1,54 @@
+[2026-12-21 00:07:45 JST] INFO E14 run 20261221_0007 starting (smoke=False, 9 jobs, 16 rules, 7 time points)
+[2026-12-21 00:22:51 JST] INFO job hwa__1 done (906 s)
+[2026-12-21 00:23:01 JST] INFO job hwa__0 done (916 s)
+[2026-12-21 00:29:24 JST] INFO job digital__hwa done (1298 s)
+[2026-12-21 00:35:54 JST] INFO job digital__plain done (1689 s)
+[2026-12-21 00:38:07 JST] INFO job detection done (1822 s)
+[2026-12-21 00:38:17 JST] INFO job hwa__2 done (1832 s)
+[2026-12-21 00:42:24 JST] INFO job plain__0 done (2079 s)
+[2026-12-21 00:42:38 JST] INFO job plain__1 done (2093 s)
+[2026-12-21 00:46:46 JST] INFO job plain__2 done (2341 s)
+[2026-12-21 00:46:49 JST] INFO R0a hwa: reference logits, largest relative difference 1.88e-06, argmax equal 256 of 256
+[2026-12-21 00:46:49 JST] INFO R0d hwa: float accuracy on all 10000 test images 0.9329 (training log 0.9329)
+[2026-12-21 00:46:49 JST] INFO R0a plain: reference logits, largest relative difference 9.47e-07, argmax equal 256 of 256
+[2026-12-21 00:46:49 JST] INFO R0d plain: float accuracy on all 10000 test images 0.9296 (training log 0.9296)
+[2026-12-21 00:46:49 JST] INFO R0b: largest difference to E11's base factors 0
+[2026-12-21 00:46:49 JST] INFO R0c: program_block equals E9's build: True
+[2026-12-21 00:46:49 JST] INFO R2: 2 blocks recomputed, counts equal: True
+[2026-12-21 00:46:49 JST] INFO laws 32.0 s, block inputs 27.5 s, detection job 133 s
+[2026-12-21 00:46:49 JST] INFO fpr hwa band_direct t/t0 1: 0.0094 (0.0090 to 0.0098), blocks above budget 0
+[2026-12-21 00:46:49 JST] INFO fpr hwa band_direct t/t0 10: 0.0104 (0.0095 to 0.0118), blocks above budget 8
+[2026-12-21 00:46:49 JST] INFO fpr hwa band_direct t/t0 100: 0.0122 (0.0109 to 0.0142), blocks above budget 17
+[2026-12-21 00:46:49 JST] INFO fpr hwa band_direct t/t0 1000: 0.0167 (0.0141 to 0.0215), blocks above budget 27
+[2026-12-21 00:46:49 JST] INFO fpr hwa band_direct t/t0 10000: 0.0215 (0.0176 to 0.0300), blocks above budget 36
+[2026-12-21 00:46:49 JST] INFO fpr hwa band_direct t/t0 100000: 0.0230 (0.0190 to 0.0327), blocks above budget 39
+[2026-12-21 00:46:49 JST] INFO fpr hwa band_direct t/t0 1e+06: 0.0267 (0.0218 to 0.0402), blocks above budget 40
+[2026-12-21 00:46:49 JST] INFO fpr hwa innormcal_direct t/t0 1: 0.0102 (0.0099 to 0.0105), blocks above budget 0
+[2026-12-21 00:46:49 JST] INFO fpr hwa innormcal_direct t/t0 10: 0.0115 (0.0102 to 0.0137), blocks above budget 12
+[2026-12-21 00:46:49 JST] INFO fpr hwa innormcal_direct t/t0 100: 0.0143 (0.0121 to 0.0178), blocks above budget 20
+[2026-12-21 00:46:49 JST] INFO fpr hwa innormcal_direct t/t0 1000: 0.0219 (0.0168 to 0.0327), blocks above budget 33
+[2026-12-21 00:46:49 JST] INFO fpr hwa innormcal_direct t/t0 10000: 0.0286 (0.0215 to 0.0446), blocks above budget 37
+[2026-12-21 00:46:49 JST] INFO fpr hwa innormcal_direct t/t0 100000: 0.0310 (0.0235 to 0.0500), blocks above budget 41
+[2026-12-21 00:46:49 JST] INFO fpr hwa innormcal_direct t/t0 1e+06: 0.0362 (0.0270 to 0.0586), blocks above budget 41
+[2026-12-21 00:46:49 JST] INFO fpr hwa innorm_direct t/t0 1: 0.0128 (0.0111 to 0.0149), blocks above budget 18
+[2026-12-21 00:46:49 JST] INFO fpr hwa innorm_direct t/t0 10: 0.0136 (0.0115 to 0.0176), blocks above budget 20
+[2026-12-21 00:46:49 JST] INFO fpr hwa innorm_direct t/t0 100: 0.0171 (0.0137 to 0.0237), blocks above budget 27
+[2026-12-21 00:46:49 JST] INFO fpr hwa innorm_direct t/t0 1000: 0.0251 (0.0183 to 0.0410), blocks above budget 25
+[2026-12-21 00:46:49 JST] INFO fpr hwa innorm_direct t/t0 10000: 0.0312 (0.0233 to 0.0521), blocks above budget 37
+[2026-12-21 00:46:49 JST] INFO fpr hwa innorm_direct t/t0 100000: 0.0341 (0.0250 to 0.0574), blocks above budget 41
+[2026-12-21 00:46:49 JST] INFO fpr hwa innorm_direct t/t0 1e+06: 0.0397 (0.0293 to 0.0648), blocks above budget 42
+[2026-12-21 00:46:49 JST] INFO fpr hwa const_t0_direct t/t0 1: 0.0094 (0.0090 to 0.0098), blocks above budget 0
+[2026-12-21 00:46:49 JST] INFO fpr hwa const_t0_direct t/t0 10: 0.0049 (0.0043 to 0.0057), blocks above budget 3
+[2026-12-21 00:46:49 JST] INFO fpr hwa const_t0_direct t/t0 100: 0.0034 (0.0029 to 0.0040), blocks above budget 1
+[2026-12-21 00:46:49 JST] INFO fpr hwa const_t0_direct t/t0 1000: 0.0037 (0.0030 to 0.0047), blocks above budget 4
+[2026-12-21 00:46:49 JST] INFO fpr hwa const_t0_direct t/t0 10000: 0.0049 (0.0038 to 0.0071), blocks above budget 8
+[2026-12-21 00:46:49 JST] INFO fpr hwa const_t0_direct t/t0 100000: 0.0051 (0.0039 to 0.0077), blocks above budget 8
+[2026-12-21 00:46:49 JST] INFO fpr hwa const_t0_direct t/t0 1e+06: 0.0063 (0.0047 to 0.0097), blocks above budget 10
+[2026-12-21 00:46:49 JST] INFO P1 band_direct per_time: fpr(last t) - fpr(t0): +0.0174 (+0.0125 to +0.0309), p 0.0005, Holm 0.0035
+[2026-12-21 00:46:49 JST] INFO P2 bandw_direct per_time: fpr(last t) - fpr(t0): +0.0022 (+0.0010 to +0.0040), p 0.0005, Holm 0.0035
+[2026-12-21 00:46:49 JST] INFO P3 innorm_direct (E11 theta0) per_time: fpr(t0) - fpr0: +0.0028 (+0.0011 to +0.0049), p 0.0005, Holm 0.0035
+[2026-12-21 00:46:49 JST] INFO P4 top - bottom input-norm decile at last t, per_time: band_direct minus innormcal_direct: +0.0994 (+0.0866 to +0.1222), p 0.0005, Holm 0.0035
+[2026-12-21 00:46:49 JST] INFO P5 accuracy at t/t0 1e+06: data_device_stuck - noise: +0.0025 (-0.0018 to +0.0063), p 0.2548, Holm 0.2548
+[2026-12-21 00:46:49 JST] INFO P6 accuracy at t/t0 1e+06: data_column_open - noise: +0.0093 (+0.0003 to +0.0183), p 0.0425, Holm 0.0850
+[2026-12-21 00:46:49 JST] INFO P7 accuracy at t/t0 1e+06: noise - digital_dac: -0.5068 (-0.5247 to -0.4868), p 0.0006, Holm 0.0035
+[2026-12-21 00:46:49 JST] INFO E14 run 20261221_0007 finished (2344 s)

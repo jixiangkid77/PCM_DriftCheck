@@ -1,0 +1,17 @@
+# E14 DAC codes of rebuilt blocks, run arithmetic against check arithmetic (20261221_0007)
+hwa block 28 (layer2.1.conv2) calibration: 3 of 256000 codes differ; largest |run - check| before rounding 1.60e-04 codes
+    inference 1013 row 16: run 74.5000153, check 74.5000000, codes 75 / 74, distance of the run value to the boundary 1.53e-05
+    inference 1337 row 39: run 65.5000000, check 65.4999924, codes 66 / 65, distance of the run value to the boundary 0.00e+00
+    inference 1761 row 9: run 11.5000029, check 11.4999628, codes 12 / 11, distance of the run value to the boundary 2.86e-06
+hwa block 28 (layer2.1.conv2) evaluation: 2 of 256000 codes differ; largest |run - check| before rounding 1.83e-04 codes
+    inference 101 row 80: run 61.4999733, check 61.5000114, codes 61 / 62, distance of the run value to the boundary 2.67e-05
+    inference 1979 row 7: run 18.5000095, check 18.4999924, codes 19 / 18, distance of the run value to the boundary 9.54e-06
+hwa block 28: the check's block routine with the run's codes equals the records: True
+plain block 14 (layer1.1.conv2) calibration: 1 of 256000 codes differ; largest |run - check| before rounding 2.90e-04 codes
+    inference 760 row 28: run 11.4999866, check 11.5000105, codes 11 / 12, distance of the run value to the boundary 1.34e-05
+plain block 14 (layer1.1.conv2) evaluation: 3 of 256000 codes differ; largest |run - check| before rounding 2.98e-04 codes
+    inference 80 row 54: run 35.5000000, check 35.4999657, codes 36 / 35, distance of the run value to the boundary 0.00e+00
+    inference 503 row 52: run 192.4999847, check 192.5000305, codes 192 / 193, distance of the run value to the boundary 1.53e-05
+    inference 1885 row 54: run 12.5000467, check 12.4999971, codes 13 / 12, distance of the run value to the boundary 4.67e-05
+plain block 14: the check's block routine with the run's codes equals the records: True
+code boundary check: PASS

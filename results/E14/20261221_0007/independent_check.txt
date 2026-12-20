@@ -1,0 +1,144 @@
+# E14 independent check of results/E14/20261221_0007 (full run)
+#
+plan: equals E14_config                                                                                1 agree, 0 of 1 differ                                           ok
+config.json: the plan's e14 section is the run's configuration                                         1 agree, 0 of 1 differ                                           ok
+plan: time points t/t0 = 10^0 ... 10^6 (E11's grid)                                                    1 agree, 0 of 1 differ                                           ok
+plan: jobs (detection, digital references, seeds of both networks)                                     1 agree, 0 of 1 differ                                           ok
+plan: rules, faults, networks and main network equal E14_config                                        1 agree, 0 of 1 differ                                           ok
+data/E14/weights.npz equals the frozen SHA-256                                                         1 agree, 0 of 1 differ                                           ok
+data/E14/test_set.npz equals the frozen SHA-256                                                        1 agree, 0 of 1 differ                                           ok
+data/E14/reference.npz equals the frozen SHA-256                                                       1 agree, 0 of 1 differ                                           ok
+data/E14/weights_hwa.npz equals the frozen SHA-256                                                     1 agree, 0 of 1 differ                                           ok
+data/E14/reference_hwa.npz equals the frozen SHA-256                                                   1 agree, 0 of 1 differ                                           ok
+experiments/E14_train_resnet18.py equals the frozen SHA-256                                            1 agree, 0 of 1 differ                                           ok
+experiments/E14_finetune_hwa.py equals the frozen SHA-256                                              1 agree, 0 of 1 differ                                           ok
+config.json: hashed inputs (code, plans, E11 run files) equal the files now                            27 agree, 0 of 27 differ                                         ok
+files: every table and record of the plan is present                                                   19 agree, 0 of 19 differ                                         ok
+block list: the same tiles for both networks                                                           1 agree, 0 of 1 differ                                           ok
+block list: the blocks of the run (partial/detection.json)                                             1 agree, 0 of 1 differ                                           ok
+(note) blocks                                                                                          70 blocks (18 layers, 4 per layer requested; fewer tiles than that in: layer3.0.shortcut); the protocol text states 72
+R0a hwa: reference logits recomputed (largest relative difference 1.7e-06, argmax equal 256 of 256)    1 agree, 0 of 1 differ                                           ok
+R0a plain: reference logits recomputed (largest relative difference 9.7e-07, argmax equal 256 of 256)  1 agree, 0 of 1 differ                                           ok
+layers.csv: columns                                                                                    1 agree, 0 of 1 differ                                           ok
+layers.csv: row set (42 rows)                                                                          1 agree, 0 of 1 differ                                           ok
+layers.csv: dac_full_scale                                                                             42 agree, 0 of 42 differ, worst 4.5e-07 (tol 1e-06)              ok
+layers.csv: kernel                                                                                     42 agree, 0 of 42 differ                                         ok
+layers.csv: stride                                                                                     42 agree, 0 of 42 differ                                         ok
+layers.csv: rows                                                                                       42 agree, 0 of 42 differ                                         ok
+layers.csv: cols                                                                                       42 agree, 0 of 42 differ                                         ok
+layers.csv: weight_scale is the largest weight magnitude of the layer (layers with blocks: required)   42 agree, 0 of 42 differ                                         ok
+(note) layers.csv: weight_scale                                                                        36 values compared, 6 blank (layers without blocks)
+partial/detection.json: weight scales of the layers with blocks                                        36 agree, 0 of 36 differ, worst 0.0e+00 (tol 1e-09)              ok
+partial/detection.json: DAC scales equal layers.csv                                                    1 agree, 0 of 1 differ                                           ok
+records/digital__hwa.npz: DAC scales (layer order)                                                     21 agree, 0 of 21 differ, worst 3.8e-07 (tol 1e-06)              ok
+records/digital__plain.npz: DAC scales (layer order)                                                   21 agree, 0 of 21 differ, worst 4.5e-07 (tol 1e-06)              ok
+blocks.csv: columns                                                                                    1 agree, 0 of 1 differ                                           ok
+blocks.csv: row set (140 rows)                                                                         1 agree, 0 of 1 differ                                           ok
+blocks.csv: row0                                                                                       140 agree, 0 of 140 differ                                       ok
+blocks.csv: col0                                                                                       140 agree, 0 of 140 differ                                       ok
+blocks.csv: cols                                                                                       140 agree, 0 of 140 differ                                       ok
+blocks.csv: groups                                                                                     140 agree, 0 of 140 differ                                       ok
+blocks.csv: layer                                                                                      140 agree, 0 of 140 differ                                       ok
+blocks.csv hwa: theta0 and theta_in of every block equal the records                                   560 agree, 0 of 560 differ, worst 0.0e+00 (tol 1e-12)            ok
+blocks.csv hwa: nx_mean, nx_cv, input_zero_share of every block equal the records                      210 agree, 0 of 210 differ, worst 0.0e+00 (tol 1e-12)            ok
+blocks.csv plain: theta0 and theta_in of every block equal the records                                 560 agree, 0 of 560 differ, worst 0.0e+00 (tol 1e-12)            ok
+blocks.csv plain: nx_mean, nx_cv, input_zero_share of every block equal the records                    210 agree, 0 of 210 differ, worst 0.0e+00 (tol 1e-12)            ok
+partial/detection.json: E11's theta0 (calibration.csv of run 20261220_1107)                            4 agree, 0 of 4 differ, worst 0.0e+00 (tol 1e-12)                ok
+partial/detection.json: the laws rebuilt here (E11's base factors, direct and ratio)                   56 agree, 0 of 56 differ, worst 0.0e+00 (tol 1e-09)              ok
+R0b: largest difference to E11's base factors, recomputed (the log's value)                            1 agree, 0 of 1 differ, worst 0.0e+00 (tol 1e-09)                ok
+R0b: largest difference to E11's base factors at most 1e-06 (0)                                        1 agree, 0 of 1 differ                                           ok
+blocks rebuilt: fpr (counts, integer)                                                                  3133 agree, 3 of 3136 differ                                     DIFFER  [worst at hwa block 28 #63: 153 vs 154]
+blocks rebuilt: dec (counts, integer)                                                                  31357 agree, 3 of 31360 differ                                   DIFFER  [worst at hwa block 28 #634: 14 vs 15]
+blocks rebuilt: det (counts, integer)                                                                  15680 agree, 0 of 15680 differ                                   ok
+blocks rebuilt: dec_n (counts, integer)                                                                140 agree, 0 of 140 differ                                       ok
+blocks rebuilt: K (counts, integer)                                                                    14 agree, 0 of 14 differ                                         ok
+blocks rebuilt: n_eval (counts, integer)                                                               14 agree, 0 of 14 differ                                         ok
+blocks rebuilt: theta0, theta0 of the input-normalized rules, theta at the last t                      168 agree, 0 of 168 differ, worst 5.5e-16 (tol 1e-09)            ok
+blocks rebuilt: rho_w (direct and ratio)                                                               174 agree, 22 of 196 differ, worst 7.1e-08 (tol 1e-09)           DIFFER  [worst at hwa block 28 #13: 1.81992772401 vs 1.81992785313]
+blocks rebuilt: input statistics (n(x) mean, coefficient of variation, share of zeros)                 38 agree, 4 of 42 differ, worst 2.9e-06 (tol 1e-09)              DIFFER  [worst at plain block 14 #1: 0.356041749933 vs 0.35604070781]
+(note) DAC codes set to their other neighbour at a rounding boundary                                   hwa block 0: 1 code(s) [('calibration', 1949, 72)]; hwa block 1: 1 code(s) [('calibration', 1593, 20)]; hwa block 14: 4 code(s) [('calibration', 1733, 56), ('calibration', 456, 5), ('evaluation', 1241, 74), ('evaluation', 422, 76)]; hwa block 41: 2 code(s) [('calibration', 1206, 99), ('evaluation', 1811, 95)]; plain block 1: 1 code(s) [('calibration', 1512, 120)]; plain block 28: 1 code(s) [('evaluation', 21, 6)]; plain block 41: 2 code(s) [('calibration', 433, 74), ('evaluation', 1612, 121)]; plain block 69: 2 code(s) [('evaluation', 566, 1), ('evaluation', 665, 2)]
+(note) blocks rebuilt per network                                                                      7 of 70: [0, 1, 14, 28, 41, 55, 69]
+records/detection.npz: keys are exactly those of the blocks of both networks                           1 agree, 0 of 1 differ                                           ok
+records: decile counts sum to the false-alarm counts (every block)                                     140 agree, 0 of 140 differ                                       ok
+records: counts within 0 ... inferences x groups, deciles sum to inferences x groups                   140 agree, 0 of 140 differ                                       ok
+records: at t0 band, bandw, const_t0 and oracle give the same counts                                   280 agree, 0 of 280 differ                                       ok
+records: at t0 the ratio readout equals the direct readout                                             140 agree, 0 of 140 differ                                       ok
+fpr.csv: columns                                                                                       1 agree, 0 of 1 differ                                           ok
+fpr.csv: row set (448 rows)                                                                            1 agree, 0 of 1 differ                                           ok
+fpr.csv: fpr                                                                                           448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+fpr.csv: fpr_lo                                                                                        448 agree, 0 of 448 differ, worst 1.4e-17 (tol 1e-09)            ok
+fpr.csv: fpr_hi                                                                                        448 agree, 0 of 448 differ, worst 8.3e-17 (tol 1e-09)            ok
+fpr.csv: fpr_pct_lo                                                                                    448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+fpr.csv: fpr_pct_hi                                                                                    448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+fpr.csv: block_p50                                                                                     448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+fpr.csv: block_p90                                                                                     448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+fpr.csv: block_max                                                                                     448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+fpr.csv: blocks_above_budget                                                                           448 agree, 0 of 448 differ                                       ok
+fpr.csv: readout                                                                                       448 agree, 0 of 448 differ                                       ok
+fpr.csv: kind                                                                                          448 agree, 0 of 448 differ                                       ok
+deciles.csv: columns                                                                                   1 agree, 0 of 1 differ                                           ok
+deciles.csv: row set (448 rows)                                                                        1 agree, 0 of 1 differ                                           ok
+deciles.csv: d1                                                                                        448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+deciles.csv: d2                                                                                        448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+deciles.csv: d3                                                                                        448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+deciles.csv: d4                                                                                        448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+deciles.csv: d5                                                                                        448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+deciles.csv: d6                                                                                        448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+deciles.csv: d7                                                                                        448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+deciles.csv: d8                                                                                        448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+deciles.csv: d9                                                                                        448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+deciles.csv: d10                                                                                       448 agree, 0 of 448 differ, worst 0.0e+00 (tol 1e-09)            ok
+deciles.csv: top_lo                                                                                    448 agree, 0 of 448 differ, worst 1.4e-17 (tol 1e-09)            ok
+deciles.csv: top_hi                                                                                    448 agree, 0 of 448 differ, worst 5.6e-17 (tol 1e-09)            ok
+deciles.csv: bottom_lo                                                                                 448 agree, 0 of 448 differ, worst 3.5e-18 (tol 1e-09)            ok
+deciles.csv: bottom_hi                                                                                 448 agree, 0 of 448 differ, worst 2.0e-16 (tol 1e-09)            ok
+detection.csv: columns                                                                                 1 agree, 0 of 1 differ                                           ok
+detection.csv: row set (2240 rows)                                                                     1 agree, 0 of 1 differ                                           ok
+detection.csv: p1                                                                                      2240 agree, 0 of 2240 differ, worst 0.0e+00 (tol 1e-09)          ok
+detection.csv: p1_lo                                                                                   2240 agree, 0 of 2240 differ, worst 2.8e-17 (tol 1e-09)          ok
+detection.csv: p1_hi                                                                                   2240 agree, 0 of 2240 differ, worst 8.6e-16 (tol 1e-09)          ok
+detection.csv: block_p1_p50                                                                            2240 agree, 0 of 2240 differ, worst 0.0e+00 (tol 1e-09)          ok
+detection.csv: n90_p50                                                                                 2240 agree, 0 of 2240 differ, worst 0.0e+00 (tol 1e-09)          ok
+detection.csv: blocks_p1_below_2fpr0                                                                   2240 agree, 0 of 2240 differ                                     ok
+detection.csv: blocks                                                                                  2240 agree, 0 of 2240 differ                                     ok
+(note) R1: oracle false-alarm rate                                                                     within 0.0008 of FPR0 over every network, readout, read treatment and t (theta0 from 2000 x K calibration values per block)
+accuracy: digital predictions (both networks), first 100 images                                        400 agree, 0 of 400 differ                                       ok
+accuracy: predictions of every variant (seed 0, last age), first 100 images                            500 agree, 0 of 500 differ                                       ok
+(note) predictions differing from the records, allowed by the margin rule                              hwa float: 0 (median float32-float64 logit difference 1.4e-06); hwa float_dac: 1 (median float32-float64 logit difference 6.0e-03); hwa noise: 0 (median float32-float64 logit difference 1.1e-02); hwa data_device_stuck: 0 (median float32-float64 logit difference 1.3e-02); hwa data_group8_stuck: 1 (median float32-float64 logit difference 1.1e-02); hwa data_column_open: 0 (median float32-float64 logit difference 8.0e-03); plain float: 0 (median float32-float64 logit difference 1.5e-06); plain float_dac: 0 (median float32-float64 logit difference 6.3e-03); plain noise: 1 (median float32-float64 logit difference 9.0e-03)
+accuracy: float predictions on test images 0 ... 299 equal float_all (both networks)                   600 agree, 0 of 600 differ                                       ok
+accuracy.csv: columns                                                                                  1 agree, 0 of 1 differ                                           ok
+accuracy.csv: row set (64 rows)                                                                        1 agree, 0 of 1 differ                                           ok
+accuracy.csv: accuracy                                                                                 64 agree, 0 of 64 differ, worst 0.0e+00 (tol 1e-09)              ok
+accuracy.csv: correct                                                                                  64 agree, 0 of 64 differ                                         ok
+accuracy.csv: images                                                                                   64 agree, 0 of 64 differ                                         ok
+acc_contrasts.csv: columns                                                                             1 agree, 0 of 1 differ                                           ok
+acc_contrasts.csv: row set (20 rows)                                                                   1 agree, 0 of 1 differ                                           ok
+acc_contrasts.csv: diff                                                                                20 agree, 0 of 20 differ, worst 0.0e+00 (tol 1e-09)              ok
+acc_contrasts.csv: diff_lo                                                                             20 agree, 0 of 20 differ, worst 0.0e+00 (tol 1e-09)              ok
+acc_contrasts.csv: diff_hi                                                                             20 agree, 0 of 20 differ, worst 0.0e+00 (tol 1e-09)              ok
+acc_contrasts.csv: seeds                                                                               20 agree, 0 of 20 differ                                         ok
+acc_contrasts.csv: images_changed                                                                      20 agree, 0 of 20 differ                                         ok
+primary.csv: columns                                                                                   1 agree, 0 of 1 differ                                           ok
+primary.csv: row set (7 rows)                                                                          1 agree, 0 of 1 differ                                           ok
+primary.csv: estimate                                                                                  7 agree, 0 of 7 differ, worst 0.0e+00 (tol 1e-09)                ok
+primary.csv: lo                                                                                        7 agree, 0 of 7 differ, worst 0.0e+00 (tol 1e-09)                ok
+primary.csv: hi                                                                                        7 agree, 0 of 7 differ, worst 0.0e+00 (tol 1e-09)                ok
+primary.csv: p                                                                                         7 agree, 0 of 7 differ, worst 0.0e+00 (tol 1e-09)                ok
+primary.csv: p_holm                                                                                    7 agree, 0 of 7 differ, worst 0.0e+00 (tol 1e-09)                ok
+primary.csv: seven claims P1 ... P7 with a claim text each                                             1 agree, 0 of 1 differ                                           ok
+primary.csv: the claims name the rules, read treatment and times of the protocol                       1 agree, 0 of 1 differ                                           ok
+log: first line states run, smoke flag, jobs, rules and time points of the plan                        1 agree, 0 of 1 differ                                           ok
+log: one line for every job of the plan                                                                1 agree, 0 of 1 differ                                           ok
+R0a hwa (log): relative difference at most 0.0001, every argmax equal                                  1 agree, 0 of 1 differ                                           ok
+R0a plain (log): relative difference at most 0.0001, every argmax equal                                1 agree, 0 of 1 differ                                           ok
+R0b (log): the value equals the one recomputed here and is at most 1e-06                               1 agree, 0 of 1 differ                                           ok
+R0c (log): the block builder reproduces E9's builder                                                   1 agree, 0 of 1 differ                                           ok
+R2 (log): two blocks recomputed from scratch, counts equal                                             1 agree, 0 of 1 differ                                           ok
+(note) R2 here                                                                                         blocks [0, 1] of hwa rebuilt and compared in the blocks rebuilt items
+R0d hwa: float accuracy on all 10000 test images equals the training log (0.9329, 0.9329)              1 agree, 0 of 1 differ                                           ok
+R0d plain: float accuracy on all 10000 test images equals the training log (0.9296, 0.9296)            1 agree, 0 of 1 differ                                           ok
+R4: the fpr lines of the log equal the rows of fpr.csv                                                 28 agree, 0 of 28 differ                                         ok
+R4: the P1 ... P7 lines of the log equal primary.csv                                                   7 agree, 0 of 7 differ                                           ok
+log: the run finished                                                                                  1 agree, 0 of 1 differ                                           ok
+log: a line for the timing of laws, inputs and the detection job                                       1 agree, 0 of 1 differ                                           ok
+R3 independent check: FAIL

@@ -1,0 +1,276 @@
+{
+  "config": {
+    "seed_base": 20261236,
+    "model": "hermes1",
+    "g_min": 0.05,
+    "m": 16,
+    "c": 1,
+    "tile": 128,
+    "act_quantile": 0.999,
+    "dac_bits": 8,
+    "n_cal_img": 500,
+    "n_eval_img": 500,
+    "n_acc_img": 2000,
+    "n_cal": 2000,
+    "n_eval": 2000,
+    "blocks_per_layer": 4,
+    "group8": 8,
+    "acc_seeds": [
+      0,
+      1,
+      2
+    ],
+    "acc_t": [
+      1.0,
+      100.0,
+      10000.0,
+      1000000.0
+    ],
+    "n_deciles": 10,
+    "fpr0": 0.01,
+    "fpr_budget_ucb": 0.015,
+    "n_boot": 2000,
+    "level": 0.95,
+    "batch": 100,
+    "workers": 2,
+    "r2_blocks": 2
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E14",
+    "resume": null
+  },
+  "generated_jst": "2026-12-21 00:07:45 JST",
+  "runstamp": "20261221_0007",
+  "plan": {
+    "e14": {
+      "seed_base": 20261236,
+      "model": "hermes1",
+      "g_min": 0.05,
+      "m": 16,
+      "c": 1,
+      "tile": 128,
+      "act_quantile": 0.999,
+      "dac_bits": 8,
+      "n_cal_img": 500,
+      "n_eval_img": 500,
+      "n_acc_img": 2000,
+      "n_cal": 2000,
+      "n_eval": 2000,
+      "blocks_per_layer": 4,
+      "group8": 8,
+      "acc_seeds": [
+        0,
+        1,
+        2
+      ],
+      "acc_t": [
+        1.0,
+        100.0,
+        10000.0,
+        1000000.0
+      ],
+      "n_deciles": 10,
+      "fpr0": 0.01,
+      "fpr_budget_ucb": 0.015,
+      "n_boot": 2000,
+      "level": 0.95,
+      "batch": 100,
+      "workers": 2,
+      "r2_blocks": 2
+    },
+    "t_grid": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0
+    ],
+    "jobs": [
+      [
+        "hwa",
+        0
+      ],
+      [
+        "hwa",
+        1
+      ],
+      [
+        "hwa",
+        2
+      ],
+      [
+        "digital",
+        "hwa"
+      ],
+      [
+        "digital",
+        "plain"
+      ],
+      [
+        "detection"
+      ],
+      [
+        "plain",
+        0
+      ],
+      [
+        "plain",
+        1
+      ],
+      [
+        "plain",
+        2
+      ]
+    ],
+    "rules": [
+      [
+        "band_direct",
+        "direct",
+        "band"
+      ],
+      [
+        "band_ratio",
+        "ratio",
+        "band"
+      ],
+      [
+        "bandw_direct",
+        "direct",
+        "bandw"
+      ],
+      [
+        "bandw_ratio",
+        "ratio",
+        "bandw"
+      ],
+      [
+        "innormcal_direct",
+        "direct",
+        "innormcal"
+      ],
+      [
+        "innormcal_ratio",
+        "ratio",
+        "innormcal"
+      ],
+      [
+        "innorm_direct",
+        "direct",
+        "innorm"
+      ],
+      [
+        "innorm_ratio",
+        "ratio",
+        "innorm"
+      ],
+      [
+        "bandsyn_direct",
+        "direct",
+        "bandsyn"
+      ],
+      [
+        "bandsyn_ratio",
+        "ratio",
+        "bandsyn"
+      ],
+      [
+        "const_t0_direct",
+        "direct",
+        "const_t0"
+      ],
+      [
+        "const_t0_ratio",
+        "ratio",
+        "const_t0"
+      ],
+      [
+        "const_eol_direct",
+        "direct",
+        "const_eol"
+      ],
+      [
+        "const_eol_ratio",
+        "ratio",
+        "const_eol"
+      ],
+      [
+        "oracle_direct",
+        "direct",
+        "oracle"
+      ],
+      [
+        "oracle_ratio",
+        "ratio",
+        "oracle"
+      ]
+    ],
+    "det_faults": [
+      "data_device_stuck",
+      "data_group8_stuck",
+      "data_column_open",
+      "checksum_device_stuck",
+      "checksum_column_open"
+    ],
+    "acc_faults": [
+      "data_device_stuck",
+      "data_group8_stuck",
+      "data_column_open"
+    ],
+    "networks": {
+      "hwa": [
+        "weights_hwa.npz",
+        "reference_hwa.npz",
+        0.9329
+      ],
+      "plain": [
+        "weights.npz",
+        "reference.npz",
+        0.9296
+      ]
+    },
+    "main": "hwa",
+    "data_sha256": {
+      "weights.npz": "4c7cc7db7ae91a37829d9329b992a445f73684c5f3dbb501c066b1dad476e9ac",
+      "test_set.npz": "42eab41b33193fcbe9ec144ac4faf6963080608c16802be82712b84237de8713",
+      "reference.npz": "cbd1d0228d664c3f214e4b91844ba8f9bd04db75d2e72380df24955bd2baf863",
+      "weights_hwa.npz": "0c284116c2faa5e0dab4b6baf1bc3a4f210295f3e0225802bb06d5ecb939423b",
+      "reference_hwa.npz": "85d735484a22d0e930fd0718b4f743ac77c85262628e1ef066792337bfab244d"
+    },
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E14_workload.py": "85122e36812e694fee151ffda731f41b3db9c0d1c83b243dac12c9a36965e999",
+    "experiments/E14_config.py": "e96ac7050344925eee4719836c56e502bce68c1951c0a6813b88a168a46061fc",
+    "experiments/E14_protocol.md": "e9e8e4e6af33885074852eb20d7c1f85dd8795ff950aec1c747631306ae57974",
+    "experiments/E14_independent/e14_check.py": "bcbfd4824de0e60319d8320631dc228156a6a8feb1b5653a2e5a445c3ac05805",
+    "experiments/E14_train_resnet18.py": "626f2ed71c4eb6f2a78287c07c9196933e8464a845dc56daf02d697168435cf6",
+    "experiments/E14_finetune_hwa.py": "08455c9baae51c46d9133cd48b048b2a86c3edc27d33f7cff4fbef127712e904",
+    "experiments/E11_false_alarm_control.py": "8a8b63d2215a81ad2d13b92471c4da66e47efe8a14953d228eede41f56de3dbf",
+    "experiments/E11_config.py": "bb2898168d8a9803575dd7b0fc41727be1007413707f0a34f1565484f0cd5c54",
+    "experiments/E10_detection_bound.py": "b1847ad4883b61ee49cd407605bb8776d669c4e9ea901a43b72d7432ec73a8ce",
+    "experiments/E10_config.py": "1da24b083b92f6323fd8b9659481d1730d7626f8fc6fd359a7f2786a464162b2",
+    "experiments/E9_measured_statistics.py": "f436db73e5e4e8d6f7ba1a19f74bfadccb86ca735139e5169688c33b453988b5",
+    "experiments/E9_config.py": "e2c57350b6831734d10549d33a999fa0ece497261fb31278935b94b00e2bfd5c",
+    "experiments/E3_1_backtest_scale.py": "3b4e3e60da8c99d2acab9879a5533886450e13db5857019e40e128dc8824cddc",
+    "experiments/E3_1_config.py": "b75df4477073949455e5ab7f321f733cc6088bcee028b8540507e4859fd9b499",
+    "experiments/E3_config.py": "03685dc4f68f53dd857e912df16c3aac56e392beffd41a7f2368e66845d8f52b",
+    "experiments/E1_config.py": "7eb5d6b42acb23c9adb5e24b499c3bbd2ca34afa4c98a94a6dc54e58d120fef6",
+    "src/pcm_drift/__init__.py": "b3b90f187502bec2f58a726cf1b90c26c94e2166f51443812f846022518f0779",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "e60b65aa7bd24d74892b52d62057186677c8857bbada5f064682e070f6dc68db",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936",
+    "src/pcm_drift/measured_model.py": "e4ba7874c28f683722ecce7b76b2721775090ec844d348153691dda485451f7e",
+    "results/E11/20261220_1107/calibration.csv": "f908907d2f2ac832bbdf8300ed37ada44884007c08bf27c052c964bfef419066",
+    "results/E11/20261220_1107/fpr.csv": "3bd5769be2772e0d2890fb848a6e7d40cbd2112c56f282877e9bd84b5f4974dc"
+  }
+}
