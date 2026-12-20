@@ -1,0 +1,98 @@
+[2026-12-20 13:33:09 JST] INFO E9.1 run 20261220_1333 starting (smoke=False, 5 configurations, 117 fault classes)
+[2026-12-20 13:33:09 JST] INFO self-tests of the class definitions (stuck bits against bit strings and int8, physical layout, residual weights, z against the RTL form, farther level): PASS
+[2026-12-20 13:33:52 JST] INFO hermes1_m16_c1: theta0 0.959272046 (E9 0.959272046); calibration 25.4 s
+[2026-12-20 13:33:52 JST] INFO hermes1_m16_c1, ratio readout: ADC 8 bits, full scale 71.3339, LSB 0.27865, theta_z 56 (theta_z q/m 0.975268), quantization variance 0.0493 of sigma(t0)^2
+[2026-12-20 13:33:52 JST] INFO hermes1_m16_c1, direct readout: ADC 8 bits, full scale 36.5650, LSB 0.14283, theta_z 108 (theta_z q/m 0.964117), quantization variance 0.0130 of sigma(t0)^2
+[2026-12-20 13:35:32 JST] INFO hermes1_m16_c1: 50 of 500 evaluation arrays (125.5 s)
+[2026-12-20 13:36:46 JST] INFO hermes1_m16_c1: 100 of 500 evaluation arrays (199.7 s)
+[2026-12-20 13:38:05 JST] INFO hermes1_m16_c1: 150 of 500 evaluation arrays (278.1 s)
+[2026-12-20 13:39:13 JST] INFO hermes1_m16_c1: 200 of 500 evaluation arrays (346.6 s)
+[2026-12-20 13:40:01 JST] INFO hermes1_m16_c1: 250 of 500 evaluation arrays (394.3 s)
+[2026-12-20 13:40:54 JST] INFO hermes1_m16_c1: 300 of 500 evaluation arrays (447.2 s)
+[2026-12-20 13:41:49 JST] INFO hermes1_m16_c1: 350 of 500 evaluation arrays (503.0 s)
+[2026-12-20 13:42:46 JST] INFO hermes1_m16_c1: 400 of 500 evaluation arrays (559.7 s)
+[2026-12-20 13:43:39 JST] INFO hermes1_m16_c1: 450 of 500 evaluation arrays (612.7 s)
+[2026-12-20 13:44:28 JST] INFO hermes1_m16_c1: 500 of 500 evaluation arrays (661.3 s)
+[2026-12-20 13:45:58 JST] INFO hermes1_m16_c2: theta0 1.363247193 (E9 1.363247193); calibration 32.0 s
+[2026-12-20 13:45:58 JST] INFO hermes1_m16_c2, ratio readout: ADC 8 bits, full scale 73.7807, LSB 0.28821, theta_z 76 (theta_z q/m 1.36898), quantization variance 0.0314 of sigma(t0)^2
+[2026-12-20 13:45:58 JST] INFO hermes1_m16_c2, direct readout: ADC 8 bits, full scale 33.1166, LSB 0.12936, theta_z 170 (theta_z q/m 1.37447), quantization variance 0.0063 of sigma(t0)^2
+[2026-12-20 13:47:24 JST] INFO hermes1_m16_c2: 50 of 500 evaluation arrays (117.3 s)
+[2026-12-20 13:48:17 JST] INFO hermes1_m16_c2: 100 of 500 evaluation arrays (170.7 s)
+[2026-12-20 13:49:16 JST] INFO hermes1_m16_c2: 150 of 500 evaluation arrays (229.6 s)
+[2026-12-20 13:50:13 JST] INFO hermes1_m16_c2: 200 of 500 evaluation arrays (287.1 s)
+[2026-12-20 13:51:10 JST] INFO hermes1_m16_c2: 250 of 500 evaluation arrays (343.4 s)
+[2026-12-20 13:52:00 JST] INFO hermes1_m16_c2: 300 of 500 evaluation arrays (393.7 s)
+[2026-12-20 13:52:56 JST] INFO hermes1_m16_c2: 350 of 500 evaluation arrays (449.7 s)
+[2026-12-20 13:53:45 JST] INFO hermes1_m16_c2: 400 of 500 evaluation arrays (498.9 s)
+[2026-12-20 13:54:29 JST] INFO hermes1_m16_c2: 450 of 500 evaluation arrays (542.9 s)
+[2026-12-20 13:55:27 JST] INFO hermes1_m16_c2: 500 of 500 evaluation arrays (600.2 s)
+[2026-12-20 13:56:21 JST] INFO hermes2_m16_c1: theta0 0.7040887869 (E9 0.7040887869); calibration 17.4 s
+[2026-12-20 13:56:21 JST] INFO hermes2_m16_c1, ratio readout: ADC 8 bits, full scale 60.8729, LSB 0.23778, theta_z 49 (theta_z q/m 0.728215), quantization variance 0.0668 of sigma(t0)^2
+[2026-12-20 13:56:21 JST] INFO hermes2_m16_c1, direct readout: ADC 8 bits, full scale 36.5797, LSB 0.14289, theta_z 80 (theta_z q/m 0.714447), quantization variance 0.0241 of sigma(t0)^2
+[2026-12-20 13:57:15 JST] INFO hermes2_m16_c1: 50 of 500 evaluation arrays (71.0 s)
+[2026-12-20 13:57:59 JST] INFO hermes2_m16_c1: 100 of 500 evaluation arrays (114.7 s)
+[2026-12-20 13:58:40 JST] INFO hermes2_m16_c1: 150 of 500 evaluation arrays (156.2 s)
+[2026-12-20 13:59:25 JST] INFO hermes2_m16_c1: 200 of 500 evaluation arrays (200.7 s)
+[2026-12-20 14:00:13 JST] INFO hermes2_m16_c1: 250 of 500 evaluation arrays (249.0 s)
+[2026-12-20 14:01:03 JST] INFO hermes2_m16_c1: 300 of 500 evaluation arrays (299.0 s)
+[2026-12-20 14:01:54 JST] INFO hermes2_m16_c1: 350 of 500 evaluation arrays (349.9 s)
+[2026-12-20 14:02:45 JST] INFO hermes2_m16_c1: 400 of 500 evaluation arrays (401.4 s)
+[2026-12-20 14:03:35 JST] INFO hermes2_m16_c1: 450 of 500 evaluation arrays (450.9 s)
+[2026-12-20 14:04:21 JST] INFO hermes2_m16_c1: 500 of 500 evaluation arrays (497.3 s)
+[2026-12-20 14:05:19 JST] INFO pcmlike_m16_c1: theta0 0.6012092241 (E9 0.6012092241); calibration 18.8 s
+[2026-12-20 14:05:19 JST] INFO pcmlike_m16_c1, ratio readout: ADC 8 bits, full scale 47.3557, LSB 0.18498, theta_z 53 (theta_z q/m 0.612757), quantization variance 0.0555 of sigma(t0)^2
+[2026-12-20 14:05:19 JST] INFO pcmlike_m16_c1, direct readout: ADC 8 bits, full scale 36.4690, LSB 0.14246, theta_z 69 (theta_z q/m 0.614346), quantization variance 0.0329 of sigma(t0)^2
+[2026-12-20 14:06:36 JST] INFO pcmlike_m16_c1: 50 of 500 evaluation arrays (95.9 s)
+[2026-12-20 14:07:40 JST] INFO pcmlike_m16_c1: 100 of 500 evaluation arrays (159.7 s)
+[2026-12-20 14:08:42 JST] INFO pcmlike_m16_c1: 150 of 500 evaluation arrays (222.5 s)
+[2026-12-20 14:09:39 JST] INFO pcmlike_m16_c1: 200 of 500 evaluation arrays (279.4 s)
+[2026-12-20 14:10:40 JST] INFO pcmlike_m16_c1: 250 of 500 evaluation arrays (339.7 s)
+[2026-12-20 14:11:37 JST] INFO pcmlike_m16_c1: 300 of 500 evaluation arrays (397.5 s)
+[2026-12-20 14:12:32 JST] INFO pcmlike_m16_c1: 350 of 500 evaluation arrays (452.4 s)
+[2026-12-20 14:13:39 JST] INFO pcmlike_m16_c1: 400 of 500 evaluation arrays (519.0 s)
+[2026-12-20 14:14:40 JST] INFO pcmlike_m16_c1: 450 of 500 evaluation arrays (580.3 s)
+[2026-12-20 14:15:39 JST] INFO pcmlike_m16_c1: 500 of 500 evaluation arrays (639.5 s)
+[2026-12-20 14:16:37 JST] INFO hermes1_gmin0_m16_c1: theta0 0.7501557079 (E9 0.7501557079); calibration 19.0 s
+[2026-12-20 14:16:37 JST] INFO hermes1_gmin0_m16_c1, ratio readout: ADC 8 bits, full scale 71.1388, LSB 0.27789, theta_z 45 (theta_z q/m 0.781554), quantization variance 0.0832 of sigma(t0)^2
+[2026-12-20 14:16:37 JST] INFO hermes1_gmin0_m16_c1, direct readout: ADC 8 bits, full scale 38.6624, LSB 0.15102, theta_z 80 (theta_z q/m 0.755125), quantization variance 0.0246 of sigma(t0)^2
+[2026-12-20 14:18:07 JST] INFO hermes1_gmin0_m16_c1: 50 of 500 evaluation arrays (108.8 s)
+[2026-12-20 14:19:22 JST] INFO hermes1_gmin0_m16_c1: 100 of 500 evaluation arrays (184.4 s)
+[2026-12-20 14:20:40 JST] INFO hermes1_gmin0_m16_c1: 150 of 500 evaluation arrays (262.2 s)
+[2026-12-20 14:21:58 JST] INFO hermes1_gmin0_m16_c1: 200 of 500 evaluation arrays (339.7 s)
+[2026-12-20 14:22:45 JST] INFO hermes1_gmin0_m16_c1: 250 of 500 evaluation arrays (387.4 s)
+[2026-12-20 14:23:31 JST] INFO hermes1_gmin0_m16_c1: 300 of 500 evaluation arrays (433.2 s)
+[2026-12-20 14:24:20 JST] INFO hermes1_gmin0_m16_c1: 350 of 500 evaluation arrays (481.9 s)
+[2026-12-20 14:25:10 JST] INFO hermes1_gmin0_m16_c1: 400 of 500 evaluation arrays (532.4 s)
+[2026-12-20 14:25:59 JST] INFO hermes1_gmin0_m16_c1: 450 of 500 evaluation arrays (580.7 s)
+[2026-12-20 14:26:50 JST] INFO hermes1_gmin0_m16_c1: 500 of 500 evaluation arrays (631.6 s)
+[2026-12-20 14:27:17 JST] INFO written: detection.csv (13248 rows), keep.csv (3680), dmin.csv (1152), calibration.csv (5), fault_free.csv (144), audit.csv (2340)
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, ratio readout, analog datapath, group level: detected within 20 inferences at t0 (window false-alarm rate 0.01) for 7 of 69 classes: F2_soft4, F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off8, F8_checksum_off32
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, ratio readout, analog datapath, group level: detected within 100 inferences at t0 (window false-alarm rate 0.01) for 8 of 69 classes: F2_soft2, F2_soft4, F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off8, F8_checksum_off32
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, ratio readout, analog datapath, array level: detected within 20 inferences at t0 (window false-alarm rate 0.01) for 6 of 69 classes: F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off8, F8_checksum_off32
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, ratio readout, analog datapath, array level: detected within 100 inferences at t0 (window false-alarm rate 0.01) for 6 of 69 classes: F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off8, F8_checksum_off32
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, ratio readout, digital datapath, group level: detected within 20 inferences at t0 (window false-alarm rate 0.01) for 17 of 117 classes: F2_soft4, F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off8, F8_checksum_off32, F8_shared_bit3_0, F8_shared_bit3_1, F8_shared_bit4_0, F8_shared_bit4_1, F8_shared_bit5_0, F8_shared_bit5_1, F8_shared_bit6_0, F8_shared_bit6_1, F8_shared_bit7_0, F8_shared_bit7_1
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, ratio readout, digital datapath, group level: detected within 100 inferences at t0 (window false-alarm rate 0.01) for 18 of 117 classes: F2_soft2, F2_soft4, F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off8, F8_checksum_off32, F8_shared_bit3_0, F8_shared_bit3_1, F8_shared_bit4_0, F8_shared_bit4_1, F8_shared_bit5_0, F8_shared_bit5_1, F8_shared_bit6_0, F8_shared_bit6_1, F8_shared_bit7_0, F8_shared_bit7_1
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, ratio readout, digital datapath, array level: detected within 20 inferences at t0 (window false-alarm rate 0.01) for 14 of 117 classes: F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off8, F8_checksum_off32, F8_shared_bit4_0, F8_shared_bit4_1, F8_shared_bit5_0, F8_shared_bit5_1, F8_shared_bit6_0, F8_shared_bit6_1, F8_shared_bit7_0, F8_shared_bit7_1
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, ratio readout, digital datapath, array level: detected within 100 inferences at t0 (window false-alarm rate 0.01) for 14 of 117 classes: F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off8, F8_checksum_off32, F8_shared_bit4_0, F8_shared_bit4_1, F8_shared_bit5_0, F8_shared_bit5_1, F8_shared_bit6_0, F8_shared_bit6_1, F8_shared_bit7_0, F8_shared_bit7_1
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, direct readout, analog datapath, group level: detected within 20 inferences at t0 (window false-alarm rate 0.01) for 6 of 67 classes: F2_soft4, F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off32
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, direct readout, analog datapath, group level: detected within 100 inferences at t0 (window false-alarm rate 0.01) for 7 of 67 classes: F2_soft2, F2_soft4, F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off32
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, direct readout, analog datapath, array level: detected within 20 inferences at t0 (window false-alarm rate 0.01) for 5 of 67 classes: F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off32
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, direct readout, analog datapath, array level: detected within 100 inferences at t0 (window false-alarm rate 0.01) for 5 of 67 classes: F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off32
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, direct readout, digital datapath, group level: detected within 20 inferences at t0 (window false-alarm rate 0.01) for 14 of 115 classes: F2_soft4, F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off32, F8_shared_bit4_0, F8_shared_bit4_1, F8_shared_bit5_0, F8_shared_bit5_1, F8_shared_bit6_0, F8_shared_bit6_1, F8_shared_bit7_0, F8_shared_bit7_1
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, direct readout, digital datapath, group level: detected within 100 inferences at t0 (window false-alarm rate 0.01) for 15 of 115 classes: F2_soft2, F2_soft4, F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off32, F8_shared_bit4_0, F8_shared_bit4_1, F8_shared_bit5_0, F8_shared_bit5_1, F8_shared_bit6_0, F8_shared_bit6_1, F8_shared_bit7_0, F8_shared_bit7_1
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, direct readout, digital datapath, array level: detected within 20 inferences at t0 (window false-alarm rate 0.01) for 11 of 115 classes: F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off32, F8_shared_bit5_0, F8_shared_bit5_1, F8_shared_bit6_0, F8_shared_bit6_1, F8_shared_bit7_0, F8_shared_bit7_1
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1, direct readout, digital datapath, array level: detected within 100 inferences at t0 (window false-alarm rate 0.01) for 11 of 115 classes: F2_soft8, F2_soft16, F6_full, F6_half, F8_checksum_off32, F8_shared_bit5_0, F8_shared_bit5_1, F8_shared_bit6_0, F8_shared_bit6_1, F8_shared_bit7_0, F8_shared_bit7_1
+[2026-12-20 14:27:17 JST] INFO R1 end-to-end audit of the fault arithmetic (2340 instances): largest difference of a group statistic 4.26e-05 of its tolerance (1e-09; for a faulty reference cell plus the float32 rounding of the provisional residual), largest share of affected codes differing by a rounding tie 0.00e+00 (tolerance 1e-03), alarm counts differing beyond the inferences with such a code 0: PASS
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c1: quantization variance of the 8-bit datapath 0.0493 (ratio) and 0.0130 (direct) of sigma(t0)^2
+[2026-12-20 14:27:17 JST] INFO hermes1_m16_c2: quantization variance of the 8-bit datapath 0.0314 (ratio) and 0.0063 (direct) of sigma(t0)^2
+[2026-12-20 14:27:17 JST] INFO hermes2_m16_c1: quantization variance of the 8-bit datapath 0.0668 (ratio) and 0.0241 (direct) of sigma(t0)^2
+[2026-12-20 14:27:17 JST] INFO pcmlike_m16_c1: quantization variance of the 8-bit datapath 0.0555 (ratio) and 0.0329 (direct) of sigma(t0)^2
+[2026-12-20 14:27:17 JST] INFO hermes1_gmin0_m16_c1: quantization variance of the 8-bit datapath 0.0832 (ratio) and 0.0246 (direct) of sigma(t0)^2
+[2026-12-20 14:27:17 JST] INFO R0 hermes1_m16_c1: PASS (theta0 0.959272046024; band counts differing 0)
+[2026-12-20 14:27:17 JST] INFO R0 hermes1_m16_c2: PASS (theta0 1.36324719294; band counts differing 0)
+[2026-12-20 14:27:17 JST] INFO R0 hermes2_m16_c1: PASS (theta0 0.70408878694; band counts differing 0)
+[2026-12-20 14:27:17 JST] INFO R0 pcmlike_m16_c1: PASS (theta0 0.601209224069; band counts differing 0)
+[2026-12-20 14:27:17 JST] INFO R0 hermes1_gmin0_m16_c1: PASS (theta0 0.750155707917; band counts differing 0)
+[2026-12-20 14:27:17 JST] INFO R0 reproduction of the reference band counts: PASS
+[2026-12-20 14:27:17 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 14:27:17 JST] INFO E9.1 run 20261220_1333 complete in 3247.6 s; every number above traces to results/E9.1/20261220_1333

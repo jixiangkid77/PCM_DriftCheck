@@ -1,0 +1,65 @@
+R3 independent check of E5.1 part A, run 20261220_1354 (results/E5.1/20261220_1354)
+written from experiments/E5_1_protocol.md (part A) and the frozen plan; the experiment code is not used
+
+[plan]
+  E5_1_config: slice sigma_nu, m, c; encodings                 0.02, 16, 1; ['a', 'b']  ok
+  E5_1_config: classes and their order                         ['sa0_0', 'sa1_0', 'soft_abs_0.3', 'soft_abs_0.95', 'sign_flip_0']  ok
+  E5_1_config: n_eval, n_trials, fault branch                  500, 20000, 19  ok
+  E5_1_config: bootstrap branch, replicates, level             29, 2000, 0.95  ok
+  E3_config: t/t0 = 10^0 ... 10^8, seed base, FPR0             9 points, 20260821, 0.01  ok
+  E3_config: grid indices of the slice (sigma, m, c)           2, 1, 0  ok
+  E3_1_config: n_cal, N, branches (cal 15/16, eval 25/26)      500, 2000, 15/16, 25/26  ok
+  E1_config: R = C = 128                                       128, 128  ok
+  config.json plan.e51 equals E5_1_config                      all fields  ok
+  sizes used: n_eval, n_cal, N, n_trials, n_boot               500, 500, 2000, 20000, 2000  ok
+
+[files]
+  table.csv columns needed by the check                        encoding, fault, delta, t_rel, theta0, band, fpr, p1, p1_lo, p1_hi, p1_model, n90, n_trials  ok
+  table.csv: one row per (encoding, class, t)                  90 rows, 90 expected, 0 missing  ok
+  records/table.npz: arrays present                            14 arrays, missing []  ok
+  records: t_rel = E3's grid, class labels in the protocol's order 9 t; ['sa0_0', 'sa1_0', 'soft_abs_0.3', 'soft_abs_0.95', 'sign_flip_0']  ok
+  records: hits, trials (classes, t, arrays); cnt (arrays, t, groups) (5, 9, 500), (500, 9, 8)  ok
+
+[encoding a] n_eval 500, n_cal 500, N 2000, K 8, n_trials 20000, n_boot 2000, arrays rebuilt for the hits 500
+  theta0: calibration ensemble, 99 % of |s r| at t0            0.18444833189249038; records 0.18444833189249038, table rel diff 0.0e+00  ok
+  band theta0 rho(t): records and table                        max rel diff 0.0e+00 / 0.0e+00  ok
+  mu_hat(t): r_moments mean for a, 0 for b                     max |diff| 0.0e+00  ok
+  trials per class, t and array (all arrays, regenerated)      22500 values, 0 differ; sum per (class, t) [20000]  ok
+  class arithmetic written here = E5's class_dm                900000 trials of the sample, max |diff| 0.0e+00  ok
+  residuals s r = E3.1's array_stats (first 3 arrays)          3 arrays x 9 t  ok
+  hits per class, t and array, arrays 0 ... 499 (rebuilt)      900000 trials, 12051 hits here vs 12051; 0 of 22500 cells differ  ok
+  fault-free band counts, arrays 0 ... 499 (rebuilt)           36000 values, 0 differ  ok
+  records: 0 <= hits <= trials, 0 <= cnt <= N (all arrays)     hits 0 ... 36, cnt 0 ... 2000  ok
+  p1 = sum of the per-array hits / trials                      45 values, max |diff| 0.0e+00, hits x trials integral True  ok
+  p1 interval: 2000 regenerated array-bootstrap replicates     max rel diff lo 0.0e+00, hi 0.0e+00  ok
+  p1_model: model.predict_p1 at the band                       max rel diff 0.0e+00  ok
+  N90 = ln 0.1 / ln(1 - p1)                                    max rel diff 0.0e+00, 0 infinite  ok
+  fault-free rate = stored band counts / (n_eval N K)          0.0098 ... 0.0178, max rel diff 0.0e+00  ok
+  R0: theta0 = E3.1 (here, records)                            0.18444833189249038, E3.1 0.18444833189249038 (results/E3.1/20261220_0404/counts/a_s0.02_m16_c1_ratio.npz)  ok
+  R0: band = E3.1 f_band                                       max rel diff 0.0e+00  ok
+  R0: band counts of arrays 0 ... 499 = E3.1                   36000 values, 0 differ; rebuilt sample = E3.1 True  ok
+
+[encoding b] n_eval 500, n_cal 500, N 2000, K 8, n_trials 20000, n_boot 2000, arrays rebuilt for the hits 500
+  theta0: calibration ensemble, 99 % of |s r| at t0            0.06946698658168314; records 0.06946698658168314, table rel diff 0.0e+00  ok
+  band theta0 rho(t): records and table                        max rel diff 0.0e+00 / 0.0e+00  ok
+  mu_hat(t): r_moments mean for a, 0 for b                     max |diff| 0.0e+00  ok
+  trials per class, t and array (all arrays, regenerated)      22500 values, 0 differ; sum per (class, t) [20000]  ok
+  class arithmetic written here = E5's class_dm                900000 trials of the sample, max |diff| 0.0e+00  ok
+  residuals s r = E3.1's array_stats (first 3 arrays)          3 arrays x 9 t  ok
+  hits per class, t and array, arrays 0 ... 499 (rebuilt)      900000 trials, 17964 hits here vs 17964; 0 of 22500 cells differ  ok
+  fault-free band counts, arrays 0 ... 499 (rebuilt)           36000 values, 0 differ  ok
+  records: 0 <= hits <= trials, 0 <= cnt <= N (all arrays)     hits 0 ... 25, cnt 0 ... 1943  ok
+  p1 = sum of the per-array hits / trials                      45 values, max |diff| 0.0e+00, hits x trials integral True  ok
+  p1 interval: 2000 regenerated array-bootstrap replicates     max rel diff lo 0.0e+00, hi 0.0e+00  ok
+  p1_model: model.predict_p1 at the band                       max rel diff 0.0e+00  ok
+  N90 = ln 0.1 / ln(1 - p1)                                    max rel diff 0.0e+00, 0 infinite  ok
+  fault-free rate = stored band counts / (n_eval N K)          0.0107 ... 0.0189, max rel diff 0.0e+00  ok
+  R0: theta0 = E3.1 (here, records)                            0.06946698658168314, E3.1 0.06946698658168314 (results/E3.1/20261220_0404/counts/b_s0.02_m16_c1_ratio.npz)  ok
+  R0: band = E3.1 f_band                                       max rel diff 0.0e+00  ok
+  R0: band counts of arrays 0 ... 499 = E3.1                   36000 values, 0 differ; rebuilt sample = E3.1 True  ok
+
+[run]
+  part A lines of the run's log at t0 = table.csv              10 lines, 0 differ (logs/E5.1_20261220_1354.log)  ok
+  input files recorded in config.json unchanged since the run  27 files, 0 differ  ok
+
+PASS: 51 checks ok, 0 mismatches

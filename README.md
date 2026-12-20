@@ -51,6 +51,7 @@ experiments so that every comparison runs on the same code. Each script under
 | E3.2 | `E3_2_ratio_robustness.py` | false-alarm control on the provisional grid: reference cells, a scale-mixture threshold, the check before the ratio scaling and an all-ones probe, against E3.1's band, with two-stage intervals | `20261220_1145` |
 | E4 | `E4_baseline_comparison.py` | the three decision rules against each other | `20260830_0150` |
 | E5 | `E5_fault_class_coverage.py` | coverage by fault class and the sign-flip confusability edge | `20260830_0349` |
+| E5.1 | `E5_1_fault_classes.py` | E5's fault classes on 500 arrays with intervals, and the fault classes of E9.1 under the provisional statistics | `20261220_1354` |
 | E5.2 | `E5_2_sign_reference.py` | the sign reference of encoding c: E5's PCM reference cell against two fixed thresholds and a time-aware threshold, the edge t_c in model and simulation | `20261220_1348` |
 | E6 | `E6_checker_flow.py` | RTL of the digitized checker, bit-true behaviour, area and timing | `20260830_1309` |
 | E6.1 | `E6_1_synth_fix.py` | synthesis of the self-contained checker with the 32-interval band evaluator, area and timing | `20261220_0230` |
@@ -59,6 +60,7 @@ experiments so that every comparison runs on the same code. Each script under
 | E8.1 | `E8_1_transient.py` | exploratory: excess alarms after a fault appears, band vs online estimators | `20261220_0233` |
 | E8.2 | `E8_2_online_hw.py` | RTL, bit-true check and synthesis of the online estimators as a cost reference | `20261220_0233` |
 | E9 | `E9_measured_statistics.py` | the band under measurement-fitted PCM statistics (HERMES one and two devices, the earlier IBM model, RESET at 0) with read noise: law check, false-alarm rates with two-stage intervals, paired contrasts (check G1 against the aihwkit source: `E9_g1_aihwkit.py`, `20261220_0516`) | `20261220_0518` |
+| E9.1 | `E9_1_fault_classes.py` | fault classes of the differential encoding under the measured statistics (devices, rows, bit and word lines, inputs, column readout and ADC, abnormal drift, the reference cell, bridges): detection within a window at a controlled false-alarm rate, the time range of detection and d_min, analog and 8-bit digitized datapaths | `20261220_1333` |
 | E10 | `E10_detection_bound.py` | a bound on detection for every rule that observes the checksum residuals of one read state (row law from sampled devices), d_min(t), and what a pre-fault reference, two read states and design measures change (check G1 against simulated rows) | `20261220_0851` |
 | E11 | `E11_false_alarm_control.py` | false-alarm control under the measured statistics: reference cells, a scale-mixture threshold, the check before the ratio scaling, input-normalized and per-group bands, predicted, measured and probed group means, a digital checksum; two read-noise treatments, a fresh ensemble for the primary claims, a law-mismatch variant, detection of four faults, overhead | `20261220_1107` |
 
