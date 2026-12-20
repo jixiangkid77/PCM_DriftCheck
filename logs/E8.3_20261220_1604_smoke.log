@@ -1,0 +1,69 @@
+[2026-12-20 16:04:34 JST] INFO E8.3 run 20261220_1604_smoke starting (smoke=True, 2 configurations, 20 rules, 2 readouts, 10 faults)
+[2026-12-20 16:04:38 JST] INFO config b_s0.02_m16_c1: theta0 0.0662881, theta_probe 0.0346909, k_C 2.3236, ewma k {'ewma_g6': 2.35623, 'ewma_g10': 2.3271, 'ewma_p6': 2.45761, 'ewma_p10': 2.45232}, h {'k=0.35': 4.40542, 'k=1': 1.87852}, theta(t) ratio [0.06629, 0.2173, 0.42195, 0.84458, 1.84196], direct [0.06629, 0.19797, 0.3428, 0.55542, 0.77115], FS 28.641
+[2026-12-20 16:04:39 JST] INFO config b_s0.02_m16_c1, t/t0 1 done (1.5 s)
+[2026-12-20 16:04:40 JST] INFO config b_s0.02_m16_c1, t/t0 10 done (0.4 s)
+[2026-12-20 16:04:40 JST] INFO config b_s0.02_m16_c1, t/t0 100 done (0.3 s)
+[2026-12-20 16:04:41 JST] INFO config b_s0.02_m16_c1, t/t0 10000 done (1.4 s)
+[2026-12-20 16:04:42 JST] INFO config b_s0.02_m16_c1, t/t0 1e+08 done (0.2 s)
+[2026-12-20 16:04:42 JST] INFO config b_s0.02_m16_c1: largest upper bound of the false-alarm rate: exact6/ratio 0.7632, exact6/direct 0.4822, exact8/ratio 0.9365, exact8/direct 0.8540, exact10/ratio 0.9844, exact10/direct 0.9627, const_t0/ratio 0.9261, const_t0/direct 0.8328, const_eol/ratio 0.0489, const_eol/direct 0.0084, const_age/ratio 0.0489, const_age/direct 0.0327, const_age_prev/ratio 0.4029, const_age_prev/direct 0.3564, const_age_next/ratio 0.0489, const_age_next/direct 0.0084, band/ratio 0.0728, band/direct 0.0327, band_g/ratio 0.1583, band_g/direct 0.1034, band_g_add/ratio 0.0610, band_g_add/direct 0.0206, probe/ratio 0.0442, probe/direct 0.0121, ewma_g6/ratio 0.0135, ewma_g6/direct 0.0135, ewma_g10/ratio 0.0135, ewma_g10/direct 0.0135, ewma_p6/ratio 0.0196, ewma_p6/direct 0.0196, ewma_p10/ratio 0.0197, ewma_p10/direct 0.0197, cusum_t0/ratio 0.9322, cusum_t0/direct 0.8512, cusum_band/ratio 0.2420, cusum_band/direct 0.2180, cusum_probe/ratio 0.0307, cusum_probe/direct 0.0131, cusum_probe_k1/ratio 0.0450, cusum_probe_k1/direct 0.0126; cells exact True, factors inside the stored cells True; identities at t0 True; CUSUM grid against direct runs: largest relative difference 0.0162; 8.2 s
+[2026-12-20 16:04:44 JST] INFO config b_s0.02_m16_c1_eval12: theta0 0.0662881, theta_probe 0.0346909, k_C 2.3236, ewma k {'ewma_g6': 2.35623, 'ewma_g10': 2.3271, 'ewma_p6': 2.45761, 'ewma_p10': 2.45232}, h {'k=0.35': 4.40542, 'k=1': 1.87852}, theta(t) ratio [0.06629, 0.2173, 0.42195, 0.84458, 1.84196], direct [0.06629, 0.19797, 0.3428, 0.55542, 0.77115], FS 28.641
+[2026-12-20 16:04:45 JST] INFO config b_s0.02_m16_c1_eval12, t/t0 1 done (1.7 s)
+[2026-12-20 16:04:46 JST] INFO config b_s0.02_m16_c1_eval12, t/t0 10 done (0.2 s)
+[2026-12-20 16:04:46 JST] INFO config b_s0.02_m16_c1_eval12, t/t0 100 done (0.2 s)
+[2026-12-20 16:04:47 JST] INFO config b_s0.02_m16_c1_eval12, t/t0 10000 done (1.5 s)
+[2026-12-20 16:04:48 JST] INFO config b_s0.02_m16_c1_eval12, t/t0 1e+08 done (0.2 s)
+[2026-12-20 16:04:48 JST] INFO config b_s0.02_m16_c1_eval12: largest upper bound of the false-alarm rate: exact6/ratio 0.7370, exact6/direct 0.4993, exact8/ratio 0.9310, exact8/direct 0.8554, exact10/ratio 0.9829, exact10/direct 0.9639, const_t0/ratio 0.9196, const_t0/direct 0.8308, const_eol/ratio 0.0117, const_eol/direct 0.0228, const_age/ratio 0.0178, const_age/direct 0.0228, const_age_prev/ratio 0.4135, const_age_prev/direct 0.3712, const_age_next/ratio 0.0117, const_age_next/direct 0.0228, band/ratio 0.0297, band/direct 0.0357, band_g/ratio 0.1057, band_g/direct 0.1199, band_g_add/ratio 0.0231, band_g_add/direct 0.0355, probe/ratio 0.0327, probe/direct 0.0143, ewma_g6/ratio 0.0118, ewma_g6/direct 0.0118, ewma_g10/ratio 0.0116, ewma_g10/direct 0.0116, ewma_p6/ratio 0.0222, ewma_p6/direct 0.0222, ewma_p10/ratio 0.0222, ewma_p10/direct 0.0222, cusum_t0/ratio 0.9223, cusum_t0/direct 0.8449, cusum_band/ratio 0.2026, cusum_band/direct 0.2189, cusum_probe/ratio 0.0240, cusum_probe/direct 0.0140, cusum_probe_k1/ratio 0.0334, cusum_probe_k1/direct 0.0143; cells exact True, factors inside the stored cells True; identities at t0 True; CUSUM grid against direct runs: largest relative difference 0.0076; 5.3 s
+[2026-12-20 16:04:49 JST] INFO written: fpr.csv (400 rows), contrasts.csv (760), detection.csv (2160), det_contrasts.csv (2160), calibration.csv (44), primary.csv (7)
+[2026-12-20 16:04:49 JST] INFO budget criterion, exact6 / ratio (largest upper bound over t <= 0.015, eval_only): none; rate at the last time point 0.02/0: 0.7113, 0.02/12: 0.6944
+[2026-12-20 16:04:49 JST] INFO budget criterion, exact6 / direct (largest upper bound over t <= 0.015, eval_only): none; rate at the last time point 0.02/0: 0.4558, 0.02/12: 0.4491
+[2026-12-20 16:04:49 JST] INFO budget criterion, exact8 / ratio (largest upper bound over t <= 0.015, eval_only): none; rate at the last time point 0.02/0: 0.9215, 0.02/12: 0.9173
+[2026-12-20 16:04:49 JST] INFO budget criterion, exact8 / direct (largest upper bound over t <= 0.015, eval_only): none; rate at the last time point 0.02/0: 0.8365, 0.02/12: 0.8299
+[2026-12-20 16:04:49 JST] INFO budget criterion, exact10 / ratio (largest upper bound over t <= 0.015, eval_only): none; rate at the last time point 0.02/0: 0.9801, 0.02/12: 0.9794
+[2026-12-20 16:04:49 JST] INFO budget criterion, exact10 / direct (largest upper bound over t <= 0.015, eval_only): none; rate at the last time point 0.02/0: 0.9578, 0.02/12: 0.9571
+[2026-12-20 16:04:49 JST] INFO budget criterion, const_t0 / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.9068, 0.02/12: 0.9014
+[2026-12-20 16:04:49 JST] INFO budget criterion, const_t0 / direct (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.8058, 0.02/12: 0.7994
+[2026-12-20 16:04:49 JST] INFO budget criterion, const_eol / ratio (largest upper bound over t <= 0.015, two_stage): 0.02/12; rate at the last time point 0.02/0: 0.0149, 0.02/12: 0.0018
+[2026-12-20 16:04:49 JST] INFO budget criterion, const_eol / direct (largest upper bound over t <= 0.015, two_stage): 0.02/0; rate at the last time point 0.02/0: 0.0024, 0.02/12: 0.0070
+[2026-12-20 16:04:49 JST] INFO budget criterion, const_age / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0149, 0.02/12: 0.0018
+[2026-12-20 16:04:49 JST] INFO budget criterion, const_age / direct (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0024, 0.02/12: 0.0070
+[2026-12-20 16:04:49 JST] INFO budget criterion, const_age_prev / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.1807, 0.02/12: 0.1483
+[2026-12-20 16:04:49 JST] INFO budget criterion, const_age_prev / direct (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0406, 0.02/12: 0.0427
+[2026-12-20 16:04:49 JST] INFO budget criterion, const_age_next / ratio (largest upper bound over t <= 0.015, two_stage): 0.02/12; rate at the last time point 0.02/0: 0.0149, 0.02/12: 0.0018
+[2026-12-20 16:04:49 JST] INFO budget criterion, const_age_next / direct (largest upper bound over t <= 0.015, two_stage): 0.02/0; rate at the last time point 0.02/0: 0.0024, 0.02/12: 0.0070
+[2026-12-20 16:04:49 JST] INFO budget criterion, band / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0289, 0.02/12: 0.0075
+[2026-12-20 16:04:49 JST] INFO budget criterion, band / direct (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0111, 0.02/12: 0.0155
+[2026-12-20 16:04:49 JST] INFO budget criterion, band_g / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.1009, 0.02/12: 0.0622
+[2026-12-20 16:04:49 JST] INFO budget criterion, band_g / direct (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0806, 0.02/12: 0.0916
+[2026-12-20 16:04:49 JST] INFO budget criterion, band_g_add / ratio (largest upper bound over t <= 0.015, eval_only): none; rate at the last time point 0.02/0: 0.0289, 0.02/12: 0.0076
+[2026-12-20 16:04:49 JST] INFO budget criterion, band_g_add / direct (largest upper bound over t <= 0.015, eval_only): none; rate at the last time point 0.02/0: 0.0112, 0.02/12: 0.0156
+[2026-12-20 16:04:49 JST] INFO budget criterion, probe / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0233, 0.02/12: 0.0197
+[2026-12-20 16:04:49 JST] INFO budget criterion, probe / direct (largest upper bound over t <= 0.015, two_stage): 0.02/0, 0.02/12; rate at the last time point 0.02/0: 0.0091, 0.02/12: 0.0115
+[2026-12-20 16:04:49 JST] INFO budget criterion, ewma_g6 / ratio (largest upper bound over t <= 0.015, two_stage): 0.02/0, 0.02/12; rate at the last time point 0.02/0: 0.0092, 0.02/12: 0.0099
+[2026-12-20 16:04:49 JST] INFO budget criterion, ewma_g6 / direct (largest upper bound over t <= 0.015, two_stage): 0.02/0, 0.02/12; rate at the last time point 0.02/0: 0.0092, 0.02/12: 0.0099
+[2026-12-20 16:04:49 JST] INFO budget criterion, ewma_g10 / ratio (largest upper bound over t <= 0.015, two_stage): 0.02/0, 0.02/12; rate at the last time point 0.02/0: 0.0093, 0.02/12: 0.0098
+[2026-12-20 16:04:49 JST] INFO budget criterion, ewma_g10 / direct (largest upper bound over t <= 0.015, two_stage): 0.02/0, 0.02/12; rate at the last time point 0.02/0: 0.0093, 0.02/12: 0.0098
+[2026-12-20 16:04:49 JST] INFO budget criterion, ewma_p6 / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0091, 0.02/12: 0.0111
+[2026-12-20 16:04:49 JST] INFO budget criterion, ewma_p6 / direct (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0091, 0.02/12: 0.0111
+[2026-12-20 16:04:49 JST] INFO budget criterion, ewma_p10 / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0094, 0.02/12: 0.0110
+[2026-12-20 16:04:49 JST] INFO budget criterion, ewma_p10 / direct (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0094, 0.02/12: 0.0110
+[2026-12-20 16:04:49 JST] INFO budget criterion, cusum_t0 / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.9139, 0.02/12: 0.9069
+[2026-12-20 16:04:49 JST] INFO budget criterion, cusum_t0 / direct (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.8287, 0.02/12: 0.8199
+[2026-12-20 16:04:49 JST] INFO budget criterion, cusum_band / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.1940, 0.02/12: 0.1703
+[2026-12-20 16:04:49 JST] INFO budget criterion, cusum_band / direct (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.1917, 0.02/12: 0.1875
+[2026-12-20 16:04:49 JST] INFO budget criterion, cusum_probe / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0177, 0.02/12: 0.0145
+[2026-12-20 16:04:49 JST] INFO budget criterion, cusum_probe / direct (largest upper bound over t <= 0.015, two_stage): 0.02/0, 0.02/12; rate at the last time point 0.02/0: 0.0106, 0.02/12: 0.0113
+[2026-12-20 16:04:49 JST] INFO budget criterion, cusum_probe_k1 / ratio (largest upper bound over t <= 0.015, two_stage): none; rate at the last time point 0.02/0: 0.0239, 0.02/12: 0.0200
+[2026-12-20 16:04:49 JST] INFO budget criterion, cusum_probe_k1 / direct (largest upper bound over t <= 0.015, two_stage): 0.02/0, 0.02/12; rate at the last time point 0.02/0: 0.0095, 0.02/12: 0.0110
+[2026-12-20 16:04:49 JST] INFO primary claim P1, both (equal at t0), cusum_probe (onset) minus probe (onset), t/t0 1: window power at n = 10, data_offset_0.3 +0.09958 [+0.09190, +0.10780], p 0.0050, Holm 0.0350 (eval_only_thresholds_fixed)
+[2026-12-20 16:04:49 JST] INFO primary claim P2, ratio, cusum_probe minus band, t/t0 1e+08: false-alarm rate +0.00694 [-0.00419, +0.01720], p 0.1507, Holm 0.6027 (two_stage)
+[2026-12-20 16:04:49 JST] INFO primary claim P3, ratio, band_g_add minus band, t/t0 1e+08: false-alarm rate +0.00003 [-0.00447, +0.00681], p 0.8201, Holm 1.0000 (eval_only_for_band_g_add)
+[2026-12-20 16:04:49 JST] INFO primary claim P4, ratio, const_age minus band, t/t0 1e+08: false-alarm rate -0.00576 [-0.01761, +0.00107], p 0.1092, Holm 0.5458 (two_stage)
+[2026-12-20 16:04:49 JST] INFO primary claim P2, direct, cusum_probe minus band, t/t0 1e+08: false-alarm rate -0.00420 [-0.02228, +0.00677], p 0.6884, Holm 1.0000 (two_stage)
+[2026-12-20 16:04:49 JST] INFO primary claim P3, direct, band_g_add minus band, t/t0 1e+08: false-alarm rate +0.00010 [-0.00670, +0.00933], p 0.8200, Holm 1.0000 (eval_only_for_band_g_add)
+[2026-12-20 16:04:49 JST] INFO primary claim P4, direct, const_age minus band, t/t0 1e+08: false-alarm rate -0.00847 [-0.02083, +0.00128], p 0.0752, Holm 0.4514 (two_stage)
+[2026-12-20 16:04:49 JST] INFO primary claims: 7 of 7 present with finite values: PASS
+[2026-12-20 16:04:49 JST] INFO R2 stored cells exact at every rule's threshold, every replicate threshold inside the cells and the h grid, the interpolated CUSUM counts within 0.02 of direct runs (largest 0.0162): PASS
+[2026-12-20 16:04:49 JST] INFO R0 identities at t0 (const_t0 = const_age = band, band_g = band_g_add, the CUSUM rules with k = 0.35): PASS
+[2026-12-20 16:04:49 JST] INFO R0 reproduction of E3.2 and E3.1: not applicable to a smoke run
+[2026-12-20 16:04:49 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 16:04:49 JST] INFO E8.3 run 20261220_1604_smoke complete in 15.1 s; every number above traces to results/E8.3/20261220_1604_smoke

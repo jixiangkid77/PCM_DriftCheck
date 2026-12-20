@@ -1,0 +1,4 @@
+trials 2000, evaluation arrays 500, arrays holding trials 490
+primary.csv: diff 0.1035138522, interval [0.1020078883, 0.1047333401], p 0.0007458508462
+jackknife over every evaluation array (500): diff 0.1035138522, interval [0.1020078883, 0.1047333401], p 0.0007458500418
+jackknife over arrays holding trials (490): diff 0.1035138522, interval [0.1020078883, 0.1047333401], p 0.0007458508462
