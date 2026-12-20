@@ -1,0 +1,150 @@
+[2026-12-20 08:45:25 JST] INFO E10 run 20261220_0845_smoke starting (smoke=True, 34 jobs)
+[2026-12-20 08:45:27 JST] INFO case hermes1 design m16_c1 one_read t/t0 1: grid 4096 x 0.00136, median row spread 0.05428; 2.4 s
+[2026-12-20 08:45:31 JST] INFO case hermes1 design m16_c1 one_read t/t0 10: grid 8192 x 0.00117, median row spread 0.04662; 6.5 s
+[2026-12-20 08:45:36 JST] INFO case hermes1 design m16_c1 one_read t/t0 100: grid 8192 x 0.00103, median row spread 0.04117; 10.8 s
+[2026-12-20 08:45:36 JST] INFO case hermes1 design m16_c1 no_read t/t0 1: grid 4096 x 0.00129, median row spread 0.05142; 11.4 s
+[2026-12-20 08:45:37 JST] INFO case hermes1 design m16_c1 no_read t/t0 10: grid 4096 x 0.0011, median row spread 0.04406; 12.1 s
+[2026-12-20 08:45:37 JST] INFO case hermes1 design m16_c1 no_read t/t0 100: grid 4096 x 0.000973, median row spread 0.03893; 12.8 s
+[2026-12-20 08:45:41 JST] INFO case hermes2 design m16_c1 one_read t/t0 1: grid 8192 x 0.00101, median row spread 0.04023; 3.1 s
+[2026-12-20 08:45:44 JST] INFO case hermes2 design m16_c1 one_read t/t0 10: grid 8192 x 0.000867, median row spread 0.0347; 6.7 s
+[2026-12-20 08:45:49 JST] INFO case hermes2 design m16_c1 one_read t/t0 100: grid 8192 x 0.000772, median row spread 0.03089; 11.6 s
+[2026-12-20 08:45:50 JST] INFO case hermes2 design m16_c1 no_read t/t0 1: grid 4096 x 0.00094, median row spread 0.03759; 12.3 s
+[2026-12-20 08:45:50 JST] INFO case hermes2 design m16_c1 no_read t/t0 10: grid 4096 x 0.000803, median row spread 0.03211; 12.9 s
+[2026-12-20 08:45:51 JST] INFO case hermes2 design m16_c1 no_read t/t0 100: grid 4096 x 0.000711, median row spread 0.02844; 13.6 s
+[2026-12-20 08:45:54 JST] INFO case pcmlike design m16_c1 one_read t/t0 1: grid 8192 x 0.000871, median row spread 0.03483; 3.1 s
+[2026-12-20 08:45:57 JST] INFO case pcmlike design m16_c1 one_read t/t0 10: grid 8192 x 0.000797, median row spread 0.0319; 6.4 s
+[2026-12-20 08:46:01 JST] INFO case pcmlike design m16_c1 one_read t/t0 100: grid 8192 x 0.000758, median row spread 0.03031; 10.4 s
+[2026-12-20 08:46:05 JST] INFO case pcmlike design m16_c1 one_read t/t0 1000: grid 8192 x 0.000736, median row spread 0.02945; 14.1 s
+[2026-12-20 08:46:06 JST] INFO case pcmlike design m16_c1 no_read t/t0 1: grid 4096 x 0.00065, median row spread 0.02601; 14.7 s
+[2026-12-20 08:46:07 JST] INFO case pcmlike design m16_c1 no_read t/t0 10: grid 4096 x 0.000589, median row spread 0.02357; 15.5 s
+[2026-12-20 08:46:07 JST] INFO case pcmlike design m16_c1 no_read t/t0 100: grid 4096 x 0.000571, median row spread 0.02284; 16.3 s
+[2026-12-20 08:46:08 JST] INFO case pcmlike design m16_c1 no_read t/t0 1000: grid 4096 x 0.000573, median row spread 0.02292; 17.1 s
+[2026-12-20 08:46:12 JST] INFO case hermes1_gmin0 design m16_c1 one_read t/t0 1: grid 8192 x 0.000998, median row spread 0.03991; 3.9 s
+[2026-12-20 08:46:16 JST] INFO case hermes1_gmin0 design m16_c1 one_read t/t0 10: grid 8192 x 0.000858, median row spread 0.03433; 8.0 s
+[2026-12-20 08:46:21 JST] INFO case hermes1_gmin0 design m16_c1 one_read t/t0 100: grid 8192 x 0.000761, median row spread 0.03043; 13.0 s
+[2026-12-20 08:46:22 JST] INFO case hermes1_gmin0 design m16_c1 no_read t/t0 1: grid 8192 x 0.000938, median row spread 0.03752; 13.9 s
+[2026-12-20 08:46:23 JST] INFO case hermes1_gmin0 design m16_c1 no_read t/t0 10: grid 8192 x 0.000803, median row spread 0.03214; 14.9 s
+[2026-12-20 08:46:24 JST] INFO case hermes1_gmin0 design m16_c1 no_read t/t0 100: grid 8192 x 0.000711, median row spread 0.02843; 15.9 s
+[2026-12-20 08:46:43 JST] INFO case prov_s0.005 design m16_c1 one_read t/t0 1: grid 32768 x 9.02e-05, median row spread 0.00361; 19.0 s
+[2026-12-20 08:47:04 JST] INFO case prov_s0.005 design m16_c1 one_read t/t0 10000: grid 32768 x 0.000153, median row spread 0.006126; 40.4 s
+[2026-12-20 08:47:25 JST] INFO case prov_s0.005 design m16_c1 one_read t/t0 1e+08: grid 32768 x 0.000196, median row spread 0.007828; 60.9 s
+[2026-12-20 08:47:42 JST] INFO case prov_s0.01 design m16_c1 one_read t/t0 1: grid 32768 x 9.02e-05, median row spread 0.00361; 17.4 s
+[2026-12-20 08:47:52 JST] INFO case prov_s0.01 design m16_c1 one_read t/t0 10000: grid 16384 x 0.000278, median row spread 0.01111; 27.4 s
+[2026-12-20 08:48:01 JST] INFO case prov_s0.01 design m16_c1 one_read t/t0 1e+08: grid 16384 x 0.000379, median row spread 0.01518; 36.5 s
+[2026-12-20 08:48:19 JST] INFO case prov_s0.02 design m16_c1 one_read t/t0 1: grid 32768 x 9.02e-05, median row spread 0.00361; 17.9 s
+[2026-12-20 08:48:30 JST] INFO case prov_s0.02 design m16_c1 one_read t/t0 10000: grid 16384 x 0.000501, median row spread 0.02005; 28.7 s
+[2026-12-20 08:48:41 JST] INFO case prov_s0.02 design m16_c1 one_read t/t0 1e+08: grid 16384 x 0.000703, median row spread 0.02813; 39.0 s
+[2026-12-20 08:49:00 JST] INFO case prov_s0.04 design m16_c1 one_read t/t0 1: grid 32768 x 9.02e-05, median row spread 0.00361; 19.2 s
+[2026-12-20 08:49:07 JST] INFO case prov_s0.04 design m16_c1 one_read t/t0 10000: grid 8192 x 0.000866, median row spread 0.03463; 26.3 s
+[2026-12-20 08:49:14 JST] INFO case prov_s0.04 design m16_c1 one_read t/t0 1e+08: grid 8192 x 0.00114, median row spread 0.04567; 33.4 s
+[2026-12-20 08:49:15 JST] INFO case hermes1 design m16_c2 one_read t/t0 1: grid 4096 x 0.00189, median row spread 0.07562; 0.9 s
+[2026-12-20 08:49:16 JST] INFO case hermes1 design m16_c2 one_read t/t0 10: grid 4096 x 0.00165, median row spread 0.06595; 1.8 s
+[2026-12-20 08:49:17 JST] INFO case hermes1 design m16_c2 one_read t/t0 100: grid 4096 x 0.00148, median row spread 0.05925; 2.7 s
+[2026-12-20 08:49:17 JST] INFO case hermes1 design m16_c3 one_read t/t0 1: grid 4096 x 0.00246, median row spread 0.09823; 0.8 s
+[2026-12-20 08:49:18 JST] INFO case hermes1 design m16_c3 one_read t/t0 10: grid 4096 x 0.00217, median row spread 0.08681; 1.7 s
+[2026-12-20 08:49:19 JST] INFO case hermes1 design m16_c3 one_read t/t0 100: grid 4096 x 0.00196, median row spread 0.07855; 2.6 s
+[2026-12-20 08:49:20 JST] INFO case hermes1 design m1_c1 one_read t/t0 1: grid 4096 x 0.00309, median row spread 0.1238; 1.0 s
+[2026-12-20 08:49:21 JST] INFO case hermes1 design m1_c1 one_read t/t0 10: grid 4096 x 0.00272, median row spread 0.1088; 2.2 s
+[2026-12-20 08:49:23 JST] INFO case hermes1 design m1_c1 one_read t/t0 100: grid 4096 x 0.00244, median row spread 0.09747; 3.3 s
+[2026-12-20 08:49:23 JST] INFO case hermes1 design m2_c1 one_read t/t0 1: grid 4096 x 0.00242, median row spread 0.0967; 0.9 s
+[2026-12-20 08:49:24 JST] INFO case hermes1 design m2_c1 one_read t/t0 10: grid 4096 x 0.00217, median row spread 0.08684; 1.8 s
+[2026-12-20 08:49:25 JST] INFO case hermes1 design m2_c1 one_read t/t0 100: grid 4096 x 0.00199, median row spread 0.07945; 2.7 s
+[2026-12-20 08:49:26 JST] INFO case hermes1 design m4_c1 one_read t/t0 1: grid 4096 x 0.00193, median row spread 0.07722; 1.0 s
+[2026-12-20 08:49:27 JST] INFO case hermes1 design m4_c1 one_read t/t0 10: grid 4096 x 0.0017, median row spread 0.06803; 2.0 s
+[2026-12-20 08:49:28 JST] INFO case hermes1 design m4_c1 one_read t/t0 100: grid 4096 x 0.00153, median row spread 0.06139; 2.8 s
+[2026-12-20 08:49:29 JST] INFO case hermes1 design m8_c1 one_read t/t0 1: grid 4096 x 0.00158, median row spread 0.063; 0.7 s
+[2026-12-20 08:49:30 JST] INFO case hermes1 design m8_c1 one_read t/t0 10: grid 8192 x 0.00137, median row spread 0.05489; 1.7 s
+[2026-12-20 08:49:31 JST] INFO case hermes1 design m8_c1 one_read t/t0 100: grid 8192 x 0.00123, median row spread 0.04914; 2.6 s
+[2026-12-20 08:49:32 JST] INFO case hermes1 design m32_c1 one_read t/t0 1: grid 8192 x 0.00118, median row spread 0.04704; 1.4 s
+[2026-12-20 08:49:34 JST] INFO case hermes1 design m32_c1 one_read t/t0 10: grid 8192 x 0.001, median row spread 0.04013; 2.9 s
+[2026-12-20 08:49:35 JST] INFO case hermes1 design m32_c1 one_read t/t0 100: grid 8192 x 0.000883, median row spread 0.0353; 4.5 s
+[2026-12-20 08:49:36 JST] INFO case hermes1 design m16_c1_k2 one_read t/t0 1: grid 8192 x 0.00103, median row spread 0.04123; 1.1 s
+[2026-12-20 08:49:37 JST] INFO case hermes1 design m16_c1_k2 one_read t/t0 10: grid 8192 x 0.000892, median row spread 0.0357; 2.1 s
+[2026-12-20 08:49:38 JST] INFO case hermes1 design m16_c1_k2 one_read t/t0 100: grid 8192 x 0.000797, median row spread 0.03187; 3.2 s
+[2026-12-20 08:49:40 JST] INFO case hermes1 design m16_c1_k4 one_read t/t0 1: grid 8192 x 0.000825, median row spread 0.033; 1.1 s
+[2026-12-20 08:49:41 JST] INFO case hermes1 design m16_c1_k4 one_read t/t0 10: grid 8192 x 0.000722, median row spread 0.0289; 2.2 s
+[2026-12-20 08:49:42 JST] INFO case hermes1 design m16_c1_k4 one_read t/t0 100: grid 8192 x 0.00065, median row spread 0.02599; 3.3 s
+[2026-12-20 08:49:43 JST] INFO case hermes1 design m16_c1_k8 one_read t/t0 1: grid 8192 x 0.000704, median row spread 0.02814; 1.1 s
+[2026-12-20 08:49:44 JST] INFO case hermes1 design m16_c1_k8 one_read t/t0 10: grid 8192 x 0.000623, median row spread 0.02494; 2.3 s
+[2026-12-20 08:49:45 JST] INFO case hermes1 design m16_c1_k8 one_read t/t0 100: grid 8192 x 0.000568, median row spread 0.02272; 3.5 s
+[2026-12-20 08:49:46 JST] INFO case hermes1 design m16_c1_digital one_read t/t0 1: grid 8192 x 0.00055, median row spread 0.02201; 0.9 s
+[2026-12-20 08:49:47 JST] INFO case hermes1 design m16_c1_digital one_read t/t0 10: grid 8192 x 0.000499, median row spread 0.01997; 1.9 s
+[2026-12-20 08:49:48 JST] INFO case hermes1 design m16_c1_digital one_read t/t0 100: grid 8192 x 0.000466, median row spread 0.01863; 2.9 s
+[2026-12-20 08:49:49 JST] INFO case hermes1 design m1_c1_digital one_read t/t0 1: grid 4096 x 0.00219, median row spread 0.08753; 0.8 s
+[2026-12-20 08:49:50 JST] INFO case hermes1 design m1_c1_digital one_read t/t0 10: grid 4096 x 0.00192, median row spread 0.07695; 1.6 s
+[2026-12-20 08:49:51 JST] INFO case hermes1 design m1_c1_digital one_read t/t0 100: grid 4096 x 0.00172, median row spread 0.06892; 2.3 s
+[2026-12-20 08:49:56 JST] INFO check hermes1 m16_c1 one_read: 3 time points; 5.8 s
+[2026-12-20 08:50:03 JST] INFO check hermes2 m16_c1 one_read: 3 time points; 6.2 s
+[2026-12-20 08:50:11 JST] INFO check pcmlike m16_c1 one_read: 4 time points; 8.8 s
+[2026-12-20 08:50:18 JST] INFO check hermes1_gmin0 m16_c1 one_read: 3 time points; 6.8 s
+[2026-12-20 08:50:35 JST] INFO check prov_s0.02 m16_c1 one_read: 3 time points; 17.0 s
+[2026-12-20 08:50:49 JST] INFO check prov_s0.04 m16_c1 one_read: 3 time points; 14.4 s
+[2026-12-20 08:50:51 JST] INFO check hermes1 m1_c1 one_read: 3 time points; 1.2 s
+[2026-12-20 08:50:52 JST] INFO check hermes1 m4_c1 one_read: 3 time points; 1.6 s
+[2026-12-20 08:50:54 JST] INFO check hermes1 m16_c3 one_read: 3 time points; 1.8 s
+[2026-12-20 08:50:56 JST] INFO check hermes1 m16_c1_k4 one_read: 3 time points; 2.4 s
+[2026-12-20 08:50:59 JST] INFO check hermes1 m16_c1_digital one_read: 3 time points; 2.2 s
+[2026-12-20 08:51:00 JST] INFO check hermes1 m1_c1_digital one_read: 3 time points; 1.1 s
+[2026-12-20 08:51:04 JST] INFO check hermes1 m16_c1 no_read: 3 time points; 4.4 s
+[2026-12-20 08:51:20 JST] INFO table spacing: 8 points; 15.4 s
+[2026-12-20 08:51:20 JST] INFO written: known.csv (1136 rows), alpha.csv (710), obs.csv (580), dmin.csv (142), stuck.csv (200), reference.csv (116), design.csv (72), sigma_rows.csv (61), check.csv (40), conv.csv (40)
+[2026-12-20 08:51:20 JST] INFO hermes1, data device, one read state: bound at full scale 0.081/0.110/0.147 (Gaussian 0.080/0.113/0.153); d_min 3.5/3.05/2.68 (Gaussian 3.61/3.12/2.76; 1 inference 154/133/117; 20 inferences 9.12/7.86/6.95), over t/t0 = 1..100
+[2026-12-20 08:51:20 JST] INFO hermes2, data device, one read state: bound at full scale 0.162/0.232/0.302 (Gaussian 0.162/0.234/0.310); d_min 2.57/2.21/1.98 (Gaussian 2.65/2.29/2.03; 1 inference 114/98.6/87.5; 20 inferences 6.7/5.77/5.12), over t/t0 = 1..100
+[2026-12-20 08:51:20 JST] INFO pcmlike, data device, one read state: bound at full scale 0.221/0.269/0.299/0.308 (Gaussian 0.218/0.271/0.310/0.335); d_min 2.15/1.98/1.9/1.86 (Gaussian 2.23/2.05/1.95/1.89; 1 inference 103/94.6/89.8/87; 20 inferences 5.73/5.25/4.98/4.83), over t/t0 = 1..1e+03
+[2026-12-20 08:51:20 JST] INFO hermes1_gmin0, data device, one read state: bound at full scale 0.188/0.268/0.344 (Gaussian 0.196/0.278/0.358); d_min 2.75/2.38/2.13 (Gaussian 2.87/2.49/2.23; 1 inference 103/89.4/79.5; 20 inferences 6.86/5.93/5.27), over t/t0 = 1..100
+[2026-12-20 08:51:20 JST] INFO prov_s0.005, data device, one read state: bound at full scale 1.000/1.000/0.999 (Gaussian 1.000/0.999/0.997); d_min 0.253/0.421/0.534 (Gaussian 0.266/0.439/0.552; 1 inference 10.5/17.3/21.9; 20 inferences 0.651/1.07/1.35), over t/t0 = 1..1e+08
+[2026-12-20 08:51:20 JST] INFO prov_s0.01, data device, one read state: bound at full scale 1.000/0.978/0.886 (Gaussian 1.000/0.965/0.867); d_min 0.252/0.759/1.03 (Gaussian 0.266/0.798/1.07; 1 inference 11.4/34.1/45.8; 20 inferences 0.649/1.94/2.62), over t/t0 = 1..1e+08
+[2026-12-20 08:51:20 JST] INFO prov_s0.02, data device, one read state: bound at full scale 1.000/0.654/0.383 (Gaussian 1.000/0.639/0.375); d_min 0.254/1.42/1.95 (Gaussian 0.266/1.5/2.02; 1 inference 10.7/59.8/81.1; 20 inferences 0.648/3.62/4.9), over t/t0 = 1..1e+08
+[2026-12-20 08:51:20 JST] INFO prov_s0.04, data device, one read state: bound at full scale 1.000/0.252/0.139 (Gaussian 1.000/0.227/0.118); d_min 0.253/2.38/3.16 (Gaussian 0.266/2.61/3.47; 1 inference 11.3/110/147; 20 inferences 0.65/6.29/8.35), over t/t0 = 1..1e+08
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1 one_read t/t0 1: tails 0.00527/0.00430 (0.005), 0.000977/0.000781 (0.0005); most powerful test: false-alarm rate 0.00937 (alpha 0.01), 0.00156 (alpha 0.001); power 0.0820 (computed 0.0819); checksum pos g min 0.1278 (computed 0.1274); data pos g max 0.0883 (computed 0.0860): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1 one_read t/t0 10: tails 0.00586/0.00410 (0.005), 0.000781/0.000586 (0.0005); most powerful test: false-alarm rate 0.01009 (alpha 0.01), 0.00098 (alpha 0.001); power 0.1097 (computed 0.1129); checksum pos g min 0.1079 (computed 0.1097); data pos g max 0.1174 (computed 0.1168): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1 one_read t/t0 100: tails 0.00625/0.00566 (0.005), 0.000977/0.000977 (0.0005); most powerful test: false-alarm rate 0.01253 (alpha 0.01), 0.00234 (alpha 0.001); power 0.1517 (computed 0.1447); checksum pos g min 0.0862 (computed 0.0859); data pos g max 0.1520 (computed 0.1494): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes2 m16_c1 one_read t/t0 1: tails 0.00527/0.00566 (0.005), 0.000586/0.000195 (0.0005); most powerful test: false-alarm rate 0.01074 (alpha 0.01), 0.00078 (alpha 0.001); power 0.1618 (computed 0.1585); checksum pos g min 0.2074 (computed 0.2094); data pos g max 0.1472 (computed 0.1486): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes2 m16_c1 one_read t/t0 10: tails 0.00469/0.00371 (0.005), 0.000586/0.000391 (0.0005); most powerful test: false-alarm rate 0.00859 (alpha 0.01), 0.00098 (alpha 0.001); power 0.2134 (computed 0.2245); checksum pos g min 0.1789 (computed 0.1812); data pos g max 0.2121 (computed 0.2097): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes2 m16_c1 one_read t/t0 100: tails 0.00430/0.00469 (0.005), 0.000586/0.000586 (0.0005); most powerful test: false-alarm rate 0.00865 (alpha 0.01), 0.00117 (alpha 0.001); power 0.2905 (computed 0.2947); checksum pos g min 0.1581 (computed 0.1554); data pos g max 0.2756 (computed 0.2741): within tolerance
+[2026-12-20 08:51:20 JST] INFO check pcmlike m16_c1 one_read t/t0 1: tails 0.00410/0.00527 (0.005), 0.000195/0.000391 (0.0005); most powerful test: false-alarm rate 0.00912 (alpha 0.01), 0.00051 (alpha 0.001); power 0.2121 (computed 0.2205); checksum pos g min 0.2487 (computed 0.2485); data pos g max 0.1976 (computed 0.1984): within tolerance
+[2026-12-20 08:51:20 JST] INFO check pcmlike m16_c1 one_read t/t0 10: tails 0.00488/0.00430 (0.005), 0.000195/0.000195 (0.0005); most powerful test: false-alarm rate 0.00898 (alpha 0.01), 0.00039 (alpha 0.001); power 0.2741 (computed 0.2673); checksum pos g min 0.2248 (computed 0.2229); data pos g max 0.2382 (computed 0.2427): within tolerance
+[2026-12-20 08:51:20 JST] INFO check pcmlike m16_c1 one_read t/t0 100: tails 0.00410/0.00430 (0.005), 0.000586/0.000195 (0.0005); most powerful test: false-alarm rate 0.00863 (alpha 0.01), 0.00098 (alpha 0.001); power 0.3045 (computed 0.2970); checksum pos g min 0.1924 (computed 0.1909); data pos g max 0.2666 (computed 0.2752): within tolerance
+[2026-12-20 08:51:20 JST] INFO check pcmlike m16_c1 one_read t/t0 1e+03: tails 0.00547/0.00566 (0.005), 0.000391/0.000977 (0.0005); most powerful test: false-alarm rate 0.01103 (alpha 0.01), 0.00137 (alpha 0.001); power 0.3026 (computed 0.3080); checksum pos g min 0.1577 (computed 0.1592); data pos g max 0.3068 (computed 0.2975): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1_gmin0 m16_c1 one_read t/t0 1: tails 0.00410/0.00508 (0.005), 0.000391/0.000781 (0.0005); most powerful test: false-alarm rate 0.00883 (alpha 0.01), 0.00093 (alpha 0.001); power 0.1880 (computed 0.1881); checksum pos g min 0.2302 (computed 0.2277); data pos g max 0.1989 (computed 0.1861): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1_gmin0 m16_c1 one_read t/t0 10: tails 0.00586/0.00410 (0.005), 0.000586/0.000391 (0.0005); most powerful test: false-alarm rate 0.00984 (alpha 0.01), 0.00117 (alpha 0.001); power 0.2685 (computed 0.2688); checksum pos g min 0.2212 (computed 0.2210); data pos g max 0.2644 (computed 0.2591): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1_gmin0 m16_c1 one_read t/t0 100: tails 0.00527/0.00527 (0.005), 0.000391/0.000586 (0.0005); most powerful test: false-alarm rate 0.01035 (alpha 0.01), 0.00078 (alpha 0.001); power 0.3445 (computed 0.3429); checksum pos g min 0.2001 (computed 0.2083); data pos g max 0.3315 (computed 0.3284): within tolerance
+[2026-12-20 08:51:20 JST] INFO check prov_s0.02 m16_c1 one_read t/t0 1: tails 0.00449/0.00742 (0.005), 0.000195/0.001172 (0.0005); most powerful test: false-alarm rate 0.01140 (alpha 0.01), 0.00138 (alpha 0.001); power 1.0000 (computed 1.0000); checksum pos g min 0.4809 (computed 0.4822); data pos g max 0.9515 (computed 0.9496): within tolerance
+[2026-12-20 08:51:20 JST] INFO check prov_s0.02 m16_c1 one_read t/t0 1e+04: tails 0.00527/0.00313 (0.005), 0.000195/0.000391 (0.0005); most powerful test: false-alarm rate 0.00859 (alpha 0.01), 0.00078 (alpha 0.001); power 0.6427 (computed 0.6538); checksum pos g min 0.2476 (computed 0.2531); data pos g max 0.5842 (computed 0.5770): within tolerance
+[2026-12-20 08:51:20 JST] INFO check prov_s0.02 m16_c1 one_read t/t0 1e+08: tails 0.00410/0.00566 (0.005), 0.000586/0.000586 (0.0005); most powerful test: false-alarm rate 0.00962 (alpha 0.01), 0.00098 (alpha 0.001); power 0.3859 (computed 0.3847); checksum pos g min 0.1632 (computed 0.1680); data pos g max 0.3706 (computed 0.3840): within tolerance
+[2026-12-20 08:51:20 JST] INFO check prov_s0.04 m16_c1 one_read t/t0 1: tails 0.00527/0.00508 (0.005), 0.000586/0.000391 (0.0005); most powerful test: false-alarm rate 0.00892 (alpha 0.01), 0.00111 (alpha 0.001); power 1.0000 (computed 1.0000); checksum pos g min 0.4818 (computed 0.4823); data pos g max 0.9486 (computed 0.9498): within tolerance
+[2026-12-20 08:51:20 JST] INFO check prov_s0.04 m16_c1 one_read t/t0 1e+04: tails 0.00645/0.00547 (0.005), 0.000586/0.000586 (0.0005); most powerful test: false-alarm rate 0.01220 (alpha 0.01), 0.00078 (alpha 0.001); power 0.2475 (computed 0.2520); checksum pos g min 0.0795 (computed 0.0857); data pos g max 0.2431 (computed 0.2384): within tolerance
+[2026-12-20 08:51:20 JST] INFO check prov_s0.04 m16_c1 one_read t/t0 1e+08: tails 0.00430/0.00488 (0.005), 0.000586/0.000391 (0.0005); most powerful test: false-alarm rate 0.00988 (alpha 0.01), 0.00078 (alpha 0.001); power 0.1388 (computed 0.1384); checksum pos g min 0.0614 (computed 0.0627); data pos g max 0.1428 (computed 0.1451): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m1_c1 one_read t/t0 1: tails 0.00469/0.00293 (0.005), 0.000391/0.001172 (0.0005); most powerful test: false-alarm rate 0.00797 (alpha 0.01), 0.00098 (alpha 0.001); power 0.9996 (computed 0.9998): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m1_c1 one_read t/t0 10: tails 0.00508/0.00371 (0.005), 0.000977/0.000000 (0.0005); most powerful test: false-alarm rate 0.00989 (alpha 0.01), 0.00117 (alpha 0.001); power 1.0000 (computed 0.9999): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m1_c1 one_read t/t0 100: tails 0.00488/0.00430 (0.005), 0.000000/0.000391 (0.0005); most powerful test: false-alarm rate 0.00818 (alpha 0.01), 0.00039 (alpha 0.001); power 0.9998 (computed 0.9999): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m4_c1 one_read t/t0 1: tails 0.00371/0.00508 (0.005), 0.000195/0.000781 (0.0005); most powerful test: false-alarm rate 0.00848 (alpha 0.01), 0.00106 (alpha 0.001); power 0.7150 (computed 0.7111): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m4_c1 one_read t/t0 10: tails 0.00605/0.00488 (0.005), 0.000977/0.000586 (0.0005); most powerful test: false-alarm rate 0.01123 (alpha 0.01), 0.00156 (alpha 0.001); power 0.8163 (computed 0.8155): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m4_c1 one_read t/t0 100: tails 0.00664/0.00371 (0.005), 0.000781/0.000586 (0.0005); most powerful test: false-alarm rate 0.01025 (alpha 0.01), 0.00137 (alpha 0.001); power 0.8818 (computed 0.8762): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c3 one_read t/t0 1: tails 0.00391/0.00547 (0.005), 0.000195/0.000977 (0.0005); most powerful test: false-alarm rate 0.00968 (alpha 0.01), 0.00098 (alpha 0.001); power 0.2617 (computed 0.2659): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c3 one_read t/t0 10: tails 0.00449/0.00527 (0.005), 0.000000/0.000586 (0.0005); most powerful test: false-alarm rate 0.00993 (alpha 0.01), 0.00059 (alpha 0.001); power 0.3459 (computed 0.3450): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c3 one_read t/t0 100: tails 0.00449/0.00449 (0.005), 0.000391/0.000391 (0.0005); most powerful test: false-alarm rate 0.00912 (alpha 0.01), 0.00078 (alpha 0.001); power 0.4305 (computed 0.4188): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1_k4 one_read t/t0 1: tails 0.00508/0.00488 (0.005), 0.000781/0.000586 (0.0005); most powerful test: false-alarm rate 0.00977 (alpha 0.01), 0.00137 (alpha 0.001); power 0.2450 (computed 0.2433): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1_k4 one_read t/t0 10: tails 0.00625/0.00469 (0.005), 0.000586/0.000391 (0.0005); most powerful test: false-alarm rate 0.01094 (alpha 0.01), 0.00089 (alpha 0.001); power 0.3298 (computed 0.3357): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1_k4 one_read t/t0 100: tails 0.00527/0.00488 (0.005), 0.000977/0.000977 (0.0005); most powerful test: false-alarm rate 0.00996 (alpha 0.01), 0.00186 (alpha 0.001); power 0.4132 (computed 0.4205): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1_digital one_read t/t0 1: tails 0.00605/0.00371 (0.005), 0.000195/0.000195 (0.0005); most powerful test: false-alarm rate 0.00991 (alpha 0.01), 0.00039 (alpha 0.001); power 0.5916 (computed 0.6045): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1_digital one_read t/t0 10: tails 0.00430/0.00723 (0.005), 0.000391/0.000586 (0.0005); most powerful test: false-alarm rate 0.01161 (alpha 0.01), 0.00079 (alpha 0.001); power 0.7089 (computed 0.7067): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1_digital one_read t/t0 100: tails 0.00371/0.00410 (0.005), 0.000391/0.000781 (0.0005); most powerful test: false-alarm rate 0.00803 (alpha 0.01), 0.00117 (alpha 0.001); power 0.7950 (computed 0.7864): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m1_c1_digital one_read t/t0 1: tails 0.00391/0.00391 (0.005), 0.000586/0.000195 (0.0005); most powerful test: false-alarm rate 0.00844 (alpha 0.01), 0.00117 (alpha 0.001); power 1.0000 (computed 1.0000): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m1_c1_digital one_read t/t0 10: tails 0.00391/0.00586 (0.005), 0.000586/0.000781 (0.0005); most powerful test: false-alarm rate 0.01002 (alpha 0.01), 0.00117 (alpha 0.001); power 1.0000 (computed 1.0000): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m1_c1_digital one_read t/t0 100: tails 0.00586/0.00566 (0.005), 0.000391/0.000586 (0.0005); most powerful test: false-alarm rate 0.01263 (alpha 0.01), 0.00180 (alpha 0.001); power 1.0000 (computed 1.0000): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1 no_read t/t0 1: tails 0.00449/0.00449 (0.005), 0.000781/0.000195 (0.0005); most powerful test: false-alarm rate 0.00898 (alpha 0.01), 0.00098 (alpha 0.001); power 0.0926 (computed 0.0900); checksum pos g min 0.1382 (computed 0.1359); data pos g max 0.1039 (computed 0.0942): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1 no_read t/t0 10: tails 0.00430/0.00488 (0.005), 0.000195/0.000391 (0.0005); most powerful test: false-alarm rate 0.00992 (alpha 0.01), 0.00059 (alpha 0.001); power 0.1244 (computed 0.1310); checksum pos g min 0.1143 (computed 0.1154); data pos g max 0.1266 (computed 0.1328): within tolerance
+[2026-12-20 08:51:20 JST] INFO check hermes1 m16_c1 no_read t/t0 100: tails 0.00430/0.00332 (0.005), 0.000000/0.000195 (0.0005); most powerful test: false-alarm rate 0.00761 (alpha 0.01), 0.00020 (alpha 0.001); power 0.1715 (computed 0.1722); checksum pos g min 0.0952 (computed 0.0963); data pos g max 0.1786 (computed 0.1751): within tolerance
+[2026-12-20 08:51:20 JST] INFO G1 row law against sampled rows: every check row within tolerance: yes
+[2026-12-20 08:51:20 JST] INFO table spacing hermes1 m16_c1 t/t0 1: relative change of the averaged bound with half the spacing +0.0021/+0.0012/+0.0004/+0.0001/+0.0000 (alpha 0.0001/0.001/0.01/0.05/0.1)
+[2026-12-20 08:51:20 JST] INFO table spacing hermes1 m16_c1 t/t0 1e+06: relative change of the averaged bound with half the spacing +0.0009/+0.0005/-0.0001/-0.0003/-0.0002 (alpha 0.0001/0.001/0.01/0.05/0.1)
+[2026-12-20 08:51:20 JST] INFO table spacing hermes1_gmin0 m16_c1 t/t0 1: relative change of the averaged bound with half the spacing +0.0080/+0.0044/+0.0013/+0.0002/-0.0000 (alpha 0.0001/0.001/0.01/0.05/0.1)
+[2026-12-20 08:51:20 JST] INFO table spacing hermes1_gmin0 m16_c1 t/t0 1e+06: relative change of the averaged bound with half the spacing +0.0042/+0.0019/+0.0005/+0.0001/+0.0000 (alpha 0.0001/0.001/0.01/0.05/0.1)
+[2026-12-20 08:51:20 JST] INFO table spacing pcmlike m16_c1 t/t0 1e+07: relative change of the averaged bound with half the spacing +0.0001/+0.0000/+0.0001/-0.0000/-0.0000 (alpha 0.0001/0.001/0.01/0.05/0.1)
+[2026-12-20 08:51:20 JST] INFO table spacing prov_s0.02 m16_c1 t/t0 1e+08: relative change of the averaged bound with half the spacing +0.0018/+0.0009/+0.0004/+0.0001/+0.0001 (alpha 0.0001/0.001/0.01/0.05/0.1)
+[2026-12-20 08:51:20 JST] INFO table spacing prov_s0.04 m16_c1 t/t0 1e+08: relative change of the averaged bound with half the spacing +0.0019/+0.0012/+0.0006/+0.0003/+0.0001 (alpha 0.0001/0.001/0.01/0.05/0.1)
+[2026-12-20 08:51:20 JST] INFO table spacing hermes1 m4_c1 t/t0 1e+06: relative change of the averaged bound with half the spacing +0.0001/+0.0000/+0.0000/+0.0000/+0.0000 (alpha 0.0001/0.001/0.01/0.05/0.1)
+[2026-12-20 08:51:20 JST] INFO G2 table spacing: every change within 1 %: yes
+[2026-12-20 08:51:20 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-20 08:51:20 JST] INFO E10 run 20261220_0845_smoke complete in 354.9 s; every number above traces to results/E10/20261220_0845_smoke

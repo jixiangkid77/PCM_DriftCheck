@@ -1,0 +1,609 @@
+{
+  "config": {
+    "R": 128,
+    "C": 128,
+    "w_sigma": 0.5,
+    "m": 16,
+    "c": 1,
+    "alpha": 0.01,
+    "alphas": [
+      0.0001,
+      0.001,
+      0.01,
+      0.05,
+      0.1
+    ],
+    "target_power": 0.9,
+    "n_obs": [
+      1,
+      5,
+      20,
+      64,
+      128
+    ],
+    "horizon_s": 200000000.0,
+    "prov_t_rel": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0,
+      10000000.0,
+      100000000.0
+    ],
+    "e9_seed_base": 20261220,
+    "e9_branch_eval": 41,
+    "n_arrays_gauss": 50,
+    "n_arrays_law": 10,
+    "n_arrays_obs": 20,
+    "n_x": 50,
+    "n_arrays_stuck": 5,
+    "seed_base": 20261224,
+    "branch_table": 64,
+    "branch_obs": 62,
+    "branch_stuck": 65,
+    "branch_check": 63,
+    "n_v_table": 321,
+    "n_dev": 1000000,
+    "dx_per_sigma": 40.0,
+    "half_range_sigma": 12.0,
+    "window_sigma": 12.0,
+    "cap_sigma": 15.0,
+    "stuck_range": 1.2,
+    "d_grid": [
+      0.05,
+      0.065511346558,
+      0.085834730557,
+      0.112462975605,
+      0.147352019396,
+      0.193064584174,
+      0.252958417639,
+      0.331432931254,
+      0.434252352404,
+      0.56896912704,
+      0.745478673247,
+      0.976746234296,
+      1.279759221085,
+      1.676774996869,
+      2.196955758397,
+      2.878510601224,
+      3.77150211136,
+      4.941523637239,
+      6.474517350485,
+      8.483086998882,
+      11.114769045327,
+      14.562869736836,
+      19.08066412421,
+      25.0
+    ],
+    "ref_t1": [
+      "t0",
+      "decade"
+    ],
+    "ref_rho": [
+      "0",
+      "F",
+      "1"
+    ],
+    "check_jobs": [
+      [
+        "hermes1",
+        "m16_c1",
+        "one_read"
+      ],
+      [
+        "hermes2",
+        "m16_c1",
+        "one_read"
+      ],
+      [
+        "pcmlike",
+        "m16_c1",
+        "one_read"
+      ],
+      [
+        "hermes1_gmin0",
+        "m16_c1",
+        "one_read"
+      ],
+      [
+        "prov_s0.02",
+        "m16_c1",
+        "one_read"
+      ],
+      [
+        "prov_s0.04",
+        "m16_c1",
+        "one_read"
+      ],
+      [
+        "hermes1",
+        "m1_c1",
+        "one_read"
+      ],
+      [
+        "hermes1",
+        "m4_c1",
+        "one_read"
+      ],
+      [
+        "hermes1",
+        "m16_c3",
+        "one_read"
+      ],
+      [
+        "hermes1",
+        "m16_c1_k4",
+        "one_read"
+      ],
+      [
+        "hermes1",
+        "m16_c1_digital",
+        "one_read"
+      ],
+      [
+        "hermes1",
+        "m1_c1_digital",
+        "one_read"
+      ],
+      [
+        "hermes1",
+        "m16_c1",
+        "no_read"
+      ]
+    ],
+    "check_arrays": 10,
+    "check_reps": 500,
+    "check_alphas": [
+      0.01,
+      0.001
+    ],
+    "check_z": 4.0,
+    "check_rel_tol": 0.05,
+    "check_strata": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "check_z_strata": 4.5,
+    "conv_points": [
+      [
+        "hermes1",
+        "m16_c1",
+        1.0
+      ],
+      [
+        "hermes1",
+        "m16_c1",
+        1000000.0
+      ],
+      [
+        "hermes1_gmin0",
+        "m16_c1",
+        1.0
+      ],
+      [
+        "hermes1_gmin0",
+        "m16_c1",
+        1000000.0
+      ],
+      [
+        "pcmlike",
+        "m16_c1",
+        10000000.0
+      ],
+      [
+        "prov_s0.02",
+        "m16_c1",
+        100000000.0
+      ],
+      [
+        "prov_s0.04",
+        "m16_c1",
+        100000000.0
+      ],
+      [
+        "hermes1",
+        "m4_c1",
+        1000000.0
+      ]
+    ],
+    "conv_tol": 0.01,
+    "n_z": 1601,
+    "z_max": 8.0,
+    "n_v": 4001
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E10",
+    "resume": null
+  },
+  "generated_jst": "2026-12-20 08:51:29 JST",
+  "runstamp": "20261220_0851",
+  "plan": {
+    "e10": {
+      "R": 128,
+      "C": 128,
+      "w_sigma": 0.5,
+      "m": 16,
+      "c": 1,
+      "alpha": 0.01,
+      "alphas": [
+        0.0001,
+        0.001,
+        0.01,
+        0.05,
+        0.1
+      ],
+      "target_power": 0.9,
+      "n_obs": [
+        1,
+        5,
+        20,
+        64,
+        128
+      ],
+      "horizon_s": 200000000.0,
+      "prov_t_rel": [
+        1.0,
+        10.0,
+        100.0,
+        1000.0,
+        10000.0,
+        100000.0,
+        1000000.0,
+        10000000.0,
+        100000000.0
+      ],
+      "e9_seed_base": 20261220,
+      "e9_branch_eval": 41,
+      "n_arrays_gauss": 50,
+      "n_arrays_law": 10,
+      "n_arrays_obs": 20,
+      "n_x": 50,
+      "n_arrays_stuck": 5,
+      "seed_base": 20261224,
+      "branch_table": 64,
+      "branch_obs": 62,
+      "branch_stuck": 65,
+      "branch_check": 63,
+      "n_v_table": 321,
+      "n_dev": 1000000,
+      "dx_per_sigma": 40.0,
+      "half_range_sigma": 12.0,
+      "window_sigma": 12.0,
+      "cap_sigma": 15.0,
+      "stuck_range": 1.2,
+      "d_grid": [
+        0.05,
+        0.065511346558,
+        0.085834730557,
+        0.112462975605,
+        0.147352019396,
+        0.193064584174,
+        0.252958417639,
+        0.331432931254,
+        0.434252352404,
+        0.56896912704,
+        0.745478673247,
+        0.976746234296,
+        1.279759221085,
+        1.676774996869,
+        2.196955758397,
+        2.878510601224,
+        3.77150211136,
+        4.941523637239,
+        6.474517350485,
+        8.483086998882,
+        11.114769045327,
+        14.562869736836,
+        19.08066412421,
+        25.0
+      ],
+      "ref_t1": [
+        "t0",
+        "decade"
+      ],
+      "ref_rho": [
+        "0",
+        "F",
+        "1"
+      ],
+      "check_jobs": [
+        [
+          "hermes1",
+          "m16_c1",
+          "one_read"
+        ],
+        [
+          "hermes2",
+          "m16_c1",
+          "one_read"
+        ],
+        [
+          "pcmlike",
+          "m16_c1",
+          "one_read"
+        ],
+        [
+          "hermes1_gmin0",
+          "m16_c1",
+          "one_read"
+        ],
+        [
+          "prov_s0.02",
+          "m16_c1",
+          "one_read"
+        ],
+        [
+          "prov_s0.04",
+          "m16_c1",
+          "one_read"
+        ],
+        [
+          "hermes1",
+          "m1_c1",
+          "one_read"
+        ],
+        [
+          "hermes1",
+          "m4_c1",
+          "one_read"
+        ],
+        [
+          "hermes1",
+          "m16_c3",
+          "one_read"
+        ],
+        [
+          "hermes1",
+          "m16_c1_k4",
+          "one_read"
+        ],
+        [
+          "hermes1",
+          "m16_c1_digital",
+          "one_read"
+        ],
+        [
+          "hermes1",
+          "m1_c1_digital",
+          "one_read"
+        ],
+        [
+          "hermes1",
+          "m16_c1",
+          "no_read"
+        ]
+      ],
+      "check_arrays": 10,
+      "check_reps": 500,
+      "check_alphas": [
+        0.01,
+        0.001
+      ],
+      "check_z": 4.0,
+      "check_rel_tol": 0.05,
+      "check_strata": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "check_z_strata": 4.5,
+      "conv_points": [
+        [
+          "hermes1",
+          "m16_c1",
+          1.0
+        ],
+        [
+          "hermes1",
+          "m16_c1",
+          1000000.0
+        ],
+        [
+          "hermes1_gmin0",
+          "m16_c1",
+          1.0
+        ],
+        [
+          "hermes1_gmin0",
+          "m16_c1",
+          1000000.0
+        ],
+        [
+          "pcmlike",
+          "m16_c1",
+          10000000.0
+        ],
+        [
+          "prov_s0.02",
+          "m16_c1",
+          100000000.0
+        ],
+        [
+          "prov_s0.04",
+          "m16_c1",
+          100000000.0
+        ],
+        [
+          "hermes1",
+          "m4_c1",
+          1000000.0
+        ]
+      ],
+      "conv_tol": 0.01,
+      "n_z": 1601,
+      "z_max": 8.0,
+      "n_v": 4001
+    },
+    "cases": [
+      [
+        "hermes1",
+        "measured",
+        "hermes1",
+        0.05
+      ],
+      [
+        "hermes2",
+        "measured",
+        "hermes2",
+        0.05
+      ],
+      [
+        "pcmlike",
+        "measured",
+        "pcmlike",
+        0.05
+      ],
+      [
+        "hermes1_gmin0",
+        "measured",
+        "hermes1",
+        0.0
+      ],
+      [
+        "prov_s0.005",
+        "provisional",
+        0.005,
+        null
+      ],
+      [
+        "prov_s0.01",
+        "provisional",
+        0.01,
+        null
+      ],
+      [
+        "prov_s0.02",
+        "provisional",
+        0.02,
+        null
+      ],
+      [
+        "prov_s0.04",
+        "provisional",
+        0.04,
+        null
+      ]
+    ],
+    "designs": [
+      [
+        "m16_c1",
+        16,
+        1,
+        1,
+        false
+      ],
+      [
+        "m16_c2",
+        16,
+        2,
+        1,
+        false
+      ],
+      [
+        "m16_c3",
+        16,
+        3,
+        1,
+        false
+      ],
+      [
+        "m1_c1",
+        1,
+        1,
+        1,
+        false
+      ],
+      [
+        "m2_c1",
+        2,
+        1,
+        1,
+        false
+      ],
+      [
+        "m4_c1",
+        4,
+        1,
+        1,
+        false
+      ],
+      [
+        "m8_c1",
+        8,
+        1,
+        1,
+        false
+      ],
+      [
+        "m32_c1",
+        32,
+        1,
+        1,
+        false
+      ],
+      [
+        "m16_c1_k2",
+        16,
+        1,
+        2,
+        false
+      ],
+      [
+        "m16_c1_k4",
+        16,
+        1,
+        4,
+        false
+      ],
+      [
+        "m16_c1_k8",
+        16,
+        1,
+        8,
+        false
+      ],
+      [
+        "m16_c1_digital",
+        16,
+        1,
+        1,
+        true
+      ],
+      [
+        "m1_c1_digital",
+        1,
+        1,
+        1,
+        true
+      ]
+    ],
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E10_detection_bound.py": "b1847ad4883b61ee49cd407605bb8776d669c4e9ea901a43b72d7432ec73a8ce",
+    "experiments/E10_config.py": "1da24b083b92f6323fd8b9659481d1730d7626f8fc6fd359a7f2786a464162b2",
+    "experiments/E10_protocol.md": "e579682dc0eeedfb0cc60c1be6be6d80177505550d267416294d11a315141ac3",
+    "experiments/E10_independent/e10_check.py": "77e026bfcf168776187c9cbe67cb571e5def4d94d3359bcd5a2f5ce6aca2d6ff",
+    "experiments/E1_config.py": "7eb5d6b42acb23c9adb5e24b499c3bbd2ca34afa4c98a94a6dc54e58d120fef6",
+    "experiments/E3_config.py": "03685dc4f68f53dd857e912df16c3aac56e392beffd41a7f2368e66845d8f52b",
+    "experiments/E3_validity_domain_scan.py": "19bfa364a63e885e59b1fecac80af653c738edb6a18af4800698e1b0ba2bbb04",
+    "experiments/E9_config.py": "e2c57350b6831734d10549d33a999fa0ece497261fb31278935b94b00e2bfd5c",
+    "src/pcm_drift/__init__.py": "b3b90f187502bec2f58a726cf1b90c26c94e2166f51443812f846022518f0779",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "e60b65aa7bd24d74892b52d62057186677c8857bbada5f064682e070f6dc68db",
+    "src/pcm_drift/measured_model.py": "e4ba7874c28f683722ecce7b76b2721775090ec844d348153691dda485451f7e",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790"
+  }
+}

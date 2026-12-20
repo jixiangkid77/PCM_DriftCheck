@@ -1,0 +1,58 @@
+# E10 R3 independent check of results/E10/20261220_0851 (runstamp 20261220_0851, smoke=False; 8 cases, 13 designs)
+#
+plan: cases and designs of config.json equal E10_config                                      0 of 1 fail                                                      ok
+plan: config of config.json equals its plan                                                  0 of 1 fail                                                      ok
+plan: protocol constants (seeds, alpha grid, N*, quadrature, grid rules, shifts, G1, G2)     0 of 1 fail                                                      ok
+plan: sizes of a full run equal E10_config                                                   0 of 1 fail                                                      ok
+csv: every output file present                                                               0 of 1 fail                                                      ok
+partial/<job>.json: rows equal to the CSV rows                                               0 of 9 fail                                                      ok
+sigma_rows.csv: p10, p50, p90 of sigma_i (1e-6)                                              max dev 4.1e-15 (tol 1e-06, n=447)                               ok
+sigma_rows.csv, dmin.csv: median column error and pair spread (1e-6)                         max dev 3.4e-15 (tol 1e-06, n=982)                               ok
+csv: t_s = t0 t/t0 (measured), empty (provisional)                                           0 of 1575 fail                                                   ok
+known.csv: delta of the shift grid (1e-6)                                                    max dev 2.6e-15 (tol 1e-06, n=8208)                              ok
+known.csv: Gaussian bound, same rows (1e-6)                                                  max dev 3.4e-15 (tol 1e-06, n=8208)                              ok
+known.csv: Gaussian bound, all rows (1e-6)                                                   max dev 3.8e-15 (tol 1e-06, n=8208)                              ok
+dmin.csv: p_gauss_at1, all rows (1e-6)                                                       max dev 2.5e-15 (tol 1e-06, n=342)                               ok
+dmin.csv: dmin_gauss, all rows (1e-4)                                                        max dev 2.5e-14 (tol 1e-04, n=342)                               ok
+dmin.csv: dmin_gauss_same_rows (1e-4)                                                        max dev 2.6e-14 (tol 1e-04, n=342)                               ok
+dmin.csv: dmin_gauss_same_rows_grid, interpolated on the shift grid (1e-6)                   max dev 1.8e-15 (tol 1e-06, n=342)                               ok
+dmin.csv: dmin_gauss_obs_rows (1e-4)                                                         max dev 2.4e-14 (tol 1e-04, n=342)                               ok
+obs.csv: power at full scale (1e-6)                                                          max dev 3.3e-07 (tol 1e-06, n=1420)                              ok
+obs.csv: d_min (1e-4)                                                                        max dev 3.6e-07 (tol 1e-04, n=1420)                              ok
+dmin.csv: finite-observation d_min (1e-4)                                                    max dev 3.6e-07 (tol 1e-04, n=1420)                              ok
+dmin.csv: finite-observation columns empty without read noise                                0 of 58 fail                                                     ok
+stuck.csv: mean absolute shift (1e-6)                                                        max dev 2.3e-16 (tol 1e-06, n=520)                               ok
+stuck.csv: one-sided Gaussian power of the shift (1e-6)                                      max dev 1.8e-15 (tol 1e-06, n=520)                               ok
+stuck.csv: near_alpha = 1 where p_law < 2 alpha                                              0 of 520 fail                                                    ok
+reference.csv: rho (1e-6)                                                                    max dev 0.0e+00 (tol 1e-06, n=396)                               ok
+reference.csv: median conditional spread ratio (1e-6)                                        max dev 5.4e-14 (tol 1e-06, n=396)                               ok
+reference.csv: reference power at full scale (1e-6)                                          max dev 3.3e-15 (tol 1e-06, n=396)                               ok
+reference.csv: two-read-state power at full scale (1e-6)                                     max dev 6.4e-15 (tol 1e-06, n=396)                               ok
+reference.csv: d_min with the reference (1e-4)                                               max dev 5.2e-14 (tol 1e-04, n=396)                               ok
+reference.csv: d_min with two read states (1e-4)                                             max dev 2.6e-14 (tol 1e-04, n=396)                               ok
+design.csv: m, c, k, digital_checksum of the design                                          0 of 168 fail                                                    ok
+design.csv: overhead columns from the protocol's formulas                                    max dev 0.0e+00 (tol 1e-12, n=840)                               ok
+design.csv: d_min and powers equal to dmin.csv                                               0 of 168 fail                                                    ok
+alpha.csv at alpha = 1 %: equal to dmin.csv                                                  0 of 342 fail                                                    ok
+check.csv: n_values = check_arrays x R x check_reps                                          0 of 96 fail                                                     ok
+check.csv: nominal tail shares (0.5 %, 0.05 %)                                               max dev 1.1e-13 (tol 1e-09, n=384)                               ok
+check.csv: stratum counts add up to n_values                                                 0 of 96 fail                                                     ok
+check.csv: within_tolerance recomputed from the row's columns                                0 of 96 fail                                                     ok
+check.csv: stuck-at columns empty outside the reference design                               0 of 84 fail                                                     ok
+conv.csv: rel_change = p_law_half_spacing / p_law_table - 1 (1e-9 abs)                       0 of 40 fail                                                     ok
+conv.csv: within_tolerance recomputed (|change| <= conv_tol)                                 0 of 40 fail                                                     ok
+csv: row set of every file (expected rows, no extras)                                        0 of 10 fail                                                     ok
+row law: bound at full scale, dmin.csv p_law_at1 (0.01 abs or 5 % rel)                       worst 0.06 of tol (n=29; 0.5489 vs 0.5472, |diff| 0.0017, rel 0.0031) ok  [worst at hermes1_gmin0 m16_c1 one_read t/t0=1e+06 data]
+row law: worst-position bound at full scale, dmin.csv p_law_worst_at1 (0.01 abs or 5 % rel)  worst 0.05 of tol (n=29; 0.1185 vs 0.118, |diff| 0.00051, rel 0.0043) ok  [worst at hermes1 m16_c1 no_read t/t0=1e+06 data]
+row law: d_min of the bound, dmin.csv dmin_law (5 % rel)                                     max dev 2.5e-03 (tol 5e-02, n=29)                                ok
+row law: spread of the law against sigma_i, dmin.csv law_sd_dev_max (0.01 abs)               max |diff| 2.2e-03 (tol 0.01, n=29; 0.001066 vs 0.003265)        ok  [worst at prov_s0.02 m16_c1 one_read t/t0=10000 data]
+row law: spread of the law against sigma_i, dmin.csv law_sd_dev_mean (0.01 abs)              max |diff| 2.1e-03 (tol 0.01, n=29; 3.437e-05 vs 0.002164)       ok  [worst at hermes1_gmin0 m16_c1 one_read t/t0=1e+06 data]
+row law: stuck-at bound, stuck.csv p_law (0.01 abs or 5 % rel)                               worst 0.07 of tol (n=72; 0.2321 vs 0.233, |diff| 0.00086, rel 0.0037) ok  [worst at hermes1_gmin0 t/t0=1 checksum_pos g_min]
+(info) row law: two device seeds of the rebuild, hermes1 one read t/t0=1e+06                 max |diff| of the bound 2.0e-03, of the stuck-at bound 1.2e-03; d_min rel 1.9e-03
+(info) row law: bound on the shift grid, known.csv p_law                                     max |diff| 0.00168
+(info) row law: alpha grid, alpha.csv                                                        max |diff| of the bound at full scale 0.002 (alpha 0.001); max rel diff of d_min 0.00971 (alpha 0.0001)
+row law: spacing check, conv.csv p_law_table (0.01 abs or 5 % rel)                           worst 0.08 of tol (n=10; 0.1904 vs 0.1912, |diff| 0.00079, rel 0.0041) ok  [worst at hermes1_gmin0 m16_c1 t/t0=1 alpha 0.01]
+row law: spacing check, conv.csv p_law_half_spacing (0.01 abs or 5 % rel)                    worst 0.08 of tol (n=10; 0.1907 vs 0.1914, |diff| 0.00079, rel 0.0041) ok  [worst at hermes1_gmin0 m16_c1 t/t0=1 alpha 0.01]
+(info) row law: own spacing change, hermes1_gmin0 m16_c1 t/t0=1                              p(321) / p(161) - 1 = +0.0084/+0.0044/+0.0013/+0.0002/-0.0000 (alpha 0.0001/0.001/0.01/0.05/0.1)
+(info) row law: own spacing change, prov_s0.02 m16_c1 t/t0=1e+08                             p(321) / p(161) - 1 = +0.0017/+0.0009/+0.0003/+0.0001/+0.0001 (alpha 0.0001/0.001/0.01/0.05/0.1)
+R3 independent check: PASS

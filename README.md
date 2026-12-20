@@ -56,6 +56,7 @@ experiments so that every comparison runs on the same code. Each script under
 | E8.1 | `E8_1_transient.py` | exploratory: excess alarms after a fault appears, band vs online estimators | `20261220_0233` |
 | E8.2 | `E8_2_online_hw.py` | RTL, bit-true check and synthesis of the online estimators as a cost reference | `20261220_0233` |
 | E9 | `E9_measured_statistics.py` | the band under measurement-fitted PCM statistics (HERMES one and two devices, the earlier IBM model, RESET at 0) with read noise: law check, false-alarm rates with two-stage intervals, paired contrasts (check G1 against the aihwkit source: `E9_g1_aihwkit.py`, `20261220_0516`) | `20261220_0518` |
+| E10 | `E10_detection_bound.py` | a bound on detection for every rule that observes the checksum residuals of one read state (row law from sampled devices), d_min(t), and what a pre-fault reference, two read states and design measures change (check G1 against simulated rows) | `20261220_0851` |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
