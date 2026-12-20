@@ -1,0 +1,2 @@
+summary lines read: 72 (rows of transient.csv, ratio readout, abrupt form: 72); differing from transient.csv to the printed digits: 0
+R0 verdict lines: R0 reproduction of E8.3 and E3.1: PASS

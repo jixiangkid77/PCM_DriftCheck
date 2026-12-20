@@ -1,0 +1,75 @@
+# E8.4 independent check of results/E8.4/20261220_1833
+#
+plan: rules equal the protocol's list and E8_4_config.RULES                                           1 agree, 0 differ                                    ok
+plan: faults equal the protocol's list and E8_4_config.FAULTS                                         1 agree, 0 differ                                    ok
+plan: forms equal the protocol's list (ramps over 256 and 4096) and E8_4_config.FORMS                 1 agree, 0 differ                                    ok
+plan: readouts ratio and direct (E8_4_config.READOUTS)                                                1 agree, 0 differ                                    ok
+plan: geometry R = C = 128, m = 16, K = 8 (E1Config)                                                  1 agree, 0 differ                                    ok
+plan: e84 of config.json equals its config module (smoke sizes aside)                                 1 agree, 0 differ                                    ok
+plan: e31 of config.json equals its config module (smoke sizes aside)                                 1 agree, 0 differ                                    ok
+plan: e32 of config.json equals its config module (smoke sizes aside)                                 1 agree, 0 differ                                    ok
+plan: config.json 'config' equals the plan's e84                                                      1 agree, 0 differ                                    ok
+plan: E8.4 constants of the protocol                                                                  18 agree, 0 differ                                   ok
+plan: E3.1 constants of the protocol (branches, cells, level, budget)                                 11 agree, 0 differ                                   ok
+plan: E8.4 sizes of the protocol (full run)                                                           4 agree, 0 differ                                    ok
+plan: E3.1 sizes of the protocol (full run)                                                           2 agree, 0 differ                                    ok
+plan: t_list starts at t0 and ascends, as the protocol's {1, 10^2, 10^4}                              1 agree, 0 differ                                    ok
+plan: horizon = passes x N and the windows end at the protocol's horizon on a full run                1 agree, 0 differ                                    ok
+plan: runstamp of config.json equals the run directory                                                1 agree, 0 differ                                    ok
+files: hashed inputs of the run (plan, protocol, E8.3, E3.2/E3.1/E3/E1 and E9 to E11 modules, library) equal the files now  1 agree, 0 differ                                    ok
+files: the inputs used here are among the run's hashed inputs                                         13 agree, 0 differ                                   ok
+files: the experiment code is among the run's hashed inputs (its hash is not compared)                1 agree, 0 differ                                    ok
+(note) check script hash at the start of the run                                                      equal to this script
+files: every output present (config.json, transient.csv, calibration.csv, records/trajectories.npz)   1 agree, 0 differ                                    ok
+laws: sigma_p0 equal for both readouts (E[s^2](t0) = 1)                                               1 agree, 0 differ, worst 0.0e+00 (tol 1e-15)         ok
+calibration.csv: the nine classes, once each                                                          1 agree, 0 differ                                    ok
+calibration: theta0, theta_p, the four EWMA k, h for k = 0.35 and 1.0, sigma_p0 against calibration.csv  9 agree, 0 differ, worst 1.4e-15 (tol 1e-12)         ok
+calibration: the h bisection range brackets FPR0 (rate above at h_min, at most at h_max)              1 agree, 0 differ                                    ok
+calibration: theta0 of the ratio readout (s at t0) equals that of the direct readout                  1 agree, 0 differ, worst 0.0e+00 (tol 1e-15)         ok
+records: the key set equals the protocol's (every t, readout, fault, form and rule with excess, arr, win, cum, first_f, first_h; healthy band counts; w_eval; t_list)  1 agree, 0 differ                                    ok
+records: t_list equals the plan's                                                                     3 agree, 0 differ                                    ok
+records: bootstrap weights regenerated from SeedSequence([seed_base, 88]) (integers(0, n_eval, n_eval) per replicate, bincount)  1000000 agree, 0 differ                              ok
+records: every weight row sums to n_eval                                                              1 agree, 0 differ                                    ok
+faults: positions of the device faults drawn from SeedSequence([20261233, 87]) in the order of the fault table equal the recorded arrays  4000 agree, 0 differ                                 ok
+healthy band counts per array and group (one pass of N inferences) of the rebuilt arrays              24000 agree, 0 differ                                ok
+R1: the band and the probe of an abrupt fault give the same alarms in every pass of the horizon       216000000 agree, 0 differ                            ok
+alarms: trial arrays equal the regenerated positions                                                  648000 agree, 0 differ                               ok
+alarms: per-trial excess counts in the windows (rebuilt alarm sequences)                              3888000 agree, 0 differ                              ok
+alarms: per-trial cumulative excess counts                                                            3888000 agree, 0 differ                              ok
+alarms: first alarms of the faulty stream                                                             648000 agree, 0 differ                               ok
+alarms: first alarms of the fault-free stream                                                         648000 agree, 0 differ                               ok
+(info) trials rebuilt                                                                                 27000 trials over faults, readouts and t; device_0.3: 2000 of 2000, device_0.95: 2000 of 2000, checksum_column_open: 500 of 500; 500 evaluation arrays
+transient.csv: the columns (plan, windows cut at the horizon, cumulative points, first-alarm shares)  1 agree, 0 differ                                    ok
+transient.csv: one row per t, readout, fault, form and rule, none twice, none else                    1 agree, 0 differ                                    ok
+trajectory: window sums of the excess trajectory equal the mean per-trial window counts               2592 agree, 0 differ, worst 3.9e-11 (tol 1e-09)      ok
+trajectory: cumulative sums of the excess trajectory equal the mean per-trial cumulative counts       2592 agree, 0 differ, worst 7.3e-11 (tol 1e-09)      ok
+trajectory: the excess per inference is a multiple of 1 / n_trials (integer counts)                   2592000 agree, 0 differ, worst 0.0e+00 (tol 1e-09)   ok
+records: cumulative counts at a window end equal the running sum of the window counts                 3888000 agree, 0 differ                              ok
+records: first alarms in [0, horizon], horizon meaning none                                           432 agree, 0 differ                                  ok
+records: trial arrays inside the evaluation ensemble                                                  432 agree, 0 differ                                  ok
+transient.csv: sigma_nu, m, c, ramp_T, n_trials, horizon and the interval label of every row          1 agree, 0 differ                                    ok
+transient.csv: first-alarm shares recomputed from the per-trial first alarms (faulty, fault-free)     2592 agree, 0 differ, worst 0.0e+00 (tol 1e-15)      ok
+transient.csv: window excess rates, estimates, recomputed from the per-trial records (weights regenerated, percentile interval)  2592 agree, 0 differ, worst 2.0e-15 (tol 1e-12)      ok
+transient.csv: window excess rates, lower interval ends, recomputed from the per-trial records (weights regenerated, percentile interval)  2592 agree, 0 differ, worst 7.0e-16 (tol 1e-11)      ok
+transient.csv: window excess rates, upper interval ends, recomputed from the per-trial records (weights regenerated, percentile interval)  2592 agree, 0 differ, worst 5.8e-16 (tol 1e-11)      ok
+transient.csv: cumulative excess alarms, estimates, recomputed from the per-trial records (weights regenerated, percentile interval)  2592 agree, 0 differ, worst 0.0e+00 (tol 1e-12)      ok
+transient.csv: cumulative excess alarms, lower interval ends, recomputed from the per-trial records (weights regenerated, percentile interval)  2592 agree, 0 differ, worst 0.0e+00 (tol 1e-11)      ok
+transient.csv: cumulative excess alarms, upper interval ends, recomputed from the per-trial records (weights regenerated, percentile interval)  2592 agree, 0 differ, worst 0.0e+00 (tol 1e-11)      ok
+R0: the E8.3 calibration file and the E3.1 count file of the pinned runs exist                        1 agree, 0 differ                                    ok
+R0: calibration (theta0, theta_p, the four EWMA k, h for k = 0.35 and 1.0) equals E8.3's calibration.csv (sigma_nu 0.02, arrays 0 ... 499)  8 agree, 0 differ, worst 0.0e+00 (tol 1e-12)         ok
+R0: the time point is on E3.1's grid                                                                  3 agree, 0 differ                                    ok
+R0: healthy band counts (ratio readout, per array and group) equal E3.1's counts of arrays 0 ... 499  12000 agree, 0 differ                                ok
+(note) run log                                                                                        logs/E8.4_20261220_1833.log
+log: the first line (run, smoke flag, numbers of rules, readouts, faults, forms, horizon)             1 agree, 0 differ                                    ok
+log: the calibration line (theta0, theta_probe, the EWMA k, sigma_p0, h) equals the rebuilt values to the printed digits  9 agree, 0 differ                                    ok
+log: exactly one calibration line                                                                     1 agree, 0 differ                                    ok
+log: one 'done' line per time point, in order                                                         1 agree, 0 differ                                    ok
+log: the written line gives the numbers of rows of transient.csv and calibration.csv and of arrays of the records  1 agree, 0 differ                                    ok
+log: one summary line per time point, fault and rule (ratio readout, abrupt form), equal to transient.csv to the printed digits  0 agree, 1 differ                                    MISMATCH  [worst at 0 of 72 lines]
+log: the R1 line says PASS, as rebuilt here                                                           1 agree, 0 differ                                    ok
+log: the R4 line says PASS, as rebuilt here                                                           1 agree, 0 differ                                    ok
+log: the R0 line says PASS exactly when R0 is reproduced here                                         0 agree, 1 differ                                    MISMATCH  [worst at R0 calibration equal to E8.3 run 20261220_1605 (8 values): True; healthy band counts equal to E3.1 run 20261220_0404 (arrays 0 ... 499, 3 time points): True]
+log: the last line (run complete, outputs traced to the run directory)                                1 agree, 0 differ                                    ok
+log: no line with an error or a failure                                                               1 agree, 0 differ                                    ok
+(info) time of the check                                                                              236 s
+R3 independent check: FAIL

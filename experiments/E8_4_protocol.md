@@ -33,3 +33,27 @@ Plan: `experiments/E8_4_config.py`; code: `experiments/E8_4_transient_scale.py`;
 - A smoke run (20 calibration and 12 evaluation arrays, 300 inferences, 200 trials per device fault, t/t0 in {1, 10^2}) passed R1 and R4. At t0, abrupt, ratio readout, the column fault gave an excess rate over the first 16 inferences of 0.90 (band), 0.94 (probe), 0.92 (`cusum_probe`) and 0.51 to 0.88 (EWMA), and over 256 inferences the EWMA rules added 16 to 206 excess alarms against 233 to 244 for the band, the probe and the CUSUM rules; for `device_0.95` the band added 18, the probe 61 and `ewma_g6` 2.
 - The independent check, written from this protocol, reproduced the smoke records exactly and found each of 25 errors planted in the records, the tables and the log; at full size its calibration equals E8.3 run 20261220_1605 and its healthy band counts equal E3.1 run 20261220_0404 on the arrays it rebuilt. It takes about 2 to 3 minutes with 100 trials per fault.
 - Expected run time about 20 minutes on one core.
+
+## Record
+- Formal run `20261220_1833` (frozen at commit b15b330), 177 s. Outputs in `results/E8.4/20261220_1833/`, log `logs/E8.4_20261220_1833.log`. The smoke run of the frozen code (`20261220_1833_smoke`) and its check passed.
+- R0: the calibration equal to E8.3 (8 values) and the healthy band counts equal to E3.1 (arrays 0 ... 499, three time points): PASS. R1 PASS. R4 PASS.
+- R3 (`e84_check.py`):
+  - With its default of 100 rebuilt trials per fault (`independent_check.txt`), every per-trial window count, cumulative count and first alarm reproduces, and so do the calibration, the weights, every row of `transient.csv` and R0. Three items differ:
+    - the check compares the excess trajectory of the 100 rebuilt trials with the trajectory of every trial (2000, or 500 for the column fault);
+    - it reads the summary lines of the log with the last point of the smoke run's horizon (256, here 6000);
+    - it reads the R0 verdict from the detail line before the verdict line.
+  - With every trial rebuilt (`--n-trials 2000`, `independent_check_all_trials.txt`, 4 minutes) the trajectories agree too, and only the two log items differ.
+  - Read with the last point taken from the line and the verdict line (`experiments/E8_4_independent/log_lines.py`, output in `log_lines.txt`): the 72 summary lines equal `transient.csv` to the printed digits, and R0 reads PASS.
+- Ratio readout, abrupt fault. Values are the excess rate in the first 16 inferences / the excess rate in [1024, 4096) / the excess alarms over the 6000 inferences of the horizon:
+  - `device_0.95`, t0: band 0.053 / 0.052 / 314; probe 0.230 / 0.229 / 1375; `cusum_probe` 0.171 / 0.180 / 1077; `ewma_g6` 0.090 / -0.002 / -12; `ewma_g10` 0.140 / -0.002 / 26; `ewma_p6` 0.071 / 0.035 / 214.
+  - `device_0.95` at 10^2 t0 and later, and `device_0.3` at every t: an excess rate of at most 0.051 per inference for every rule; over the horizon at most 306 excess alarms (`cusum_probe`, `device_0.3`, t0), and at most 78 at 10^2 t0 and later.
+  - `checksum_column_open`, t0 / 10^2 t0 / 10^4 t0, excess alarms over the horizon:
+    - band 5480 / 3698 / 2190;
+    - probe 5711 / 4702 / 3570;
+    - `cusum_probe` 5512 / 3918 / 2629;
+    - `ewma_p6` 2727 / 2155 / 1383;
+    - `ewma_g10` 239 / 203 / 151;
+    - `ewma_g6` 15 / 13 / 10.
+  - The per-group EWMA rules absorb a persistent fault within about 2^s inferences (excess rate in [1024, 4096) at most 0.007), as in E8.1; the pooled estimators (`ewma_p6`, `ewma_p10`) keep part of it, since the faulty group is one of the K = 8 groups they average; the band, the probe and the CUSUM rules keep their excess over the whole horizon.
+  - A ramp over 4096 inferences: the column fault gives the band 4754 excess alarms over the horizon and `ewma_g10` 517.
+- Records (`records/trajectories.npz`) are not in the history; they are attached to the releases of this repository.
