@@ -48,3 +48,6 @@ results/**/*_smoke/
 # per-array records (.npz) are not kept in the history; the records of each formal
 # run are attached to the releases of this repository
 results/**/*.npz
+
+# E14 inputs: the frozen network weights and the CIFAR-10 test set (release assets, not in git)
+data/E14/
