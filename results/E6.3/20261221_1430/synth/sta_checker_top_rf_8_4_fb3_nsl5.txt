@@ -1,0 +1,91 @@
+OpenSTA 3.2.0 cff148051c Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning 441: sta_checker_top_rf_8_4_fb3_nsl5.tcl line 1, set_input_delay relative to a clock defined on the same port/pin not allowed.
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: u_chk/_932_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ input external delay
+   0.000    0.000 ^ rst_n (in)
+   0.000    0.000 ^ u_chk/_932_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+            0.000   data arrival time
+
+  10.000   10.000   clock clk (rise edge)
+   0.000   10.000   clock network delay (ideal)
+   0.000   10.000   clock reconvergence pessimism
+           10.000 ^ u_chk/_932_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.228   10.228   library recovery time
+           10.228   data required time
+-----------------------------------------------------------
+           10.228   data required time
+           -0.000   data arrival time
+-----------------------------------------------------------
+           10.228   slack (MET)
+
+
+Startpoint: u_pwl/_4853_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: u_chk/_932_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ u_pwl/_4853_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.277    0.277 v u_pwl/_4853_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.440    0.716 v u_pwl/_2137_/X (sky130_fd_sc_hd__mux4_2)
+   0.458    1.175 v u_pwl/_2140_/X (sky130_fd_sc_hd__mux4_2)
+   0.384    1.559 v u_pwl/_2146_/X (sky130_fd_sc_hd__mux2_1)
+   0.207    1.767 v u_pwl/_2218_/X (sky130_fd_sc_hd__and2_0)
+   0.368    2.135 v u_pwl/_2228_/X (sky130_fd_sc_hd__maj3_1)
+   0.369    2.504 v u_pwl/_2256_/X (sky130_fd_sc_hd__maj3_1)
+   0.394    2.898 v u_pwl/_2285_/X (sky130_fd_sc_hd__xor3_1)
+   0.392    3.291 v u_pwl/_2288_/X (sky130_fd_sc_hd__maj3_1)
+   0.284    3.575 ^ u_pwl/_2335_/X (sky130_fd_sc_hd__xnor3_1)
+   0.136    3.711 ^ u_pwl/_2336_/X (sky130_fd_sc_hd__and2_0)
+   0.124    3.835 v u_pwl/_2362_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.193    4.027 ^ u_pwl/_2415_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.154    4.181 v u_pwl/_2472_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.375    4.556 v u_pwl/_2531_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    4.923 v u_pwl/_2588_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    5.289 v u_pwl/_2645_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    5.656 v u_pwl/_2702_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    6.023 v u_pwl/_2759_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    6.389 v u_pwl/_2816_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    6.756 v u_pwl/_2862_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    7.123 v u_pwl/_2908_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    7.490 v u_pwl/_2957_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    7.856 v u_pwl/_3003_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    8.223 v u_pwl/_3044_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    8.590 v u_pwl/_3085_/X (sky130_fd_sc_hd__maj3_1)
+   0.349    8.938 v u_pwl/_3124_/X (sky130_fd_sc_hd__maj3_1)
+   0.129    9.068 v u_pwl/_3151_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.272    9.340 ^ u_chk/_930_/Y (sky130_fd_sc_hd__nor4b_1)
+   0.192    9.532 ^ u_chk/_931_/X (sky130_fd_sc_hd__a41o_1)
+   0.000    9.532 ^ u_chk/_932_/D (sky130_fd_sc_hd__dfrtp_1)
+            9.532   data arrival time
+
+  10.000   10.000   clock clk (rise edge)
+   0.000   10.000   clock network delay (ideal)
+   0.000   10.000   clock reconvergence pessimism
+           10.000 ^ u_chk/_932_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.066    9.934   library setup time
+            9.934   data required time
+-----------------------------------------------------------
+            9.934   data required time
+           -9.532   data arrival time
+-----------------------------------------------------------
+            0.402   slack (MET)
+
+
+worst slack max 0.402

@@ -1,0 +1,74 @@
+# E6.3 independent check of results/E6.3/20261221_1430 (full run; 12 of 140 blocks rebuilt from rho_w)
+#
+config.json: the run's configuration equals E6_3_config                                              1 agree, 0 of 1 differ                                       ok
+config.json: protocol constants (129 points to 1e6, FB 3 and 5, 2 % target, 10 ns, 8-bit codes)      1 agree, 0 of 1 differ                                       ok
+config.json: z0 is the two-sided 1 % point of the normal                                             1 agree, 0 of 1 differ, worst 4.4e-16 (tol 1e-12)            ok
+config.json: NSL grid, E14 run, E6.4 run, control values                                             1 agree, 0 of 1 differ                                       ok
+plan: control equals E6.1 (790 cells, 7333.2832 um2, 3.028 ns)                                       1 agree, 0 of 1 differ                                       ok
+plan: GE is the area of sky130 nand2_1                                                               1 agree, 0 of 1 differ                                       ok
+config.json: the hashed inputs are the files of the plan                                             1 agree, 0 of 1 differ                                       ok
+config.json: hashed inputs equal the files now                                                       24 agree, 0 of 24 differ                                     ok
+E14 data files equal the frozen SHA-256                                                              5 agree, 0 of 5 differ                                       ok
+E6.4 design: 8-bit PWL, WR 17                                                                        1 agree, 0 of 1 differ                                       ok
+(note) run                                                                                           full run 20261221_1430; 129 fine points, 135 time points; theta0_code 13
+blocks.csv: columns                                                                                  1 agree, 0 of 1 differ                                       ok
+tables.json: theta0_code equals E6.4's                                                               1 agree, 0 of 1 differ                                       ok
+tables.json: fb_grid and ub                                                                          1 agree, 0 of 1 differ                                       ok
+tables.json: t_fine is the time grid                                                                 129 agree, 0 of 129 differ, worst 0 (tol 1e-12)              ok
+blocks.csv: networks in the order of E14                                                             1 agree, 0 of 1 differ                                       ok
+blocks.csv: the blocks are 0 ... 69 (a full run) or four of them (a smoke run)                       1 agree, 0 of 1 differ                                       ok
+tables.json: the set of tables is blocks x FB x NSL                                                  1 agree, 0 of 1 differ                                       ok
+tables.json: rho_e11 (E11's band_direct law at the time grid)                                        129 agree, 0 of 129 differ, worst 0 (tol 1e-09)              ok
+blocks.csv: layer and tile origin of every block equal E14's block list                              2 agree, 0 of 2 differ                                       ok
+R0a: rho_w at the decades equals E14's records (subset of blocks)                                    84 agree, 0 of 84 differ, worst 0 (tol 1e-12)                ok
+blocks.csv: rho_w_min, rho_w_max, rho_w_last, rho_e11_last, shared_table_error_max (subset)          60 agree, 0 of 60 differ, worst 0 (tol 1e-09)                ok
+tables: base of every table (subset) equals tables.json                                              72 agree, 0 of 72 differ                                     ok
+tables: dlt of every table (subset) equals tables.json                                               72 agree, 0 of 72 differ                                     ok
+blocks.csv: eps_max and predicted dFPR (subset)                                                      144 agree, 0 of 144 differ, worst 0 (tol 1e-09)              ok
+blocks.csv: in_range and dlt_negative (subset)                                                       72 agree, 0 of 72 differ                                     ok
+(note) positions: float against exact index arithmetic, NSL 3                                        15 of 129 points differ in (segment, fraction)
+(note) positions: float against exact index arithmetic, NSL 4                                        15 of 129 points differ in (segment, fraction)
+(note) positions: float against exact index arithmetic, NSL 5                                        15 of 129 points differ in (segment, fraction)
+(note) R0a                                                                                           rho_w at the decades against E14's records: largest relative difference 0.00e+00 over 12 blocks of 140
+tables.json: 2^NSL segments, nodes continuous (base[k+1] = base[k] + dlt[k])                         840 agree, 0 of 840 differ                                   ok
+blocks.csv: in_range and dlt_negative from tables.json (all blocks)                                  840 agree, 0 of 840 differ                                   ok
+blocks.csv: eps_max positive and finite, dFPR = 2 phi(z0) z0 eps (all blocks)                        840 agree, 0 of 840 differ                                   ok
+(note) tables                                                                                        12 of 140 blocks recomputed from rho_w; the other blocks only for consistency (their rho_w is not rebuilt)
+rtl: simulations of the run (rf and rf2, FB 3 and 5, 32 and 8 segments)                              1 agree, 0 of 1 differ                                       ok
+rtl: one F line per simulation in the log                                                            1 agree, 0 of 1 differ                                       ok
+rtl: tables of a simulation are the first, middle and last block of each network                     8 agree, 0 of 8 differ                                       ok
+rtl: coefficient words equal tables.json (per simulation, all words)                                 8 agree, 0 of 8 differ                                       ok
+rtl: table index and the ranges of the column codes (data [-4, 4], checksum [-3, 3])                 245760 agree, 0 of 245760 differ                             ok
+rtl: r_abs, f and alarm of every vector equal the integer model                                      8 agree, 0 of 8 differ                                       ok
+rtl: tables in order, equal vector counts, no repeated (segment, fraction)                           8 agree, 0 of 8 differ                                       ok
+rtl: every (segment, fraction) of every table is applied (full run)                                  8 agree, 0 of 8 differ                                       ok
+rtl: vectors of the run are the same as the vectors the log line counts                              8 agree, 0 of 8 differ                                       ok
+rtl: rerun of every simulation: 0 mismatches of all vectors                                          8 agree, 0 of 8 differ                                       ok
+rtl: the run's own simulation output equals the rerun                                                8 agree, 0 of 8 differ                                       ok
+synth: yosys logs of the run                                                                         1 agree, 0 of 1 differ                                       ok
+area.json: the variants                                                                              1 agree, 0 of 1 differ                                       ok
+synth: cells and flip-flops of every variant equal area.json                                         25 agree, 0 of 25 differ                                     ok
+synth: area (um2) and GE of every variant equal area.json                                            50 agree, 0 of 50 differ, worst 0 (tol 1e-09)                ok
+synth: script of every variant (files, chparam, top)                                                 25 agree, 0 of 25 differ                                     ok
+synth: OpenSTA report of every checker has a worst slack                                             13 agree, 0 of 13 differ                                     ok
+synth: worst slack and Fmax of every checker equal area.json                                         26 agree, 0 of 26 differ, worst 0 (tol 1e-09)                ok
+synth: the worst path slack equals the worst slack and its sign matches MET / VIOLATED               13 agree, 0 of 13 differ                                     ok
+synth: the table alone has no timing entry                                                           12 agree, 0 of 12 differ                                     ok
+R0b: control synthesized again: cells equal E6.1 (790)                                               1 agree, 0 of 1 differ                                       ok
+R0b: control synthesized again: area equals E6.1 (7333.2832 um2)                                     1 agree, 0 of 1 differ, worst 0 (tol 0.0001)                 ok
+R0b: control synthesized again equals the run's own synthesis                                        1 agree, 0 of 1 differ                                       ok
+(note) R0b                                                                                           OpenSTA not available: the control's slack is read from the run's report only
+R0b: worst slack of the run's control equals E6.1                                                    1 agree, 0 of 1 differ, worst 0 (tol 0.001)                  ok
+log: laws at the time points of the grid                                                             1 agree, 0 of 1 differ                                       ok
+log: blocks per network                                                                              2 agree, 0 of 2 differ                                       ok
+log: R0a below 1e-12 in the run and in this check                                                    1 agree, 0 of 1 differ                                       ok
+log: tables lines (error, median, dFPR, blocks above 2 %, in range, negative slopes)                 6 agree, 0 of 6 differ                                       ok
+log: shared table line                                                                               1 agree, 0 of 1 differ                                       ok
+log: F lines (mismatches, vectors, alarms) equal the rerun and the decoded vectors                   8 agree, 0 of 8 differ                                       ok
+log: G1 line equals the reruns                                                                       1 agree, 0 of 1 differ                                       ok
+log: G2 lines                                                                                        2 agree, 0 of 2 differ                                       ok
+log: R0b line                                                                                        1 agree, 0 of 1 differ                                       ok
+log: S lines (cells, area, GE, flip-flops, worst slack, Fmax)                                        25 agree, 0 of 25 differ                                     ok
+log: per-table lines (GE of the checker, against the control, table alone, per group)                12 agree, 0 of 12 differ                                     ok
+log: the run started with the smoke flag of config.json and finished                                 1 agree, 0 of 1 differ                                       ok
+R3 independent check: PASS

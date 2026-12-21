@@ -1,0 +1,9 @@
+read_verilog rtl/drift_checker.v rtl/pwl_band_rf2.v rtl/checker_top_rf2.v
+chparam -set BY 8 -set LOGM 4 -set NSL 4 -set FB 5 checker_top_rf2
+hierarchy -top checker_top_rf2
+synth -top checker_top_rf2
+dfflibmap -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+opt_clean
+stat -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr results/E6.3/20261221_1430/synth/checker_top_rf2_8_4_fb5_nsl4.v

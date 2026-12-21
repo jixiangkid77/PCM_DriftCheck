@@ -1,0 +1,178 @@
+{
+  "checker_top_8_4_nsl5": {
+    "cells": 790,
+    "area_um2": 7333.2832,
+    "GE": 1953.6666666666665,
+    "flip_flops": 1,
+    "worst_slack_ns": 3.028,
+    "fmax_mhz": 143.4308663224326
+  },
+  "checker_top_rf_8_4_fb3_nsl3": {
+    "cells": 1767,
+    "area_um2": 20596.0032,
+    "GE": 5487.0,
+    "flip_flops": 273,
+    "worst_slack_ns": 0.959,
+    "fmax_mhz": 110.60723371308484
+  },
+  "pwl_band_rf_fb3_nsl3": {
+    "cells": 1294,
+    "area_um2": 15606.2176,
+    "GE": 4157.666666666667,
+    "flip_flops": 272
+  },
+  "checker_top_rf2_8_4_fb3_nsl3": {
+    "cells": 1811,
+    "area_um2": 17835.856,
+    "GE": 4751.666666666667,
+    "flip_flops": 154,
+    "worst_slack_ns": -0.296,
+    "fmax_mhz": 97.12509712509713
+  },
+  "pwl_band_rf2_fb3_nsl3": {
+    "cells": 1354,
+    "area_um2": 12688.4192,
+    "GE": 3380.3333333333335,
+    "flip_flops": 153
+  },
+  "checker_top_rf_8_4_fb3_nsl4": {
+    "cells": 2476,
+    "area_um2": 31425.1392,
+    "GE": 8372.0,
+    "flip_flops": 545,
+    "worst_slack_ns": 1.55,
+    "fmax_mhz": 118.3431952662722
+  },
+  "pwl_band_rf_fb3_nsl4": {
+    "cells": 2004,
+    "area_um2": 26444.112,
+    "GE": 7045.0,
+    "flip_flops": 544
+  },
+  "checker_top_rf2_8_4_fb3_nsl4": {
+    "cells": 2127,
+    "area_um2": 24344.5984,
+    "GE": 6485.666666666666,
+    "flip_flops": 290,
+    "worst_slack_ns": -2.238,
+    "fmax_mhz": 81.71269815329302
+  },
+  "pwl_band_rf2_fb3_nsl4": {
+    "cells": 1655,
+    "area_um2": 19356.064,
+    "GE": 5156.666666666666,
+    "flip_flops": 289
+  },
+  "checker_top_rf_8_4_fb3_nsl5": {
+    "cells": 3714,
+    "area_um2": 52424.0288,
+    "GE": 13966.333333333334,
+    "flip_flops": 1089,
+    "worst_slack_ns": 0.402,
+    "fmax_mhz": 104.18837257762033
+  },
+  "pwl_band_rf_fb3_nsl5": {
+    "cells": 3241,
+    "area_um2": 47434.2432,
+    "GE": 12636.999999999998,
+    "flip_flops": 1088
+  },
+  "checker_top_rf2_8_4_fb3_nsl5": {
+    "cells": 3032,
+    "area_um2": 36944.1824,
+    "GE": 9842.333333333332,
+    "flip_flops": 562,
+    "worst_slack_ns": -3.693,
+    "fmax_mhz": 73.03001533630322
+  },
+  "pwl_band_rf2_fb3_nsl5": {
+    "cells": 2582,
+    "area_um2": 32090.7776,
+    "GE": 8549.333333333334,
+    "flip_flops": 561
+  },
+  "checker_top_rf_8_4_fb5_nsl3": {
+    "cells": 1928,
+    "area_um2": 22346.432,
+    "GE": 5953.333333333333,
+    "flip_flops": 305,
+    "worst_slack_ns": 0.124,
+    "fmax_mhz": 101.2555690562981
+  },
+  "pwl_band_rf_fb5_nsl3": {
+    "cells": 1455,
+    "area_um2": 17357.8976,
+    "GE": 4624.333333333333,
+    "flip_flops": 304
+  },
+  "checker_top_rf2_8_4_fb5_nsl3": {
+    "cells": 1947,
+    "area_um2": 19150.8672,
+    "GE": 5102.0,
+    "flip_flops": 172,
+    "worst_slack_ns": -2.487,
+    "fmax_mhz": 80.08328661808281
+  },
+  "pwl_band_rf2_fb5_nsl3": {
+    "cells": 1465,
+    "area_um2": 14154.8256,
+    "GE": 3771.0,
+    "flip_flops": 171
+  },
+  "checker_top_rf_8_4_fb5_nsl4": {
+    "cells": 2723,
+    "area_um2": 34539.376,
+    "GE": 9201.666666666666,
+    "flip_flops": 609,
+    "worst_slack_ns": -0.028,
+    "fmax_mhz": 99.7207818109294
+  },
+  "pwl_band_rf_fb5_nsl4": {
+    "cells": 2250,
+    "area_um2": 29555.8464,
+    "GE": 7873.999999999999,
+    "flip_flops": 608
+  },
+  "checker_top_rf2_8_4_fb5_nsl4": {
+    "cells": 2313,
+    "area_um2": 26581.744,
+    "GE": 7081.666666666666,
+    "flip_flops": 324,
+    "worst_slack_ns": -3.016,
+    "fmax_mhz": 76.82851874615858
+  },
+  "pwl_band_rf2_fb5_nsl4": {
+    "cells": 1840,
+    "area_um2": 21590.7072,
+    "GE": 5752.0,
+    "flip_flops": 323
+  },
+  "checker_top_rf_8_4_fb5_nsl5": {
+    "cells": 4131,
+    "area_um2": 57916.7968,
+    "GE": 15429.666666666666,
+    "flip_flops": 1217,
+    "worst_slack_ns": 0.162,
+    "fmax_mhz": 101.64667615368978
+  },
+  "pwl_band_rf_fb5_nsl5": {
+    "cells": 3621,
+    "area_um2": 52886.9728,
+    "GE": 14089.666666666668,
+    "flip_flops": 1216
+  },
+  "checker_top_rf2_8_4_fb5_nsl5": {
+    "cells": 3328,
+    "area_um2": 40546.3872,
+    "GE": 10802.0,
+    "flip_flops": 628,
+    "worst_slack_ns": -6.911,
+    "fmax_mhz": 59.13310862752054
+  },
+  "pwl_band_rf2_fb5_nsl5": {
+    "cells": 2901,
+    "area_um2": 36180.9504,
+    "GE": 9639.0,
+    "flip_flops": 627
+  }
+}

@@ -1,0 +1,9 @@
+read_verilog rtl/pwl_band_rf2.v
+chparam -set WR 19 -set NSL 5 pwl_band_rf2
+hierarchy -top pwl_band_rf2
+synth -top pwl_band_rf2
+dfflibmap -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+opt_clean
+stat -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr results/E6.3/20261221_1430/synth/pwl_band_rf2_fb5_nsl5.v

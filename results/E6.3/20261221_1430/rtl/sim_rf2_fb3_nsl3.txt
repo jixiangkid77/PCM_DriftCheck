@@ -1,0 +1,2 @@
+RESULT 0 mismatches of 12288 vectors
+tb/tb_checker_top_rf.v:64: $finish called at 24686000 (1ps)

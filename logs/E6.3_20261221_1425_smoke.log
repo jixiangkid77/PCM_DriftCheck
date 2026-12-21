@@ -1,0 +1,62 @@
+[2026-12-21 14:25:25 JST] INFO E6.3 run 20261221_1425_smoke starting (smoke=True); iverilog found, yosys found, sta found
+[2026-12-21 14:26:16 JST] INFO laws at 39 time points (51 s)
+[2026-12-21 14:26:56 JST] INFO hwa: rho_w of 4 blocks
+[2026-12-21 14:27:35 JST] INFO plain: rho_w of 4 blocks
+[2026-12-21 14:27:35 JST] INFO R0a: rho_w at the decades against E14's records, largest relative difference 0.00e+00
+[2026-12-21 14:27:35 JST] INFO tables of 8 segments, 3 fraction bits: largest error 0.0189 (median 0.0146), predicted dFPR at most 0.00141, blocks above 0.02: 0 of 8, in range True, negative slopes in 8 tables
+[2026-12-21 14:27:35 JST] INFO tables of 16 segments, 3 fraction bits: largest error 0.0142 (median 0.0100), predicted dFPR at most 0.00106, blocks above 0.02: 0 of 8, in range True, negative slopes in 8 tables
+[2026-12-21 14:27:35 JST] INFO tables of 32 segments, 3 fraction bits: largest error 0.0097 (median 0.0088), predicted dFPR at most 0.00072, blocks above 0.02: 0 of 8, in range True, negative slopes in 8 tables
+[2026-12-21 14:27:35 JST] INFO tables of 8 segments, 5 fraction bits: largest error 0.0066 (median 0.0051), predicted dFPR at most 0.00049, blocks above 0.02: 0 of 8, in range True, negative slopes in 8 tables
+[2026-12-21 14:27:35 JST] INFO tables of 16 segments, 5 fraction bits: largest error 0.0031 (median 0.0025), predicted dFPR at most 0.00023, blocks above 0.02: 0 of 8, in range True, negative slopes in 8 tables
+[2026-12-21 14:27:35 JST] INFO tables of 32 segments, 5 fraction bits: largest error 0.0030 (median 0.0023), predicted dFPR at most 0.00022, blocks above 0.02: 0 of 8, in range True, negative slopes in 8 tables
+[2026-12-21 14:27:35 JST] INFO shared table (E11's rho) against the block's own band: largest error 0.523, median 0.328
+[2026-12-21 14:27:35 JST] INFO F rf (32 segments, 3 fraction bits): 6 tables [('hwa', 0), ('hwa', 45), ('hwa', 69), ('plain', 0), ('plain', 45), ('plain', 69)], 0 mismatches of 384 vectors (alarms in 300 of 384 vectors)
+[2026-12-21 14:27:35 JST] INFO F rf2 (32 segments, 3 fraction bits): 6 tables [('hwa', 0), ('hwa', 45), ('hwa', 69), ('plain', 0), ('plain', 45), ('plain', 69)], 0 mismatches of 384 vectors (alarms in 310 of 384 vectors)
+[2026-12-21 14:27:35 JST] INFO F rf (8 segments, 3 fraction bits): 6 tables [('hwa', 0), ('hwa', 45), ('hwa', 69), ('plain', 0), ('plain', 45), ('plain', 69)], 0 mismatches of 384 vectors (alarms in 321 of 384 vectors)
+[2026-12-21 14:27:35 JST] INFO F rf2 (8 segments, 3 fraction bits): 6 tables [('hwa', 0), ('hwa', 45), ('hwa', 69), ('plain', 0), ('plain', 45), ('plain', 69)], 0 mismatches of 384 vectors (alarms in 317 of 384 vectors)
+[2026-12-21 14:27:35 JST] INFO F rf (32 segments, 5 fraction bits): 6 tables [('hwa', 0), ('hwa', 45), ('hwa', 69), ('plain', 0), ('plain', 45), ('plain', 69)], 0 mismatches of 384 vectors (alarms in 313 of 384 vectors)
+[2026-12-21 14:27:35 JST] INFO F rf2 (32 segments, 5 fraction bits): 6 tables [('hwa', 0), ('hwa', 45), ('hwa', 69), ('plain', 0), ('plain', 45), ('plain', 69)], 0 mismatches of 384 vectors (alarms in 324 of 384 vectors)
+[2026-12-21 14:27:35 JST] INFO F rf (8 segments, 5 fraction bits): 6 tables [('hwa', 0), ('hwa', 45), ('hwa', 69), ('plain', 0), ('plain', 45), ('plain', 69)], 0 mismatches of 384 vectors (alarms in 320 of 384 vectors)
+[2026-12-21 14:27:35 JST] INFO F rf2 (8 segments, 5 fraction bits): 6 tables [('hwa', 0), ('hwa', 45), ('hwa', 69), ('plain', 0), ('plain', 45), ('plain', 69)], 0 mismatches of 384 vectors (alarms in 322 of 384 vectors)
+[2026-12-21 14:27:37 JST] INFO S checker_top_8_4_nsl5: cells 790, area 7333.2832 um2, 1953.7 GE, flip-flops 1, worst slack 3.028 ns, Fmax 143.4 MHz
+[2026-12-21 14:27:39 JST] INFO S checker_top_rf_8_4_fb3_nsl3: cells 1767, area 20596.0032 um2, 5487.0 GE, flip-flops 273, worst slack 0.959 ns, Fmax 110.6 MHz
+[2026-12-21 14:27:41 JST] INFO S pwl_band_rf_fb3_nsl3: cells 1294, area 15606.2176 um2, 4157.7 GE, flip-flops 272
+[2026-12-21 14:27:43 JST] INFO S checker_top_rf2_8_4_fb3_nsl3: cells 1811, area 17835.8560 um2, 4751.7 GE, flip-flops 154, worst slack -0.296 ns, Fmax 97.1 MHz
+[2026-12-21 14:27:44 JST] INFO S pwl_band_rf2_fb3_nsl3: cells 1354, area 12688.4192 um2, 3380.3 GE, flip-flops 153
+[2026-12-21 14:27:47 JST] INFO S checker_top_rf_8_4_fb3_nsl4: cells 2476, area 31425.1392 um2, 8372.0 GE, flip-flops 545, worst slack 1.550 ns, Fmax 118.3 MHz
+[2026-12-21 14:27:48 JST] INFO S pwl_band_rf_fb3_nsl4: cells 2004, area 26444.1120 um2, 7045.0 GE, flip-flops 544
+[2026-12-21 14:27:51 JST] INFO S checker_top_rf2_8_4_fb3_nsl4: cells 2127, area 24344.5984 um2, 6485.7 GE, flip-flops 290, worst slack -2.238 ns, Fmax 81.7 MHz
+[2026-12-21 14:27:52 JST] INFO S pwl_band_rf2_fb3_nsl4: cells 1655, area 19356.0640 um2, 5156.7 GE, flip-flops 289
+[2026-12-21 14:27:55 JST] INFO S checker_top_rf_8_4_fb3_nsl5: cells 3714, area 52424.0288 um2, 13966.3 GE, flip-flops 1089, worst slack 0.402 ns, Fmax 104.2 MHz
+[2026-12-21 14:27:58 JST] INFO S pwl_band_rf_fb3_nsl5: cells 3241, area 47434.2432 um2, 12637.0 GE, flip-flops 1088
+[2026-12-21 14:28:00 JST] INFO S checker_top_rf2_8_4_fb3_nsl5: cells 3032, area 36944.1824 um2, 9842.3 GE, flip-flops 562, worst slack -3.693 ns, Fmax 73.0 MHz
+[2026-12-21 14:28:02 JST] INFO S pwl_band_rf2_fb3_nsl5: cells 2582, area 32090.7776 um2, 8549.3 GE, flip-flops 561
+[2026-12-21 14:28:05 JST] INFO S checker_top_rf_8_4_fb5_nsl3: cells 1928, area 22346.4320 um2, 5953.3 GE, flip-flops 305, worst slack 0.124 ns, Fmax 101.3 MHz
+[2026-12-21 14:28:07 JST] INFO S pwl_band_rf_fb5_nsl3: cells 1455, area 17357.8976 um2, 4624.3 GE, flip-flops 304
+[2026-12-21 14:28:09 JST] INFO S checker_top_rf2_8_4_fb5_nsl3: cells 1947, area 19150.8672 um2, 5102.0 GE, flip-flops 172, worst slack -2.487 ns, Fmax 80.1 MHz
+[2026-12-21 14:28:11 JST] INFO S pwl_band_rf2_fb5_nsl3: cells 1465, area 14154.8256 um2, 3771.0 GE, flip-flops 171
+[2026-12-21 14:28:13 JST] INFO S checker_top_rf_8_4_fb5_nsl4: cells 2723, area 34539.3760 um2, 9201.7 GE, flip-flops 609, worst slack -0.028 ns, Fmax 99.7 MHz
+[2026-12-21 14:28:14 JST] INFO S pwl_band_rf_fb5_nsl4: cells 2250, area 29555.8464 um2, 7874.0 GE, flip-flops 608
+[2026-12-21 14:28:17 JST] INFO S checker_top_rf2_8_4_fb5_nsl4: cells 2313, area 26581.7440 um2, 7081.7 GE, flip-flops 324, worst slack -3.016 ns, Fmax 76.8 MHz
+[2026-12-21 14:28:18 JST] INFO S pwl_band_rf2_fb5_nsl4: cells 1840, area 21590.7072 um2, 5752.0 GE, flip-flops 323
+[2026-12-21 14:28:21 JST] INFO S checker_top_rf_8_4_fb5_nsl5: cells 4131, area 57916.7968 um2, 15429.7 GE, flip-flops 1217, worst slack 0.162 ns, Fmax 101.6 MHz
+[2026-12-21 14:28:23 JST] INFO S pwl_band_rf_fb5_nsl5: cells 3621, area 52886.9728 um2, 14089.7 GE, flip-flops 1216
+[2026-12-21 14:28:26 JST] INFO S checker_top_rf2_8_4_fb5_nsl5: cells 3328, area 40546.3872 um2, 10802.0 GE, flip-flops 628, worst slack -6.911 ns, Fmax 59.1 MHz
+[2026-12-21 14:28:28 JST] INFO S pwl_band_rf2_fb5_nsl5: cells 2901, area 36180.9504 um2, 9639.0 GE, flip-flops 627
+[2026-12-21 14:28:28 JST] INFO R0b: control equals E6.1 (790 cells, 7333.2832 um2, slack 3.028 ns): True
+[2026-12-21 14:28:28 JST] INFO rf, 8 segments, 3 fraction bits: checker with the writable table 5487.0 GE (+3533.3 GE against the control); the table alone 4157.7 GE, 519.7 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf2, 8 segments, 3 fraction bits: checker with the writable table 4751.7 GE (+2798.0 GE against the control); the table alone 3380.3 GE, 422.5 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf, 16 segments, 3 fraction bits: checker with the writable table 8372.0 GE (+6418.3 GE against the control); the table alone 7045.0 GE, 880.6 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf2, 16 segments, 3 fraction bits: checker with the writable table 6485.7 GE (+4532.0 GE against the control); the table alone 5156.7 GE, 644.6 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf, 32 segments, 3 fraction bits: checker with the writable table 13966.3 GE (+12012.7 GE against the control); the table alone 12637.0 GE, 1579.6 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf2, 32 segments, 3 fraction bits: checker with the writable table 9842.3 GE (+7888.7 GE against the control); the table alone 8549.3 GE, 1068.7 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf, 8 segments, 5 fraction bits: checker with the writable table 5953.3 GE (+3999.7 GE against the control); the table alone 4624.3 GE, 578.0 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf2, 8 segments, 5 fraction bits: checker with the writable table 5102.0 GE (+3148.3 GE against the control); the table alone 3771.0 GE, 471.4 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf, 16 segments, 5 fraction bits: checker with the writable table 9201.7 GE (+7248.0 GE against the control); the table alone 7874.0 GE, 984.2 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf2, 16 segments, 5 fraction bits: checker with the writable table 7081.7 GE (+5128.0 GE against the control); the table alone 5752.0 GE, 719.0 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf, 32 segments, 5 fraction bits: checker with the writable table 15429.7 GE (+13476.0 GE against the control); the table alone 14089.7 GE, 1761.2 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO rf2, 32 segments, 5 fraction bits: checker with the writable table 10802.0 GE (+8848.3 GE against the control); the table alone 9639.0 GE, 1204.9 GE per group when the 8 groups of an array share it
+[2026-12-21 14:28:28 JST] INFO G1: RTL against the integer model: rf_fb3_nsl5 0 mismatches of 384; rf2_fb3_nsl5 0 mismatches of 384; rf_fb3_nsl3 0 mismatches of 384; rf2_fb3_nsl3 0 mismatches of 384; rf_fb5_nsl5 0 mismatches of 384; rf2_fb5_nsl5 0 mismatches of 384; rf_fb5_nsl3 0 mismatches of 384; rf2_fb5_nsl3 0 mismatches of 384
+[2026-12-21 14:28:28 JST] INFO G2 (3 fraction bits): 32-segment tables within 0.02 on every block: True (largest 0.0097)
+[2026-12-21 14:28:28 JST] INFO G2 (5 fraction bits): 32-segment tables within 0.02 on every block: True (largest 0.0030)
+[2026-12-21 14:28:28 JST] INFO E6.3 run 20261221_1425_smoke finished (183 s)

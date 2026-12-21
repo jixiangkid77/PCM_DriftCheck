@@ -51,3 +51,6 @@ results/**/*.npz
 
 # E14 inputs: the frozen network weights and the CIFAR-10 test set (release assets, not in git)
 data/E14/
+
+# E6.3 vector files (release assets)
+results/E6.3/*/rtl/*.hex
