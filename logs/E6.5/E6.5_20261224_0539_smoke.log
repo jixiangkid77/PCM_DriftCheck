@@ -1,0 +1,19 @@
+[2026-12-24 05:39:37 JST] INFO E6.5 run 20261224_0539_smoke starting (smoke=True, 2 blocks of E14.1 run 20261224_0223)
+[2026-12-24 05:39:43 JST] INFO B: largest codes {'coef_abs_max': 401, 'band': 149, 'reference': 14, 'cusum': 360, 'amp_max': 46, 'r_abs_max': 366}; every one fits its width: True
+[2026-12-24 05:39:43 JST] INFO B t/t0 1: false-alarm rate 0.01149, float 0.01159 (difference -0.00010, -0.00011 to -0.00009); reports with k = 7: 0.0037, float 0.0044
+[2026-12-24 05:39:43 JST] INFO B t/t0 100: false-alarm rate 0.01341, float 0.01349 (difference -0.00008, -0.00012 to -0.00004); reports with k = 7: 0.0158, float 0.0162
+[2026-12-24 05:39:43 JST] INFO B t/t0 10000: false-alarm rate 0.01642, float 0.01642 (difference +0.00000, -0.00002 to +0.00003); reports with k = 7: 0.0339, float 0.0344
+[2026-12-24 05:39:43 JST] INFO B t/t0 1e+06: false-alarm rate 0.01824, float 0.01836 (difference -0.00013, -0.00015 to -0.00010); reports with k = 7: 0.0418, float 0.0430
+[2026-12-24 05:39:43 JST] INFO B: largest difference of the window power to the float rule 0.0070
+[2026-12-24 05:39:44 JST] INFO F: RTL against the integer model, arrays [(35, 0), (69, 1)] at t/t0 10000: 0 mismatches of 3200 vectors (66 alarms)
+[2026-12-24 05:39:49 JST] INFO S checker_top_8_4_nsl5: cells 790, area 7333.2832 um2, 1953.7 GE, flip-flops 1, worst slack 3.028 ns, Fmax 143.4 MHz, power 0.649 mW at 100 MHz
+[2026-12-24 05:39:51 JST] INFO S band_register: cells 667, area 6632.6112 um2, 1767.0 GE, flip-flops 48, worst slack 4.139 ns, Fmax 170.6 MHz, power 0.781 mW at 100 MHz
+[2026-12-24 05:39:53 JST] INFO S probe_band: cells 1478, area 14943.0816 um2, 3981.0 GE, flip-flops 165, worst slack 4.373 ns, Fmax 177.7 MHz, power 1.869 mW at 100 MHz
+[2026-12-24 05:39:57 JST] INFO S probe_band_cusum: cells 2193, area 23905.4272 um2, 6368.7 GE, flip-flops 345, worst slack 1.821 ns, Fmax 122.3 MHz, power 2.873 mW at 100 MHz
+[2026-12-24 05:40:00 JST] INFO S probe_band_cusum_decision: cells 2553, area 25316.7808 um2, 6744.7 GE, flip-flops 384, worst slack 1.730 ns, Fmax 120.9 MHz, power 3.064 mW at 100 MHz
+[2026-12-24 05:40:01 JST] INFO S input_sum: cells 290, area 2693.8336 um2, 717.7 GE, flip-flops 15, worst slack 4.421 ns, Fmax 179.2 MHz, power 0.294 mW at 100 MHz
+[2026-12-24 05:40:01 JST] INFO R0b: control equals E6.1 (790 cells, 7333.2832 um2, slack 3.028 ns): True
+[2026-12-24 05:40:01 JST] INFO G1 (RTL equals the integer model): True
+[2026-12-24 05:40:01 JST] INFO G2 (false-alarm rate within 0.0010 of the float rule at every age): True (largest 0.00013)
+[2026-12-24 05:40:01 JST] INFO G3 (setup met at 10 ns): True
+[2026-12-24 05:40:01 JST] INFO E6.5 run 20261224_0539_smoke finished (24 s)
