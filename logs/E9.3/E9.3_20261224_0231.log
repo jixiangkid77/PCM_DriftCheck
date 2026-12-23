@@ -1,0 +1,32 @@
+[2026-12-24 02:31:27 JST] INFO E9.3 run 20261224_0231 starting (smoke=False, 7 rules, 6 rates, 1000 arrays)
+[2026-12-24 02:32:14 JST] INFO limits of const_r: 2.180 2.590 2.977 3.294 3.612 3.881
+[2026-12-24 02:32:15 JST] INFO limits of band_r: 2.180 2.590 2.977 3.294 3.612 3.881
+[2026-12-24 02:32:16 JST] INFO limits of const_u: 2.173 2.584 2.986 3.317 3.657 3.944
+[2026-12-24 02:32:16 JST] INFO limits of band_u: 2.173 2.584 2.986 3.317 3.657 3.944
+[2026-12-24 02:32:20 JST] INFO limits of cusum_u: 3.149 4.571 6.272 7.880 9.722 11.337
+[2026-12-24 02:32:24 JST] INFO limits of comb_u: 3.566 5.234 7.084 8.833 10.715 12.373
+[2026-12-24 02:32:28 JST] INFO limits of comb_uh: 3.566 5.234 7.084 8.833 10.715 12.373
+[2026-12-24 02:32:28 JST] INFO calibration done (62 s)
+[2026-12-24 02:34:42 JST] INFO arrays done (195 s)
+[2026-12-24 02:34:51 JST] INFO R2: the first 25 arrays again, counts equal: True
+[2026-12-24 02:35:29 JST] INFO alarm rate const_r at nominal 1 %, t/t0 1: 0.01018 (0.00911 to 0.01144)
+[2026-12-24 02:35:29 JST] INFO alarm rate const_r at nominal 1 %, t/t0 1e+06: 0.00044 (0.00030 to 0.00065)
+[2026-12-24 02:35:29 JST] INFO alarm rate band_r at nominal 1 %, t/t0 1: 0.01018 (0.00911 to 0.01144)
+[2026-12-24 02:35:29 JST] INFO alarm rate band_r at nominal 1 %, t/t0 1e+06: 0.01064 (0.00951 to 0.01196)
+[2026-12-24 02:35:29 JST] INFO alarm rate const_u at nominal 1 %, t/t0 1: 0.01019 (0.01007 to 0.01032)
+[2026-12-24 02:35:29 JST] INFO alarm rate const_u at nominal 1 %, t/t0 1e+06: 0.00038 (0.00036 to 0.00039)
+[2026-12-24 02:35:29 JST] INFO alarm rate band_u at nominal 1 %, t/t0 1: 0.01019 (0.01007 to 0.01032)
+[2026-12-24 02:35:29 JST] INFO alarm rate band_u at nominal 1 %, t/t0 1e+06: 0.01013 (0.01001 to 0.01027)
+[2026-12-24 02:35:29 JST] INFO alarm rate cusum_u at nominal 1 %, t/t0 1: 0.01003 (0.00993 to 0.01014)
+[2026-12-24 02:35:29 JST] INFO alarm rate cusum_u at nominal 1 %, t/t0 1e+06: 0.01005 (0.00995 to 0.01015)
+[2026-12-24 02:35:29 JST] INFO alarm rate comb_u at nominal 1 %, t/t0 1: 0.01008 (0.00996 to 0.01020)
+[2026-12-24 02:35:29 JST] INFO alarm rate comb_u at nominal 1 %, t/t0 1e+06: 0.01006 (0.00994 to 0.01018)
+[2026-12-24 02:35:29 JST] INFO alarm rate comb_uh at nominal 1 %, t/t0 1: 0.01008 (0.00996 to 0.01020)
+[2026-12-24 02:35:29 JST] INFO alarm rate comb_uh at nominal 1 %, t/t0 1e+06: 0.04093 (0.03990 to 0.04198)
+[2026-12-24 02:35:29 JST] INFO P1 band_r - const_r at a rate of 1 %, checksum column open, direct, n = 100, t/t0 = 1e+06: -0.1903 (-0.2077 to -0.1744), p 0.0005, Holm 0.0030
+[2026-12-24 02:35:29 JST] INFO P2 band_r - const_r at a rate of 0.1 %, checksum column open, direct, n = 100, t/t0 = 1e+06: +0.1762 (+0.1596 to +0.1942), p 0.0005, Holm 0.0030
+[2026-12-24 02:35:29 JST] INFO P3 band_r - const_r, each at its best rate of t0, checksum column open, direct, n = 100, t/t0 = 1e+06: +0.3054 (+0.2855 to +0.3273), p 0.0005, Holm 0.0030
+[2026-12-24 02:35:29 JST] INFO P4 band_u - const_u, each at its best rate of t0, data column open, direct, n = 100, t/t0 = 1e+06: +0.1073 (+0.0975 to +0.1169), p 0.0005, Holm 0.0030
+[2026-12-24 02:35:29 JST] INFO P5 comb_u - band_u, each at its best rate of t0, data column open, direct, n = 100, t/t0 = 1e+06: +0.3184 (+0.2982 to +0.3390), p 0.0005, Holm 0.0030
+[2026-12-24 02:35:29 JST] INFO P6 comb_u - band_r, each at its best rate of t0, data column open, direct, n = 100, t/t0 = 1e+06: +0.6500 (+0.6246 to +0.6743), p 0.0008, Holm 0.0030
+[2026-12-24 02:35:29 JST] INFO E9.3 run 20261224_0231 finished (242 s)

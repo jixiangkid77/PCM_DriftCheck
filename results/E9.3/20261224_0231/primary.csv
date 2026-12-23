@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p,p_holm
+P1,"band_r - const_r at a rate of 1 %, checksum column open, direct, n = 100, t/t0 = 1e+06",-0.19031886383433644,-0.20765011690373436,-0.174352674002078,0.0005,0.003
+P2,"band_r - const_r at a rate of 0.1 %, checksum column open, direct, n = 100, t/t0 = 1e+06",0.17623445622364545,0.15962190598893383,0.19423378147239945,0.0005,0.003
+P3,"band_r - const_r, each at its best rate of t0, checksum column open, direct, n = 100, t/t0 = 1e+06",0.3054116404173355,0.2854767289320072,0.32727029602276864,0.0005,0.003
+P4,"band_u - const_u, each at its best rate of t0, data column open, direct, n = 100, t/t0 = 1e+06",0.10733904847250944,0.09752600791320745,0.11688499516897707,0.0005,0.003
+P5,"comb_u - band_u, each at its best rate of t0, data column open, direct, n = 100, t/t0 = 1e+06",0.3184108520144298,0.2982449924922283,0.3390077571112676,0.0005,0.003
+P6,"comb_u - band_r, each at its best rate of t0, data column open, direct, n = 100, t/t0 = 1e+06",0.6499820091736777,0.6245557347487045,0.6742579187044979,0.0008039639046197866,0.003
