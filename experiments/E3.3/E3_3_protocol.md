@@ -22,5 +22,11 @@ Plan: `experiments/E3.3/E3_3_config.py`; code: `experiments/E3.3/E3_3_clock_erro
 ## Known before the run
 - With a normal residual and the law of the direct readout, an error of a factor of 2 would move the rate between 0.73 and 1.34 %, a factor of 10 between 0.66 and 1.46 %, with the ratio readout up to 2.46 %.
 
-## Results
-(after the run)
+## Record
+- Formal run `20261224_0328` (frozen at commit 6583c83), 303 s. Outputs in `results/E3.3/20261224_0328/`, log `logs/E3.3/E3.3_20261224_0328.log`. The smoke run of the frozen code (`20261224_0327_smoke`) and its check passed.
+- R2 PASS. R3 (`e33_check.py`): 12 items agree, PASS. R4 PASS.
+- Smallest and largest false-alarm rate over the ages, direct readout, `comb_u`, assumed age 0.1, 0.25, 0.5, 0.8, 1, 1.25, 2, 4 and 10 times the true one: 0.34 to 1.01, 0.56 to 1.01, 0.77 to 1.01, 0.93 to 1.01, 1.00 to 1.01, 1.01 to 1.12, 1.02 to 1.37, 1.03 to 1.78, 1.04 to 2.35 %. From 10^2 t0 on, a factor of 10 either way keeps it between 0.50 and 1.42 %. `band_u` and `band_r` behave alike (at most 2.50 and 2.54 %).
+- Ratio readout, whose rate is already 1.52 % (`comb_u`), 1.64 % (`band_u`) and 1.70 % (`band_r`) at the true age: too young an age raises it, up to 2.81 % at a tenth of the age, too old an age lowers it.
+- P1 to P4 (`comb_u`, direct, 10^4 t0): -0.043, +0.035, -0.175 and +0.093 percentage points for 0.5, 2, 0.1 and 10 times the age; Holm 0.002 each.
+- The error matters most in the first two decades, where rho(t) of the direct readout falls fastest; an age that is known within a factor of 2 keeps the direct readout within 1.5 % at every age.
+- Records (`records/counts.npz`) are not in the history; they are attached to the releases of this repository.

@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p,p_holm
+P1,"false-alarm rate of comb_u, direct, t/t0 = 1e+04: assumed age 0.5 times the true one - true age",-0.000427437499999999,-0.000438161982778894,-0.0004174422400317284,0.0005,0.002
+P2,"false-alarm rate of comb_u, direct, t/t0 = 1e+04: assumed age 2 times the true one - true age",0.00035012499999999974,0.0003406526836603583,0.0003603124999999995,0.0005,0.002
+P3,"false-alarm rate of comb_u, direct, t/t0 = 1e+04: assumed age 0.1 times the true one - true age",-0.0017494999999999993,-0.0017724809182305752,-0.0017255134362716004,0.0005639154716383654,0.002
+P4,"false-alarm rate of comb_u, direct, t/t0 = 1e+04: assumed age 10 times the true one - true age",0.0009334375000000002,0.0009171874999999996,0.0009509498776930578,0.0005,0.002

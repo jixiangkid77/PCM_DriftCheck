@@ -1,0 +1,14 @@
+Independent check of E3.3 run 20261224_0328
+A plan: factors, rules, readouts equal the plan file                                         3 values, 0 differ  ok
+A plan: parameters equal the plan file                                                       1 values, 0 differ  ok
+A hashed inputs equal the files now                                                          22 values, 0 differ  ok
+B rho at the assumed ages                                                                    126 values, 0 differ, worst 0.00e+00  ok
+B root mean squares at t0                                                                    2 values, 0 differ, worst 0.00e+00  ok
+B thresholds                                                                                 3 values, 0 differ, worst 0.00e+00  ok
+B CUSUM limit: on the grid, rate at most 1 %, above one step lower                           3 values, 0 differ  ok
+C false alarms per array, arrays [0, 500, 999]                                               1134 values, 0 differ  ok
+D fpr.csv                                                                                    1890 values, 0 differ, worst 6.41e-16  ok
+D range.csv                                                                                  324 values, 0 differ, worst 0.00e+00  ok
+D primary.csv                                                                                20 values, 0 differ, worst 1.59e-16  ok
+D run log: R2 reports equality, primary claims equal primary.csv                             5 values, 0 differ  ok
+R3 independent check: PASS
