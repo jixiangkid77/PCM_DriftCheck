@@ -1,0 +1,58 @@
+[2026-12-24 03:03:27 JST] INFO E13.1 run 20261224_0303 starting (smoke=False, 25 configurations, 5 rules, 500 arrays)
+[2026-12-24 03:07:24 JST] INFO row__nu__f0.1 done (187 s; 237 s since the start)
+[2026-12-24 03:07:27 JST] INFO baseline done (190 s; 240 s since the start)
+[2026-12-24 03:11:06 JST] INFO row__nu__f0.2 done (222 s; 459 s since the start)
+[2026-12-24 03:11:07 JST] INFO row__nu__f0.3 done (220 s; 460 s since the start)
+[2026-12-24 03:13:55 JST] INFO row__prog__f0.1 done (167 s; 628 s since the start)
+[2026-12-24 03:13:56 JST] INFO row__nu__f0.5 done (171 s; 629 s since the start)
+[2026-12-24 03:16:48 JST] INFO row__prog__f0.2 done (174 s; 801 s since the start)
+[2026-12-24 03:16:58 JST] INFO row__prog__f0.3 done (181 s; 810 s since the start)
+[2026-12-24 03:19:36 JST] INFO row__prog__f0.5 done (167 s; 969 s since the start)
+[2026-12-24 03:19:48 JST] INFO column__nu__f0.1 done (170 s; 981 s since the start)
+[2026-12-24 03:22:24 JST] INFO column__nu__f0.2 done (168 s; 1136 s since the start)
+[2026-12-24 03:22:32 JST] INFO column__nu__f0.3 done (164 s; 1145 s since the start)
+[2026-12-24 03:26:05 JST] INFO column__nu__f0.5 done (222 s; 1358 s since the start)
+[2026-12-24 03:26:07 JST] INFO column__prog__f0.1 done (215 s; 1360 s since the start)
+[2026-12-24 03:30:23 JST] INFO column__prog__f0.2 done (258 s; 1616 s since the start)
+[2026-12-24 03:30:24 JST] INFO column__prog__f0.3 done (257 s; 1617 s since the start)
+[2026-12-24 03:34:23 JST] INFO column__prog__f0.5 done (240 s; 1856 s since the start)
+[2026-12-24 03:34:27 JST] INFO array__nu__f0.1 done (242 s; 1860 s since the start)
+[2026-12-24 03:37:13 JST] INFO array__nu__f0.2 done (170 s; 2026 s since the start)
+[2026-12-24 03:37:19 JST] INFO array__nu__f0.3 done (173 s; 2032 s since the start)
+[2026-12-24 03:40:18 JST] INFO array__nu__f0.5 done (185 s; 2211 s since the start)
+[2026-12-24 03:40:21 JST] INFO array__prog__f0.1 done (182 s; 2214 s since the start)
+[2026-12-24 03:42:58 JST] INFO array__prog__f0.2 done (160 s; 2371 s since the start)
+[2026-12-24 03:43:00 JST] INFO array__prog__f0.3 done (159 s; 2373 s since the start)
+[2026-12-24 03:44:22 JST] INFO array__prog__f0.5 done (84 s; 2455 s since the start)
+[2026-12-24 03:44:22 JST] INFO R0: sums of squares of the residuals equal E13's records: True (175000 values, 0 differ)
+[2026-12-24 03:44:23 JST] INFO R2: three arrays of array__prog__f0.5 again, counts equal: True
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, none, none, f = 0: band_r 2.60 %, band_u 1.04 %, comb_u 1.04 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, row, nu, f = 0.1: band_r 2.45 %, band_u 1.02 %, comb_u 1.03 %, band_um 1.02 %, comb_um 1.03 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, row, nu, f = 0.2: band_r 2.29 %, band_u 1.02 %, comb_u 1.02 %, band_um 1.02 %, comb_um 1.03 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, row, nu, f = 0.3: band_r 2.14 %, band_u 1.01 %, comb_u 1.02 %, band_um 1.02 %, comb_um 1.03 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, row, nu, f = 0.5: band_r 1.82 %, band_u 1.00 %, comb_u 1.00 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, row, prog, f = 0.1: band_r 3.11 %, band_u 1.29 %, comb_u 1.28 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, row, prog, f = 0.2: band_r 3.74 %, band_u 1.64 %, comb_u 1.60 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, row, prog, f = 0.3: band_r 4.55 %, band_u 2.13 %, comb_u 2.04 %, band_um 1.03 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, row, prog, f = 0.5: band_r 6.99 %, band_u 3.79 %, comb_u 3.50 %, band_um 1.03 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, column, nu, f = 0.1: band_r 15.42 %, band_u 1.03 %, comb_u 1.03 %, band_um 1.02 %, comb_um 1.03 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, column, nu, f = 0.2: band_r 25.40 %, band_u 1.02 %, comb_u 1.03 %, band_um 1.03 %, comb_um 1.03 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, column, nu, f = 0.3: band_r 32.84 %, band_u 1.02 %, comb_u 1.02 %, band_um 1.03 %, comb_um 1.03 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, column, nu, f = 0.5: band_r 42.90 %, band_u 1.00 %, comb_u 1.01 %, band_um 1.03 %, comb_um 1.03 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, column, prog, f = 0.1: band_r 1.07 %, band_u 1.28 %, comb_u 1.27 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, column, prog, f = 0.2: band_r 0.88 %, band_u 1.61 %, comb_u 1.57 %, band_um 1.02 %, comb_um 1.03 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, column, prog, f = 0.3: band_r 0.76 %, band_u 2.05 %, comb_u 1.97 %, band_um 1.03 %, comb_um 1.03 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, column, prog, f = 0.5: band_r 0.60 %, band_u 3.43 %, comb_u 3.19 %, band_um 1.03 %, comb_um 1.03 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, array, nu, f = 0.1: band_r 2.42 %, band_u 1.02 %, comb_u 1.03 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, array, nu, f = 0.2: band_r 2.26 %, band_u 1.02 %, comb_u 1.02 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, array, nu, f = 0.3: band_r 2.11 %, band_u 1.01 %, comb_u 1.01 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, array, nu, f = 0.5: band_r 1.82 %, band_u 1.00 %, comb_u 1.00 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, array, prog, f = 0.1: band_r 3.07 %, band_u 1.29 %, comb_u 1.28 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, array, prog, f = 0.2: band_r 3.67 %, band_u 1.65 %, comb_u 1.61 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, array, prog, f = 0.3: band_r 4.44 %, band_u 2.14 %, comb_u 2.05 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO largest false-alarm rate over the ages after t0, array, prog, f = 0.5: band_r 6.85 %, band_u 3.79 %, comb_u 3.51 %, band_um 1.02 %, comb_um 1.02 %
+[2026-12-24 03:45:18 JST] INFO P1 false-alarm rate, exponent shared per column: comb_u - band_r, f = 0.3, direct, t/t0 = 1e+04: -0.2833 (-0.2980 to -0.2695), p 0.0005, Holm 0.0020
+[2026-12-24 03:45:18 JST] INFO P2 false-alarm rate, programming deviation shared per row: comb_um - comb_u, f = 0.3, direct, t/t0 = 1e+04: -0.0068 (-0.0071 to -0.0066), p 0.0005, Holm 0.0020
+[2026-12-24 03:45:18 JST] INFO P3 window power, data line open, programming deviation shared per column: comb_um - band_r, f = 0.3, direct, t/t0 = 1e+04: +0.9313 (+0.9092 to +0.9502), p 0.0017, Holm 0.0033
+[2026-12-24 03:45:18 JST] INFO P4 window power of comb_um, data line open: programming deviation shared per column - baseline, f = 0.3, direct, t/t0 = 1e+04: +0.0000 (+0.0000 to +0.0000), p 1.0000, Holm 1.0000
+[2026-12-24 03:45:18 JST] INFO E13.1 run 20261224_0303 finished (2511 s)

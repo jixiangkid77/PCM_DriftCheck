@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p,p_holm
+P1,"false-alarm rate, exponent shared per column: comb_u - band_r, f = 0.3, direct, t/t0 = 1e+04",-0.283318375,-0.298017039086733,-0.26948159784569353,0.0005,0.002
+P2,"false-alarm rate, programming deviation shared per row: comb_um - comb_u, f = 0.3, direct, t/t0 = 1e+04",-0.006826124999999999,-0.007112377998056206,-0.00657675,0.0005,0.002
+P3,"window power, data line open, programming deviation shared per column: comb_um - band_r, f = 0.3, direct, t/t0 = 1e+04",0.9313,0.9091868607976779,0.9502,0.0016575554831146366,0.0033151109662292733
+P4,"window power of comb_um, data line open: programming deviation shared per column - baseline, f = 0.3, direct, t/t0 = 1e+04",0.0,0.0,0.0,1.0,1.0

@@ -1,0 +1,25 @@
+Independent check of E13.1 run 20261224_0303
+A plan: rules, faults, readouts equal the plan file                                          3 values, 0 differ  ok
+A plan: configurations                                                                       25 values, 0 differ  ok
+A plan: parameters equal the plan file                                                       1 values, 0 differ  ok
+A hashed inputs equal the files now                                                          26 values, 0 differ  ok
+B baseline: thresholds                                                                       10 values, 0 differ, worst 1.00e-09  ok
+B baseline: measured scales                                                                  28 values, 0 differ, worst 0.00e+00  ok
+B baseline: CUSUM limits and alarms per window, arrays 0 and 499                             29608 values, 0 differ  ok
+B row__prog__f0.3: thresholds                                                                10 values, 0 differ, worst 1.00e-09  ok
+B row__prog__f0.3: measured scales                                                           28 values, 0 differ, worst 0.00e+00  ok
+B row__prog__f0.3: CUSUM limits and alarms per window, arrays 0 and 499                      29608 values, 0 differ  ok
+B column__nu__f0.3: thresholds                                                               10 values, 0 differ, worst 1.00e-09  ok
+B column__nu__f0.3: measured scales                                                          28 values, 0 differ, worst 0.00e+00  ok
+B column__nu__f0.3: CUSUM limits and alarms per window, arrays 0 and 499                     29608 values, 0 differ  ok
+B column__prog__f0.3: thresholds                                                             10 values, 0 differ, worst 1.00e-09  ok
+B column__prog__f0.3: measured scales                                                        28 values, 0 differ, worst 0.00e+00  ok
+B column__prog__f0.3: CUSUM limits and alarms per window, arrays 0 and 499                   29608 values, 0 differ  ok
+B array__prog__f0.3: thresholds                                                              10 values, 0 differ, worst 1.00e-09  ok
+B array__prog__f0.3: measured scales                                                         28 values, 0 differ, worst 0.00e+00  ok
+B array__prog__f0.3: CUSUM limits and alarms per window, arrays 0 and 499                    29608 values, 0 differ  ok
+C fpr.csv                                                                                    12250 values, 0 differ, worst 1.61e-14  ok
+C power.csv                                                                                  14000 values, 0 differ, worst 1.30e-14  ok
+C primary.csv                                                                                20 values, 0 differ, worst 7.06e-15  ok
+C run log: R0 and R2 report equality, primary claims equal primary.csv                       6 values, 0 differ  ok
+R3 independent check: PASS

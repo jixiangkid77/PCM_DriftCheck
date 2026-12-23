@@ -29,5 +29,17 @@ Plan: `experiments/E13.1/E13_1_config.py`; code: `experiments/E13.1/E13_1_probe_
 - Trials with other arrays: exponent shared per column at f = 0.1, false-alarm rate 11.5 % with the band and 0.91 % with the probe; programming deviation shared at f = 0.3, 1.97 % with the probe and the law.
 - Smoke run (12 arrays, f = 0.3): largest rate over the ages after t0, over the six structures: `band_r` up to 39 %, `band_u` and `comb_u` 1.0 to 2.2 %, `band_um` and `comb_um` 0.96 to 1.02 %.
 
-## Results
-(after the run)
+## Record
+- Formal run `20261224_0303` (frozen at commit 2bda559), 2511 s. Outputs in `results/E13.1/20261224_0303/`, log `logs/E13.1/E13.1_20261224_0303.log`. The smoke run of the frozen code (`20261224_0301_smoke`) and its check passed.
+- R0: 175 000 sums of squares equal E13's records, PASS. R2 PASS. R3 (`e131_check.py`): 23 items agree, PASS. R4 PASS.
+- Largest false-alarm rate over the ages after t0, direct readout, f = 0.1, 0.2, 0.3, 0.5 (baseline: `band_r` 2.60 %, `band_u` and `comb_u` 1.04 %, `band_um` and `comb_um` 1.02 %):
+  - exponent shared per column: `band_r` 15.4, 25.4, 32.8, 42.9 %; `band_u` and `comb_u` 1.00 to 1.03 %;
+  - exponent shared per row or by the array: `band_r` 1.82 to 2.45 %; `band_u` and `comb_u` 1.00 to 1.03 %;
+  - programming deviation shared per row, per column or by the array: `comb_u` 1.27 to 1.28, 1.57 to 1.61, 1.97 to 2.05, 3.19 to 3.51 %: the law for independent devices has the wrong shape there, and the probe does not repair it;
+  - with the measured scale 1.00 to 1.03 % in every one of the 25 configurations, at every age after t0 and with both readouts (`band_um`, `comb_um`; largest rate of one array 1.92 % for `comb_um`; at most 1.8 % of the arrays above 1.5 %).
+- With the ratio readout `band_r` reaches 40.6 % and `comb_u` 4.14 %; the baseline of `comb_u` is 1.66 %, with the measured scale 1.02 %.
+- `band_r` is at 2.60 % in the baseline because each array sets its own limit here: the residual of an array depends on the offsets of its 8 groups, which change with age. With one limit for all arrays (E11, E9.3) its pooled rate is near 1 %.
+- P1: -0.283 (-0.298 to -0.270), Holm 0.002. P2: -0.0068 (-0.0071 to -0.0066), Holm 0.002. P3: window power for the open data line 1.000 against 0.069 (+0.931, +0.909 to +0.950), Holm 0.003. P4: 0, both 1.000.
+- The open data line and the open checksum column are found in at least 0.996 of the windows of 100 inferences by every rule on `u`, in every configuration and at every age shown in power.csv for the direct readout; `band_r` finds the open data line in 0.000 of them with an exponent shared per column (f = 0.3 and 0.5, from 10^4 t0).
+- What the measured scale needs: 256 test inputs whenever the limits are renewed. A fault that is already present then enters the measured spread; its effect was not evaluated here.
+- Records (`records/*.npz`) are not in the history; they are attached to the releases of this repository.
