@@ -1,0 +1,97 @@
+Independent check of E14.1 run 20261224_0223
+A plan: rules, statistics, faults, variants equal the plan file                                    ok
+A plan: parameters equal the plan file                                                             ok
+A data/E14 files equal E14's frozen SHA-256                                                      5 values, 0 differ  ok
+A hashed inputs of config.json, without this check, equal the files now                          26 values, 0 differ  ok
+A records of every job present                                                                   76 values, 0 differ  ok
+B block 2: calibration inputs, DAC codes (3 differ by one step, single precision)                4096000 values, 0 differ  ok
+B block 37: calibration inputs, DAC codes (36 differ by one step, single precision)              4096000 values, 0 differ  ok
+B block 66: calibration inputs, DAC codes (12 differ by one step, single precision)              4096000 values, 0 differ  ok
+B block 2: evaluation inputs, DAC codes (9 differ by one step, single precision)                 8192000 values, 0 differ  ok
+B block 37: evaluation inputs, DAC codes (45 differ by one step, single precision)               8192000 values, 0 differ  ok
+B block 66: evaluation inputs, DAC codes (0 differ by one step, single precision)                8192000 values, 0 differ  ok
+B block 2: converter steps, probes                                                               258 values, 0 differ, worst 0.00e+00  ok
+B block 2: rho of every statistic, readout and read treatment                                    168 values, 0 differ, worst 4.00e-16  ok
+B block 2: spread of the probe differences                                                       112 values, 0 differ, worst 4.40e-16  ok
+B block 2 draw 0: probe residuals                                                                448 values, 0 differ  ok
+B block 2 draw 0: probe residuals with a fault                                                   1288 values, 0 differ  ok
+B block 2 draw 0: thresholds and CUSUM limits                                                    136 values, 0 differ  ok
+B block 2 draw 0: alarms per calibration window                                                  9600 values, 0 differ  ok
+B block 2 draw 0: alarms per evaluation window                                                   76800 values, 0 differ  ok
+B block 2 draw 0: inferences in which a fault changes a code                                     368 values, 0 differ  ok
+B block 2 draw 0: alarms per window with a fault                                                 441600 values, 0 differ  ok
+B block 2 draw 0: alarms in those inferences                                                     5520 values, 0 differ  ok
+B block 2 draw 0: alarms per window, fault before the probe                                      58880 values, 0 differ  ok
+B block 2 draw 7: probe residuals                                                                448 values, 0 differ  ok
+B block 2 draw 7: probe residuals with a fault                                                   1288 values, 0 differ  ok
+B block 2 draw 7: thresholds and CUSUM limits                                                    136 values, 0 differ  ok
+B block 2 draw 7: alarms per calibration window                                                  9600 values, 0 differ  ok
+B block 2 draw 7: alarms per evaluation window                                                   76800 values, 0 differ  ok
+B block 2 draw 7: inferences in which a fault changes a code                                     368 values, 0 differ  ok
+B block 2 draw 7: alarms per window with a fault                                                 441600 values, 0 differ  ok
+B block 2 draw 7: alarms in those inferences                                                     5520 values, 0 differ  ok
+B block 2 draw 7: alarms per window, fault before the probe                                      58880 values, 0 differ  ok
+B block 37: converter steps, probes                                                              258 values, 0 differ, worst 0.00e+00  ok
+B block 37: rho of every statistic, readout and read treatment                                   168 values, 0 differ, worst 5.85e-16  ok
+B block 37: spread of the probe differences                                                      112 values, 0 differ, worst 5.54e-16  ok
+B block 37 draw 0: probe residuals                                                               896 values, 0 differ  ok
+B block 37 draw 0: probe residuals with a fault                                                  1288 values, 0 differ  ok
+B block 37 draw 0: thresholds and CUSUM limits                                                   136 values, 0 differ  ok
+B block 37 draw 0: alarms per calibration window                                                 19200 values, 0 differ  ok
+B block 37 draw 0: alarms per evaluation window                                                  153600 values, 0 differ  ok
+B block 37 draw 0: inferences in which a fault changes a code                                    368 values, 0 differ  ok
+B block 37 draw 0: alarms per window with a fault                                                441600 values, 0 differ  ok
+B block 37 draw 0: alarms in those inferences                                                    5520 values, 0 differ  ok
+B block 37 draw 0: alarms per window, fault before the probe                                     58880 values, 0 differ  ok
+B block 37 draw 7: probe residuals                                                               896 values, 0 differ  ok
+B block 37 draw 7: probe residuals with a fault                                                  1288 values, 0 differ  ok
+B block 37 draw 7: thresholds and CUSUM limits                                                   136 values, 0 differ  ok
+B block 37 draw 7: alarms per calibration window                                                 19200 values, 0 differ  ok
+B block 37 draw 7: alarms per evaluation window                                                  153600 values, 0 differ  ok
+B block 37 draw 7: inferences in which a fault changes a code                                    368 values, 0 differ  ok
+B block 37 draw 7: alarms per window with a fault                                                441600 values, 0 differ  ok
+B block 37 draw 7: alarms in those inferences                                                    5520 values, 0 differ  ok
+B block 37 draw 7: alarms per window, fault before the probe                                     58880 values, 0 differ  ok
+B block 66: converter steps, probes                                                              258 values, 0 differ, worst 0.00e+00  ok
+B block 66: rho of every statistic, readout and read treatment                                   168 values, 0 differ, worst 3.90e-16  ok
+B block 66: spread of the probe differences                                                      112 values, 0 differ, worst 5.74e-16  ok
+B block 66 draw 0: probe residuals                                                               896 values, 0 differ  ok
+B block 66 draw 0: probe residuals with a fault                                                  1288 values, 0 differ  ok
+B block 66 draw 0: thresholds and CUSUM limits                                                   136 values, 0 differ  ok
+B block 66 draw 0: alarms per calibration window                                                 19200 values, 0 differ  ok
+B block 66 draw 0: alarms per evaluation window                                                  153600 values, 0 differ  ok
+B block 66 draw 0: inferences in which a fault changes a code                                    368 values, 0 differ  ok
+B block 66 draw 0: alarms per window with a fault                                                441600 values, 0 differ  ok
+B block 66 draw 0: alarms in those inferences                                                    5520 values, 0 differ  ok
+B block 66 draw 0: alarms per window, fault before the probe                                     58880 values, 0 differ  ok
+B block 66 draw 7: probe residuals                                                               896 values, 0 differ  ok
+B block 66 draw 7: probe residuals with a fault                                                  1288 values, 0 differ  ok
+B block 66 draw 7: thresholds and CUSUM limits                                                   136 values, 0 differ  ok
+B block 66 draw 7: alarms per calibration window                                                 19200 values, 0 differ  ok
+B block 66 draw 7: alarms per evaluation window                                                  153600 values, 0 differ  ok
+B block 66 draw 7: inferences in which a fault changes a code                                    368 values, 0 differ  ok
+B block 66 draw 7: alarms per window with a fault                                                441600 values, 0 differ  ok
+B block 66 draw 7: alarms in those inferences                                                    5520 values, 0 differ  ok
+B block 66 draw 7: alarms per window, fault before the probe                                     58880 values, 0 differ  ok
+C one fault in every tile, seed 0, t0: none, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+C one fault in every tile, seed 0, t0: data_line_open, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+C one fault in every tile, seed 0, t0: adc_6_1, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+C one fault at the site of block 2: data_line_open, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+C one fault at the site of block 2: adc_7_0, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+C one fault at the site of block 37: data_line_open, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+C one fault at the site of block 37: adc_7_0, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+C one fault at the site of block 66: data_line_open, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+C one fault at the site of block 66: adc_7_0, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+D fpr.csv: rates, intervals, block quantiles, blocks above budget                                2940 values, 0 differ, worst 1.69e-15  ok
+D windows.csv: counts k, false decisions, intervals                                              5040 values, 0 differ, worst 2.55e-15  ok
+D detection.csv: rates, active shares, window power, intervals                                   162932 values, 0 differ, worst 2.48e-14  ok
+D probe_check.csv                                                                                4608 values, 0 differ, worst 1.41e-14  ok
+D accuracy.csv                                                                                   84 values, 0 differ, worst 1.44e-15  ok
+D accuracy.csv: intervals against those from integer counts (largest distance 0.040 points, 0.1 allowed) 28 values, 0 differ  ok
+D sites.csv: loss, changed predictions, detection at the site                                    9450 values, 0 differ, worst 0.00e+00  ok
+D coverage.csv                                                                                   216 values, 0 differ, worst 2.91e-16  ok
+D per_image.csv                                                                                  1260 values, 0 differ, worst 3.28e-16  ok
+D primary.csv: estimates, intervals, p, Holm                                                     40 values, 0 differ, worst 5.49e-15  ok
+D run log: the lines of the primary claims equal primary.csv                                     8 values, 0 differ  ok
+D run log: R2 and the site runs report equality                                                  3 values, 0 differ  ok
+R3 independent check: PASS

@@ -1,0 +1,145 @@
+[2026-12-24 02:23:10 JST] INFO E14.1 run 20261224_0223 starting (smoke=False, 15 rules, 23 faults, 7 time points, 8 draws per block)
+[2026-12-24 02:25:42 JST] INFO inputs of the jobs ready: 70 blocks (152 s)
+[2026-12-24 02:59:11 JST] INFO job tile_0_0 done (2009 s; 2161 s since the start)
+[2026-12-24 02:59:17 JST] INFO job tile_1_0 done (2015 s; 2168 s since the start)
+[2026-12-24 03:18:00 JST] INFO job tile_0_1 done (1123 s; 3291 s since the start)
+[2026-12-24 03:40:02 JST] INFO job tile_1_1 done (1322 s; 4613 s since the start)
+[2026-12-24 03:46:48 JST] INFO job tile_2_0 done (2857 s; 5019 s since the start)
+[2026-12-24 03:53:23 JST] INFO job tile_2_1 done (800 s; 5413 s since the start)
+[2026-12-24 04:11:49 JST] INFO job site_0 done (1501 s; 6520 s since the start)
+[2026-12-24 04:16:29 JST] INFO job site_1 done (1386 s; 6799 s since the start)
+[2026-12-24 04:23:09 JST] INFO E14.1 run 20261224_0223 resumed
+[2026-12-24 04:23:09 JST] INFO job tile_0_0 kept (0 s; 0 s since the start)
+[2026-12-24 04:23:09 JST] INFO job tile_1_0 kept (0 s; 0 s since the start)
+[2026-12-24 04:23:09 JST] INFO job tile_2_0 kept (0 s; 0 s since the start)
+[2026-12-24 04:23:09 JST] INFO job tile_0_1 kept (0 s; 0 s since the start)
+[2026-12-24 04:23:09 JST] INFO job tile_1_1 kept (0 s; 0 s since the start)
+[2026-12-24 04:23:09 JST] INFO job tile_2_1 kept (0 s; 0 s since the start)
+[2026-12-24 04:23:09 JST] INFO job site_0 kept (0 s; 0 s since the start)
+[2026-12-24 04:23:09 JST] INFO job site_1 kept (0 s; 0 s since the start)
+[2026-12-24 04:45:46 JST] INFO job site_3 done (1357 s; 1357 s since the start)
+[2026-12-24 04:45:51 JST] INFO job site_2 done (1362 s; 1362 s since the start)
+[2026-12-24 04:46:36 JST] INFO job block_0 done (45 s; 1407 s since the start)
+[2026-12-24 04:47:17 JST] INFO job block_1 done (41 s; 1448 s since the start)
+[2026-12-24 04:47:54 JST] INFO job block_2 done (37 s; 1486 s since the start)
+[2026-12-24 04:48:37 JST] INFO job block_3 done (43 s; 1529 s since the start)
+[2026-12-24 04:49:25 JST] INFO job block_4 done (48 s; 1576 s since the start)
+[2026-12-24 04:50:14 JST] INFO job block_5 done (49 s; 1625 s since the start)
+[2026-12-24 04:51:03 JST] INFO job block_6 done (49 s; 1675 s since the start)
+[2026-12-24 04:51:51 JST] INFO job block_7 done (48 s; 1722 s since the start)
+[2026-12-24 04:52:32 JST] INFO job block_8 done (41 s; 1763 s since the start)
+[2026-12-24 04:53:22 JST] INFO job block_9 done (50 s; 1813 s since the start)
+[2026-12-24 04:54:10 JST] INFO job block_10 done (48 s; 1861 s since the start)
+[2026-12-24 04:54:59 JST] INFO job block_11 done (49 s; 1910 s since the start)
+[2026-12-24 04:55:45 JST] INFO job block_12 done (46 s; 1956 s since the start)
+[2026-12-24 04:56:30 JST] INFO job block_13 done (45 s; 2001 s since the start)
+[2026-12-24 04:57:16 JST] INFO job block_14 done (46 s; 2047 s since the start)
+[2026-12-24 04:57:52 JST] INFO job block_15 done (36 s; 2083 s since the start)
+[2026-12-24 04:58:55 JST] INFO job block_16 done (63 s; 2147 s since the start)
+[2026-12-24 04:59:56 JST] INFO job block_17 done (61 s; 2207 s since the start)
+[2026-12-24 05:00:55 JST] INFO job block_18 done (59 s; 2267 s since the start)
+[2026-12-24 05:01:57 JST] INFO job block_19 done (62 s; 2329 s since the start)
+[2026-12-24 05:02:50 JST] INFO job block_20 done (53 s; 2382 s since the start)
+[2026-12-24 05:03:41 JST] INFO job block_21 done (51 s; 2432 s since the start)
+[2026-12-24 05:05:00 JST] INFO job block_22 done (79 s; 2511 s since the start)
+[2026-12-24 05:06:07 JST] INFO job block_23 done (67 s; 2578 s since the start)
+[2026-12-24 05:06:14 JST] INFO job site_4 done (1229 s; 2586 s since the start)
+[2026-12-24 05:07:10 JST] INFO job block_24 done (63 s; 2641 s since the start)
+[2026-12-24 05:07:14 JST] INFO job block_25 done (60 s; 2646 s since the start)
+[2026-12-24 05:08:04 JST] INFO job block_26 done (54 s; 2695 s since the start)
+[2026-12-24 05:08:12 JST] INFO job block_27 done (58 s; 2703 s since the start)
+[2026-12-24 05:08:58 JST] INFO job block_28 done (55 s; 2749 s since the start)
+[2026-12-24 05:09:13 JST] INFO job block_29 done (61 s; 2764 s since the start)
+[2026-12-24 05:09:59 JST] INFO job block_30 done (60 s; 2810 s since the start)
+[2026-12-24 05:10:09 JST] INFO job block_31 done (56 s; 2820 s since the start)
+[2026-12-24 05:10:57 JST] INFO job block_32 done (59 s; 2869 s since the start)
+[2026-12-24 05:11:08 JST] INFO job block_33 done (59 s; 2879 s since the start)
+[2026-12-24 05:11:51 JST] INFO job block_34 done (54 s; 2922 s since the start)
+[2026-12-24 05:12:01 JST] INFO job block_35 done (53 s; 2932 s since the start)
+[2026-12-24 05:12:45 JST] INFO job block_36 done (54 s; 2976 s since the start)
+[2026-12-24 05:12:57 JST] INFO job block_37 done (56 s; 2988 s since the start)
+[2026-12-24 05:13:37 JST] INFO job block_38 done (52 s; 3028 s since the start)
+[2026-12-24 05:13:49 JST] INFO job block_39 done (52 s; 3040 s since the start)
+[2026-12-24 05:14:28 JST] INFO job block_40 done (51 s; 3079 s since the start)
+[2026-12-24 05:14:40 JST] INFO job block_41 done (51 s; 3091 s since the start)
+[2026-12-24 05:15:21 JST] INFO job block_42 done (53 s; 3133 s since the start)
+[2026-12-24 05:15:35 JST] INFO job block_43 done (54 s; 3146 s since the start)
+[2026-12-24 05:16:23 JST] INFO job block_44 done (62 s; 3195 s since the start)
+[2026-12-24 05:16:37 JST] INFO job block_45 done (62 s; 3208 s since the start)
+[2026-12-24 05:17:24 JST] INFO job block_46 done (60 s; 3255 s since the start)
+[2026-12-24 05:17:35 JST] INFO job block_47 done (59 s; 3266 s since the start)
+[2026-12-24 05:18:21 JST] INFO job block_48 done (58 s; 3313 s since the start)
+[2026-12-24 05:18:38 JST] INFO job block_49 done (63 s; 3329 s since the start)
+[2026-12-24 05:19:13 JST] INFO job block_50 done (51 s; 3364 s since the start)
+[2026-12-24 05:19:27 JST] INFO job block_51 done (49 s; 3378 s since the start)
+[2026-12-24 05:20:10 JST] INFO job block_52 done (57 s; 3421 s since the start)
+[2026-12-24 05:20:29 JST] INFO job block_53 done (62 s; 3440 s since the start)
+[2026-12-24 05:21:07 JST] INFO job block_54 done (57 s; 3478 s since the start)
+[2026-12-24 05:21:17 JST] INFO job block_55 done (48 s; 3489 s since the start)
+[2026-12-24 05:21:51 JST] INFO job block_56 done (44 s; 3522 s since the start)
+[2026-12-24 05:22:09 JST] INFO job block_57 done (51 s; 3540 s since the start)
+[2026-12-24 05:22:50 JST] INFO job block_58 done (59 s; 3581 s since the start)
+[2026-12-24 05:23:10 JST] INFO job block_59 done (62 s; 3602 s since the start)
+[2026-12-24 05:23:39 JST] INFO job block_60 done (50 s; 3631 s since the start)
+[2026-12-24 05:24:08 JST] INFO job block_61 done (57 s; 3659 s since the start)
+[2026-12-24 05:24:42 JST] INFO job block_62 done (62 s; 3693 s since the start)
+[2026-12-24 05:25:14 JST] INFO job block_63 done (67 s; 3726 s since the start)
+[2026-12-24 05:25:54 JST] INFO job block_64 done (72 s; 3765 s since the start)
+[2026-12-24 05:26:16 JST] INFO job block_65 done (62 s; 3787 s since the start)
+[2026-12-24 05:26:48 JST] INFO job block_66 done (54 s; 3819 s since the start)
+[2026-12-24 05:27:18 JST] INFO job block_67 done (62 s; 3850 s since the start)
+[2026-12-24 05:27:50 JST] INFO job block_68 done (62 s; 3881 s since the start)
+[2026-12-24 05:28:11 JST] INFO job block_69 done (52 s; 3902 s since the start)
+[2026-12-24 05:29:26 JST] INFO R2: block 0 computed again, every record equal: True
+[2026-12-24 05:29:26 JST] INFO site runs: fault-free predictions equal the tile runs: True; resumed pass equals a full pass: True
+[2026-12-24 05:29:26 JST] INFO fpr const_t0 t/t0 1: 0.0092 (0.0090 to 0.0095), blocks above budget 0
+[2026-12-24 05:29:26 JST] INFO fpr const_t0 t/t0 10: 0.0050 (0.0047 to 0.0054), blocks above budget 0
+[2026-12-24 05:29:26 JST] INFO fpr const_t0 t/t0 100: 0.0041 (0.0035 to 0.0050), blocks above budget 3
+[2026-12-24 05:29:26 JST] INFO fpr const_t0 t/t0 1000: 0.0043 (0.0035 to 0.0056), blocks above budget 4
+[2026-12-24 05:29:26 JST] INFO fpr const_t0 t/t0 10000: 0.0051 (0.0039 to 0.0075), blocks above budget 5
+[2026-12-24 05:29:26 JST] INFO fpr const_t0 t/t0 100000: 0.0059 (0.0044 to 0.0087), blocks above budget 10
+[2026-12-24 05:29:26 JST] INFO fpr const_t0 t/t0 1e+06: 0.0071 (0.0051 to 0.0109), blocks above budget 11
+[2026-12-24 05:29:26 JST] INFO fpr band t/t0 1: 0.0092 (0.0090 to 0.0095), blocks above budget 0
+[2026-12-24 05:29:26 JST] INFO fpr band t/t0 10: 0.0111 (0.0105 to 0.0118), blocks above budget 8
+[2026-12-24 05:29:26 JST] INFO fpr band t/t0 100: 0.0141 (0.0128 to 0.0164), blocks above budget 20
+[2026-12-24 05:29:26 JST] INFO fpr band t/t0 1000: 0.0178 (0.0155 to 0.0218), blocks above budget 30
+[2026-12-24 05:29:26 JST] INFO fpr band t/t0 10000: 0.0218 (0.0184 to 0.0279), blocks above budget 40
+[2026-12-24 05:29:26 JST] INFO fpr band t/t0 100000: 0.0249 (0.0207 to 0.0328), blocks above budget 43
+[2026-12-24 05:29:26 JST] INFO fpr band t/t0 1e+06: 0.0280 (0.0230 to 0.0380), blocks above budget 46
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm t/t0 1: 0.0101 (0.0099 to 0.0104), blocks above budget 0
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm t/t0 10: 0.0104 (0.0101 to 0.0108), blocks above budget 1
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm t/t0 100: 0.0107 (0.0103 to 0.0111), blocks above budget 1
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm t/t0 1000: 0.0111 (0.0107 to 0.0115), blocks above budget 3
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm t/t0 10000: 0.0115 (0.0111 to 0.0120), blocks above budget 3
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm t/t0 100000: 0.0119 (0.0115 to 0.0125), blocks above budget 6
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm t/t0 1e+06: 0.0122 (0.0118 to 0.0129), blocks above budget 8
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm_half t/t0 1: 0.0101 (0.0099 to 0.0104), blocks above budget 0
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm_half t/t0 10: 0.0136 (0.0130 to 0.0142), blocks above budget 25
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm_half t/t0 100: 0.0138 (0.0132 to 0.0145), blocks above budget 21
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm_half t/t0 1000: 0.0138 (0.0133 to 0.0143), blocks above budget 26
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm_half t/t0 10000: 0.0138 (0.0133 to 0.0144), blocks above budget 22
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm_half t/t0 100000: 0.0140 (0.0135 to 0.0146), blocks above budget 25
+[2026-12-24 05:29:26 JST] INFO fpr comb_pm_half t/t0 1e+06: 0.0138 (0.0133 to 0.0144), blocks above budget 22
+[2026-12-24 05:29:26 JST] INFO accuracy none t/t0 1: 0.9337, loss 0.0000 (0.0000 to 0.0000)
+[2026-12-24 05:29:26 JST] INFO accuracy data_line_open t/t0 1: 0.8830, loss 0.0507 (0.0435 to 0.0585)
+[2026-12-24 05:29:26 JST] INFO accuracy adc_7_0 t/t0 1: 0.1855, loss 0.7482 (0.7359 to 0.7605)
+[2026-12-24 05:29:26 JST] INFO accuracy adc_7_1 t/t0 1: 0.8593, loss 0.0743 (0.0653 to 0.0838)
+[2026-12-24 05:29:26 JST] INFO accuracy adc_6_0 t/t0 1: 0.9280, loss 0.0057 (0.0020 to 0.0102)
+[2026-12-24 05:29:26 JST] INFO accuracy adc_6_1 t/t0 1: 0.7850, loss 0.1487 (0.1375 to 0.1598)
+[2026-12-24 05:29:26 JST] INFO accuracy adc_5_0 t/t0 1: 0.9312, loss 0.0025 (-0.0007 to 0.0057)
+[2026-12-24 05:29:26 JST] INFO accuracy adc_5_1 t/t0 1: 0.9132, loss 0.0205 (0.0149 to 0.0266)
+[2026-12-24 05:29:26 JST] INFO accuracy adc_4_0 t/t0 1: 0.9318, loss 0.0018 (-0.0008 to 0.0045)
+[2026-12-24 05:29:26 JST] INFO accuracy adc_4_1 t/t0 1: 0.9322, loss 0.0015 (-0.0018 to 0.0050)
+[2026-12-24 05:29:26 JST] INFO accuracy none t/t0 10000: 0.7345, loss 0.0000 (0.0000 to 0.0000)
+[2026-12-24 05:29:26 JST] INFO accuracy data_line_open t/t0 10000: 0.7003, loss 0.0342 (0.0236 to 0.0446)
+[2026-12-24 05:29:26 JST] INFO accuracy adc_6_1 t/t0 10000: 0.5142, loss 0.2203 (0.2067 to 0.2345)
+[2026-12-24 05:29:26 JST] INFO accuracy adc_5_1 t/t0 10000: 0.6795, loss 0.0550 (0.0462 to 0.0641)
+[2026-12-24 05:29:26 JST] INFO P1 window power (n = 100), data_line_open, comb_pm_half - band, at t/t0 = 10000: +0.2438 (+0.2078 to +0.2881), p 0.0005, Holm 0.0040
+[2026-12-24 05:29:26 JST] INFO P2 window power (n = 100), adc_6_1, comb_pm_half - band, at t/t0 = 10000: +0.2993 (+0.2669 to +0.3389), p 0.0005, Holm 0.0040
+[2026-12-24 05:29:26 JST] INFO P3 window power (n = 100), adc_5_1, comb_pm_half - band, at t/t0 = 10000: +0.4560 (+0.4125 to +0.4972), p 0.0006, Holm 0.0040
+[2026-12-24 05:29:26 JST] INFO P4 window power (n = 100), data_line_open, cusum_pm - cusum_r, at t/t0 = 10000: +0.3516 (+0.2976 to +0.4100), p 0.0005, Holm 0.0040
+[2026-12-24 05:29:26 JST] INFO P5 window power (n = 100), data_line_open, comb_pm_half - bandw_pm_half, at t/t0 = 10000: +0.1295 (+0.1058 to +0.1574), p 0.0005, Holm 0.0040
+[2026-12-24 05:29:26 JST] INFO P6 false-alarm rate of comb_pm_half - 0.01, at t/t0 = 10000: +0.0038 (+0.0033 to +0.0044), p 0.0005, Holm 0.0040
+[2026-12-24 05:29:26 JST] INFO P7 false-alarm rate of comb_pm_half - 0.01, at t/t0 = 1e+06: +0.0038 (+0.0033 to +0.0044), p 0.0005, Holm 0.0040
+[2026-12-24 05:29:26 JST] INFO P8 false-alarm rate of comb_pm_dec - comb_pm_half, at t/t0 = 10000: +0.0007 (+0.0004 to +0.0010), p 0.0005, Holm 0.0040
+[2026-12-24 05:29:26 JST] INFO E14.1 run 20261224_0223 finished (3977 s)

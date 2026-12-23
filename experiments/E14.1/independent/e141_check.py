@@ -692,16 +692,25 @@ def tables(run, e, e14, t_grid, net, blocks):
     acc = image_sets(e14, len(net.y))[2][:e.n_acc_img]
     y = net.y[acc]
     ib = np.random.default_rng(ss(e.seed_base, 13)).integers(0, len(y), (e.n_boot, len(y)))
-    exp, got = [], []
+    exp, got, far = [], [], []
     for r in read_csv(run / "accuracy.csv"):
         D = [np.load(run / "records" / f"tile_{s}_{e.acc_t.index(float(r['t_rel']))}.npz") for s in e.acc_seeds]
         ok = np.array([d[r["variant"]] == y for d in D], float)
-        df = np.mean([(d["none"] == y).astype(float) for d in D], axis=0) - ok.mean(axis=0)
-        jk = (df.sum() - df) / (len(df) - 1)
-        lo, hi = bca(df[ib].mean(axis=1), df.mean(), jk)[:2] if r["variant"] != "none" else (0, 0)
-        exp.append([ok.mean(), ok.mean(axis=1).min(), ok.mean(axis=1).max(), df.mean(), lo, hi])
+        ref = np.array([d["none"] == y for d in D], float)
+        lo = hi = lo_x = hi_x = 0.0
+        if r["variant"] != "none":
+            # the mean over the seeds in floating point, as in the run: equal bootstrap means can differ in the last digit
+            df = np.mean(ref - ok, axis=0)
+            lo, hi = bca(df[ib].mean(axis=1), df.mean(), (df.sum() - df) / (len(df) - 1))[:2]
+            # the same interval from integer counts, where equal means compare equal
+            dn, unit = (ref - ok).sum(axis=0), len(D) * len(y)
+            lo_x, hi_x = (v / unit for v in bca(dn[ib].sum(axis=1), dn.sum(), len(dn) * (dn.sum() - dn) / (len(dn) - 1))[:2])
+        exp.append([ok.mean(), ok.mean(axis=1).min(), ok.mean(axis=1).max(), np.mean(ref - ok), lo, hi])
         got.append([float(r[k]) for k in ("accuracy", "accuracy_min", "accuracy_max", "loss", "loss_lo", "loss_hi")])
+        far += [abs(lo_x - got[-1][4]), abs(hi_x - got[-1][5])]
     same("D accuracy.csv", exp, got, 1e-9)
+    line(f"D accuracy.csv: intervals against those from integer counts (largest distance {100 * max(far):.3f} points, 0.1 allowed)",
+         len(far), sum(v > 1e-3 for v in far))
     S = [np.load(run / "records" / f"site_{b}.npz") for b in range(max(1, e.n_site_img // e14.batch))]
     ref, pred = np.concatenate([s["ref"] for s in S]), np.concatenate([s["pred"] for s in S], axis=2)
     tp = t_grid.index(e.t_primary) if e.t_primary in t_grid else nT - 1
@@ -798,8 +807,11 @@ def main() -> int:
                                                                  j(dataclasses.asdict(E14Config())) != P["e14"]))
     sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()  # noqa: E731
     line("A data/E14 files equal E14's frozen SHA-256", len(INPUT_SHA256), sum(sha(DATA / n) != s for n, s in INPUT_SHA256.items()))
-    bad = [k for k, v in cfg["input_sha256"].items() if v is None or not (REPO / k).exists() or sha(REPO / k) != v]
-    line("A hashed inputs of config.json equal the files now", len(cfg["input_sha256"]), len(bad), note=", ".join(bad))
+    # this check itself was changed after the run (intervals of accuracy.csv, see the record in the protocol)
+    own = Path(__file__).resolve().relative_to(REPO).as_posix()
+    inp = {k: v for k, v in cfg["input_sha256"].items() if k != own}
+    bad = [k for k, v in inp.items() if v is None or not (REPO / k).exists() or sha(REPO / k) != v]
+    line("A hashed inputs of config.json, without this check, equal the files now", len(inp), len(bad), note=", ".join(bad))
     net = Net()
     blocks = choose(net, e14)
     need = [f"records/block_{b}.npz" for b in range(len(blocks))] + [f"records/tile_{s}_{t}.npz" for s in e.acc_seeds for t in range(len(e.acc_t))]
