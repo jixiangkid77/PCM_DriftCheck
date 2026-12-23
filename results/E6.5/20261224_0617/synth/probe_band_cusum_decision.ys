@@ -1,0 +1,9 @@
+read_verilog rtl/E6.5/probe_checker.v
+chparam -set PRB 1 -set CUS 1 -set DEC 1 -set KDEC 7 probe_checker
+hierarchy -top probe_checker
+synth -top probe_checker
+dfflibmap -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+opt_clean
+stat -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr results/E6.5/20261224_0617/synth/probe_band_cusum_decision.v

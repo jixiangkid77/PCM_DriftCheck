@@ -1,0 +1,88 @@
+{
+  "checker_top_8_4_nsl5": {
+    "parameters": {
+      "BY": 8,
+      "LOGM": 4,
+      "NSL": 5
+    },
+    "cells": 790,
+    "area_um2": 7333.2832,
+    "GE": 1953.6666666666665,
+    "flip_flops": 1,
+    "worst_slack_ns": 3.028,
+    "fmax_mhz": 143.4308663224326,
+    "power_mw": 0.64851
+  },
+  "band_register": {
+    "parameters": {
+      "PRB": 0,
+      "CUS": 0,
+      "DEC": 0,
+      "KDEC": 7
+    },
+    "cells": 667,
+    "area_um2": 6632.6112,
+    "GE": 1767.0,
+    "flip_flops": 48,
+    "worst_slack_ns": 4.139,
+    "fmax_mhz": 170.61934823408976,
+    "power_mw": 0.7809699999999999
+  },
+  "probe_band": {
+    "parameters": {
+      "PRB": 1,
+      "CUS": 0,
+      "DEC": 0,
+      "KDEC": 7
+    },
+    "cells": 1478,
+    "area_um2": 14943.0816,
+    "GE": 3981.0,
+    "flip_flops": 165,
+    "worst_slack_ns": 4.373,
+    "fmax_mhz": 177.71459036786922,
+    "power_mw": 1.8687
+  },
+  "probe_band_cusum": {
+    "parameters": {
+      "PRB": 1,
+      "CUS": 1,
+      "DEC": 0,
+      "KDEC": 7
+    },
+    "cells": 2193,
+    "area_um2": 23905.4272,
+    "GE": 6368.666666666666,
+    "flip_flops": 345,
+    "worst_slack_ns": 1.821,
+    "fmax_mhz": 122.26433549333659,
+    "power_mw": 2.8726
+  },
+  "probe_band_cusum_decision": {
+    "parameters": {
+      "PRB": 1,
+      "CUS": 1,
+      "DEC": 1,
+      "KDEC": 7
+    },
+    "cells": 2553,
+    "area_um2": 25316.7808,
+    "GE": 6744.666666666667,
+    "flip_flops": 384,
+    "worst_slack_ns": 1.73,
+    "fmax_mhz": 120.91898428053204,
+    "power_mw": 3.0637
+  },
+  "input_sum": {
+    "parameters": {
+      "NP": 8
+    },
+    "cells": 290,
+    "area_um2": 2693.8336,
+    "GE": 717.6666666666666,
+    "flip_flops": 15,
+    "worst_slack_ns": 4.421,
+    "fmax_mhz": 179.24359204158452,
+    "power_mw": 0.29411
+  }
+}

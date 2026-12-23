@@ -28,5 +28,22 @@ Plan: `experiments/E6.5/E6_5_config.py`; code: `experiments/E6.5/E6_5_probe_chec
 ## Known before the run
 - Trials on 16 arrays with another seed: with 0, 1 and 2 fraction bits of u the false-alarm rate was within 0.10, 0.03 and 0.02 percentage points of the float rule; with two bits fewer than 0 it was off by 0.24. One fraction bit was chosen. The largest limit code was 281 of 1023. The RTL agreed with the integer model on 3200 vectors; area 6.4 thousand gate equivalents with probe and CUSUM against 2.0 for the control.
 
-## Results
-(after the run)
+## Record
+- Formal run `20261224_0617` (frozen at commit 1470710), 99 s. Outputs in `results/E6.5/20261224_0617/`, log `logs/E6.5/E6.5_20261224_0617.log`. The smoke run of the frozen code (`20261224_0539_smoke`) and its check passed.
+- G1 PASS: 0 mismatches on 28 800 vectors (320 alarms). G2 PASS: false-alarm rate within 0.014 percentage points of the float rule at every age. G3 PASS: smallest setup slack 1.730 ns at 10 ns.
+- R0: (a) every code fits its width: coefficient at most 497 of 2047, band 177, limit 911 and reference 19 of 1023, mean input code 63 of 255; (b) the control equals E6.1. R3 (`e65_check.py`): 15 items agree, PASS. R4 PASS.
+- **B**: false-alarm rate at t0, 10^2, 10^4, 10^6 t0: 1.003, 1.054, 1.139, 1.212 % (float rule 1.012, 1.067, 1.152, 1.224 %). Groups reported in fault-free windows with k = 7: 0.84, 1.12, 1.39, 1.76 % (0.87, 1.15, 1.43, 1.82 %). Window power below the float rule by at most 0.0046: at 10^4 t0 data line open 0.395 (0.397), bit 7 stuck at 0 0.952 (0.952), bit 6 stuck at 1 0.908 (0.909), bit 5 stuck at 1 0.622 (0.627), checksum device stuck 0.550 (0.553).
+- **S**, sky130, typical corner, 10 ns:
+
+| block | cells | area (um2) | gate equivalents | flip-flops | slack (ns) | power (mW, estimate) |
+|---|---|---|---|---|---|---|
+| E6.1's checker (control) | 790 | 7333 | 1954 | 1 | 3.028 | 0.65 |
+| band register | 667 | 6633 | 1767 | 48 | 4.139 | 0.78 |
+| with the probe | 1478 | 14943 | 3981 | 165 | 4.373 | 1.87 |
+| with probe and CUSUM | 2193 | 23905 | 6369 | 345 | 1.821 | 2.87 |
+| with the window decision | 2553 | 25317 | 6745 | 384 | 1.730 | 3.06 |
+| `input_sum`, one per tile | 290 | 2694 | 718 | 15 | 4.421 | 0.29 |
+
+- The checker with probe and CUSUM is 3.3 times the area of E6.1's checker; it needs no evaluator of rho(t), since the registers are written when the probe is read. The figures include the coefficients and the CUSUM state of the 8 groups and the three limits.
+- The power figures rest on an assumed activity (0.2 transitions per clock at every input) and serve only to compare the blocks.
+- Records (`records/counts.npz`) are not in the history; they are attached to the releases of this repository.

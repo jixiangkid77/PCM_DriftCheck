@@ -1,0 +1,17 @@
+Independent check of E6.5 run 20261224_0617
+A plan: rule, faults and variants equal the plan file                                            3 values, 0 differ  ok
+A plan: parameters equal the plan file                                                           1 values, 0 differ  ok
+A hashed inputs equal the files now                                                              29 values, 0 differ  ok
+B block 0 draw 7: coefficients, limits, largest mean input code                                  20 values, 0 differ  ok
+B block 0 draw 7: alarms per window, fault-free                                                  1280 values, 0 differ  ok
+B block 0 draw 7: alarms per window with a fault                                                 1600 values, 0 differ  ok
+B block 69 draw 7: coefficients, limits, largest mean input code                                 20 values, 0 differ  ok
+B block 69 draw 7: alarms per window, fault-free                                                 2560 values, 0 differ  ok
+B block 69 draw 7: alarms per window with a fault                                                1600 values, 0 differ  ok
+F RTL on random vectors against the scalar model (2466 alarms)                                   7200 values, 0 differ  ok
+F the run's own simulation reports no mismatch                                                   28800 values, 0 differ  ok
+S cells, area, netlist, slack, power of every variant                                            42 values, 0 differ, worst 0.00e+00  ok
+C fpr.csv                                                                                        40 values, 0 differ, worst 1.79e-16  ok
+C detection.csv                                                                                  180 values, 0 differ, worst 3.33e-15  ok
+C run log: codes fit, control equals E6.1, G1 to G3 hold                                         5 values, 0 differ  ok
+R3 independent check: PASS

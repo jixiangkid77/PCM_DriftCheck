@@ -1,0 +1,9 @@
+read_verilog rtl/E6.5/input_sum.v
+chparam -set NP 8 input_sum
+hierarchy -top input_sum
+synth -top input_sum
+dfflibmap -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+opt_clean
+stat -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr results/E6.5/20261224_0617/synth/input_sum.v

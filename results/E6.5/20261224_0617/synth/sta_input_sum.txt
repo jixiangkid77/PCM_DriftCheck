@@ -1,0 +1,64 @@
+OpenSTA 3.2.0 cff148051c Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning 441: sta_input_sum.tcl line 1, set_input_delay relative to a clock defined on the same port/pin not allowed.
+Startpoint: x[9] (input port clocked by clk)
+Endpoint: _562_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ input external delay
+   0.000    0.000 ^ x[9] (in)
+   0.397    0.397 v _303_/X (sky130_fd_sc_hd__xor3_1)
+   0.393    0.791 v _321_/X (sky130_fd_sc_hd__maj3_1)
+   0.394    1.185 v _326_/X (sky130_fd_sc_hd__xor3_1)
+   0.373    1.558 v _340_/X (sky130_fd_sc_hd__maj3_1)
+   0.417    1.975 v _355_/X (sky130_fd_sc_hd__xnor3_1)
+   0.255    2.230 ^ _366_/Y (sky130_fd_sc_hd__a32oi_1)
+   0.253    2.484 ^ _385_/X (sky130_fd_sc_hd__xor2_1)
+   0.126    2.609 v _387_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.197    2.807 v _392_/X (sky130_fd_sc_hd__o21a_1)
+   0.357    3.164 v _423_/X (sky130_fd_sc_hd__maj3_1)
+   0.367    3.531 v _456_/X (sky130_fd_sc_hd__maj3_1)
+   0.366    3.897 v _488_/X (sky130_fd_sc_hd__maj3_1)
+   0.366    4.264 v _511_/X (sky130_fd_sc_hd__maj3_1)
+   0.363    4.626 v _528_/X (sky130_fd_sc_hd__maj3_1)
+   0.242    4.868 ^ _536_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.175    5.043 v _542_/Y (sky130_fd_sc_hd__nand4_1)
+   0.318    5.361 v _544_/X (sky130_fd_sc_hd__or3_1)
+   0.143    5.504 ^ _545_/Y (sky130_fd_sc_hd__a21boi_0)
+   0.000    5.504 ^ _562_/D (sky130_fd_sc_hd__dfxtp_1)
+            5.504   data arrival time
+
+  10.000   10.000   clock clk (rise edge)
+   0.000   10.000   clock network delay (ideal)
+   0.000   10.000   clock reconvergence pessimism
+           10.000 ^ _562_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.076    9.924   library setup time
+            9.924   data required time
+-----------------------------------------------------------
+            9.924   data required time
+           -5.504   data arrival time
+-----------------------------------------------------------
+            4.421   slack (MET)
+
+
+worst slack max 4.421
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential           7.0946e-05 5.0216e-06 1.2535e-10 7.5968e-05  25.8%
+Combinational        1.2603e-04 9.2108e-05 9.6661e-10 2.1814e-04  74.2%
+Clock                0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00   0.0%
+Macro                0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00   0.0%
+Pad                  0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00   0.0%
+----------------------------------------------------------------
+Total                1.9698e-04 9.7129e-05 1.0920e-09 2.9411e-04 100.0%
+                          67.0%      33.0%       0.0%
