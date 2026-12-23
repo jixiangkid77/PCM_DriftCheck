@@ -1,0 +1,13 @@
+[2026-12-24 05:39:26 JST] INFO E12.1 run 20261224_0539_smoke starting (smoke=True, 24 policies, 13 faults, 2 blocks of E14.1 run 20261224_0223)
+[2026-12-24 05:39:26 JST] INFO R0b: E12's alarm counts equal E11's records: True (168000 values, 0 differ)
+[2026-12-24 05:39:26 JST] INFO k of the window trigger: band 9, bandw_pm 8, comb_pm 7, comb_pm_half 7
+[2026-12-24 05:39:31 JST] INFO block 0 done (5 s; 1 of 2, 5 s since the start)
+[2026-12-24 05:39:32 JST] INFO block 69 done (6 s; 2 of 2, 6 s since the start)
+[2026-12-24 05:39:32 JST] INFO R0a: alarms per window of every source equal E14.1's records: True
+[2026-12-24 05:39:33 JST] INFO R2: draw 0 of block 0 computed again, equal: True
+[2026-12-24 05:39:33 JST] INFO P1 found within 8000 inferences, data line open: comb_pm, window, probe - band, alarm, columns, t/t0 = 10000: -0.2500 (-0.2500 to -0.2500), p 0.0050, Holm 0.0250
+[2026-12-24 05:39:33 JST] INFO P2 found within 8000 inferences, adc_6_1: comb_pm, window, columns - band, alarm, columns, t/t0 = 10000: +0.0000 (+0.0000 to +0.0000), p 1.0000, Holm 1.0000
+[2026-12-24 05:39:33 JST] INFO P3 found within 8000 inferences, adc_5_1: comb_pm - band, both window, columns, t/t0 = 10000: +0.3750 (+0.1250 to +0.6250), p 0.0050, Holm 0.0250
+[2026-12-24 05:39:33 JST] INFO P4 found within 8000 inferences, data line open: probe - columns, both after comb_pm, window, t/t0 = 10000: -0.0625 (-0.2500 to +0.1250), p 0.4880, Holm 0.9760
+[2026-12-24 05:39:33 JST] INFO P5 verifications per 1000 inferences of a fault-free array: comb_pm, window - band, alarm, t/t0 = 10000: -176.5781 (-193.2656 to -159.8906), p 0.0058, Holm 0.0250
+[2026-12-24 05:39:33 JST] INFO E12.1 run 20261224_0539_smoke finished (7 s)
