@@ -13,68 +13,84 @@ holds the experiments that quantify the failure, derive the replacement rule
 
 ## Repository layout
 
+Every experiment has an id (E1, E1.1, ..., E14), and each top-level directory
+holds one folder per id, so everything about an experiment is found under the
+same folder name.
+
 ```
 PCM_DriftCheck/
-├── src/pcm_drift/     shared library: drift_model, crossbar, encodings,
-│                       checksum, faults, metrics, io_utils, model
-├── experiments/       one entry script per experiment, E{n}_{name}.py + E{n}_config.py
-├── logs/              E{n}_<runstamp>.log
-├── figures/           make_paper_figs.py and the figures it produces
-├── rtl/               E6 design files; E8.2 cost references (online_*.v)
-├── tb/                E6 and E8.2 testbenches and vectors
-├── synth/             yosys and OpenSTA scripts
-└── third_party/       unmodified aihwkit 1.2.0 noise-model files (MIT), read by the E9 check G1
+├── experiments/<id>/    plan (E*_config.py), script and protocol (E*_protocol.md; the experiments
+│   │                    of the first series, E1 to E6, E6.1 and E8 to E8.2, have no protocol)
+│   ├── independent/     independent check, written from the protocol alone
+│   └── training/        E14 only: training of the two networks (scripts and Colab notebooks)
+├── results/<id>/<run>/  tables and configuration of each formal run, output of the independent check
+│   └── partial/         one file per configuration or job, written as the run progresses
+├── logs/<id>/           log of every run
+├── rtl/<id>/            design files: E6 checker, E6.3 checker with writable band tables,
+│                        E8.2 online estimators (cost reference)
+├── tb/<id>/             testbenches and vectors of the same designs
+├── synth/<id>/          yosys and OpenSTA scripts; netlists and timing reports in out/
+├── figures/             make_paper_figs.py and the figures it produces
+├── src/pcm_drift/       shared library: drift_model, devices, measured_model, crossbar,
+│                        encodings, checksum, faults, metrics, model, io_utils
+└── third_party/         unmodified aihwkit 1.2.0 noise-model files (MIT), read by the E9 check G1
 ```
 
-Running an experiment writes its outputs to `results/E{n}/<runstamp>/`, one
-directory per execution, never overwriting an earlier one. The record
-directories of E1 to E8 are produced locally and are not part of this
-repository; the log of each run is, so the gate verdicts stay visible. From
-E1.1 and E3.1 on, the tables and the configuration of each formal run are in
-`results/`, and its per-array records (`.npz`) are attached to the releases of
-this repository.
+`<run>` is the start time of the run (YYYYMMDD_HHMM, JST), a suffix `_smoke`
+marks pipeline checks. Running an experiment writes `results/<id>/<run>/` and
+`logs/<id>/<id>_<run>.log`, never overwriting an earlier run. The record
+directories of E1 to E8 (E6.1, E8.1 and E8.2 included) are produced locally and
+are not part of this repository; their logs are, so the gate verdicts stay
+visible. From E1.1 and E3.1 on, the tables and the configuration of each formal
+run are in `results/`, and its per-array records (`.npz`) are attached to the
+releases of this repository.
 
 `src/pcm_drift` holds the drift model and the crossbar simulator, shared by all
-experiments so that every comparison runs on the same code. Each script under
-`experiments/` loads its config, calls the library and writes one run directory.
+experiments so that every comparison runs on the same code. Each script loads
+its plan, calls the library and writes one run directory; later experiments
+import the plans and functions of earlier ones by file name.
+
+The runs up to `20261221_1430` were made before the files were sorted into these
+folders. The file hashes in their `config.json` refer to the tag
+`records-20261221`; since then only paths have changed.
 
 ## Experiments
 
-| id | script | question | formal runstamp |
+| id | script | question | formal run |
 |---|---|---|---|
-| E1 | `E1_naive_checksum_failure.py` | how does a fixed threshold fail under drift, and how do the three encodings differ | `20260829_1239` |
-| E1.1 | `E1_1_residual_scale.py` | E1's fault-free residual statistics and constant-threshold rate on 500 arrays, with intervals over arrays | `20261220_0404` |
-| E2 | `E2_residual_model_validation.py` | does the closed-form residual variance law match simulation | `20260829_1344` |
-| E2.1 | `E2_1_model_scale.py` | the same law against the 500-array record of E1.1, with intervals over arrays | `20261220_0523` |
-| E3 | `E3_validity_domain_scan.py` | detection limits, the segmentation and scale criteria, budget backtest | `20260830_0124` |
-| E3.1 | `E3_1_backtest_scale.py` | E3's budget backtest with an independent calibration ensemble (500 arrays) and 500 evaluation arrays (2000 for the main configuration): two-stage intervals, spread over groups and arrays, system-level alarm rates | `20261220_0404` |
-| E3.2 | `E3_2_ratio_robustness.py` | false-alarm control on the provisional grid: reference cells, a scale-mixture threshold, the check before the ratio scaling and an all-ones probe, against E3.1's band, with two-stage intervals | `20261220_1145` |
-| E4 | `E4_baseline_comparison.py` | the three decision rules against each other | `20260830_0150` |
-| E5 | `E5_fault_class_coverage.py` | coverage by fault class and the sign-flip confusability edge | `20260830_0349` |
-| E5.1 | `E5_1_fault_classes.py` | E5's fault classes on 500 arrays with intervals, and the fault classes of E9.1 under the provisional statistics | `20261220_1354` |
-| E5.2 | `E5_2_sign_reference.py` | the sign reference of encoding c: E5's PCM reference cell against two fixed thresholds and a time-aware threshold, the edge t_c in model and simulation | `20261220_1348` |
-| E6 | `E6_checker_flow.py` | RTL of the digitized checker, bit-true behaviour, area and timing | `20260830_1309` |
-| E6.1 | `E6_1_synth_fix.py` | synthesis of the self-contained checker with the 32-interval band evaluator, area and timing | `20261220_0230` |
-| E6.2 | `E6_2_bittrue_scale.py` | E6's design procedure and bit-true backtest at ensemble scale (500 calibration and 500 evaluation arrays): digitized against float false-alarm rates at 6, 8 and 10 bits with intervals | `20261220_1350` |
-| E6.3 | `E6_3_block_band.py` | the block-aware band of E14 in hardware: writable band tables ({base, dlt} per segment, or node values only) loaded per array with theta0 rho_w(t); table error against each block's band for 8, 16 and 32 segments and 3 or 5 fraction bits, bit-true RTL simulation, sky130 synthesis and timing against the E6.1 checker | `20261221_1430` |
-| E6.4 | `E6_4_mixed_width.py` | the digitized checker with 10-bit checksum columns and 8-bit data columns, and with every column at 10 bits, through E6's design procedure and the PWL band evaluator, backtested on E3.1's arrays against the float band | `20261220_1914` |
-| E8 | `E8_published_baselines.py` | the band against the published decision rules (exact equality, constant tolerance, mean tracking, online variance-adaptive thresholds) on the E3 ensembles and the E4 fault set | `20261220_0231` |
-| E8.1 | `E8_1_transient.py` | exploratory: excess alarms after a fault appears, band vs online estimators | `20261220_0233` |
-| E8.2 | `E8_2_online_hw.py` | RTL, bit-true check and synthesis of the online estimators as a cost reference | `20261220_0233` |
-| E8.3 | `E8_3_rule_comparison.py` | the decision rules of E4 and E8, constant tolerances from an age table, CUSUM rules and a per-group band with an additive drift term on the arrays of E3.1: false alarms with two-stage intervals, and detection of device offsets, E4's fault and column faults per inference, with latencies and at the group level | `20261220_1605` |
-| E8.4 | `E8_4_transient_scale.py` | E8.1's transient after a fault appears within a stream, on the arrays of E3.1 with intervals: the band, the probe, the EWMA and CUSUM rules, both readouts, E4's fault and a checksum column that reads 0, abrupt or as a ramp | `20261220_1833` |
-| E9 | `E9_measured_statistics.py` | the band under measurement-fitted PCM statistics (HERMES one and two devices, the earlier IBM model, RESET at 0) with read noise: law check, false-alarm rates with two-stage intervals, paired contrasts (check G1 against the aihwkit source: `E9_g1_aihwkit.py`, `20261220_0516`) | `20261220_0518` |
-| E9.1 | `E9_1_fault_classes.py` | fault classes of the differential encoding under the measured statistics (devices, rows, bit and word lines, inputs, column readout and ADC, abnormal drift, the reference cell, bridges): detection within a window at a controlled false-alarm rate, the time range of detection and d_min, analog and 8-bit digitized datapaths | `20261220_1333` |
-| E9.2 | `E9_2_measured_rules.py` | the decision rules of E8.3 under the measured statistics (hermes1, both read-noise treatments of E11, both readouts): false alarms with two-stage intervals, and detection of E11's faults and of device offsets per inference, with latencies and at the group level | `20261220_1658` |
-| E10 | `E10_detection_bound.py` | a bound on detection for every rule that observes the checksum residuals of one read state (row law from sampled devices), d_min(t), and what a pre-fault reference, two read states and design measures change (check G1 against simulated rows) | `20261220_0851` |
-| E11 | `E11_false_alarm_control.py` | false-alarm control under the measured statistics: reference cells, a scale-mixture threshold, the check before the ratio scaling, input-normalized and per-group bands, predicted, measured and probed group means, a digital checksum; two read-noise treatments, a fresh ensemble for the primary claims, a law-mismatch variant, detection of four faults, overhead | `20261220_1107` |
-| E12 | `E12_verification.py` | what an alarm costs: verification of an alarmed group against golden column values (the stored weights, or a readback of the programmed devices), the share of faults found within 2000 inferences and the verifications until then, against blind periodic testing with the same budget and against a refresh as a change test | `20261221_0203` |
-| E13 | `E13_correlated_deviations.py` | device deviations shared by a row, a column or the whole array (programming deviation or drift exponent, shared fraction 0.1 to 0.5): the covariance term of Proposition 1 against simulated arrays, and the band's false-alarm rate with the law that ignores the term and with the law that includes it, on the provisional and the measured model | `20261220_1907` |
-| E14 | `E14_workload.py` | the band on 70 blocks of a ResNet-18 trained on CIFAR-10 (conventionally, and retrained with forward noise and per-layer clipping), with the network's own activations as inputs; E11's rho(t) against rho(t) from the block's own weights; faults of one group per block and faults in every tile, against the accuracy cost of the device noise | `20261221_0007` |
+| [E1](experiments/E1) | [`E1_naive_checksum_failure.py`](experiments/E1/E1_naive_checksum_failure.py) | how does a fixed threshold fail under drift, and how do the three encodings differ | `20260829_1239`: [log](logs/E1/E1_20260829_1239.log) |
+| [E1.1](experiments/E1.1) | [`E1_1_residual_scale.py`](experiments/E1.1/E1_1_residual_scale.py) | E1's fault-free residual statistics and constant-threshold rate on 500 arrays, with intervals over arrays | `20261220_0404`: [tables](results/E1.1/20261220_0404), [log](logs/E1.1/E1.1_20261220_0404.log) |
+| [E2](experiments/E2) | [`E2_residual_model_validation.py`](experiments/E2/E2_residual_model_validation.py) | does the closed-form residual variance law match simulation | `20260829_1344`: [log](logs/E2/E2_20260829_1344.log) |
+| [E2.1](experiments/E2.1) | [`E2_1_model_scale.py`](experiments/E2.1/E2_1_model_scale.py) | the same law against the 500-array record of E1.1, with intervals over arrays | `20261220_0523`: [tables](results/E2.1/20261220_0523), [log](logs/E2.1/E2.1_20261220_0523.log) |
+| [E3](experiments/E3) | [`E3_validity_domain_scan.py`](experiments/E3/E3_validity_domain_scan.py) | detection limits, the segmentation and scale criteria, budget backtest | `20260830_0124`: [log](logs/E3/E3_20260830_0124.log) |
+| [E3.1](experiments/E3.1) | [`E3_1_backtest_scale.py`](experiments/E3.1/E3_1_backtest_scale.py) | E3's budget backtest with an independent calibration ensemble (500 arrays) and 500 evaluation arrays (2000 for the main configuration): two-stage intervals, spread over groups and arrays, system-level alarm rates | `20261220_0404`: [tables](results/E3.1/20261220_0404), [log](logs/E3.1/E3.1_20261220_0404.log) |
+| [E3.2](experiments/E3.2) | [`E3_2_ratio_robustness.py`](experiments/E3.2/E3_2_ratio_robustness.py) | false-alarm control on the provisional grid: reference cells, a scale-mixture threshold, the check before the ratio scaling and an all-ones probe, against E3.1's band, with two-stage intervals | `20261220_1145`: [tables](results/E3.2/20261220_1145), [log](logs/E3.2/E3.2_20261220_1145.log) |
+| [E4](experiments/E4) | [`E4_baseline_comparison.py`](experiments/E4/E4_baseline_comparison.py) | the three decision rules against each other | `20260830_0150`: [log](logs/E4/E4_20260830_0150.log) |
+| [E5](experiments/E5) | [`E5_fault_class_coverage.py`](experiments/E5/E5_fault_class_coverage.py) | coverage by fault class and the sign-flip confusability edge | `20260830_0349`: [log](logs/E5/E5_20260830_0349.log) |
+| [E5.1](experiments/E5.1) | [`E5_1_fault_classes.py`](experiments/E5.1/E5_1_fault_classes.py) | E5's fault classes on 500 arrays with intervals, and the fault classes of E9.1 under the provisional statistics | `20261220_1354`: [tables](results/E5.1/20261220_1354), [log](logs/E5.1/E5.1_20261220_1354.log) |
+| [E5.2](experiments/E5.2) | [`E5_2_sign_reference.py`](experiments/E5.2/E5_2_sign_reference.py) | the sign reference of encoding c: E5's PCM reference cell against two fixed thresholds and a time-aware threshold, the edge t_c in model and simulation | `20261220_1348`: [tables](results/E5.2/20261220_1348), [log](logs/E5.2/E5.2_20261220_1348.log) |
+| [E6](experiments/E6) | [`E6_checker_flow.py`](experiments/E6/E6_checker_flow.py) | RTL of the digitized checker, bit-true behaviour, area and timing | `20260830_1309`: [log](logs/E6/E6_20260830_1309.log) |
+| [E6.1](experiments/E6.1) | [`E6_1_synth_fix.py`](experiments/E6.1/E6_1_synth_fix.py) | synthesis of the self-contained checker with the 32-interval band evaluator, area and timing | `20261220_0230`: [log](logs/E6.1/E6.1_20261220_0230.log) |
+| [E6.2](experiments/E6.2) | [`E6_2_bittrue_scale.py`](experiments/E6.2/E6_2_bittrue_scale.py) | E6's design procedure and bit-true backtest at ensemble scale (500 calibration and 500 evaluation arrays): digitized against float false-alarm rates at 6, 8 and 10 bits with intervals | `20261220_1350`: [tables](results/E6.2/20261220_1350), [log](logs/E6.2/E6.2_20261220_1350.log) |
+| [E6.3](experiments/E6.3) | [`E6_3_block_band.py`](experiments/E6.3/E6_3_block_band.py) | the block-aware band of E14 in hardware: writable band tables ({base, dlt} per segment, or node values only) loaded per array with theta0 rho_w(t); table error against each block's band for 8, 16 and 32 segments and 3 or 5 fraction bits, bit-true RTL simulation, sky130 synthesis and timing against the E6.1 checker | `20261221_1430`: [tables](results/E6.3/20261221_1430), [log](logs/E6.3/E6.3_20261221_1430.log) |
+| [E6.4](experiments/E6.4) | [`E6_4_mixed_width.py`](experiments/E6.4/E6_4_mixed_width.py) | the digitized checker with 10-bit checksum columns and 8-bit data columns, and with every column at 10 bits, through E6's design procedure and the PWL band evaluator, backtested on E3.1's arrays against the float band | `20261220_1914`: [tables](results/E6.4/20261220_1914), [log](logs/E6.4/E6.4_20261220_1914.log) |
+| [E8](experiments/E8) | [`E8_published_baselines.py`](experiments/E8/E8_published_baselines.py) | the band against the published decision rules (exact equality, constant tolerance, mean tracking, online variance-adaptive thresholds) on the E3 ensembles and the E4 fault set | `20261220_0231`: [log](logs/E8/E8_20261220_0231.log) |
+| [E8.1](experiments/E8.1) | [`E8_1_transient.py`](experiments/E8.1/E8_1_transient.py) | exploratory: excess alarms after a fault appears, band vs online estimators | `20261220_0233`: [log](logs/E8.1/E8.1_20261220_0233.log) |
+| [E8.2](experiments/E8.2) | [`E8_2_online_hw.py`](experiments/E8.2/E8_2_online_hw.py) | RTL, bit-true check and synthesis of the online estimators as a cost reference | `20261220_0233`: [log](logs/E8.2/E8.2_20261220_0233.log) |
+| [E8.3](experiments/E8.3) | [`E8_3_rule_comparison.py`](experiments/E8.3/E8_3_rule_comparison.py) | the decision rules of E4 and E8, constant tolerances from an age table, CUSUM rules and a per-group band with an additive drift term on the arrays of E3.1: false alarms with two-stage intervals, and detection of device offsets, E4's fault and column faults per inference, with latencies and at the group level | `20261220_1605`: [tables](results/E8.3/20261220_1605), [log](logs/E8.3/E8.3_20261220_1605.log) |
+| [E8.4](experiments/E8.4) | [`E8_4_transient_scale.py`](experiments/E8.4/E8_4_transient_scale.py) | E8.1's transient after a fault appears within a stream, on the arrays of E3.1 with intervals: the band, the probe, the EWMA and CUSUM rules, both readouts, E4's fault and a checksum column that reads 0, abrupt or as a ramp | `20261220_1833`: [tables](results/E8.4/20261220_1833), [log](logs/E8.4/E8.4_20261220_1833.log) |
+| [E9](experiments/E9) | [`E9_measured_statistics.py`](experiments/E9/E9_measured_statistics.py) | the band under measurement-fitted PCM statistics (HERMES one and two devices, the earlier IBM model, RESET at 0) with read noise: law check, false-alarm rates with two-stage intervals, paired contrasts (check G1 against the aihwkit source: `E9_g1_aihwkit.py`, `20261220_0516`, results and log under `E9_G1`) | `20261220_0518`: [tables](results/E9/20261220_0518), [log](logs/E9/E9_20261220_0518.log) |
+| [E9.1](experiments/E9.1) | [`E9_1_fault_classes.py`](experiments/E9.1/E9_1_fault_classes.py) | fault classes of the differential encoding under the measured statistics (devices, rows, bit and word lines, inputs, column readout and ADC, abnormal drift, the reference cell, bridges): detection within a window at a controlled false-alarm rate, the time range of detection and d_min, analog and 8-bit digitized datapaths | `20261220_1333`: [tables](results/E9.1/20261220_1333), [log](logs/E9.1/E9.1_20261220_1333.log) |
+| [E9.2](experiments/E9.2) | [`E9_2_measured_rules.py`](experiments/E9.2/E9_2_measured_rules.py) | the decision rules of E8.3 under the measured statistics (hermes1, both read-noise treatments of E11, both readouts): false alarms with two-stage intervals, and detection of E11's faults and of device offsets per inference, with latencies and at the group level | `20261220_1658`: [tables](results/E9.2/20261220_1658), [log](logs/E9.2/E9.2_20261220_1658.log) |
+| [E10](experiments/E10) | [`E10_detection_bound.py`](experiments/E10/E10_detection_bound.py) | a bound on detection for every rule that observes the checksum residuals of one read state (row law from sampled devices), d_min(t), and what a pre-fault reference, two read states and design measures change (check G1 against simulated rows) | `20261220_0851`: [tables](results/E10/20261220_0851), [log](logs/E10/E10_20261220_0851.log) |
+| [E11](experiments/E11) | [`E11_false_alarm_control.py`](experiments/E11/E11_false_alarm_control.py) | false-alarm control under the measured statistics: reference cells, a scale-mixture threshold, the check before the ratio scaling, input-normalized and per-group bands, predicted, measured and probed group means, a digital checksum; two read-noise treatments, a fresh ensemble for the primary claims, a law-mismatch variant, detection of four faults, overhead | `20261220_1107`: [tables](results/E11/20261220_1107), [log](logs/E11/E11_20261220_1107.log) |
+| [E12](experiments/E12) | [`E12_verification.py`](experiments/E12/E12_verification.py) | what an alarm costs: verification of an alarmed group against golden column values (the stored weights, or a readback of the programmed devices), the share of faults found within 2000 inferences and the verifications until then, against blind periodic testing with the same budget and against a refresh as a change test | `20261221_0203`: [tables](results/E12/20261221_0203), [log](logs/E12/E12_20261221_0203.log) |
+| [E13](experiments/E13) | [`E13_correlated_deviations.py`](experiments/E13/E13_correlated_deviations.py) | device deviations shared by a row, a column or the whole array (programming deviation or drift exponent, shared fraction 0.1 to 0.5): the covariance term of Proposition 1 against simulated arrays, and the band's false-alarm rate with the law that ignores the term and with the law that includes it, on the provisional and the measured model | `20261220_1907`: [tables](results/E13/20261220_1907), [log](logs/E13/E13_20261220_1907.log) |
+| [E14](experiments/E14) | [`E14_workload.py`](experiments/E14/E14_workload.py) | the band on 70 blocks of a ResNet-18 trained on CIFAR-10 (conventionally, and retrained with forward noise and per-layer clipping), with the network's own activations as inputs; E11's rho(t) against rho(t) from the block's own weights; faults of one group per block and faults in every tile, against the accuracy cost of the device noise | `20261221_0007`: [tables](results/E14/20261221_0007), [log](logs/E14/E14_20261221_0007.log) |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
-`synth/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
-entries (t/t0 <= 1e4), whereas the verified design (`tb/tb_checker_top.v`,
+`synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
+entries (t/t0 <= 1e4), whereas the verified design (`tb/E6/tb_checker_top.v`,
 `E6Config.n_seg_log = 5`) has 32. E6.1 synthesizes `checker_top` with `NSL = 5`
 through the same flow (790 cells, 7333.28 um2, 1953.7 GE), reproduces the E6
 netlist as a control (736 cells, 6944.16 um2), and reports the worst setup slack
@@ -82,10 +98,10 @@ of both netlists with OpenSTA (3.028 ns at a 10 ns clock, typical corner, ideal
 clock, no parasitics). The E6 code and record are left as they were run.
 
 E1.1 and E3.1 reproduce E1 and E3 value for value on their arrays and seeds
-(check R0 in `experiments/E1_1_protocol.md` and `experiments/E3_1_protocol.md`)
+(check R0 in `experiments/E1.1/E1_1_protocol.md` and `experiments/E3.1/E3_1_protocol.md`)
 and replace their 20-array numbers, and E2.1 repeats E2 on the E1.1 record; each protocol was committed before its
 formal run, and each run is checked by an independent script written from the
-protocol alone (`experiments/E*_independent/`; its output is saved as
+protocol alone (`experiments/<id>/independent/`; its output is saved as
 `independent_check.txt` in the run directory). The results are summarised at
 the end of each protocol.
 
@@ -93,8 +109,7 @@ E8 reproduces the E4 rows bit for bit (gates G1, G2) and the E3 encoding-a band
 rows (gate G4); its gate verdicts are in its log. E7 is a reserved number
 (online parameter estimation) and has not been run.
 
-The runstamp column identifies the execution each reported number came from;
-`logs/` carries the corresponding run log.
+The last column identifies the run each reported number came from.
 
 ## Reproducing
 
@@ -102,23 +117,23 @@ The runstamp column identifies the execution each reported number came from;
 conda activate pcm_sim          # python 3.10, numpy 2.0
 pip install -e .                # or add src/ to PYTHONPATH
 
-python experiments/E1_naive_checksum_failure.py
-python experiments/E2_residual_model_validation.py
-python experiments/E3_validity_domain_scan.py
-python experiments/E4_baseline_comparison.py
-python experiments/E5_fault_class_coverage.py
-python experiments/E6_checker_flow.py --eda auto
-python experiments/E6_1_synth_fix.py --eda auto
-python experiments/E8_published_baselines.py --e3 results/E3/20260830_0124 --e4 results/E4/20260830_0150
-python experiments/E8_1_transient.py --e8 results/E8/20261220_0231
-python experiments/E8_2_online_hw.py --e8 results/E8/20261220_0231
+python experiments/E1/E1_naive_checksum_failure.py
+python experiments/E2/E2_residual_model_validation.py
+python experiments/E3/E3_validity_domain_scan.py
+python experiments/E4/E4_baseline_comparison.py
+python experiments/E5/E5_fault_class_coverage.py
+python experiments/E6/E6_checker_flow.py --eda auto
+python experiments/E6.1/E6_1_synth_fix.py --eda auto
+python experiments/E8/E8_published_baselines.py --e3 results/E3/20260830_0124 --e4 results/E4/20260830_0150
+python experiments/E8.1/E8_1_transient.py --e8 results/E8/20261220_0231
+python experiments/E8.2/E8_2_online_hw.py --e8 results/E8/20261220_0231
 ```
 
 E6, E6.1 and E8.2 additionally need Icarus Verilog, yosys and OpenSTA (E6.1:
 yosys and OpenSTA; E8.2: Icarus Verilog and yosys, called directly). With yosys 0.33 the E6 netlist
-`synth/out/drift_checker_8_4_c1.v` is reproduced byte for byte. The liberty file
+`synth/E6/out/drift_checker_8_4_c1.v` is reproduced byte for byte. The liberty file
 `sky130_fd_sc_hd__tt_025C_1v80.lib` is **not** included here; take it from the
-open sky130 PDK and point the synthesis scripts at it. On Windows these tools
+open sky130 PDK and place it in `synth/`. On Windows these tools
 were invoked through WSL2 (`--eda auto` resolves this).
 
 The figure generator reads the record directories, so run the experiments

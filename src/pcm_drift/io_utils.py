@@ -69,11 +69,11 @@ class Paths:
 
 
 def resolve_paths(out: str, exp: str = "E1", suffix: str = "") -> Paths:
-    """Derive the project-relative logs/ and figures/<exp>/ locations from --out.
+    """Derive the project-relative logs/<exp>/ and figures/<exp>/ locations from --out.
 
-    When out matches <root>/results/<exp>, siblings are <root>/logs and
-    <root>/figures/<exp> per the frozen directory layout;
-    otherwise logs/ and figures/<exp>/ are created next to out.
+    When out matches <root>/results/<exp>, siblings are <root>/logs/<exp> and
+    <root>/figures/<exp> per the directory layout;
+    otherwise logs/<exp>/ and figures/<exp>/ are created next to out.
     """
     out_root = Path(out).resolve()
     if out_root.parent.name.lower() == "results":
@@ -81,7 +81,7 @@ def resolve_paths(out: str, exp: str = "E1", suffix: str = "") -> Paths:
     else:
         root = out_root.parent
     run_dir, stamp = make_run_dir(out_root, suffix=suffix)
-    logs = root / "logs"
+    logs = root / "logs" / exp
     figures = root / "figures" / exp
     logs.mkdir(parents=True, exist_ok=True)
     figures.mkdir(parents=True, exist_ok=True)

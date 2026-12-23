@@ -12,7 +12,7 @@ dist/
 *.log
 *.out
 *.synctex.gz
-!logs/*.log
+!logs/**/*.log
 
 # EDA. The generated scripts, netlists, reports and test vectors are kept:
 # in a reproduction repository they are the evidence behind the area results and the
@@ -20,7 +20,7 @@ dist/
 # third-party files are excluded.
 #
 # Icarus compiled simulations: binaries, one command to rebuild, nothing to read
-tb/*.vvp
+tb/**/*.vvp
 *.vcd
 # PDK liberty: SkyWater/Google, not ours, tens of MB, fetch from the sky130 PDK
 synth/*.lib

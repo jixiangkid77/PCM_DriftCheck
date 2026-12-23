@@ -1,6 +1,6 @@
 # aihwkit 1.2.0: the two PCM noise-model files
 
-Unmodified copies of `src/aihwkit/inference/noise/hermes.py` and `src/aihwkit/inference/noise/pcm.py` from the source distribution `aihwkit-1.2.0.tar.gz` on PyPI (SHA-256 `288b00aed52a99f578a2e7ac46fdbf2a9f07e4780c4307eae5827558f1bf2cba`), with its `LICENSE.txt` (MIT). They are read by `experiments/E9_g1_aihwkit.py`, which runs them on the same normal draws as `src/pcm_drift/devices.py`.
+Unmodified copies of `src/aihwkit/inference/noise/hermes.py` and `src/aihwkit/inference/noise/pcm.py` from the source distribution `aihwkit-1.2.0.tar.gz` on PyPI (SHA-256 `288b00aed52a99f578a2e7ac46fdbf2a9f07e4780c4307eae5827558f1bf2cba`), with its `LICENSE.txt` (MIT). They are read by `experiments/E9/E9_g1_aihwkit.py`, which runs them on the same normal draws as `src/pcm_drift/devices.py`.
 
 | file | SHA-256 |
 |---|---|

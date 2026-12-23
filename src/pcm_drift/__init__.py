@@ -15,7 +15,7 @@ metrics     : threshold calibration, FPR/TPR, Wilson CI, quantiles, late-slope f
 io_utils    : runstamp directories, JST logging, config snapshots
 model       : E2 analytical residual-moment model (quadrature-exact)
 
-All numerical parameter defaults live in experiments/E1_config.py (single
+All numerical parameter defaults live in experiments/E1/E1_config.py (single
 source of truth); this package holds mechanisms only.
 """
 
