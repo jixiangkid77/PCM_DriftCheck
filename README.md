@@ -13,7 +13,7 @@ holds the experiments that quantify the failure, derive the replacement rule
 
 ## Repository layout
 
-Every experiment has an id (E1, E1.1, ..., E14), and each top-level directory
+Every experiment has an id (E1, E1.1, ..., E14.1), and each top-level directory
 holds one folder per id, so everything about an experiment is found under the
 same folder name.
 
@@ -87,6 +87,7 @@ folders. The file hashes in their `config.json` refer to the tag
 | [E12](experiments/E12) | [`E12_verification.py`](experiments/E12/E12_verification.py) | what an alarm costs: verification of an alarmed group against golden column values (the stored weights, or a readback of the programmed devices), the share of faults found within 2000 inferences and the verifications until then, against blind periodic testing with the same budget and against a refresh as a change test | `20261221_0203`: [tables](results/E12/20261221_0203), [log](logs/E12/E12_20261221_0203.log) |
 | [E13](experiments/E13) | [`E13_correlated_deviations.py`](experiments/E13/E13_correlated_deviations.py) | device deviations shared by a row, a column or the whole array (programming deviation or drift exponent, shared fraction 0.1 to 0.5): the covariance term of Proposition 1 against simulated arrays, and the band's false-alarm rate with the law that ignores the term and with the law that includes it, on the provisional and the measured model | `20261220_1907`: [tables](results/E13/20261220_1907), [log](logs/E13/E13_20261220_1907.log) |
 | [E14](experiments/E14) | [`E14_workload.py`](experiments/E14/E14_workload.py) | the band on 70 blocks of a ResNet-18 trained on CIFAR-10 (conventionally, and retrained with forward noise and per-layer clipping), with the network's own activations as inputs; E11's rho(t) against rho(t) from the block's own weights; faults of one group per block and faults in every tile, against the accuracy cost of the device noise | `20261221_0007`: [tables](results/E14/20261221_0007), [log](logs/E14/E14_20261221_0007.log) |
+| [E14.1](experiments/E14.1) | [`E14_1_probe_rules.py`](experiments/E14.1/E14_1_probe_rules.py) | the residual corrected by a probe input, checked by the band and by a CUSUM, on 560 arrays of the retrained network (E14's blocks, eight device draws each) with 8-bit data and 10-bit checksum columns and activations in their order of arrival; open bit lines and stuck ADC bits, detection against the accuracy cost of the same faults in every tile and one at a time | in progress |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator

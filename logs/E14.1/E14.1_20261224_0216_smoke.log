@@ -1,0 +1,60 @@
+[2026-12-24 02:16:27 JST] INFO E14.1 run 20261224_0216_smoke starting (smoke=True, 15 rules, 23 faults, 3 time points, 2 draws per block)
+[2026-12-24 02:17:24 JST] INFO inputs of the jobs ready: 18 blocks (57 s)
+[2026-12-24 02:17:55 JST] INFO job tile_0_1 done (31 s; 88 s since the start)
+[2026-12-24 02:18:29 JST] INFO job tile_0_0 done (65 s; 122 s since the start)
+[2026-12-24 02:18:34 JST] INFO job block_0 done (5 s; 127 s since the start)
+[2026-12-24 02:18:38 JST] INFO job block_1 done (4 s; 132 s since the start)
+[2026-12-24 02:18:43 JST] INFO job block_2 done (5 s; 136 s since the start)
+[2026-12-24 02:18:50 JST] INFO job block_3 done (6 s; 143 s since the start)
+[2026-12-24 02:18:55 JST] INFO job block_4 done (5 s; 148 s since the start)
+[2026-12-24 02:19:02 JST] INFO job block_5 done (7 s; 156 s since the start)
+[2026-12-24 02:19:09 JST] INFO job block_6 done (7 s; 162 s since the start)
+[2026-12-24 02:19:17 JST] INFO job block_7 done (7 s; 170 s since the start)
+[2026-12-24 02:19:24 JST] INFO job block_8 done (8 s; 178 s since the start)
+[2026-12-24 02:19:31 JST] INFO job block_9 done (7 s; 184 s since the start)
+[2026-12-24 02:19:36 JST] INFO job block_10 done (5 s; 189 s since the start)
+[2026-12-24 02:19:41 JST] INFO job block_11 done (6 s; 195 s since the start)
+[2026-12-24 02:19:46 JST] INFO job block_12 done (5 s; 199 s since the start)
+[2026-12-24 02:19:51 JST] INFO job block_13 done (5 s; 204 s since the start)
+[2026-12-24 02:19:59 JST] INFO job block_14 done (8 s; 212 s since the start)
+[2026-12-24 02:20:04 JST] INFO job block_15 done (5 s; 217 s since the start)
+[2026-12-24 02:20:08 JST] INFO job block_16 done (5 s; 222 s since the start)
+[2026-12-24 02:20:14 JST] INFO job block_17 done (5 s; 227 s since the start)
+[2026-12-24 02:22:44 JST] INFO job site_0 done (290 s; 378 s since the start)
+[2026-12-24 02:22:51 JST] INFO R2: block 0 computed again, every record equal: True
+[2026-12-24 02:22:51 JST] INFO site runs: fault-free predictions equal the tile runs: True; resumed pass equals a full pass: True
+[2026-12-24 02:22:51 JST] INFO fpr const_t0 t/t0 1: 0.0090 (0.0081 to 0.0100), blocks above budget 0
+[2026-12-24 02:22:51 JST] INFO fpr const_t0 t/t0 100: 0.0034 (0.0026 to 0.0050), blocks above budget 0
+[2026-12-24 02:22:51 JST] INFO fpr const_t0 t/t0 10000: 0.0046 (0.0023 to 0.0090), blocks above budget 2
+[2026-12-24 02:22:51 JST] INFO fpr band t/t0 1: 0.0090 (0.0081 to 0.0100), blocks above budget 0
+[2026-12-24 02:22:51 JST] INFO fpr band t/t0 100: 0.0120 (0.0099 to 0.0160), blocks above budget 4
+[2026-12-24 02:22:51 JST] INFO fpr band t/t0 10000: 0.0195 (0.0133 to 0.0312), blocks above budget 9
+[2026-12-24 02:22:51 JST] INFO fpr comb_pm t/t0 1: 0.0100 (0.0089 to 0.0108), blocks above budget 0
+[2026-12-24 02:22:51 JST] INFO fpr comb_pm t/t0 100: 0.0101 (0.0091 to 0.0115), blocks above budget 1
+[2026-12-24 02:22:51 JST] INFO fpr comb_pm t/t0 10000: 0.0107 (0.0097 to 0.0126), blocks above budget 1
+[2026-12-24 02:22:51 JST] INFO fpr comb_pm_half t/t0 1: 0.0100 (0.0089 to 0.0108), blocks above budget 0
+[2026-12-24 02:22:51 JST] INFO fpr comb_pm_half t/t0 100: 0.0130 (0.0120 to 0.0144), blocks above budget 5
+[2026-12-24 02:22:51 JST] INFO fpr comb_pm_half t/t0 10000: 0.0129 (0.0118 to 0.0145), blocks above budget 4
+[2026-12-24 02:22:51 JST] INFO accuracy none t/t0 1: 0.9500, loss 0.0000 (0.0000 to 0.0000)
+[2026-12-24 02:22:51 JST] INFO accuracy data_line_open t/t0 1: 0.7800, loss 0.1700 (0.0980 to 0.2400)
+[2026-12-24 02:22:51 JST] INFO accuracy adc_7_0 t/t0 1: 0.1000, loss 0.8500 (0.7700 to 0.9100)
+[2026-12-24 02:22:51 JST] INFO accuracy adc_7_1 t/t0 1: 0.8900, loss 0.0600 (0.0000 to 0.1200)
+[2026-12-24 02:22:51 JST] INFO accuracy adc_6_0 t/t0 1: 0.9500, loss 0.0000 (-0.0300 to 0.0371)
+[2026-12-24 02:22:51 JST] INFO accuracy adc_6_1 t/t0 1: 0.6100, loss 0.3400 (0.2420 to 0.4300)
+[2026-12-24 02:22:51 JST] INFO accuracy adc_5_0 t/t0 1: 0.9400, loss 0.0100 (-0.0200 to 0.0500)
+[2026-12-24 02:22:51 JST] INFO accuracy adc_5_1 t/t0 1: 0.9200, loss 0.0300 (-0.0100 to 0.0800)
+[2026-12-24 02:22:51 JST] INFO accuracy adc_4_0 t/t0 1: 0.9600, loss -0.0100 (-0.0400 to 0.0000)
+[2026-12-24 02:22:51 JST] INFO accuracy adc_4_1 t/t0 1: 0.9400, loss 0.0100 (0.0000 to 0.0400)
+[2026-12-24 02:22:51 JST] INFO accuracy none t/t0 10000: 0.7900, loss 0.0000 (0.0000 to 0.0000)
+[2026-12-24 02:22:51 JST] INFO accuracy data_line_open t/t0 10000: 0.6300, loss 0.1600 (0.0730 to 0.2500)
+[2026-12-24 02:22:51 JST] INFO accuracy adc_6_1 t/t0 10000: 0.4200, loss 0.3700 (0.2400 to 0.4800)
+[2026-12-24 02:22:51 JST] INFO accuracy adc_5_1 t/t0 10000: 0.6600, loss 0.1300 (0.0396 to 0.2200)
+[2026-12-24 02:22:51 JST] INFO P1 window power (n = 100), data_line_open, comb_pm_half - band, at t/t0 = 10000: +0.2903 (+0.1835 to +0.4411), p 0.0050, Holm 0.0400
+[2026-12-24 02:22:51 JST] INFO P2 window power (n = 100), adc_6_1, comb_pm_half - band, at t/t0 = 10000: +0.1806 (+0.1029 to +0.3216), p 0.0050, Holm 0.0400
+[2026-12-24 02:22:51 JST] INFO P3 window power (n = 100), adc_5_1, comb_pm_half - band, at t/t0 = 10000: +0.5639 (+0.4208 to +0.6745), p 0.0192, Holm 0.0400
+[2026-12-24 02:22:51 JST] INFO P4 window power (n = 100), data_line_open, cusum_pm - cusum_r, at t/t0 = 10000: +0.4722 (+0.3270 to +0.6071), p 0.0076, Holm 0.0400
+[2026-12-24 02:22:51 JST] INFO P5 window power (n = 100), data_line_open, comb_pm_half - bandw_pm_half, at t/t0 = 10000: +0.1653 (+0.1085 to +0.2458), p 0.0050, Holm 0.0400
+[2026-12-24 02:22:51 JST] INFO P6 false-alarm rate of comb_pm_half - 0.01, at t/t0 = 10000: +0.0029 (+0.0018 to +0.0045), p 0.0050, Holm 0.0400
+[2026-12-24 02:22:51 JST] INFO P7 false-alarm rate of comb_pm_half - 0.01, at t/t0 = 10000: +0.0029 (+0.0018 to +0.0045), p 0.0050, Holm 0.0400
+[2026-12-24 02:22:51 JST] INFO P8 false-alarm rate of comb_pm_dec - comb_pm_half, at t/t0 = 10000: +0.0026 (+0.0018 to +0.0035), p 0.0050, Holm 0.0400
+[2026-12-24 02:22:51 JST] INFO E14.1 run 20261224_0216_smoke finished (384 s)
