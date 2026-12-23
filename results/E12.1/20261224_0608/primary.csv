@@ -1,0 +1,6 @@
+id,claim,estimate,lo,hi,p,p_holm
+P1,"found within 8000 inferences, data line open: comb_pm, window, probe - band, alarm, columns, t/t0 = 10000",-0.2392857142857142,-0.2785714285714286,-0.20357142857142863,0.0005,0.0025
+P2,"found within 8000 inferences, adc_6_1: comb_pm, window, columns - band, alarm, columns, t/t0 = 10000",-0.0017857142857142794,-0.010714285714285676,0.0,0.1580311554467917,0.1580311554467917
+P3,"found within 8000 inferences, adc_5_1: comb_pm - band, both window, columns, t/t0 = 10000",0.23035714285714293,0.1857142857142856,0.2785714285714286,0.0005,0.0025
+P4,"found within 8000 inferences, data line open: probe - columns, both after comb_pm, window, t/t0 = 10000",-0.1428571428571428,-0.18214285714285716,-0.10357142857142854,0.0008234836547722502,0.0025
+P5,"verifications per 1000 inferences of a fault-free array: comb_pm, window - band, alarm, t/t0 = 10000",-152.31517857142856,-191.83498231325865,-130.8333758197669,0.0005,0.0025

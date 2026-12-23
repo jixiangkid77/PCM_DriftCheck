@@ -1,0 +1,40 @@
+Independent check of E12.1 run 20261224_0608
+A plan: sources, triggers, checks, faults equal the plan file                                    4 values, 0 differ  ok
+A plan: parameters equal the plan file                                                           1 values, 0 differ  ok
+A hashed inputs equal the files now                                                              24 values, 0 differ  ok
+B block 0: column tolerances                                                                     8 values, 0 differ, worst 1.19e-15  ok
+B block 0: trig                                                                                  256 values, 0 differ  ok
+B block 0: any                                                                                   64 values, 0 differ  ok
+B block 0: false_columns                                                                         256 values, 0 differ  ok
+B block 0: false_probe                                                                           32 values, 0 differ  ok
+B block 0: found                                                                                 1664 values, 0 differ  ok
+B block 0: first                                                                                 832 values, 0 differ  ok
+B block 0: n_trig                                                                                832 values, 0 differ  ok
+B block 0: probe_fails                                                                           104 values, 0 differ  ok
+B block 0: column_fails                                                                          104 values, 0 differ  ok
+B block 35: column tolerances                                                                    8 values, 0 differ, worst 4.98e-16  ok
+B block 35: trig                                                                                 512 values, 0 differ  ok
+B block 35: any                                                                                  64 values, 0 differ  ok
+B block 35: false_columns                                                                        512 values, 0 differ  ok
+B block 35: false_probe                                                                          64 values, 0 differ  ok
+B block 35: found                                                                                1664 values, 0 differ  ok
+B block 35: first                                                                                832 values, 0 differ  ok
+B block 35: n_trig                                                                               832 values, 0 differ  ok
+B block 35: probe_fails                                                                          104 values, 0 differ  ok
+B block 35: column_fails                                                                         104 values, 0 differ  ok
+B block 69: column tolerances                                                                    8 values, 0 differ, worst 9.66e-16  ok
+B block 69: trig                                                                                 512 values, 0 differ  ok
+B block 69: any                                                                                  64 values, 0 differ  ok
+B block 69: false_columns                                                                        512 values, 0 differ  ok
+B block 69: false_probe                                                                          64 values, 0 differ  ok
+B block 69: found                                                                                1664 values, 0 differ  ok
+B block 69: first                                                                                832 values, 0 differ  ok
+B block 69: n_trig                                                                               832 values, 0 differ  ok
+B block 69: probe_fails                                                                          104 values, 0 differ  ok
+B block 69: column_fails                                                                         104 values, 0 differ  ok
+C faults.csv                                                                                     9670 values, 0 differ, worst 2.91e-15  ok
+C cost.csv                                                                                       864 values, 0 differ, worst 9.78e-15  ok
+C schedule.csv                                                                                   780 values, 0 differ, worst 9.50e-16  ok
+C primary.csv                                                                                    25 values, 0 differ, worst 2.70e-13  ok
+C run log: R0a, R0b and R2 report equality, primary claims equal primary.csv                     8 values, 0 differ  ok
+R3 independent check: PASS

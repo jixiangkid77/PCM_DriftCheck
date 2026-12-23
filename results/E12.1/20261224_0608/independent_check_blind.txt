@@ -1,0 +1,5 @@
+416 rows, checks: largest difference 0.00e+00, allowed 1e-09  ok
+416 rows, found: largest difference 0.00e+00, allowed 1e-12  ok
+416 rows, blind: largest difference 3.77e-06, allowed 1e-03  ok
+416 rows, interval: largest difference 3.73e-06, allowed 5e-03  ok
+blind.csv: PASS

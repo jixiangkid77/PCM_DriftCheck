@@ -1,0 +1,19 @@
+[2026-12-24 06:08:43 JST] INFO E12.1 run 20261224_0608 starting (smoke=False, 24 policies, 13 faults, 70 blocks of E14.1 run 20261224_0223)
+[2026-12-24 06:08:43 JST] INFO R0b: E12's alarm counts equal E11's records: True (168000 values, 0 differ)
+[2026-12-24 06:08:43 JST] INFO k of the window trigger: band 9, bandw_pm 8, comb_pm 7, comb_pm_half 7
+[2026-12-24 06:08:51 JST] INFO block 1 done (8 s; 1 of 70, 8 s since the start)
+[2026-12-24 06:09:27 JST] INFO block 10 done (6 s; 11 of 70, 44 s since the start)
+[2026-12-24 06:09:58 JST] INFO block 20 done (8 s; 21 of 70, 75 s since the start)
+[2026-12-24 06:10:35 JST] INFO block 30 done (7 s; 31 of 70, 112 s since the start)
+[2026-12-24 06:11:06 JST] INFO block 40 done (7 s; 41 of 70, 143 s since the start)
+[2026-12-24 06:11:40 JST] INFO block 50 done (8 s; 51 of 70, 177 s since the start)
+[2026-12-24 06:12:14 JST] INFO block 60 done (7 s; 61 of 70, 211 s since the start)
+[2026-12-24 06:12:42 JST] INFO block 69 done (5 s; 70 of 70, 238 s since the start)
+[2026-12-24 06:12:43 JST] INFO R0a: alarms per window of every source equal E14.1's records: True
+[2026-12-24 06:12:44 JST] INFO R2: draw 0 of block 0 computed again, equal: True
+[2026-12-24 06:12:44 JST] INFO P1 found within 8000 inferences, data line open: comb_pm, window, probe - band, alarm, columns, t/t0 = 10000: -0.2393 (-0.2786 to -0.2036), p 0.0005, Holm 0.0025
+[2026-12-24 06:12:44 JST] INFO P2 found within 8000 inferences, adc_6_1: comb_pm, window, columns - band, alarm, columns, t/t0 = 10000: -0.0018 (-0.0107 to +0.0000), p 0.1580, Holm 0.1580
+[2026-12-24 06:12:44 JST] INFO P3 found within 8000 inferences, adc_5_1: comb_pm - band, both window, columns, t/t0 = 10000: +0.2304 (+0.1857 to +0.2786), p 0.0005, Holm 0.0025
+[2026-12-24 06:12:44 JST] INFO P4 found within 8000 inferences, data line open: probe - columns, both after comb_pm, window, t/t0 = 10000: -0.1429 (-0.1821 to -0.1036), p 0.0008, Holm 0.0025
+[2026-12-24 06:12:44 JST] INFO P5 verifications per 1000 inferences of a fault-free array: comb_pm, window - band, alarm, t/t0 = 10000: -152.3152 (-191.8350 to -130.8334), p 0.0005, Holm 0.0025
+[2026-12-24 06:12:44 JST] INFO E12.1 run 20261224_0608 finished (241 s)
