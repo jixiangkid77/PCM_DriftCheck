@@ -1,0 +1,63 @@
+[2026-12-24 03:27:13 JST] INFO E3.3 run 20261224_0327_smoke starting (smoke=True, 3 rules, 9 factors, 30 arrays)
+[2026-12-24 03:28:12 JST] INFO limits: band_r 2.5164, band_u 2.5851, comb_u 5.2581 (59 s)
+[2026-12-24 03:28:16 JST] INFO arrays done (63 s)
+[2026-12-24 03:28:20 JST] INFO R2: the first 25 arrays again, counts equal: True
+[2026-12-24 03:28:20 JST] INFO band_r direct, assumed age x 0.1: false-alarm rate 0.0021 to 0.0144 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r direct, assumed age x 0.25: false-alarm rate 0.0041 to 0.0149 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r direct, assumed age x 0.5: false-alarm rate 0.0061 to 0.0153 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r direct, assumed age x 0.8: false-alarm rate 0.0077 to 0.0155 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r direct, assumed age x 1: false-alarm rate 0.0085 to 0.0156 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r direct, assumed age x 1.25: false-alarm rate 0.0093 to 0.0156 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r direct, assumed age x 2: false-alarm rate 0.0111 to 0.0158 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r direct, assumed age x 4: false-alarm rate 0.0139 to 0.0173 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r direct, assumed age x 10: false-alarm rate 0.0145 to 0.0239 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r ratio, assumed age x 0.1: false-alarm rate 0.0087 to 0.0336 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r ratio, assumed age x 0.25: false-alarm rate 0.0087 to 0.0272 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r ratio, assumed age x 0.5: false-alarm rate 0.0087 to 0.0229 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r ratio, assumed age x 0.8: false-alarm rate 0.0087 to 0.0203 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r ratio, assumed age x 1: false-alarm rate 0.0087 to 0.0191 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r ratio, assumed age x 1.25: false-alarm rate 0.0076 to 0.0181 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r ratio, assumed age x 2: false-alarm rate 0.0079 to 0.0160 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r ratio, assumed age x 4: false-alarm rate 0.0074 to 0.0131 over the ages
+[2026-12-24 03:28:20 JST] INFO band_r ratio, assumed age x 10: false-alarm rate 0.0048 to 0.0096 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u direct, assumed age x 0.1: false-alarm rate 0.0028 to 0.0093 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u direct, assumed age x 0.25: false-alarm rate 0.0049 to 0.0093 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u direct, assumed age x 0.5: false-alarm rate 0.0072 to 0.0094 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u direct, assumed age x 0.8: false-alarm rate 0.0088 to 0.0095 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u direct, assumed age x 1: false-alarm rate 0.0093 to 0.0098 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u direct, assumed age x 1.25: false-alarm rate 0.0094 to 0.0104 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u direct, assumed age x 2: false-alarm rate 0.0095 to 0.0131 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u direct, assumed age x 4: false-alarm rate 0.0096 to 0.0173 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u direct, assumed age x 10: false-alarm rate 0.0097 to 0.0234 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u ratio, assumed age x 0.1: false-alarm rate 0.0093 to 0.0225 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u ratio, assumed age x 0.25: false-alarm rate 0.0093 to 0.0173 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u ratio, assumed age x 0.5: false-alarm rate 0.0093 to 0.0140 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u ratio, assumed age x 0.8: false-alarm rate 0.0093 to 0.0126 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u ratio, assumed age x 1: false-alarm rate 0.0092 to 0.0121 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u ratio, assumed age x 1.25: false-alarm rate 0.0083 to 0.0116 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u ratio, assumed age x 2: false-alarm rate 0.0070 to 0.0104 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u ratio, assumed age x 4: false-alarm rate 0.0052 to 0.0096 over the ages
+[2026-12-24 03:28:20 JST] INFO band_u ratio, assumed age x 10: false-alarm rate 0.0035 to 0.0085 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u direct, assumed age x 0.1: false-alarm rate 0.0029 to 0.0090 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u direct, assumed age x 0.25: false-alarm rate 0.0050 to 0.0090 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u direct, assumed age x 0.5: false-alarm rate 0.0069 to 0.0093 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u direct, assumed age x 0.8: false-alarm rate 0.0084 to 0.0094 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u direct, assumed age x 1: false-alarm rate 0.0090 to 0.0095 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u direct, assumed age x 1.25: false-alarm rate 0.0092 to 0.0101 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u direct, assumed age x 2: false-alarm rate 0.0092 to 0.0126 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u direct, assumed age x 4: false-alarm rate 0.0093 to 0.0165 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u direct, assumed age x 10: false-alarm rate 0.0095 to 0.0222 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u ratio, assumed age x 0.1: false-alarm rate 0.0090 to 0.0207 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u ratio, assumed age x 0.25: false-alarm rate 0.0090 to 0.0160 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u ratio, assumed age x 0.5: false-alarm rate 0.0090 to 0.0129 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u ratio, assumed age x 0.8: false-alarm rate 0.0090 to 0.0119 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u ratio, assumed age x 1: false-alarm rate 0.0089 to 0.0114 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u ratio, assumed age x 1.25: false-alarm rate 0.0080 to 0.0110 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u ratio, assumed age x 2: false-alarm rate 0.0068 to 0.0100 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u ratio, assumed age x 4: false-alarm rate 0.0051 to 0.0093 over the ages
+[2026-12-24 03:28:20 JST] INFO comb_u ratio, assumed age x 10: false-alarm rate 0.0035 to 0.0083 over the ages
+[2026-12-24 03:28:20 JST] INFO P1 false-alarm rate of comb_u, direct, t/t0 = 1e+04: assumed age 0.5 times the true one - true age: -0.00040 (-0.00048 to -0.00033), p 0.0050, Holm 0.0200
+[2026-12-24 03:28:20 JST] INFO P2 false-alarm rate of comb_u, direct, t/t0 = 1e+04: assumed age 2 times the true one - true age: +0.00029 (+0.00024 to +0.00034), p 0.0050, Holm 0.0200
+[2026-12-24 03:28:20 JST] INFO P3 false-alarm rate of comb_u, direct, t/t0 = 1e+04: assumed age 0.1 times the true one - true age: -0.00168 (-0.00190 to -0.00152), p 0.0050, Holm 0.0200
+[2026-12-24 03:28:20 JST] INFO P4 false-alarm rate of comb_u, direct, t/t0 = 1e+04: assumed age 10 times the true one - true age: +0.00079 (+0.00071 to +0.00090), p 0.0050, Holm 0.0200
+[2026-12-24 03:28:20 JST] INFO E3.3 run 20261224_0327_smoke finished (67 s)
