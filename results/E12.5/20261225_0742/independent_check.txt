@@ -1,0 +1,9 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          38 values, 0 differ  ok
+B counts without a fault: every policy for two arrays                                                     1080 values, 0 differ  ok
+B faults that stay: every policy for two arrays                                                            960 values, 0 differ  ok
+B errors that end: every policy for two arrays                                                           20160 values, 0 differ  ok
+C cost.csv with its intervals                                                                              240 values, 0 differ  ok
+C found.csv with its intervals                                                                            2880 values, 0 differ  ok
+C bursts.csv with its intervals                                                                           3780 values, 0 differ  ok
+C primary.csv: estimates, intervals, p values                                                               35 values, 0 differ  ok
+R3 independent check: PASS (10 s)
