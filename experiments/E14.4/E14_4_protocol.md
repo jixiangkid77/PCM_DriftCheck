@@ -23,3 +23,22 @@ Plan: `experiments/E14.4/E14_4_config.py`; code: `experiments/E14.4/E14_4_costly
 - A smoke run on E17's smoke run (10 tiles, 2 chips): weighted by the loss, limits per stage, 0.62 for `p1_shrunk`, 0.37 for `none_const` and 0.78 for `dig_p1_shrunk`; with one pair 0.59, 0.39 and 0.79.
 
 ## Record
+- Formal run `20261225_0110` (frozen at commit fa8d572), 2089 s in one segment. Outputs in `results/E14.4/20261225_0110/`, log `logs/E14.4/E14.4_20261225_0110.log`. The smoke run of the code and its check passed.
+- R2 PASS. R3 (`e144_check.py`): every item agrees, PASS. R4 PASS.
+- **Primary claims** (weight `loss`, 10^4 t0; Holm over three): P1 `p1_shrunk` minus `none_const`, limits per stage, +0.159 (0.121 to 0.210), p 0.006. P2 `p1_shrunk`, limits per stage minus one pair, -0.010 (-0.028 to +0.014), p 0.44: no difference found. P3 `dig_p1_shrunk` minus `p1_shrunk`, limits per stage, +0.160 (0.138 to 0.181), p 0.006. (p values are at most the values given.)
+
+| detection, limits per stage (one pair) | t0 | 10^2 t0 | 10^4 t0 |
+|---|---|---|---|
+| weighted by the loss, 287 cases: `none_const` | 0.580 (0.607) | 0.543 (0.570) | 0.546 (0.578) |
+| `p1_shrunk` | 0.696 (0.701) | 0.711 (0.720) | 0.705 (0.715) |
+| `dig_p1_shrunk` | 0.896 (0.906) | 0.892 (0.903) | 0.865 (0.870) |
+| above one point, 13 cases: `none_const` | 0.682 (0.749) | 0.654 (0.704) | 0.669 (0.740) |
+| `p1_shrunk` | 0.804 (0.879) | 0.780 (0.859) | 0.765 (0.823) |
+| `dig_p1_shrunk` | 0.932 (0.981) | 0.947 (0.996) | 0.911 (0.966) |
+| all 630 cases: `none_const` | 0.420 (0.387) | 0.392 (0.366) | 0.403 (0.377) |
+| `p1_shrunk` | 0.547 (0.475) | 0.581 (0.513) | 0.582 (0.521) |
+| `dig_p1_shrunk` | 0.851 (0.797) | 0.848 (0.797) | 0.810 (0.751) |
+
+- Healthy windows reported by `p1_shrunk` in the first stage: 3.92, 3.46 and 2.77 % with one pair, 0.75, 0.51 and 0.53 % with limits per stage; in the last stage 0.03, 0.02 and 0.04 % against 0.84, 0.76 and 1.04 %. The tiles are those on which the limits were set, on other chips and images.
+- So limits per stage remove most of the false reports of the first stage at 0.01 less detection weighted by the loss (0.06 to 0.08 for the 13 cases above one point), and find 0.06 to 0.07 more of all the faults. At t0 the advantage of `p1_shrunk` over `none_const` for faults weighted by their loss is 0.12, at 10^4 t0 0.16.
+- Records (`records/*.npz`) and the inputs of the tiles (`partial/*.npz`) are not in the history; they are attached to the releases of this repository.

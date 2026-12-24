@@ -1,0 +1,4 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"detection weighted by the loss, limits per stage, p1_shrunk - none_const, t/t0 = 10000",0.15926515817223208,0.12090265150396855,0.20968377157270138,0.002,0.006
+P2,"detection weighted by the loss, p1_shrunk, limits per stage - one pair, t/t0 = 10000",-0.009715509666080702,-0.028136257331189594,0.0140675450625579,0.442,0.442
+P3,"detection weighted by the loss, limits per stage, dig_p1_shrunk - p1_shrunk, t/t0 = 10000",0.15995441564147606,0.13796978251117462,0.18084857704541754,0.002,0.006

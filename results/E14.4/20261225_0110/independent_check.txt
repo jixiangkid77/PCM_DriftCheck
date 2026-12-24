@@ -1,0 +1,11 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          29 values, 0 differ  ok
+B chip 0, t/t0 10000: tile inputs of layer1 in the first 100 images                                    3328000 values, 0 differ [49 changed by rounding] ok
+B chip 0, t/t0 10000: tile inputs of layer2 in the first 100 images                                    2859392 values, 0 differ [4545 changed by rounding] ok
+B chip 0, t/t0 10000: tile inputs of layer3 in the first 100 images                                    3522176 values, 0 differ [57352 changed by rounding] ok
+B chip 0, t/t0 10000: tile inputs of layer4 in the first 100 images                                    2913024 values, 0 differ [194557 changed by rounding] ok
+C tile 0: window statistics, every chip, rule, age and fault                                            149760 values, 0 differ  ok
+C tile 69: window statistics, every chip, rule, age and fault                                           195840 values, 0 differ  ok
+D sites.csv                                                                                              11340 values, 0 differ  ok
+D coverage.csv with its intervals                                                                          324 values, 0 differ  ok
+D primary.csv: estimates, intervals, p values                                                               15 values, 0 differ  ok
+R3 independent check: PASS (141 s)
