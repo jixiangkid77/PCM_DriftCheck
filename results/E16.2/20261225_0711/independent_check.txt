@@ -1,0 +1,9 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          34 values, 0 differ  ok
+B tile 2, chip 0, 11 conditions: healthy groups                                                          31680 values, 0 differ  ok
+B tile 2, chip 0, 11 conditions: faults                                                                 102960 values, 0 differ  ok
+B tile 60, chip 3, 11 conditions: healthy groups                                                         63360 values, 0 differ  ok
+B tile 60, chip 3, 11 conditions: faults                                                                102960 values, 0 differ  ok
+C rates.csv with its intervals                                                                            1980 values, 0 differ  ok
+C detection.csv with its intervals                                                                        4158 values, 0 differ  ok
+C primary.csv: estimates, intervals, p values                                                               30 values, 0 differ  ok
+R3 independent check: PASS (28 s)

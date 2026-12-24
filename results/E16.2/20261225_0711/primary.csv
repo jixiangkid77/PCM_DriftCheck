@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"windows of healthy groups reported over the network, p1_shrunk, noise_05 minus base, t/t0 = 10000",-0.003913350259809424,-0.0058301439152972185,-0.0022660231319242604,0.002,0.012
+P2,"windows of healthy groups reported over the network, p1_shrunk, line_5 minus base, t/t0 = 10000",-0.00022548083398263655,-0.0006174235157759471,0.00012739719916046317,0.212,0.212
+P3,"windows of healthy groups reported over the network, p1_shrunk, ck_8 minus base, t/t0 = 10000",-0.0015866419854473363,-0.0023038918509072034,-0.0009645445325439389,0.002,0.012
+P4,"windows of healthy groups reported over the network, p1_shrunk, together minus base, t/t0 = 10000",-0.003424814286401504,-0.005363490171874,-0.0015186073838814613,0.002,0.012
+P5,"nine faults by tiles, p1_shrunk, noise_1 minus base, t/t0 = 10000",-0.12893619602134887,-0.14236167308808603,-0.11748636710789367,0.002,0.012
+P6,"nine faults by tiles, p1_shrunk, ck_8 minus base, t/t0 = 10000",-0.016243631732168806,-0.01935535019276451,-0.013453224383319534,0.002,0.012

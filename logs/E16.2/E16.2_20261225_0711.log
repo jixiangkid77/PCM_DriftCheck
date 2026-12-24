@@ -1,0 +1,28 @@
+[2026-12-25 07:11:44 JST] INFO E16.2 run 20261225_0711 starting (smoke=False, 11 conditions, 3 rules, 3 ages)
+[2026-12-25 07:14:21 JST] INFO job tile_9 done (32 s); 10 of 61, 158 s since the start
+[2026-12-25 07:16:42 JST] INFO job tile_19 done (29 s); 20 of 61, 298 s since the start
+[2026-12-25 07:17:57 JST] INFO job tile_28 done (15 s); 30 of 61, 373 s since the start
+[2026-12-25 07:20:31 JST] INFO job tile_39 done (38 s); 40 of 61, 527 s since the start
+[2026-12-25 07:23:00 JST] INFO job tile_49 done (29 s); 50 of 61, 677 s since the start
+[2026-12-25 07:25:17 JST] INFO job tile_59 done (16 s); 60 of 61, 813 s since the start
+[2026-12-25 07:25:31 JST] INFO job tile_60 done (15 s); 61 of 61, 827 s since the start
+[2026-12-25 07:25:42 JST] INFO R2: tile 0 computed again, every record equal: True
+[2026-12-25 07:25:46 JST] INFO R0: window values under base equal E16.1's: 3504960 values, 0 differ
+[2026-12-25 07:25:46 JST] INFO base: windows of healthy groups reported 0.0077 (0.0054 to 0.0101), nine faults 0.652
+[2026-12-25 07:25:46 JST] INFO noise_05: windows of healthy groups reported 0.0038 (0.0027 to 0.0048), nine faults 0.609
+[2026-12-25 07:25:46 JST] INFO noise_1: windows of healthy groups reported 0.0017 (0.0010 to 0.0025), nine faults 0.523
+[2026-12-25 07:25:46 JST] INFO noise_white: windows of healthy groups reported 0.0047 (0.0034 to 0.0061), nine faults 0.651
+[2026-12-25 07:25:46 JST] INFO line_5: windows of healthy groups reported 0.0074 (0.0052 to 0.0097), nine faults 0.662
+[2026-12-25 07:25:46 JST] INFO line_10: windows of healthy groups reported 0.0078 (0.0054 to 0.0102), nine faults 0.670
+[2026-12-25 07:25:46 JST] INFO ck_8: windows of healthy groups reported 0.0061 (0.0042 to 0.0079), nine faults 0.636
+[2026-12-25 07:25:46 JST] INFO ck_8_noise_05: windows of healthy groups reported 0.0035 (0.0025 to 0.0045), nine faults 0.597
+[2026-12-25 07:25:46 JST] INFO offset_noise: windows of healthy groups reported 0.0497 (0.0420 to 0.0582), nine faults 0.626
+[2026-12-25 07:25:46 JST] INFO offset_noise_16: windows of healthy groups reported 0.0063 (0.0044 to 0.0085), nine faults 0.615
+[2026-12-25 07:25:46 JST] INFO together: windows of healthy groups reported 0.0042 (0.0029 to 0.0056), nine faults 0.615
+[2026-12-25 07:25:46 JST] INFO P1 windows of healthy groups reported over the network, p1_shrunk, noise_05 minus base, t/t0 = 10000: -0.0039 (-0.0058 to -0.0023), p at most 0.0020, Holm 0.0120
+[2026-12-25 07:25:46 JST] INFO P2 windows of healthy groups reported over the network, p1_shrunk, line_5 minus base, t/t0 = 10000: -0.0002 (-0.0006 to +0.0001), p at most 0.2120, Holm 0.2120
+[2026-12-25 07:25:46 JST] INFO P3 windows of healthy groups reported over the network, p1_shrunk, ck_8 minus base, t/t0 = 10000: -0.0016 (-0.0023 to -0.0010), p at most 0.0020, Holm 0.0120
+[2026-12-25 07:25:46 JST] INFO P4 windows of healthy groups reported over the network, p1_shrunk, together minus base, t/t0 = 10000: -0.0034 (-0.0054 to -0.0015), p at most 0.0020, Holm 0.0120
+[2026-12-25 07:25:46 JST] INFO P5 nine faults by tiles, p1_shrunk, noise_1 minus base, t/t0 = 10000: -0.1289 (-0.1424 to -0.1175), p at most 0.0020, Holm 0.0120
+[2026-12-25 07:25:46 JST] INFO P6 nine faults by tiles, p1_shrunk, ck_8 minus base, t/t0 = 10000: -0.0162 (-0.0194 to -0.0135), p at most 0.0020, Holm 0.0120
+[2026-12-25 07:25:46 JST] INFO E16.2 run 20261225_0711 finished (842 s)
