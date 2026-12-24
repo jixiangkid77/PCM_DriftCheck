@@ -67,6 +67,7 @@ sys.path.insert(0, str(REPO / "src"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 
 import E14_workload as W14  # noqa: E402
+from pcm_drift.provenance import present_names, same_version  # noqa: E402
 from E14_config import INPUT_SHA256, NETWORKS, E14Config  # noqa: E402
 from E9_config import E9Config  # noqa: E402
 from E11_config import VARIANTS as E11_VARIANTS, E11Config  # noqa: E402
@@ -88,6 +89,11 @@ EXPECTED_HASHED = (
                             "E6/checker_top.v", "E6/pwl_case.vh")]
     + ["tb/E6.3/tb_checker_top_rf.v", E14_RUN + "/records/detection.npz", E14_RUN + "/partial/detection.json",
        E6_4_RUN + "/design.json"])
+
+
+def short(text):
+    """Names of the design files and testbenches without the folder of the experiment, which older runs do not give."""
+    return re.sub(r"\b(rtl|tb)/E[\d.]+/", r"\1/", text)
 
 
 # ----------------------------------------------------------------------------------------
@@ -309,14 +315,14 @@ def main() -> int:
     rep.eq("plan: control equals E6.1 (790 cells, 7333.2832 um2, 3.028 ns)", dict(E6_1_CONTROL),
            {"cells": 790, "area_um2": 7333.2832, "slack_ns": 3.028})
     rep.eq("plan: GE is the area of sky130 nand2_1", GE_UM2, 3.7536)
-    hashed = cfg_all["input_sha256"]
-    rep.eq("config.json: the hashed inputs are the files of the plan", sorted(hashed), sorted(EXPECTED_HASHED))
+    hashed = present_names(cfg_all["input_sha256"])
+    rep.eq("config.json: the hashed inputs are the files of the plan", sorted(map(short, hashed)), sorted(map(short, EXPECTED_HASHED)))
     absent = []
     for k, h in hashed.items():
         if h is None:
             absent.append(k)
         else:
-            rep.cond("config.json: hashed inputs equal the files now", (REPO / k).exists() and sha(REPO / k) == h, k)
+            rep.cond("config.json: hashed inputs equal the files or a version of them in the history", same_version(REPO, k, h), k)
     if absent:
         rep.note("config.json: inputs not present when the run started", ", ".join(absent))
     for n, h in INPUT_SHA256.items():
@@ -542,8 +548,8 @@ def main() -> int:
         top, files, params = tag_params(tag)
         script = (sdir / f"{tag}.ys").read_text(encoding="utf-8").splitlines()
         rep.eq("synth: script of every variant (files, chparam, top)",
-               (script[0], script[1]),
-               ("read_verilog " + " ".join("rtl/" + f for f in files),
+               (short(script[0]), script[1]),
+               (short("read_verilog " + " ".join("rtl/" + f for f in files)),
                 "chparam " + " ".join(f"-set {k} {v}" for k, v in params.items()) + " " + top), tag)
         slack = None
         if top.startswith("checker_top"):
@@ -562,6 +568,8 @@ def main() -> int:
     ctl = "checker_top_8_4_nsl5"
     with tempfile.TemporaryDirectory() as td:
         shutil.copytree(REPO / "rtl", Path(td) / "rtl")
+        for f in sorted((REPO / "rtl" / "E6").glob("*.v*")):                  # also under the names without the folder
+            shutil.copy(f, Path(td) / "rtl")
         ys = (sdir / f"{ctl}.ys").read_text(encoding="utf-8").splitlines()
         lib = re.search(r"dfflibmap -liberty (\S+)", "\n".join(ys))[1]
         (Path(td) / "synth").mkdir()

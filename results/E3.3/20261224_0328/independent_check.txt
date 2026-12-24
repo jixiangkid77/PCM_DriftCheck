@@ -1,7 +1,7 @@
 Independent check of E3.3 run 20261224_0328
 A plan: factors, rules, readouts equal the plan file                                         3 values, 0 differ  ok
 A plan: parameters equal the plan file                                                       1 values, 0 differ  ok
-A hashed inputs equal the files now                                                          22 values, 0 differ  ok
+A hashed inputs equal the files or a version of them in the history                          22 values, 0 differ  ok
 B rho at the assumed ages                                                                    126 values, 0 differ, worst 0.00e+00  ok
 B root mean squares at t0                                                                    2 values, 0 differ, worst 0.00e+00  ok
 B thresholds                                                                                 3 values, 0 differ, worst 0.00e+00  ok

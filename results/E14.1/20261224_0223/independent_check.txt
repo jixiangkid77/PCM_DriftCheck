@@ -2,16 +2,16 @@ Independent check of E14.1 run 20261224_0223
 A plan: rules, statistics, faults, variants equal the plan file                                    ok
 A plan: parameters equal the plan file                                                             ok
 A data/E14 files equal E14's frozen SHA-256                                                      5 values, 0 differ  ok
-A hashed inputs of config.json, without this check, equal the files now                          26 values, 0 differ  ok
+A hashed inputs of config.json, without this check, equal the files or a version of them in the history 26 values, 0 differ  ok
 A records of every job present                                                                   76 values, 0 differ  ok
 B block 2: calibration inputs, DAC codes (3 differ by one step, single precision)                4096000 values, 0 differ  ok
-B block 37: calibration inputs, DAC codes (36 differ by one step, single precision)              4096000 values, 0 differ  ok
-B block 66: calibration inputs, DAC codes (12 differ by one step, single precision)              4096000 values, 0 differ  ok
+B block 37: calibration inputs, DAC codes (21 differ by one step, single precision)              4096000 values, 0 differ  ok
+B block 66: calibration inputs, DAC codes (0 differ by one step, single precision)               4096000 values, 0 differ  ok
 B block 2: evaluation inputs, DAC codes (9 differ by one step, single precision)                 8192000 values, 0 differ  ok
-B block 37: evaluation inputs, DAC codes (45 differ by one step, single precision)               8192000 values, 0 differ  ok
+B block 37: evaluation inputs, DAC codes (77 differ by one step, single precision)               8192000 values, 0 differ  ok
 B block 66: evaluation inputs, DAC codes (0 differ by one step, single precision)                8192000 values, 0 differ  ok
 B block 2: converter steps, probes                                                               258 values, 0 differ, worst 0.00e+00  ok
-B block 2: rho of every statistic, readout and read treatment                                    168 values, 0 differ, worst 4.00e-16  ok
+B block 2: rho of every statistic, readout and read treatment                                    168 values, 0 differ, worst 2.09e-16  ok
 B block 2: spread of the probe differences                                                       112 values, 0 differ, worst 4.40e-16  ok
 B block 2 draw 0: probe residuals                                                                448 values, 0 differ  ok
 B block 2 draw 0: probe residuals with a fault                                                   1288 values, 0 differ  ok
@@ -32,7 +32,7 @@ B block 2 draw 7: alarms per window with a fault                                
 B block 2 draw 7: alarms in those inferences                                                     5520 values, 0 differ  ok
 B block 2 draw 7: alarms per window, fault before the probe                                      58880 values, 0 differ  ok
 B block 37: converter steps, probes                                                              258 values, 0 differ, worst 0.00e+00  ok
-B block 37: rho of every statistic, readout and read treatment                                   168 values, 0 differ, worst 5.85e-16  ok
+B block 37: rho of every statistic, readout and read treatment                                   168 values, 0 differ, worst 4.40e-16  ok
 B block 37: spread of the probe differences                                                      112 values, 0 differ, worst 5.54e-16  ok
 B block 37 draw 0: probe residuals                                                               896 values, 0 differ  ok
 B block 37 draw 0: probe residuals with a fault                                                  1288 values, 0 differ  ok
@@ -53,7 +53,7 @@ B block 37 draw 7: alarms per window with a fault                               
 B block 37 draw 7: alarms in those inferences                                                    5520 values, 0 differ  ok
 B block 37 draw 7: alarms per window, fault before the probe                                     58880 values, 0 differ  ok
 B block 66: converter steps, probes                                                              258 values, 0 differ, worst 0.00e+00  ok
-B block 66: rho of every statistic, readout and read treatment                                   168 values, 0 differ, worst 3.90e-16  ok
+B block 66: rho of every statistic, readout and read treatment                                   168 values, 0 differ, worst 2.55e-16  ok
 B block 66: spread of the probe differences                                                      112 values, 0 differ, worst 5.74e-16  ok
 B block 66 draw 0: probe residuals                                                               896 values, 0 differ  ok
 B block 66 draw 0: probe residuals with a fault                                                  1288 values, 0 differ  ok

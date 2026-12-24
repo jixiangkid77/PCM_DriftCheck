@@ -1,7 +1,7 @@
 Independent check of E12.1 run 20261224_0608
 A plan: sources, triggers, checks, faults equal the plan file                                    4 values, 0 differ  ok
 A plan: parameters equal the plan file                                                           1 values, 0 differ  ok
-A hashed inputs equal the files now                                                              24 values, 0 differ  ok
+A hashed inputs equal the files or a version of them in the history                              24 values, 0 differ  ok
 B block 0: column tolerances                                                                     8 values, 0 differ, worst 1.19e-15  ok
 B block 0: trig                                                                                  256 values, 0 differ  ok
 B block 0: any                                                                                   64 values, 0 differ  ok

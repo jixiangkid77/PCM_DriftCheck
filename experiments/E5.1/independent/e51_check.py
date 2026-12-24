@@ -124,6 +124,7 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path[:0] = [str(d) for d in sorted((ROOT / "experiments").glob("E*"))]
 
 from pcm_drift import checksum, encodings, model  # noqa: E402
+from pcm_drift.provenance import present_names, same_version  # noqa: E402
 from E1_config import E1Config  # noqa: E402
 from E3_config import E3Config  # noqa: E402
 from E3_1_config import E31Config  # noqa: E402
@@ -622,16 +623,15 @@ def main() -> int:
                   n_lines == len(e51.encodings) * len(classes) and bad == 0)
     else:
         rep.note("run's log not found", rel(log_path))
-    hashes = conf.get("input_sha256", {}) or {}
+    hashes = present_names(conf.get("input_sha256", {}) or {})
     n_rec, bad_files = 0, []
     for name, h in hashes.items():
         if name == SELF or h is None:
             continue
         n_rec += 1
-        f = ROOT / name
-        if not f.exists() or sha256(f) != h:
+        if not same_version(ROOT, name, h):
             bad_files.append(name)
-    rep.check("input files recorded in config.json unchanged since the run",
+    rep.check("input files recorded in config.json: the files or a version of them in the history",
               f"{n_rec} files, {len(bad_files)} differ" + (f" ({', '.join(bad_files)})" if bad_files else ""),
               n_rec > 0 and not bad_files)
     if n_sample < A:

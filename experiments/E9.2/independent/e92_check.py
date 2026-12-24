@@ -142,6 +142,7 @@ sys.path.insert(0, str(REPO / "src"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 
 from pcm_drift.devices import MODELS  # noqa: E402
+from pcm_drift.provenance import present_names, same_version  # noqa: E402
 from E9_config import E9Config  # noqa: E402
 from E11_config import E11Config, READS as E11_READS, VARIANTS as E11_VARIANTS  # noqa: E402
 from E9_2_config import (CONFIGURATIONS as PLAN_CONFS, ENSEMBLES as PLAN_ENSEMBLES,  # noqa: E402
@@ -764,18 +765,16 @@ def check_plan(chk, P):
 def check_hashes(chk, P):
     """Every hashed input of the run, except the code not read here and this script, has the hash
     recorded at the start of the run."""
-    rec = P.cj.get("input_sha256", {})
+    rec = present_names(P.cj.get("input_sha256", {}))
     bad, n = [], 0
     for k, v in rec.items():
         if k in CODE_NOT_READ or k == THIS_SCRIPT:
             continue
-        p = REPO / k
-        cur = sha256(p) if p.exists() else None
         n += 1
-        if cur != v:
+        if not same_version(REPO, k, v):
             bad.append(k)
     chk.flag("files: hashed inputs of the run (plan, protocol, E8.3/E11/E10/E9/E3.2/E3.1/E3/E1 modules, library) "
-             "equal the files now", n > 0 and not bad, ", ".join(bad) or "none recorded")
+             "equal the files or a version of them in the history", n > 0 and not bad, ", ".join(bad) or "none recorded")
     for need in ("experiments/E9.2/E9_2_config.py", "experiments/E9.2/E9_2_protocol.md", "experiments/E11/E11_false_alarm_control.py",
                  "experiments/E11/E11_config.py", "experiments/E9/E9_measured_statistics.py",
                  "experiments/E9/E9_config.py",

@@ -2,7 +2,7 @@
 
 A run stores the SHA-256 of every input file in its config.json. Files are edited and moved later, so
 a hash is looked up in the file as it is now and, if that differs, in the versions of the file in the
-git history. Runs before 24 December 2026 name the experiment files without their folder
+git history. Older configurations name the experiment files without their folder
 (experiments/E3_2_config.py for experiments/E3.2/E3_2_config.py).
 """
 

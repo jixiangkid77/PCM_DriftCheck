@@ -32,6 +32,7 @@ sys.path.insert(0, str(REPO / "src"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 
 from pcm_drift import model  # noqa: E402  (the model under test)
+from pcm_drift.provenance import same_version  # noqa: E402
 from E2_1_config import E21Config  # noqa: E402  (plan values only)
 
 # ---------------------------------------------------------------------------
@@ -558,11 +559,11 @@ def main(argv=None) -> int:
         if f"E1.1/{cfg.get('runstamp')}/" in rel:
             path = src / Path(rel).name
         elif rel.startswith("src/pcm_drift/") and Path(rel).name in ("model.py", "drift_model.py"):
-            path = REPO / rel
+            path = None
         else:
             continue
         nh += 1
-        if not path.exists() or sha256(path) != h:
+        if not (same_version(REPO, rel, h) if path is None else path.exists() and sha256(path) == h):
             bad.append(rel)
     rep.add(f"E1.1 inputs and model modules match the run's hashes ({nh} files)",
             str(len(bad)), nh > 0 and not bad, ", ".join(bad))

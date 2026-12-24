@@ -7,7 +7,7 @@ config.json: NSL grid, E14 run, E6.4 run, control values                        
 plan: control equals E6.1 (790 cells, 7333.2832 um2, 3.028 ns)                                       1 agree, 0 of 1 differ                                       ok
 plan: GE is the area of sky130 nand2_1                                                               1 agree, 0 of 1 differ                                       ok
 config.json: the hashed inputs are the files of the plan                                             1 agree, 0 of 1 differ                                       ok
-config.json: hashed inputs equal the files now                                                       24 agree, 0 of 24 differ                                     ok
+config.json: hashed inputs equal the files or a version of them in the history                       24 agree, 0 of 24 differ                                     ok
 E14 data files equal the frozen SHA-256                                                              5 agree, 0 of 5 differ                                       ok
 E6.4 design: 8-bit PWL, WR 17                                                                        1 agree, 0 of 1 differ                                       ok
 (note) run                                                                                           full run 20261221_1430; 129 fine points, 135 time points; theta0_code 13
@@ -57,7 +57,7 @@ synth: the table alone has no timing entry                                      
 R0b: control synthesized again: cells equal E6.1 (790)                                               1 agree, 0 of 1 differ                                       ok
 R0b: control synthesized again: area equals E6.1 (7333.2832 um2)                                     1 agree, 0 of 1 differ, worst 0 (tol 0.0001)                 ok
 R0b: control synthesized again equals the run's own synthesis                                        1 agree, 0 of 1 differ                                       ok
-(note) R0b                                                                                           OpenSTA not available: the control's slack is read from the run's report only
+R0b: control timing again: worst slack equals E6.1 (3.028 ns)                                        1 agree, 0 of 1 differ, worst 0 (tol 0.001)                  ok
 R0b: worst slack of the run's control equals E6.1                                                    1 agree, 0 of 1 differ, worst 0 (tol 0.001)                  ok
 log: laws at the time points of the grid                                                             1 agree, 0 of 1 differ                                       ok
 log: blocks per network                                                                              2 agree, 0 of 2 differ                                       ok

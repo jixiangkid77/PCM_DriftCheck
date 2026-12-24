@@ -15,7 +15,6 @@ from __future__ import annotations
 
 import argparse
 import dataclasses
-import hashlib
 import json
 import re
 import shutil
@@ -32,6 +31,7 @@ sys.path.insert(0, str(REPO / "src"))
 sys.path.insert(0, str(REPO / "experiments" / "E14.1" / "independent"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 import e141_check as base  # noqa: E402
+from pcm_drift.provenance import same_version  # noqa: E402
 from E9_config import E9Config  # noqa: E402
 from E14_config import E14Config  # noqa: E402
 import E14_1_config as p141  # noqa: E402
@@ -70,9 +70,8 @@ def main() -> int:
     line("A plan: rule, faults and variants equal the plan file", 3, int(P["rule"] != plan_file.RULE) + int(P["faults"] != j_(plan_file.FAULTS)) + int(P["variants"] != j_(plan_file.VARIANTS)))
     if not P["smoke"]:
         line("A plan: parameters equal the plan file", 1, int(j_(dataclasses.asdict(plan_file.E65Config())) != P["e6_5"]))
-    sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()  # noqa: E731
-    bad = [k for k, v in cfg["input_sha256"].items() if v is None or not (REPO / k).exists() or sha(REPO / k) != v]
-    line("A hashed inputs equal the files now", len(cfg["input_sha256"]), len(bad), note=", ".join(bad))
+    bad = [k for k, v in cfg["input_sha256"].items() if not same_version(REPO, k, v)]
+    line("A hashed inputs equal the files or a version of them in the history", len(cfg["input_sha256"]), len(bad), note=", ".join(bad))
     src = REPO / "results" / "E14.1" / P["e14_1_run"]
     q141 = json.loads((src / "config.json").read_text(encoding="utf-8"))["plan"]
     e1 = p141.E141Config(**{k: tup(v) for k, v in q141["e14_1"].items()})

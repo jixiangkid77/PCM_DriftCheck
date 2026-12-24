@@ -10,7 +10,6 @@ from __future__ import annotations
 
 import argparse
 import dataclasses
-import hashlib
 import json
 import sys
 import time
@@ -23,6 +22,7 @@ sys.path.insert(0, str(REPO / "src"))
 sys.path.insert(0, str(REPO / "experiments" / "E9.3" / "independent"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 import e93_check as base  # noqa: E402
+from pcm_drift.provenance import same_version  # noqa: E402
 from E9_config import E9Config  # noqa: E402
 from E9_measured_statistics import MeasuredLaw  # noqa: E402
 import E3_3_config as plan_file  # noqa: E402
@@ -44,9 +44,8 @@ def main() -> int:
     report("A plan: factors, rules, readouts equal the plan file", 3, sum(P[k] != j(getattr(plan_file, k.upper())) for k in ("factors", "rules", "readouts")))
     if not P["smoke"]:
         report("A plan: parameters equal the plan file", 1, int(j(dataclasses.asdict(plan_file.E33Config())) != P["e3_3"]))
-    sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()  # noqa: E731
-    bad = [k for k, v in cfg["input_sha256"].items() if v is None or not (REPO / k).exists() or sha(REPO / k) != v]
-    report("A hashed inputs equal the files now", len(cfg["input_sha256"]), len(bad), note=", ".join(bad))
+    bad = [k for k, v in cfg["input_sha256"].items() if not same_version(REPO, k, v)]
+    report("A hashed inputs equal the files or a version of them in the history", len(cfg["input_sha256"]), len(bad), note=", ".join(bad))
     e9 = E9Config()
     if P["smoke"]:
         e9 = dataclasses.replace(e9, law_rows=40_000)

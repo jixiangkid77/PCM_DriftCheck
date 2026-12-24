@@ -15,7 +15,6 @@ from __future__ import annotations
 import argparse
 import csv
 import dataclasses
-import hashlib
 import json
 import sys
 import time
@@ -28,6 +27,7 @@ REPO = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(REPO / "src"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 from pcm_drift.devices import MODELS  # noqa: E402
+from pcm_drift.provenance import same_version  # noqa: E402
 from E9_config import E9Config  # noqa: E402
 from E11_config import VARIANTS as LAW_VARIANTS, E11Config  # noqa: E402
 from E11_false_alarm_control import build_laws  # noqa: E402
@@ -173,9 +173,8 @@ def main() -> int:
     report("A plan: rules, rates, readouts, faults equal the plan file", 4, sum(P[k] != j(getattr(plan_file, k.upper())) for k in ("rules", "rates", "readouts", "faults")))
     if not P["smoke"]:
         report("A plan: parameters equal the plan file", 1, int(j(dataclasses.asdict(plan_file.E93Config())) != P["e9_3"]))
-    sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()  # noqa: E731
-    bad = [k for k, v in cfg["input_sha256"].items() if v is None or not (REPO / k).exists() or sha(REPO / k) != v]
-    report("A hashed inputs equal the files now", len(cfg["input_sha256"]), len(bad), note=", ".join(bad))
+    bad = [k for k, v in cfg["input_sha256"].items() if not same_version(REPO, k, v)]
+    report("A hashed inputs equal the files or a version of them in the history", len(cfg["input_sha256"]), len(bad), note=", ".join(bad))
     e9, e11 = E9Config(), E11Config()
     if P["smoke"]:
         e9, e11 = dataclasses.replace(e9, law_rows=40_000), dataclasses.replace(e11, n_ref_mc=20_000, law_rows=40_000)

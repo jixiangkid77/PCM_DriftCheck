@@ -1,5 +1,5 @@
 R3 independent check of E5.1 part A, run 20261220_1354 (results/E5.1/20261220_1354)
-written from experiments/E5_1_protocol.md (part A) and the frozen plan; the experiment code is not used
+written from experiments/E5.1/E5_1_protocol.md (part A) and the frozen plan; the experiment code is not used
 
 [plan]
   E5_1_config: slice sigma_nu, m, c; encodings                 0.02, 16, 1; ['a', 'b']  ok
@@ -59,7 +59,7 @@ written from experiments/E5_1_protocol.md (part A) and the frozen plan; the expe
   R0: band counts of arrays 0 ... 499 = E3.1                   36000 values, 0 differ; rebuilt sample = E3.1 True  ok
 
 [run]
-  part A lines of the run's log at t0 = table.csv              10 lines, 0 differ (logs/E5.1_20261220_1354.log)  ok
-  input files recorded in config.json unchanged since the run  27 files, 0 differ  ok
+  part A lines of the run's log at t0 = table.csv              10 lines, 0 differ (logs/E5.1/E5.1_20261220_1354.log)  ok
+  input files recorded in config.json: the files or a version of them in the history 27 files, 0 differ  ok
 
 PASS: 51 checks ok, 0 mismatches

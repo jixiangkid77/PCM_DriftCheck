@@ -2,7 +2,7 @@ Independent check of E13.1 run 20261224_0303
 A plan: rules, faults, readouts equal the plan file                                          3 values, 0 differ  ok
 A plan: configurations                                                                       25 values, 0 differ  ok
 A plan: parameters equal the plan file                                                       1 values, 0 differ  ok
-A hashed inputs equal the files now                                                          26 values, 0 differ  ok
+A hashed inputs equal the files or a version of them in the history                          26 values, 0 differ  ok
 B baseline: thresholds                                                                       10 values, 0 differ, worst 1.00e-09  ok
 B baseline: measured scales                                                                  28 values, 0 differ, worst 0.00e+00  ok
 B baseline: CUSUM limits and alarms per window, arrays 0 and 499                             29608 values, 0 differ  ok

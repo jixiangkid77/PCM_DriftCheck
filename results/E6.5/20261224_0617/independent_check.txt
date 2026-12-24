@@ -1,7 +1,7 @@
 Independent check of E6.5 run 20261224_0617
 A plan: rule, faults and variants equal the plan file                                            3 values, 0 differ  ok
 A plan: parameters equal the plan file                                                           1 values, 0 differ  ok
-A hashed inputs equal the files now                                                              29 values, 0 differ  ok
+A hashed inputs equal the files or a version of them in the history                              29 values, 0 differ  ok
 B block 0 draw 7: coefficients, limits, largest mean input code                                  20 values, 0 differ  ok
 B block 0 draw 7: alarms per window, fault-free                                                  1280 values, 0 differ  ok
 B block 0 draw 7: alarms per window with a fault                                                 1600 values, 0 differ  ok

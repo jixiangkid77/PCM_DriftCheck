@@ -37,6 +37,7 @@ REPO = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(REPO / "src"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 from pcm_drift.devices import MODELS  # noqa: E402
+from pcm_drift.provenance import same_version  # noqa: E402
 from E9_config import E9Config  # noqa: E402
 from E11_config import VARIANTS as LAW_VARIANTS, E11Config  # noqa: E402
 from E11_false_alarm_control import build_laws  # noqa: E402
@@ -810,8 +811,8 @@ def main() -> int:
     # this check itself was changed after the run (intervals of accuracy.csv, see the record in the protocol)
     own = Path(__file__).resolve().relative_to(REPO).as_posix()
     inp = {k: v for k, v in cfg["input_sha256"].items() if k != own}
-    bad = [k for k, v in inp.items() if v is None or not (REPO / k).exists() or sha(REPO / k) != v]
-    line("A hashed inputs of config.json, without this check, equal the files now", len(inp), len(bad), note=", ".join(bad))
+    bad = [k for k, v in inp.items() if not same_version(REPO, k, v)]
+    line("A hashed inputs of config.json, without this check, equal the files or a version of them in the history", len(inp), len(bad), note=", ".join(bad))
     net = Net()
     blocks = choose(net, e14)
     need = [f"records/block_{b}.npz" for b in range(len(blocks))] + [f"records/tile_{s}_{t}.npz" for s in e.acc_seeds for t in range(len(e.acc_t))]
