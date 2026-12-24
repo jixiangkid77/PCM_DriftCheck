@@ -1,0 +1,59 @@
+[2026-12-24 23:52:17 JST] INFO E17 run 20261224_2352_smoke starting (smoke=True, 3 arms, 6 rules, 36 faults, 2 ages, 2 chips)
+[2026-12-24 23:52:55 JST] INFO design ready: 18 development tiles, 18 tiles for the evaluation, 0 of them not used before (38 s)
+[2026-12-24 23:54:06 JST] INFO job use_0 done (51 s); 4 of 4, 109 s since the start
+[2026-12-24 23:54:07 JST] INFO job cal_9 done (0 s); 10 of 36, 111 s since the start
+[2026-12-24 23:54:09 JST] INFO job ev_1 done (1 s); 20 of 36, 112 s since the start
+[2026-12-24 23:54:13 JST] INFO job ev_11 done (1 s); 30 of 36, 116 s since the start
+[2026-12-24 23:54:15 JST] INFO job ev_17 done (1 s); 36 of 36, 119 s since the start
+[2026-12-24 23:54:16 JST] INFO tables: design, none_const, pool
+[2026-12-24 23:54:16 JST] INFO tables: design, none_const, stage
+[2026-12-24 23:54:16 JST] INFO tables: design, none_shrunk, pool
+[2026-12-24 23:54:16 JST] INFO tables: design, none_shrunk, stage
+[2026-12-24 23:54:16 JST] INFO tables: design, p1_const, pool
+[2026-12-24 23:54:16 JST] INFO tables: design, p1_const, stage
+[2026-12-24 23:54:16 JST] INFO tables: design, p1_shrunk, pool
+[2026-12-24 23:54:16 JST] INFO tables: design, p1_shrunk, stage
+[2026-12-24 23:54:16 JST] INFO tables: design, rows_shrunk, pool
+[2026-12-24 23:54:16 JST] INFO tables: design, rows_shrunk, stage
+[2026-12-24 23:54:17 JST] INFO tables: design, dig_p1_shrunk, pool
+[2026-12-24 23:54:17 JST] INFO tables: design, dig_p1_shrunk, stage
+[2026-12-24 23:54:17 JST] INFO tables: chip, none_const, pool
+[2026-12-24 23:54:17 JST] INFO tables: chip, none_const, stage
+[2026-12-24 23:54:17 JST] INFO tables: chip, none_shrunk, pool
+[2026-12-24 23:54:17 JST] INFO tables: chip, none_shrunk, stage
+[2026-12-24 23:54:17 JST] INFO tables: chip, p1_const, pool
+[2026-12-24 23:54:17 JST] INFO tables: chip, p1_const, stage
+[2026-12-24 23:54:17 JST] INFO tables: chip, p1_shrunk, pool
+[2026-12-24 23:54:17 JST] INFO tables: chip, p1_shrunk, stage
+[2026-12-24 23:54:17 JST] INFO tables: chip, rows_shrunk, pool
+[2026-12-24 23:54:17 JST] INFO tables: chip, rows_shrunk, stage
+[2026-12-24 23:54:18 JST] INFO tables: chip, dig_p1_shrunk, pool
+[2026-12-24 23:54:18 JST] INFO tables: chip, dig_p1_shrunk, stage
+[2026-12-24 23:54:18 JST] INFO tables: timed, none_const, pool
+[2026-12-24 23:54:18 JST] INFO tables: timed, none_const, stage
+[2026-12-24 23:54:18 JST] INFO tables: timed, none_shrunk, pool
+[2026-12-24 23:54:18 JST] INFO tables: timed, none_shrunk, stage
+[2026-12-24 23:54:18 JST] INFO tables: timed, p1_const, pool
+[2026-12-24 23:54:18 JST] INFO tables: timed, p1_const, stage
+[2026-12-24 23:54:19 JST] INFO tables: timed, p1_shrunk, pool
+[2026-12-24 23:54:20 JST] INFO tables: timed, p1_shrunk, stage
+[2026-12-24 23:54:20 JST] INFO tables: timed, rows_shrunk, pool
+[2026-12-24 23:54:20 JST] INFO tables: timed, rows_shrunk, stage
+[2026-12-24 23:54:21 JST] INFO tables: timed, dig_p1_shrunk, pool
+[2026-12-24 23:54:21 JST] INFO tables: timed, dig_p1_shrunk, stage
+[2026-12-24 23:54:21 JST] INFO R2: tile 0 computed again, every record equal: True
+[2026-12-24 23:54:21 JST] INFO accuracy, gain ideal, t/t0 : 0.9400 (0.8800 to 0.9800)
+[2026-12-24 23:54:21 JST] INFO accuracy, gain probe, t/t0 1.0: 0.9550 (0.9099 to 0.9900)
+[2026-12-24 23:54:21 JST] INFO accuracy, gain probe, t/t0 10000.0: 0.9300 (0.8749 to 0.9800)
+[2026-12-24 23:54:21 JST] INFO accuracy, gain current, t/t0 10000.0: 0.7600 (0.6798 to 0.8501)
+[2026-12-24 23:54:21 JST] INFO p1_shrunk, limits pool, t/t0 1: healthy windows reported over the network 0.0152 (0.0025 to 0.0421)
+[2026-12-24 23:54:21 JST] INFO p1_shrunk, limits pool, t/t0 10000: healthy windows reported over the network 0.0096 (0.0035 to 0.0320)
+[2026-12-24 23:54:21 JST] INFO p1_shrunk, limits stage, t/t0 1: healthy windows reported over the network 0.0103 (0.0046 to 0.0307)
+[2026-12-24 23:54:21 JST] INFO p1_shrunk, limits stage, t/t0 10000: healthy windows reported over the network 0.0174 (0.0106 to 0.0323)
+[2026-12-24 23:54:21 JST] INFO P1 accuracy, gain of the probe minus gain of the summed current, t/t0 = 10000: +0.1700 (+0.0949 to +0.2403), p at most 0.0100, Holm 0.0600
+[2026-12-24 23:54:21 JST] INFO P2 windows of healthy groups reported over the network, p1_shrunk, limits per stage, minus 0.01, t/t0 = 10000: +0.0074 (+0.0006 to +0.0223), p at most 0.0200, Holm 0.0600
+[2026-12-24 23:54:21 JST] INFO P3 the same, inputs from the chip minus inputs from the network without devices, t/t0 = 10000: +0.0008 (-0.0059 to +0.0119), p at most 0.4900, Holm 0.4900
+[2026-12-24 23:54:21 JST] INFO P4 data line open by tiles, p1_shrunk, limits per stage minus one pair, t/t0 = 10000: +0.5011 (+0.3556 to +0.6279), p at most 0.0100, Holm 0.0600
+[2026-12-24 23:54:21 JST] INFO P5 nine faults by tiles at 1 % of the healthy windows of every stage, p1_shrunk minus none_const, t/t0 = 10000: +0.1321 (+0.1046 to +0.1606), p at most 0.0100, Holm 0.0600
+[2026-12-24 23:54:21 JST] INFO P6 the same, dig_p1_shrunk minus p1_shrunk, t/t0 = 10000: +0.1991 (+0.1429 to +0.2612), p at most 0.0100, Holm 0.0600
+[2026-12-24 23:54:21 JST] INFO E17 run 20261224_2352_smoke finished (125 s)
