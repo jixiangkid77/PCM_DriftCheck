@@ -1,0 +1,27 @@
+Independent check of E16 run 20261224_1448
+A plan: conditions, rules, primary conditions, limits equal the plan file                          ok
+A plan: parameters equal the plan files                                                            ok
+A hashed inputs of config.json equal the files or a version of them in the history               30 values, 0 differ  ok
+B set fresh: DAC codes of the inputs (2057 differ, by 1 step at most; single precision)          547684352 values, 0 differ  ok
+A records of every block present                                                                 61 values, 0 differ  ok
+B block 3 draw 0, 25 conditions: mean squares per group at the renewal and in use                2400 values, 0 differ  ok
+B block 3 draw 0, 25 conditions: scale of the outputs, clipped codes                             150 values, 0 differ  ok
+B block 3 draw 0, 25 conditions: windows, healthy groups                                         144000 values, 0 differ  ok
+B block 3 draw 0, 25 conditions: windows, faulty groups                                          468000 values, 0 differ  ok
+B block 27 draw 3, 25 conditions: mean squares per group at the renewal and in use               4800 values, 0 differ  ok
+B block 27 draw 3, 25 conditions: scale of the outputs, clipped codes                            150 values, 0 differ  ok
+B block 27 draw 3, 25 conditions: windows, healthy groups                                        288000 values, 0 differ  ok
+B block 27 draw 3, 25 conditions: windows, faulty groups                                         468000 values, 0 differ  ok
+B block 56 draw 1, 25 conditions: mean squares per group at the renewal and in use               4800 values, 0 differ  ok
+B block 56 draw 1, 25 conditions: scale of the outputs, clipped codes                            150 values, 0 differ  ok
+B block 56 draw 1, 25 conditions: windows, healthy groups                                        288000 values, 0 differ  ok
+B block 56 draw 1, 25 conditions: windows, faulty groups                                         468000 values, 0 differ  ok
+A run log: R2 reports equality                                                                   1 values, 0 differ  ok
+A run log: R0, the condition base equals E15.1's records                                         1 values, 0 differ  ok
+C tables: one row per condition, rule, age (and fault)                                             ok
+C fpr.csv, detection.csv, nine.csv: every estimate and matched limit                             14400 values, 0 differ, worst 4.89e-16  ok
+C fpr.csv, detection.csv, nine.csv: intervals of the rows drawn, of the base and of the primary claims 3624 values, 0 differ, worst 5.16e-15  ok
+C spread.csv                                                                                     1500 values, 0 differ, worst 0.00e+00  ok
+C primary.csv: estimates, intervals, p, Holm                                                     30 values, 0 differ, worst 3.58e-14  ok
+C run log: the lines of the primary claims equal primary.csv                                     6 values, 0 differ  ok
+R3 independent check: PASS

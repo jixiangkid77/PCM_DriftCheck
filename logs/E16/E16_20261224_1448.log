@@ -1,0 +1,49 @@
+[2026-12-24 14:48:16 JST] INFO E16 run 20261224_1448 starting (smoke=False, 25 conditions, 6 rules, 3 ages)
+[2026-12-24 14:49:26 JST] INFO inputs ready: 61 blocks (70 s)
+[2026-12-24 14:51:13 JST] INFO block 4 done (40 s); 5 of 61, 177 s since the start
+[2026-12-24 14:51:57 JST] INFO block 9 done (20 s); 10 of 61, 221 s since the start
+[2026-12-24 14:54:14 JST] INFO block 15 done (46 s); 15 of 61, 358 s since the start
+[2026-12-24 14:56:00 JST] INFO block 19 done (39 s); 20 of 61, 465 s since the start
+[2026-12-24 14:57:32 JST] INFO block 24 done (33 s); 25 of 61, 556 s since the start
+[2026-12-24 14:59:08 JST] INFO block 29 done (60 s); 30 of 61, 653 s since the start
+[2026-12-24 15:01:50 JST] INFO block 34 done (51 s); 35 of 61, 814 s since the start
+[2026-12-24 15:03:10 JST] INFO block 39 done (36 s); 40 of 61, 894 s since the start
+[2026-12-24 15:06:33 JST] INFO block 44 done (77 s); 45 of 61, 1098 s since the start
+[2026-12-24 15:09:13 JST] INFO block 49 done (77 s); 50 of 61, 1257 s since the start
+[2026-12-24 15:12:45 JST] INFO block 55 done (48 s); 55 of 61, 1469 s since the start
+[2026-12-24 15:15:27 JST] INFO block 59 done (78 s); 60 of 61, 1631 s since the start
+[2026-12-24 15:15:57 JST] INFO block 60 done (45 s); 61 of 61, 1662 s since the start
+[2026-12-24 15:20:52 JST] INFO R2: the last block computed again, every record equal: True
+[2026-12-24 15:20:58 JST] INFO R0: condition base against E15.1's records: 5841600 window values, 0 differ
+[2026-12-24 15:20:58 JST] INFO base: windows reported 0.0075 (0.0046 to 0.0130), largest block 0.1609; nine faults, matched windows 0.568, minus base +0.000 (+0.000 to +0.000)
+[2026-12-24 15:20:58 JST] INFO hermes2: windows reported 0.0076 (0.0048 to 0.0123), largest block 0.1328; nine faults, matched windows 0.645, minus base +0.077 (+0.070 to +0.089)
+[2026-12-24 15:20:58 JST] INFO pcmlike: windows reported 0.0153 (0.0100 to 0.0245), largest block 0.2016; nine faults, matched windows 0.599, minus base +0.031 (-0.025 to +0.059)
+[2026-12-24 15:20:58 JST] INFO unconverged: windows reported 0.0079 (0.0052 to 0.0141), largest block 0.1820; nine faults, matched windows 0.519, minus base -0.049 (-0.057 to -0.037)
+[2026-12-24 15:20:58 JST] INFO shared: windows reported 0.0093 (0.0058 to 0.0173), largest block 0.2344; nine faults, matched windows 0.565, minus base -0.002 (-0.019 to +0.006)
+[2026-12-24 15:20:58 JST] INFO noise_white: windows reported 0.0053 (0.0033 to 0.0084), largest block 0.0758; nine faults, matched windows 0.592, minus base +0.024 (+0.015 to +0.050)
+[2026-12-24 15:20:58 JST] INFO noise_corr: windows reported 0.0086 (0.0053 to 0.0151), largest block 0.1789; nine faults, matched windows 0.564, minus base -0.004 (-0.021 to +0.001)
+[2026-12-24 15:20:58 JST] INFO noise_corr_test_later: windows reported 0.0071 (0.0044 to 0.0121), largest block 0.1422; nine faults, matched windows 0.574, minus base +0.006 (+0.003 to +0.011)
+[2026-12-24 15:20:58 JST] INFO gain: windows reported 0.0074 (0.0045 to 0.0126), largest block 0.1531; nine faults, matched windows 0.569, minus base +0.001 (-0.001 to +0.004)
+[2026-12-24 15:20:58 JST] INFO compress: windows reported 0.0076 (0.0047 to 0.0131), largest block 0.1609; nine faults, matched windows 0.568, minus base +0.000 (-0.001 to +0.001)
+[2026-12-24 15:20:58 JST] INFO offset_025: windows reported 0.0110 (0.0069 to 0.0178), largest block 0.1727; nine faults, matched windows 0.535, minus base -0.033 (-0.048 to -0.022)
+[2026-12-24 15:20:58 JST] INFO offset_05: windows reported 0.0457 (0.0337 to 0.0617), largest block 0.3367; nine faults, matched windows 0.381, minus base -0.187 (-0.241 to -0.141)
+[2026-12-24 15:20:58 JST] INFO offset_1: windows reported 0.1578 (0.1355 to 0.1805), largest block 0.4234; nine faults, matched windows 0.216, minus base -0.352 (-0.384 to -0.318)
+[2026-12-24 15:20:58 JST] INFO offset_05_zero: windows reported 0.0080 (0.0050 to 0.0135), largest block 0.1648; nine faults, matched windows 0.562, minus base -0.005 (-0.010 to -0.001)
+[2026-12-24 15:20:58 JST] INFO offset_1_zero: windows reported 0.0086 (0.0055 to 0.0148), largest block 0.1766; nine faults, matched windows 0.556, minus base -0.012 (-0.021 to -0.006)
+[2026-12-24 15:20:58 JST] INFO warm_5: windows reported 0.0109 (0.0070 to 0.0197), largest block 0.2422; nine faults, matched windows 0.550, minus base -0.017 (-0.035 to -0.006)
+[2026-12-24 15:20:58 JST] INFO warm_5_rescaled: windows reported 0.0087 (0.0054 to 0.0165), largest block 0.2102; nine faults, matched windows 0.562, minus base -0.006 (-0.029 to +0.006)
+[2026-12-24 15:20:58 JST] INFO warm_10_rescaled: windows reported 0.0108 (0.0065 to 0.0209), largest block 0.2578; nine faults, matched windows 0.539, minus base -0.028 (-0.085 to -0.004)
+[2026-12-24 15:20:58 JST] INFO warm_20_rescaled: windows reported 0.0291 (0.0193 to 0.0478), largest block 0.4516; nine faults, matched windows 0.447, minus base -0.121 (-0.201 to -0.083)
+[2026-12-24 15:20:58 JST] INFO cold_5_rescaled: windows reported 0.0129 (0.0087 to 0.0192), largest block 0.1617; nine faults, matched windows 0.537, minus base -0.030 (-0.038 to -0.016)
+[2026-12-24 15:20:58 JST] INFO cold_10_rescaled: windows reported 0.0225 (0.0158 to 0.0321), largest block 0.2500; nine faults, matched windows 0.503, minus base -0.065 (-0.078 to -0.047)
+[2026-12-24 15:20:58 JST] INFO cold_20_rescaled: windows reported 0.0664 (0.0517 to 0.0874), largest block 0.5359; nine faults, matched windows 0.426, minus base -0.142 (-0.177 to -0.118)
+[2026-12-24 15:20:58 JST] INFO warm_20_renewed: windows reported 0.0075 (0.0048 to 0.0117), largest block 0.0906; nine faults, matched windows 0.554, minus base -0.013 (-0.038 to +0.014)
+[2026-12-24 15:20:58 JST] INFO cold_20_renewed: windows reported 0.0058 (0.0038 to 0.0088), largest block 0.0828; nine faults, matched windows 0.535, minus base -0.033 (-0.050 to -0.003)
+[2026-12-24 15:20:58 JST] INFO together: windows reported 0.0128 (0.0091 to 0.0203), largest block 0.2008; nine faults, matched windows 0.531, minus base -0.036 (-0.058 to -0.013)
+[2026-12-24 15:20:58 JST] INFO P1 windows of healthy groups reported with the limits of E15.1, p1_shrunk - 0.01, condition hermes2, t/t0 = 10000: -0.0024 (-0.0052 to +0.0023), p 0.2676, Holm 0.8028
+[2026-12-24 15:20:58 JST] INFO P2 windows of healthy groups reported with the limits of E15.1, p1_shrunk - 0.01, condition pcmlike, t/t0 = 10000: +0.0053 (-0.0000 to +0.0145), p 0.0537, Holm 0.3224
+[2026-12-24 15:20:58 JST] INFO P3 windows of healthy groups reported with the limits of E15.1, p1_shrunk - 0.01, condition noise_corr, t/t0 = 10000: -0.0014 (-0.0047 to +0.0051), p 0.6037, Holm 0.8311
+[2026-12-24 15:20:58 JST] INFO P4 windows of healthy groups reported with the limits of E15.1, p1_shrunk - 0.01, condition offset_05_zero, t/t0 = 10000: -0.0020 (-0.0050 to +0.0035), p 0.4155, Holm 0.8311
+[2026-12-24 15:20:58 JST] INFO P5 windows of healthy groups reported with the limits of E15.1, p1_shrunk - 0.01, condition warm_20_renewed, t/t0 = 10000: -0.0025 (-0.0052 to +0.0017), p 0.1954, Holm 0.7815
+[2026-12-24 15:20:58 JST] INFO P6 windows of healthy groups reported with the limits of E15.1, p1_shrunk - 0.01, condition together, t/t0 = 10000: +0.0028 (-0.0009 to +0.0103), p 0.1499, Holm 0.7495
+[2026-12-24 15:20:58 JST] INFO E16 run 20261224_1448 finished (1962 s)
