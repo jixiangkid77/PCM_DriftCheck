@@ -1,0 +1,13 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          32 values, 0 differ  ok
+B chip 0, t/t0 10000, images dim: tile inputs in the first 50 images                                   3500672 values, 0 differ [102798 changed by rounding] ok
+B chip 0, t/t0 10000, images bright: tile inputs in the first 50 images                                3500672 values, 0 differ [114676 changed by rounding] ok
+B chip 0, t/t0 10000, images noisy: tile inputs in the first 50 images                                 3500672 values, 0 differ [143744 changed by rounding] ok
+B chip 0, t/t0 10000, images repeat: tile inputs in the first 50 images                                3500672 values, 0 differ [192238 changed by rounding] ok
+C tile 1, chip 0, 21 conditions: healthy groups                                                          60480 values, 0 differ  ok
+C tile 1, chip 0, 21 conditions: faults                                                                 196560 values, 0 differ  ok
+C tile 59, chip 3, 21 conditions: healthy groups                                                        120960 values, 0 differ  ok
+C tile 59, chip 3, 21 conditions: faults                                                                196560 values, 0 differ  ok
+D rates.csv with its intervals                                                                            3780 values, 0 differ  ok
+D detection.csv with its intervals                                                                        7938 values, 0 differ  ok
+D primary.csv: estimates, intervals, p values                                                               30 values, 0 differ  ok
+R3 independent check: PASS (106 s)

@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"windows of healthy groups reported over the network, p1_shrunk, hermes2 minus base, t/t0 = 10000",0.0016347204569530675,0.0009296444809299857,0.0024540788566144154,0.002,0.012
+P2,"windows of healthy groups reported over the network, p1_shrunk, pcmlike minus base, t/t0 = 10000",0.027132766358362956,0.01963455477533046,0.035580586278487404,0.002,0.012
+P3,"windows of healthy groups reported over the network, p1_shrunk, together minus base, t/t0 = 10000",0.006671611846652122,0.003988612555308981,0.009448049184151004,0.002,0.012
+P4,"windows of healthy groups reported over the network, p1_shrunk, bright minus base, t/t0 = 10000",0.005022277715028914,0.003431038629840912,0.006593458776982012,0.002,0.012
+P5,"windows of healthy groups reported over the network, p1_shrunk, noisy minus base, t/t0 = 10000",0.03305832337858138,0.018899072569017027,0.05030135862955581,0.002,0.012
+P6,"windows of healthy groups reported over the network, p1_shrunk, repeat minus base, t/t0 = 10000",0.024695325908971253,0.016952792003867748,0.03307315148483965,0.002,0.012

@@ -1,0 +1,275 @@
+{
+  "config": {
+    "seed_base": 20261263,
+    "t": [
+      1.0,
+      100.0,
+      10000.0
+    ],
+    "chips": 4,
+    "t_primary": 10000.0,
+    "n_boot": 1000,
+    "level": 0.95,
+    "workers": 2
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E16.1",
+    "resume": null
+  },
+  "generated_jst": "2026-12-25 02:06:35 JST",
+  "runstamp": "20261225_0206",
+  "plan": {
+    "e16_1": {
+      "seed_base": 20261263,
+      "t": [
+        1.0,
+        100.0,
+        10000.0
+      ],
+      "chips": 4,
+      "t_primary": 10000.0,
+      "n_boot": 1000,
+      "level": 0.95,
+      "workers": 2
+    },
+    "e17_run": "20261224_2358",
+    "conditions": [
+      [
+        "base",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ]
+        }
+      ],
+      [
+        "hermes2",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "model": "hermes2"
+        }
+      ],
+      [
+        "pcmlike",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "model": "pcmlike"
+        }
+      ],
+      [
+        "unconverged",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "unconverged": 0.005
+        }
+      ],
+      [
+        "shared",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "shared": 0.2
+        }
+      ],
+      [
+        "gain",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "gain": 0.01
+        }
+      ],
+      [
+        "compress",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "compress": 0.02
+        }
+      ],
+      [
+        "offset_05",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "offset": 0.5
+        }
+      ],
+      [
+        "offset_05_zero",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "offset": 0.5,
+          "zero": true
+        }
+      ],
+      [
+        "warm_5_rescaled",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "dT": 5.0,
+          "rescale": true
+        }
+      ],
+      [
+        "warm_10_rescaled",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "dT": 10.0,
+          "rescale": true
+        }
+      ],
+      [
+        "warm_20_rescaled",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "dT": 20.0,
+          "rescale": true
+        }
+      ],
+      [
+        "cold_10_rescaled",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "dT": -10.0,
+          "rescale": true
+        }
+      ],
+      [
+        "cold_20_rescaled",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "dT": -20.0,
+          "rescale": true
+        }
+      ],
+      [
+        "warm_20_renewed",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "dT": 20.0,
+          "rescale": true,
+          "renew": true
+        }
+      ],
+      [
+        "cold_20_renewed",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "dT": -20.0,
+          "rescale": true,
+          "renew": true
+        }
+      ],
+      [
+        "together",
+        {
+          "noise_corr": [
+            0.65,
+            0.0
+          ],
+          "model": "hermes2",
+          "unconverged": 0.005,
+          "shared": 0.2,
+          "gain": 0.01,
+          "compress": 0.02,
+          "offset": 0.5,
+          "zero": true,
+          "dT": 20.0,
+          "rescale": true,
+          "renew": true
+        }
+      ]
+    ],
+    "images": [
+      "dim",
+      "bright",
+      "noisy",
+      "repeat"
+    ],
+    "rules": [
+      "none_const",
+      "p1_shrunk",
+      "dig_p1_shrunk"
+    ],
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E16.1/E16_1_departures.py": "75659bd30979bd3d14d648611ebfa865800d4a0967c2c49e71d0252af8834ccd",
+    "experiments/E16.1/E16_1_config.py": "e598dd7685dede9fd723b25363a3d978de2eb8c1b7321bb981548c66b3530ac7",
+    "experiments/E16.1/E16_1_protocol.md": "c77079cc8cc7d39a3a13ac3c704d543bee2990bc00c30d8c84ec863e1feef597",
+    "experiments/E16.1/independent/e161_check.py": "26d6f561dc8c4a5318c0dccbeea54550fb2be4e692aa1fe2422aab981ac15d09",
+    "experiments/E16/E16_nonideal.py": "52d7ad03ea93cdada8f319ae75204f90afbdd235c2ffe2f89c53cdd78176b8b3",
+    "experiments/E16/E16_config.py": "784f7d89aba5543de3cf6a278eb1091cf4ce0d5e87297bf24d9b66564dc5b492",
+    "experiments/E14.4/E14_4_costly_faults.py": "7ed66c8d2ddf4d21b56f6bdb9ccd813a2644dc2467e49251fa12a47a5c9e8130",
+    "experiments/E14.4/E14_4_config.py": "f1b1d32f253bc4cb6ec19818a75c27bd042537cc66240cf828c0008179507776",
+    "experiments/E17/E17_running_network.py": "8adb87c8705433175440c12110a8f11fd002252b488c64eac22daa93586480c6",
+    "experiments/E17/E17_config.py": "3a17d6a0a092a4867553934808eb3f7ffd17dec91be845ffae89ead15a3ad373",
+    "experiments/E14.2/E14_2_faults.py": "7f6003af16334c57766446198de0429c8f38e3fcc1828cc38cedca77229ce9f1",
+    "experiments/E14.2/E14_2_config.py": "d57371cd6af998df5c4e6386defa4d09e4e14bafd783101e087939f05c18689a",
+    "experiments/E15.1/E15_1_group_spread.py": "cd585a9b378b73b33e440065c367265b3d8f34fde8ed28daa571fffc60fb19e5",
+    "experiments/E15.1/E15_1_config.py": "7f538bfd9d09282234334c578e7d1443188bac1dffe89a46234a5f79a24e7887",
+    "experiments/E15/E15_rule_design.py": "5d994f5460d47d50e5dfb28cc22526277a8e92d8b53b7a9478acbbeaf81277ad",
+    "experiments/E15/E15_config.py": "f7c6bbd7ded5a4301dde0193f721a10ca07687add834fec3a214b8f03a31c74e",
+    "experiments/E14.1/E14_1_probe_rules.py": "73b3ce07ec17ec555a879939459fa0b5d202a44565e9e60e2aac8793fac7dc21",
+    "experiments/E14.1/E14_1_config.py": "0026df75aa3997c415fab3381b670266e0bd8a5be191ea1cac04c6b4dc757d8b",
+    "experiments/E14/E14_workload.py": "12846f6ba18288cb3c95cc777515e0d04279b5f8e677b07dedca14999ad5cac8",
+    "experiments/E14/E14_config.py": "10a53290e03cbe39b2e17580e1dc315df0686d23028175d05ce7e9605b6f4ce1",
+    "src/pcm_drift/__init__.py": "ebf31db83a4293117786631e51a194a704d21008609cbe1472494e0c5942767a",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "3ab73b10a6b7fb577128c234a24558e41ecb3665862b8d6af3b2e1228307f315",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936",
+    "src/pcm_drift/measured_model.py": "e4ba7874c28f683722ecce7b76b2721775090ec844d348153691dda485451f7e",
+    "results/E17/20261224_2358/limits.csv": "aff421e7bb36b9b2b59919c22673984f18d2a9154fde41486574fa57b6eebfd6"
+  }
+}
