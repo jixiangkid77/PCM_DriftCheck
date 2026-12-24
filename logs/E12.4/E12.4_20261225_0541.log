@@ -1,0 +1,39 @@
+[2026-12-25 05:41:08 JST] INFO E12.4 run 20261225_0541 starting (smoke=False, 8 chips x 1000 images, 3 ages, 16 faults)
+[2026-12-25 05:42:07 JST] INFO job dev_9 done (1 s); 10 of 70, 59 s since the start
+[2026-12-25 05:42:13 JST] INFO job dev_19 done (1 s); 20 of 70, 65 s since the start
+[2026-12-25 05:42:21 JST] INFO job dev_29 done (1 s); 30 of 70, 73 s since the start
+[2026-12-25 05:42:27 JST] INFO job dev_38 done (1 s); 40 of 70, 79 s since the start
+[2026-12-25 05:42:34 JST] INFO job dev_49 done (1 s); 50 of 70, 86 s since the start
+[2026-12-25 05:42:40 JST] INFO job dev_59 done (1 s); 60 of 70, 92 s since the start
+[2026-12-25 05:42:47 JST] INFO job dev_68 done (1 s); 70 of 70, 99 s since the start
+[2026-12-25 05:44:11 JST] INFO job fault_9 done (18 s); 10 of 61, 183 s since the start
+[2026-12-25 05:45:41 JST] INFO job fault_19 done (29 s); 20 of 61, 273 s since the start
+[2026-12-25 05:48:06 JST] INFO job fault_29 done (29 s); 30 of 61, 418 s since the start
+[2026-12-25 05:49:59 JST] INFO job fault_39 done (15 s); 40 of 61, 531 s since the start
+[2026-12-25 05:51:31 JST] INFO job fault_49 done (29 s); 50 of 61, 623 s since the start
+[2026-12-25 05:53:22 JST] INFO job fault_59 done (17 s); 60 of 61, 734 s since the start
+[2026-12-25 05:53:34 JST] INFO job fault_60 done (14 s); 61 of 61, 746 s since the start
+[2026-12-25 05:53:34 JST] INFO R0: inference at which online_p1 catches a fault equals E12.3's: 11712 cases, 0 differ
+[2026-12-25 06:04:03 JST] INFO job healthy_1_0_1 done (179 s); 10 of 96, 1375 s since the start
+[2026-12-25 06:14:48 JST] INFO job healthy_3_0_2 done (129 s); 20 of 96, 2020 s since the start
+[2026-12-25 06:22:01 JST] INFO job healthy_5_0_3 done (79 s); 30 of 96, 2453 s since the start
+[2026-12-25 06:29:57 JST] INFO job healthy_7_1_0 done (94 s); 40 of 96, 2929 s since the start
+[2026-12-25 06:36:49 JST] INFO job healthy_1_1_2 done (82 s); 50 of 96, 3341 s since the start
+[2026-12-25 06:43:06 JST] INFO job healthy_3_1_3 done (59 s); 60 of 96, 3718 s since the start
+[2026-12-25 06:48:41 JST] INFO job healthy_5_2_0 done (56 s); 70 of 96, 4053 s since the start
+[2026-12-25 06:54:13 JST] INFO job healthy_7_2_1 done (67 s); 80 of 96, 4385 s since the start
+[2026-12-25 07:00:55 JST] INFO job healthy_1_2_3 done (88 s); 90 of 96, 4787 s since the start
+[2026-12-25 07:05:14 JST] INFO job healthy_7_2_3 done (97 s); 96 of 96, 5046 s since the start
+[2026-12-25 07:05:27 JST] INFO R2: the faults of tile 0 computed again, every record equal: True
+[2026-12-25 07:05:27 JST] INFO online_p1, t/t0 1: healthy groups per image reported 26.78, caught 0.581; declared after the second check short 0.0054 (30 events, at most 0.0179), stored 0.0013 (3 events, at most 0.0142), twice 0.0000 (0 events, at most 0.0128)
+[2026-12-25 07:05:27 JST] INFO tests_100, t/t0 1: healthy groups per image reported 6.75, caught 0.008; declared after the second check short 0.0000 (0 events, at most 0.0128), stored 0.0000 (0 events, at most 0.0128), twice 0.0000 (0 events, at most 0.0128)
+[2026-12-25 07:05:27 JST] INFO online_p1, t/t0 100: healthy groups per image reported 23.82, caught 0.591; declared after the second check short 0.0072 (41 events, at most 0.0196), stored 0.0042 (10 events, at most 0.0171), twice 0.0005 (3 events, at most 0.0133)
+[2026-12-25 07:05:27 JST] INFO tests_100, t/t0 100: healthy groups per image reported 16.37, caught 0.130; declared after the second check short 0.0285 (173 events, at most 0.0410), stored 0.1008 (607 events, at most 0.1151), twice 0.0285 (173 events, at most 0.0410)
+[2026-12-25 07:05:27 JST] INFO online_p1, t/t0 10000: healthy groups per image reported 22.88, caught 0.855; declared after the second check short 0.0079 (30 events, at most 0.0207), stored 0.0057 (16 events, at most 0.0185), twice 0.0008 (2 events, at most 0.0136)
+[2026-12-25 07:05:27 JST] INFO tests_100, t/t0 10000: healthy groups per image reported 52.55, caught 0.190; declared after the second check short 0.0077 (36 events, at most 0.0203), stored 0.0606 (253 events, at most 0.0756), twice 0.0056 (26 events, at most 0.0182)
+[2026-12-25 07:05:27 JST] INFO P1 data_line_open caught within 100 inferences, tests_100 minus online_p1, t/t0 = 10000: +0.5142 (+0.3987 to +0.6157), p at most 0.0020, Holm 0.0100
+[2026-12-25 07:05:27 JST] INFO P2 adc_6_1 caught within 100 inferences, tests_100 minus online_p1, t/t0 = 10000: +0.0415 (-0.0657 to +0.1544), p at most 0.4640, Holm 0.4640
+[2026-12-25 07:05:27 JST] INFO P3 adc_6_1 present for 50 inferences, online_p1 minus tests_100, t/t0 = 10000: +0.1320 (+0.0464 to +0.2126), p at most 0.0040, Holm 0.0120
+[2026-12-25 07:05:27 JST] INFO P4 adc_6_1 present for 100 inferences, online_p1 minus tests_100, t/t0 = 10000: -0.0573 (-0.1262 to +0.0106), p at most 0.1080, Holm 0.2160
+[2026-12-25 07:05:27 JST] INFO P5 data_dead declared by online_p1, second check stored minus short, t/t0 = 10000: +0.1050 (+0.0492 to +0.1713), p at most 0.0020, Holm 0.0100
+[2026-12-25 07:05:27 JST] INFO E12.4 run 20261225_0541 finished (5059 s)

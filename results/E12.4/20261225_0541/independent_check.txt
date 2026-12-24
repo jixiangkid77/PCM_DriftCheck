@@ -1,0 +1,15 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          35 values, 0 differ  ok
+B development tile 35: errors in the stored inferences, changes of the probe                              1536 values, 0 differ  ok
+B tolerances.csv                                                                                            12 values, 0 differ  ok
+C chip 0, t/t0 10000, tile 0: inputs in the first 50 images                                            6553600 values, 0 differ [0 changed by rounding] ok
+C chip 0, t/t0 10000, tile 60: inputs in the first 50 images                                            102400 values, 0 differ [7652 changed by rounding] ok
+C chip 0, t/t0 10000, tile 0: counts of all groups                                                          96 values, 0 differ  ok
+C chip 0, t/t0 10000, tile 60: counts of all groups                                                         96 values, 0 differ  ok
+D faults: every policy for two arrays                                                                     1152 values, 0 differ  ok
+D bursts: every policy for two arrays                                                                     2304 values, 0 differ  ok
+E healthy.csv with intervals and upper bounds                                                              222 values, 0 differ  ok
+E found.csv with its intervals                                                                            2592 values, 0 differ  ok
+E bursts.csv with its intervals                                                                            432 values, 0 differ  ok
+E by_stage.csv                                                                                            3840 values, 0 differ  ok
+E primary.csv: estimates, intervals, p values                                                               25 values, 0 differ  ok
+R3 independent check: PASS (68 s)

@@ -1,0 +1,6 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"data_line_open caught within 100 inferences, tests_100 minus online_p1, t/t0 = 10000",0.5141921397379913,0.3986592023172906,0.6156683698482607,0.002,0.01
+P2,"adc_6_1 caught within 100 inferences, tests_100 minus online_p1, t/t0 = 10000",0.04148471615720528,-0.06574770651327491,0.1543741014990156,0.464,0.464
+P3,"adc_6_1 present for 50 inferences, online_p1 minus tests_100, t/t0 = 10000",0.13202783842794752,0.04641531705305664,0.21261493759721226,0.004,0.012
+P4,"adc_6_1 present for 100 inferences, online_p1 minus tests_100, t/t0 = 10000",-0.05729166666666674,-0.12620057022960018,0.010596639857401126,0.108,0.216
+P5,"data_dead declared by online_p1, second check stored minus short, t/t0 = 10000",0.10498544395924309,0.04915971565853272,0.17128743353836526,0.002,0.01
