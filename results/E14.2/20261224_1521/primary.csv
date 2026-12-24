@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p,p_holm
+P1,"arrays without a fault reported at a renewal, minus 0.01, t/t0 = 10000",0.010491803278688523,-0.00180327868852459,0.035081967213114754,0.12283800169458303,0.12283800169458303
+P2,"data_line_open: reported at the renewal minus persistently reported in use, t/t0 = 10000",0.5860655737704918,0.49590163934426235,0.6726190851125581,0.0006556324003212932,0.003
+P3,"data_line_open: windows reported after a renewal with the fault minus before it, t/t0 = 10000",-0.2805020491803279,-0.3378598538280747,-0.23183787768549644,0.0005,0.003
+P4,"word_line_open: windows reported in use, minus 0.01, t/t0 = 10000",0.007464139344262292,0.0039002184248402238,0.012200484949535136,0.0005,0.003
+P5,"word_line_open: reported at the renewal, minus arrays without a fault, t/t0 = 10000",0.41803278688524587,0.34426229508196726,0.4918032786885246,0.0005,0.003
+P6,"adc_5_1: reported in use or at the renewal minus persistently in use, t/t0 = 10000",0.45491803278688525,0.3688524590163934,0.5348686644204381,0.0005,0.003

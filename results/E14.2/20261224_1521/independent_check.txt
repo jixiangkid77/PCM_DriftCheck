@@ -1,0 +1,43 @@
+Independent check of E14.2 run 20261224_1521
+A plan: faults, rules, comparisons, network faults, limits equal the plan file                     ok
+A plan: parameters equal the plan files                                                            ok
+A hashed inputs of config.json equal the files or a version of them in the history               30 values, 0 differ  ok
+B set dev: DAC codes of the inputs (1717 differ, by 1 step at most; single precision)            457605120 values, 0 differ  ok
+B set fresh: DAC codes of the inputs (2057 differ, by 1 step at most; single precision)          547684352 values, 0 differ  ok
+A records of every job present                                                                   134 values, 0 differ  ok
+B development arrays, every fifth block: comparisons of the renewals                             448 values, 0 differ  ok
+B block 5 draw 2, 34 faults: windows, healthy groups                                             2880 values, 0 differ  ok
+B block 5 draw 2, 34 faults: comparison of the renewals, no fault                                12 values, 0 differ  ok
+B block 5 draw 2, 34 faults: windows, group with a fault                                         24480 values, 0 differ  ok
+B block 5 draw 2, 34 faults: comparison of the renewals, fault                                   510 values, 0 differ  ok
+B block 5 draw 2, 34 faults: windows after a renewal with the fault                              24480 values, 0 differ  ok
+B block 33 draw 0, 34 faults: windows, healthy groups                                            5760 values, 0 differ  ok
+B block 33 draw 0, 34 faults: comparison of the renewals, no fault                               12 values, 0 differ  ok
+B block 33 draw 0, 34 faults: windows, group with a fault                                        24480 values, 0 differ  ok
+B block 33 draw 0, 34 faults: comparison of the renewals, fault                                  510 values, 0 differ  ok
+B block 33 draw 0, 34 faults: windows after a renewal with the fault                             24480 values, 0 differ  ok
+B block 59 draw 3, 34 faults: windows, healthy groups                                            5760 values, 0 differ  ok
+B block 59 draw 3, 34 faults: comparison of the renewals, no fault                               12 values, 0 differ  ok
+B block 59 draw 3, 34 faults: windows, group with a fault                                        24480 values, 0 differ  ok
+B block 59 draw 3, 34 faults: comparison of the renewals, fault                                  510 values, 0 differ  ok
+B block 59 draw 3, 34 faults: windows after a renewal with the fault                             24480 values, 0 differ  ok
+B network, one fault in every tile, seed 0: none, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+B network, one fault in every tile, seed 0: data_line_half, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+B network, one fault in every tile, seed 0: data_dead, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+B network, one fault in every tile, seed 0: data_short, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+B network, one fault in every tile, seed 0: offset_2, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+B network, one fault in every tile, seed 0: offset_8, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+B network, one fault in every tile, seed 0: gain_20, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+B network, one fault in every tile, seed 0: word_line_open, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+B network, one fault in every tile, seed 0: dac_7_1, first 100 images (0 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+B network, one fault in every tile, seed 0: dac_7_0, first 100 images (1 predictions differ, at most 2% allowed) 100 values, 0 differ  ok
+A run log: R2 reports equality                                                                   1 values, 0 differ  ok
+A run log: R0, the windows at t0 equal E15.1's records                                           1 values, 0 differ  ok
+C renewal_limits.csv                                                                             4 values, 0 differ, worst 0.00e+00  ok
+C tables: one row per age, and per fault and age                                                   ok
+C healthy.csv, faults.csv: every estimate                                                        1557 values, 0 differ, worst 0.00e+00  ok
+C healthy.csv, faults.csv: intervals of healthy.csv, of the rows drawn and of the primary claims 588 values, 0 differ, worst 1.80e-14  ok
+C accuracy.csv                                                                                   60 values, 0 differ  ok
+C primary.csv: estimates, intervals, p, Holm                                                     30 values, 0 differ, worst 4.46e-15  ok
+C run log: the lines of the primary claims equal primary.csv                                     6 values, 0 differ  ok
+R3 independent check: PASS

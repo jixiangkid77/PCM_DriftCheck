@@ -27,5 +27,39 @@ Plan: `experiments/E14.2/E14_2_config.py`; code: `experiments/E14.2/E14_2_faults
 ## Known before the run
 - A smoke run on 18 development blocks x 2 draws and a trial of the comparisons on the same blocks x 16 draws (10^4 t0). In use, `p1_shrunk`: data line open 0.30 of the windows (0.50 persistently), bit 5 stuck at 1 0.47 (0.61), a shorted pair, offsets up to 4 steps, gain and row faults about 0.01. At the renewal: data line open and bit 4 stuck at 1 in every array, a dead column in 0.72. The comparison `row` was added after the trial because the others found an open word line in 0.08 to 0.10 of the arrays, and it alone 0.39.
 
-## Results
-(after the run)
+## Record
+- Formal run `20261224_1521` (frozen at commit b88f0b1). First segment 15:21 to 16:22: every development array and block and one of the three network runs; two network runs ended for lack of memory beside other work, and the second segment (`--resume`, 16:23, 1731 s) computed them and the tables. Outputs in `results/E14.2/20261224_1521/`, log `logs/E14.2/E14.2_20261224_1521.log`. The smoke run of the code and its check passed.
+- R0: 1 168 320 window values at t0 equal E15.1's. R2 PASS. R3 (`e142_check.py`): 41 items agree, PASS (three arrays with every fault, predictions of the network on the first 100 images). R4 PASS.
+- Without a fault: `p1_shrunk` reports 0.80, 0.86 and 0.70 % of the windows at t0, 10^2 and 10^4 t0; 2.8 to 3.6 % of the groups are persistently reported; a renewal reports 4.1 % of the arrays at t0 (2.0 to 7.4) and 2.0 % at 10^2 and 10^4 t0 (0.8 to 4.5), more than the intended 1 %. Each report costs one verification.
+- Faults at 10^4 t0 (`faults.csv`; shares of the windows, `persistent`, `renewal`, `either` and `after` shares of the arrays; loss: one fault in every tile, t0, points of accuracy, 3000 predictions, fault-free 93.5 %):
+
+| fault | windows in use, `p1_shrunk` | `rows_shrunk` | persistently | at the next renewal | either | windows after that renewal | loss |
+|---|---|---|---|---|---|---|---|
+| data line open, one polarity | 0.29 | 0.56 | 0.41 | 1.00 | 1.00 | 0.01 |  |
+| half of it | 0.11 | 0.23 | 0.16 | 0.87 | 0.87 | 0.01 | 1.2 |
+| data column gives 0 | 0.08 | 0.27 | 0.15 | 0.57 | 0.58 | 0.01 | 0.9 |
+| two data columns shorted | 0.02 | 0.02 | 0.04 | 0.44 | 0.46 | 0.01 | 0.5 |
+| data device stuck | 0.02 | 0.02 | 0.03 | 0.01 | 0.04 | 0.01 |  |
+| eight data devices stuck | 0.05 | 0.12 | 0.10 | 0.08 | 0.16 | 0.01 |  |
+| bit 7 at 0 | 0.98 | 0.99 | 0.99 | 0.98 | 0.99 | 0.13 |  |
+| bit 6 at 1 | 0.83 | 0.92 | 0.92 | 1.00 | 1.00 | 0.06 |  |
+| bit 5 at 0 | 0.62 | 0.92 | 0.82 | 0.58 | 0.90 | 0.04 |  |
+| bit 5 at 1 | 0.37 | 0.75 | 0.55 | 1.00 | 1.00 | 0.03 |  |
+| bit 4 at 0 | 0.09 | 0.34 | 0.18 | 0.24 | 0.37 | 0.02 |  |
+| bit 4 at 1 | 0.07 | 0.21 | 0.12 | 1.00 | 1.00 | 0.02 |  |
+| converter offset, 4 steps | 0.02 | 0.03 | 0.04 | 0.01 | 0.05 | 0.01 |  |
+| 8 steps | 0.04 | 0.11 | 0.07 | 1.00 | 1.00 | 0.02 | -0.1 |
+| gain -20 % | 0.02 | 0.02 | 0.03 | 0.04 | 0.07 | 0.01 | -0.1 |
+| checksum line open | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 0.03 |  |
+| checksum device stuck | 0.64 | 0.80 | 0.89 | 0.42 | 0.89 | 0.08 |  |
+| checksum converter, bit 9 at 1 | 0.92 | 0.92 | 1.00 | 1.00 | 1.00 | 0.16 |  |
+| word line open | 0.02 | 0.02 | 0.04 | 0.44 | 0.46 | 0.01 | 1.2 |
+| broken before the checksum columns | 0.02 | 0.03 | 0.05 | 0.02 | 0.07 | 0.01 |  |
+| input bit 7 at 1 | 0.03 | 0.07 | 0.06 | 0.92 | 0.93 | 0.01 | 10.8 |
+| input bit 7 at 0 | 0.02 | 0.02 | 0.03 | 0.05 | 0.08 | 0.01 | 3.8 |
+| two data lines open | 0.79 | 0.96 | 0.92 | 1.00 | 1.00 | 0.01 |  |
+
+- **Primary claims** (Holm over six): P1 +1.05 points (-0.18 to +3.51), p 0.12. P2 +0.586 (+0.496 to +0.673), p 0.003. P3 -0.281 (-0.338 to -0.232), p 0.003. P4 +0.75 points (+0.39 to +1.22), p 0.003. P5 +0.418 (+0.344 to +0.492), p 0.003. P6 +0.455 (+0.369 to +0.535), p 0.003.
+- **What the comparison of renewals adds**: a fault that is present at a renewal disappears from the residual (data line open 0.29 to 0.01 of the windows), but the renewal itself reports it: open lines and bits stuck at 1 in every array (these bits by the read of the zero input), bits 7 and 6 stuck at 0 in 0.98 and 0.88, a dead column in 0.57, a shorted pair in 0.44, an open word line in 0.44 against 0.02 in use.
+- **What stays unfound** by both: single data devices and eight of them, gain errors and offsets up to 4 steps (20 % of gain or 8 steps in every tile cost no accuracy), bit 4 stuck at 0 in 0.63 of the arrays, half of the dead columns and open word lines, and the highest input bit stuck at 0. That last fault costs 3.8 points with one in every tile (in the first layer, whose inputs are signed, it is the sign) and is found in 0.08 of the arrays: in the tiles evaluated here it changes 1.3 % of the inferences, and the probe has few inputs above half of the range. A row fault changes data and checksum columns alike, so no checksum over the columns shows it.
+- Records (`records/*.npz`) are not in the history; they are attached to the releases of this repository.
