@@ -1,0 +1,14 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          40 values, 0 differ  ok
+A limits fit their registers                                                                                12 values, 0 differ  ok
+B two arrays: windows of the integer model                                                               11520 values, 0 differ  ok
+B two arrays: windows of the float rule                                                                  11520 values, 0 differ  ok
+B two arrays: self-test                                                                                    288 values, 0 differ  ok
+C RTL against the scalar model on random codes, registers and limits                                      4800 values, 0 differ  ok
+C register faults simulated again                                                                          967 values, 0 differ  ok
+C RTL report of the run: no mismatch                                                                     38400 values, 0 differ  ok
+D windows.csv: shares, differences, intervals                                                              462 values, 0 differ  ok
+D G2 as in the log (largest difference 0.00015)                                                              1 values, 0 differ  ok
+D registers.csv                                                                                            196 values, 0 differ  ok
+D area.json against the synthesis and timing reports                                                        12 values, 0 differ  ok
+C synthesis repeated: netlists equal                                                                         4 values, 0 differ  ok
+R3 independent check: PASS (144 s)

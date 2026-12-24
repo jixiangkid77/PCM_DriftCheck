@@ -1,0 +1,59 @@
+[2026-12-25 07:25:41 JST] INFO E6.7 run 20261225_0725 starting (smoke=False, 4 chips, 6 faults)
+[2026-12-25 07:28:26 JST] INFO B: largest codes {'a_max': 149, 'b_abs_max': 296, 'amp_max': 70, 'r_abs_max': 591, 'spread_max': 38.72, 'spread_min': 6.85}, limits {'layer1': (847, 9023, 28), 'layer2': (574, 5783, 26), 'layer3': (381, 3902, 27), 'layer4': (284, 3727, 29)}; every one fits its width: True
+[2026-12-25 07:28:26 JST] INFO B: self-test passed by 5088 of 5088 groups in every window
+[2026-12-25 07:28:33 JST] INFO R0a: window values of the float rule equal E17's records within their rounding: 2275200 values, 0 differ
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, window sums, no fault: windows reported 0.00915, float rule 0.00909 (difference +0.00006, -0.00007 to +0.00019)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, window sums, data_line_open: windows reported 0.62479, float rule 0.62333 (difference +0.00146, -0.00121 to +0.00405)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, window sums, adc_7_0: windows reported 0.99348, float rule 0.99346 (difference +0.00003, -0.00005 to +0.00013)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, window sums, adc_6_1: windows reported 0.77918, float rule 0.77863 (difference +0.00054, -0.00195 to +0.00336)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, window sums, adc_5_1: windows reported 0.32861, float rule 0.32868 (difference -0.00008, -0.00226 to +0.00222)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, window sums, checksum_device_stuck: windows reported 0.57037, float rule 0.56812 (difference +0.00225, -0.00083 to +0.00532)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, window sums, flip_7: windows reported 0.02087, float rule 0.02050 (difference +0.00037, -0.00064 to +0.00144)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, with one inference, no fault: windows reported 0.00988, float rule 0.00982 (difference +0.00006, -0.00009 to +0.00021)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, with one inference, data_line_open: windows reported 0.62522, float rule 0.62381 (difference +0.00141, -0.00124 to +0.00406)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, with one inference, adc_7_0: windows reported 0.99658, float rule 0.99651 (difference +0.00008, -0.00002 to +0.00020)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, with one inference, adc_6_1: windows reported 0.78018, float rule 0.77963 (difference +0.00055, -0.00194 to +0.00334)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, with one inference, adc_5_1: windows reported 0.32887, float rule 0.32889 (difference -0.00002, -0.00220 to +0.00227)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, with one inference, checksum_device_stuck: windows reported 0.61818, float rule 0.61890 (difference -0.00072, -0.00335 to +0.00161)
+[2026-12-25 07:28:33 JST] INFO B t/t0 1, with one inference, flip_7: windows reported 0.21505, float rule 0.21881 (difference -0.00376, -0.00765 to -0.00037)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, window sums, no fault: windows reported 0.00863, float rule 0.00848 (difference +0.00015, +0.00003 to +0.00028)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, window sums, data_line_open: windows reported 0.49785, float rule 0.49779 (difference +0.00006, -0.00278 to +0.00287)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, window sums, adc_7_0: windows reported 0.99413, float rule 0.99414 (difference -0.00001, -0.00010 to +0.00007)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, window sums, adc_6_1: windows reported 0.87511, float rule 0.87364 (difference +0.00147, -0.00163 to +0.00534)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, window sums, adc_5_1: windows reported 0.42855, float rule 0.42909 (difference -0.00054, -0.00362 to +0.00227)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, window sums, checksum_device_stuck: windows reported 0.68514, float rule 0.68316 (difference +0.00198, -0.00095 to +0.00574)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, window sums, flip_7: windows reported 0.04727, float rule 0.04694 (difference +0.00033, -0.00073 to +0.00144)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, with one inference, no fault: windows reported 0.00923, float rule 0.00910 (difference +0.00013, +0.00001 to +0.00027)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, with one inference, data_line_open: windows reported 0.49853, float rule 0.49844 (difference +0.00009, -0.00279 to +0.00288)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, with one inference, adc_7_0: windows reported 0.99671, float rule 0.99671 (difference -0.00000, -0.00001 to +0.00000)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, with one inference, adc_6_1: windows reported 0.87642, float rule 0.87491 (difference +0.00151, -0.00163 to +0.00537)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, with one inference, adc_5_1: windows reported 0.42866, float rule 0.42925 (difference -0.00060, -0.00365 to +0.00226)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, with one inference, checksum_device_stuck: windows reported 0.72874, float rule 0.72832 (difference +0.00042, -0.00213 to +0.00336)
+[2026-12-25 07:28:33 JST] INFO B t/t0 100, with one inference, flip_7: windows reported 0.43306, float rule 0.43802 (difference -0.00496, -0.00923 to -0.00162)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, window sums, no fault: windows reported 0.00775, float rule 0.00767 (difference +0.00008, -0.00002 to +0.00019)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, window sums, data_line_open: windows reported 0.38289, float rule 0.38278 (difference +0.00011, -0.00226 to +0.00239)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, window sums, adc_7_0: windows reported 0.99428, float rule 0.99433 (difference -0.00006, -0.00026 to +0.00006)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, window sums, adc_6_1: windows reported 0.91827, float rule 0.91623 (difference +0.00204, +0.00024 to +0.00404)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, window sums, adc_5_1: windows reported 0.47119, float rule 0.47062 (difference +0.00057, -0.00128 to +0.00216)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, window sums, checksum_device_stuck: windows reported 0.72022, float rule 0.72117 (difference -0.00095, -0.00309 to +0.00137)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, window sums, flip_7: windows reported 0.06249, float rule 0.06260 (difference -0.00011, -0.00205 to +0.00207)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, with one inference, no fault: windows reported 0.00842, float rule 0.00828 (difference +0.00014, +0.00002 to +0.00027)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, with one inference, data_line_open: windows reported 0.38370, float rule 0.38378 (difference -0.00008, -0.00240 to +0.00219)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, with one inference, adc_7_0: windows reported 0.99706, float rule 0.99719 (difference -0.00013, -0.00033 to +0.00000)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, with one inference, adc_6_1: windows reported 0.91958, float rule 0.91764 (difference +0.00195, +0.00012 to +0.00393)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, with one inference, adc_5_1: windows reported 0.47136, float rule 0.47081 (difference +0.00055, -0.00129 to +0.00216)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, with one inference, checksum_device_stuck: windows reported 0.76111, float rule 0.76260 (difference -0.00149, -0.00284 to -0.00032)
+[2026-12-25 07:28:33 JST] INFO B t/t0 10000, with one inference, flip_7: windows reported 0.50870, float rule 0.51553 (difference -0.00683, -0.00934 to -0.00453)
+[2026-12-25 07:28:37 JST] INFO F: RTL against the integer model, tiles and chips [(0, 0), (16, 0), (23, 0), (41, 0), (3, 1), (19, 1), (26, 1), (44, 1)] at t/t0 10000: 0 mismatches of 38400 vectors (688 inferences past a limit)
+[2026-12-25 07:31:14 JST] INFO R: without a fault the self-test passes and the reports equal the integer model: True
+[2026-12-25 07:31:14 JST] INFO R: 483 register bits, 966 stuck-at faults: 43 suppress a report, 184 cause a false one; 223 of these 226 are found by the self-test, which finds 506 in all
+[2026-12-25 07:31:16 JST] INFO S checker_top_8_4_nsl5: cells 790, area 7333.2832 um2, 1953.7 GE, flip-flops 1, worst slack 3.028 ns, Fmax 143.4 MHz, power 0.649 mW
+[2026-12-25 07:31:21 JST] INFO S window_checker: cells 3426, area 34232.8320 um2, 9120.0 GE, flip-flops 492, worst slack 2.311 ns, Fmax 130.1 MHz, power 4.760 mW
+[2026-12-25 07:31:25 JST] INFO S window_checker_4: cells 2859, area 26344.0160 um2, 7018.3 GE, flip-flops 308, worst slack 3.420 ns, Fmax 152.0 MHz, power 3.487 mW
+[2026-12-25 07:31:26 JST] INFO S input_sum: cells 290, area 2693.8336 um2, 717.7 GE, flip-flops 15, worst slack 4.421 ns, Fmax 179.2 MHz, power 0.294 mW
+[2026-12-25 07:31:26 JST] INFO R0b: control equals E6.1 (790 cells, 7333.2832 um2, slack 3.028 ns): True
+[2026-12-25 07:31:26 JST] INFO G1 (RTL equals the integer model): True
+[2026-12-25 07:31:26 JST] INFO G2 (healthy windows reported over the network within 0.0010 of the float rule at every age): True (largest 0.00015)
+[2026-12-25 07:31:26 JST] INFO G3 (setup met at 10 ns): True
+[2026-12-25 07:31:26 JST] INFO G4 (every sound group passes the self-test): True
+[2026-12-25 07:31:26 JST] INFO E6.7 run 20261225_0725 finished (345 s)

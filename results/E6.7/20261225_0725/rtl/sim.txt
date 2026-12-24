@@ -1,0 +1,2 @@
+RESULT 0 mismatches of 38400 vectors
+tb/E6.7/tb_window_checker.v:46: $finish called at 278546000 (1ps)
