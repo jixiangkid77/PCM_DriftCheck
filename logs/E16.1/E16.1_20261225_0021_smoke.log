@@ -1,0 +1,34 @@
+[2026-12-25 00:21:07 JST] INFO E16.1 run 20261225_0021_smoke starting (smoke=True, 21 conditions, 3 rules, 2 ages)
+[2026-12-25 00:23:56 JST] INFO job repeat_0 done (57 s); 4 of 4, 169 s since the start
+[2026-12-25 00:24:14 JST] INFO job tile_8 done (5 s); 10 of 18, 188 s since the start
+[2026-12-25 00:24:37 JST] INFO job tile_17 done (6 s); 18 of 18, 210 s since the start
+[2026-12-25 00:24:38 JST] INFO R2: tile 0 computed again, every record equal: True
+[2026-12-25 00:24:38 JST] INFO R0: window values of p1_shrunk under base that differ from E17's records by more than their rounding: 0
+[2026-12-25 00:24:38 JST] INFO base: windows of healthy groups reported 0.0114 (0.0038 to 0.0214), nine faults 0.724
+[2026-12-25 00:24:38 JST] INFO hermes2: windows of healthy groups reported 0.0137 (0.0064 to 0.0219), nine faults 0.804
+[2026-12-25 00:24:38 JST] INFO pcmlike: windows of healthy groups reported 0.0476 (0.0198 to 0.0795), nine faults 0.809
+[2026-12-25 00:24:38 JST] INFO unconverged: windows of healthy groups reported 0.0100 (0.0035 to 0.0188), nine faults 0.653
+[2026-12-25 00:24:38 JST] INFO shared: windows of healthy groups reported 0.0136 (0.0066 to 0.0226), nine faults 0.749
+[2026-12-25 00:24:38 JST] INFO gain: windows of healthy groups reported 0.0113 (0.0044 to 0.0200), nine faults 0.725
+[2026-12-25 00:24:38 JST] INFO compress: windows of healthy groups reported 0.0114 (0.0038 to 0.0214), nine faults 0.721
+[2026-12-25 00:24:38 JST] INFO offset_05: windows of healthy groups reported 0.0874 (0.0534 to 0.1181), nine faults 0.703
+[2026-12-25 00:24:38 JST] INFO offset_05_zero: windows of healthy groups reported 0.0140 (0.0058 to 0.0236), nine faults 0.727
+[2026-12-25 00:24:38 JST] INFO warm_5_rescaled: windows of healthy groups reported 0.0125 (0.0045 to 0.0218), nine faults 0.734
+[2026-12-25 00:24:38 JST] INFO warm_10_rescaled: windows of healthy groups reported 0.0199 (0.0105 to 0.0328), nine faults 0.725
+[2026-12-25 00:24:38 JST] INFO warm_20_rescaled: windows of healthy groups reported 0.0610 (0.0405 to 0.0887), nine faults 0.733
+[2026-12-25 00:24:38 JST] INFO cold_10_rescaled: windows of healthy groups reported 0.0402 (0.0235 to 0.0575), nine faults 0.746
+[2026-12-25 00:24:38 JST] INFO cold_20_rescaled: windows of healthy groups reported 0.1216 (0.0865 to 0.1605), nine faults 0.784
+[2026-12-25 00:24:38 JST] INFO warm_20_renewed: windows of healthy groups reported 0.0113 (0.0025 to 0.0215), nine faults 0.722
+[2026-12-25 00:24:38 JST] INFO cold_20_renewed: windows of healthy groups reported 0.0104 (0.0055 to 0.0164), nine faults 0.696
+[2026-12-25 00:24:38 JST] INFO together: windows of healthy groups reported 0.0282 (0.0171 to 0.0425), nine faults 0.749
+[2026-12-25 00:24:38 JST] INFO dim: windows of healthy groups reported 0.0076 (0.0027 to 0.0128), nine faults 0.705
+[2026-12-25 00:24:38 JST] INFO bright: windows of healthy groups reported 0.0124 (0.0057 to 0.0200), nine faults 0.716
+[2026-12-25 00:24:38 JST] INFO noisy: windows of healthy groups reported 0.0221 (0.0095 to 0.0362), nine faults 0.682
+[2026-12-25 00:24:38 JST] INFO repeat: windows of healthy groups reported 0.0387 (0.0115 to 0.0674), nine faults 0.664
+[2026-12-25 00:24:38 JST] INFO P1 windows of healthy groups reported over the network, p1_shrunk, hermes2 minus base, t/t0 = 10000: +0.0023 (-0.0005 to +0.0058), p at most 0.1600, Holm 0.3200
+[2026-12-25 00:24:38 JST] INFO P2 windows of healthy groups reported over the network, p1_shrunk, pcmlike minus base, t/t0 = 10000: +0.0362 (+0.0047 to +0.0698), p at most 0.0200, Holm 0.0600
+[2026-12-25 00:24:38 JST] INFO P3 windows of healthy groups reported over the network, p1_shrunk, together minus base, t/t0 = 10000: +0.0167 (+0.0058 to +0.0285), p at most 0.0100, Holm 0.0600
+[2026-12-25 00:24:38 JST] INFO P4 windows of healthy groups reported over the network, p1_shrunk, bright minus base, t/t0 = 10000: +0.0010 (-0.0018 to +0.0032), p at most 0.4200, Holm 0.4200
+[2026-12-25 00:24:38 JST] INFO P5 windows of healthy groups reported over the network, p1_shrunk, noisy minus base, t/t0 = 10000: +0.0107 (+0.0034 to +0.0187), p at most 0.0100, Holm 0.0600
+[2026-12-25 00:24:38 JST] INFO P6 windows of healthy groups reported over the network, p1_shrunk, repeat minus base, t/t0 = 10000: +0.0272 (+0.0059 to +0.0501), p at most 0.0100, Holm 0.0600
+[2026-12-25 00:24:38 JST] INFO E16.1 run 20261225_0021_smoke finished (212 s)
