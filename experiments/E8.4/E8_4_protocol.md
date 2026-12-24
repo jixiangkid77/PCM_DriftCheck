@@ -42,7 +42,7 @@ Plan: `experiments/E8.4/E8_4_config.py`; code: `experiments/E8.4/E8_4_transient_
     - the check compares the excess trajectory of the 100 rebuilt trials with the trajectory of every trial (2000, or 500 for the column fault);
     - it reads the summary lines of the log with the last point of the smoke run's horizon (256, here 6000);
     - it reads the R0 verdict from the detail line before the verdict line.
-  - With every trial rebuilt (`--n-trials 2000`, `independent_check_all_trials.txt`, 4 minutes) the trajectories agree too, and only the two log items differ.
+  - With every trial rebuilt (`--n-trials 2000`, `independent_check_all_trials_first.txt`, 4 minutes) the trajectories agree too, and only the two log items differ.
   - Read with the last point taken from the line and the verdict line (`experiments/E8.4/independent/log_lines.py`, output in `log_lines.txt`): the 72 summary lines equal `transient.csv` to the printed digits, and R0 reads PASS.
   - The check was corrected in these three points afterwards (it rebuilds every trial, takes the last point from the line and reads the verdict line) and repeated: PASS (`independent_check.txt`).
 - Ratio readout, abrupt fault. Values are the excess rate in the first 16 inferences / the excess rate in [1024, 4096) / the excess alarms over the 6000 inferences of the horizon:
