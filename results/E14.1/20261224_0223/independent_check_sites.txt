@@ -1,0 +1,3 @@
+sites_same_column.csv: 18270 values, 0 differ
+coverage_same_column.csv: 132 rows, largest difference of a value 2.2e-16, of an interval end 4.3e-04
+site detection: PASS (interval ends within 0.01: means of few cases repeat, so ties fall either way)
