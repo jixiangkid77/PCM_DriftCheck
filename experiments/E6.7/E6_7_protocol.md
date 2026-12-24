@@ -1,0 +1,27 @@
+# E6.7 protocol: the rule of E17 in hardware
+
+Plan: `experiments/E6.7/E6_7_config.py`; code: `experiments/E6.7/E6_7_stage_checker.py`; RTL: `rtl/E6.7/window_checker.v`, `rtl/E6.5/input_sum.v`; testbenches: `tb/E6.7/`; independent check: `experiments/E6.7/independent/e67_check.py`. Arrays, inputs, probes, spreads and limits per stage are those of E17 (arm `timed`, `p1_shrunk`, the first 4 chips); datapath, self-test, register faults and synthesis flow those of E6.6.
+
+## Why
+- E6.6 was built for one pair of limits. With limits per stage the sum of squares of the first stage has a limit of 9022 in the units of the checker, past the largest value of its 13-bit register (8191), so this test could never report there.
+- The limit on a single inference of E17 needs a comparator and a register.
+
+## Definitions
+- **Checker** as in E6.6 with: the sum of squares on 14 bits; a third limit, on |z| of one inference (7 bits, all ones: off); the three limits written once per tile; the coefficients a = 2^10 / s (8 bits) and b (10 bits) with 8 fraction bits; the comparison with the limits in a stage of its own, one clock after the sums are written.
+- **B**: integer model on E17's 61 tiles x 4 chips at 1, 10^2 and 10^4 t0, 8000 inferences, against the float rule on the same codes, with the two window sums and with the third limit: healthy groups over the network (stages weighted by their group checks per image) and per stage; data line open, bit 7 at 0, bits 6 and 5 at 1, checksum device stuck, bit 7 inverted in one inference, tiles weighted by the tiles of their layer.
+- **Self-test**: E6.6's six windows, and two in which one residual gives 0.85 and 1.15 times the limit on |z| and the others 0. Every group has to be silent at 0.85 and to report at 1.15.
+- **R**: every bit of every register stuck at 0 and at 1, for an array of the first stage at 10^4 t0; self-test; 200 inferences without an array fault and 200 with bit 6 of a converter stuck at 1 in every group. Harmful: suppresses a report of the good checker (`miss`) or adds one (`false`).
+- **F**: RTL of 8 arrays, two per stage, at 10^4 t0, 600 inferences, every second array with bit 5 of a converter at 1, against the integer model. The 4 groups of a tile of the first stage are driven twice, so that all 8 groups are busy.
+- **S**: yosys and OpenSTA with sky130_fd_sc_hd as in E6.6: E6.1's checker (control), the checker with 8 and with 4 groups, `input_sum`.
+
+## Gates
+- G1: RTL equals its model on every vector. G2: healthy windows reported over the network within 0.1 percentage points of the float rule at every age. G3: setup met at 10 ns by every block.
+
+## Checks
+- R0: (a) the window values of the float rule equal E17's records within their rounding; (b) the control equals E6.1; every code and limit fits its width.
+- R3: the independent check rebuilds registers, windows and self-test of some arrays with a scalar model of its own, simulates the RTL on its own vectors, repeats the register faults and the synthesis, and recomputes every table value. R4: every number in this Record traces to a table, a report or the log.
+
+## Known before the run
+- With 13 bits replaced by 14 and the third comparison in the stage of the sums, the path from the sums to the report missed 10 ns by 0.53 ns; hence the additional stage. On E17's smoke run (18 development tiles, 2 chips) 7 fraction bits of a changed 0.04 to 0.25 % of the healthy windows of the last three stages, 8 fraction bits at most 0.13 %. In the last smoke run the checker has 9120 GE, 492 flip-flops and 2.3 ns of slack.
+
+## Record
