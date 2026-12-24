@@ -9,13 +9,13 @@ Plan: `experiments/E6.7/E6_7_config.py`; code: `experiments/E6.7/E6_7_stage_chec
 ## Definitions
 - **Checker** as in E6.6 with: the sum of squares on 14 bits; a third limit, on |z| of one inference (7 bits, all ones: off); the three limits written once per tile; the coefficients a = 2^10 / s (8 bits) and b (10 bits) with 8 fraction bits; the comparison with the limits in a stage of its own, one clock after the sums are written.
 - **B**: integer model on E17's 61 tiles x 4 chips at 1, 10^2 and 10^4 t0, 8000 inferences, against the float rule on the same codes, with the two window sums and with the third limit: healthy groups over the network (stages weighted by their group checks per image) and per stage; data line open, bit 7 at 0, bits 6 and 5 at 1, checksum device stuck, bit 7 inverted in one inference, tiles weighted by the tiles of their layer.
-- **Self-test**: E6.6's six windows, and two in which one residual gives 0.85 and 1.15 times the limit on |z| and the others 0. Every group has to be silent at 0.85 and to report at 1.15.
+- **Self-test**: E6.6's six windows, and two in which one inference gives 0.85 and 1.15 times the limit on |z| and the others 0. The sum of z over the window, the sum of its squares or the one value has the share 0.85 or 1.15 (0.85^2 and 1.15^2 for the squares) of the limit; z takes the two integers next to the mean value in turn, so that rounding does not add up over the window. Every group has to be silent at 0.85 and to report at 1.15.
 - **R**: every bit of every register stuck at 0 and at 1, for an array of the first stage at 10^4 t0; self-test; 200 inferences without an array fault and 200 with bit 6 of a converter stuck at 1 in every group. Harmful: suppresses a report of the good checker (`miss`) or adds one (`false`).
 - **F**: RTL of 8 arrays, two per stage, at 10^4 t0, 600 inferences, every second array with bit 5 of a converter at 1, against the integer model. The 4 groups of a tile of the first stage are driven twice, so that all 8 groups are busy.
 - **S**: yosys and OpenSTA with sky130_fd_sc_hd as in E6.6: E6.1's checker (control), the checker with 8 and with 4 groups, `input_sum`.
 
 ## Gates
-- G1: RTL equals its model on every vector. G2: healthy windows reported over the network within 0.1 percentage points of the float rule at every age. G3: setup met at 10 ns by every block.
+- G1: RTL equals its model on every vector. G2: healthy windows reported over the network within 0.1 percentage points of the float rule at every age. G3: setup met at 10 ns by every block. G4: every sound group passes the self-test.
 
 ## Checks
 - R0: (a) the window values of the float rule equal E17's records within their rounding; (b) the control equals E6.1; every code and limit fits its width.
@@ -23,6 +23,7 @@ Plan: `experiments/E6.7/E6_7_config.py`; code: `experiments/E6.7/E6_7_stage_chec
 
 ## Known before the run
 - With 13 bits replaced by 14 and the third comparison in the stage of the sums, the path from the sums to the report missed 10 ns by 0.53 ns; hence the additional stage. On E17's smoke run (18 development tiles, 2 chips) 7 fraction bits of a changed 0.04 to 0.25 % of the healthy windows of the last three stages, 8 fraction bits at most 0.13 %. In the last smoke run the checker has 9120 GE, 492 flip-flops and 2.3 ns of slack.
+- The first run, see the Record: the self-test took one constant residual per window and rejected sound groups of the last stage. The second run has the self-test described above and G4; checker, RTL and everything else are unchanged. On E17's smoke run every group passes.
 
 ## Record
 - **First run** `20261225_0705` (frozen at commit 87d9449), 341 s. Outputs in `results/E6.7/20261225_0705/`, log `logs/E6.7/E6.7_20261225_0705.log`; its independent check PASS. G1 to G3 PASS (0 mismatches of 38 400 vectors; largest difference to the float rule without a fault 0.015 points). The self-test, with one constant residual for a whole window as in E6.6, passed in 4757 of the 5088 groups; the other 331, all in the last stage, were rejected without a fault. There 0.85 of the limit on the sum is 2.4 units of z per inference: a constant residual gives 2 or 3 in every inference, and 3 is past the limit.

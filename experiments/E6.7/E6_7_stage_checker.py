@@ -86,21 +86,31 @@ def passed(N, amp, a, b, lim, e):
     return ((np.abs(S) > lim[0]) | (Q > lim[1])).reshape(N.shape), (np.abs(z) > lim[2]).reshape(N.shape)
 
 
+def self_test_values(kind, share, sign, L, e):
+    """The values of z of one window of the self-test, in its units: their sum, the sum of their squares or the one value
+    is the share of the limit, spread over the window so that rounding does not add up."""
+    n, u = np.arange(1, e.window + 1), 2.0 ** e.fz
+    if kind == "mean":
+        return sign * np.diff(np.rint(share * L[0] * e.window * u * n / e.window), prepend=0.0)
+    if kind == "one":
+        return np.rint(sign * share * L[2] * u) * (n == e.window // 2 + 1)
+    goal, z, done = share ** 2 * L[1] * u ** 2, np.zeros(e.window), 0.0
+    m = math.floor(math.sqrt(goal))
+    for i in range(e.window):
+        z[i] = m + (done + (m + 1) ** 2 <= goal * (i + 1))
+        done += z[i] ** 2
+    return z * (1.0 - 2.0 * (np.arange(e.window) % 2))
+
+
 def self_test_residuals(a, b, p_codes, L, e):
     """Residuals of the self-test (windows x inferences x groups) from the registers as written, and the mean input
     code of every window."""
     amp0 = (int(p_codes.sum()) + 64) >> 7
     out, amps = [], []
     for kind, share, sign, _ in SELF_TEST:
-        amp = 2 ** e.wa - 1 - amp0 if kind == "square" else amp0
-        amps.append(amp)
-        level = share * sign * {"mean": L[0], "square": math.sqrt(L[1]), "one": L[2]}[kind]
-        form = np.ones(e.window)
-        if kind == "square":
-            form = 1.0 - 2.0 * (np.arange(e.window) % 2)
-        elif kind == "one":
-            form = (np.arange(e.window) == e.window // 2).astype(float)
-        out.append(np.rint((form[:, None] * level * 2.0 ** (e.fa + e.fz) + amp * b[None]) / a[None]))
+        amps.append(2 ** e.wa - 1 - amp0 if kind == "square" else amp0)
+        z = self_test_values(kind, share, sign, L, e)
+        out.append(np.rint((z[:, None] * 2.0 ** e.fa + amps[-1] * b[None]) / a[None]))
     lim = 2 ** (e.bd + e.logm) - 1
     return np.clip(np.array(out), -lim, lim).astype(np.int64), amps
 
@@ -396,6 +406,7 @@ def main() -> int:
     log.info("G1 (RTL equals the integer model): %s", g1[0] == 0)
     log.info("G2 (healthy windows reported over the network within %.4f of the float rule at every age): %s (largest %.5f)", e.g2_rate, g2 <= e.g2_rate, g2)
     log.info("G3 (setup met at %.0f ns): %s", e.clock_ns, all(v.get("worst_slack_ns", -1.0) >= 0.0 for v in area.values()))
+    log.info("G4 (every sound group passes the self-test): %s", all(bool(res[b][2].all()) for b in range(nb)))
     log.info("%s run %s finished (%.0f s)", EXP, run_dir.name, time.perf_counter() - t0)
     return 0
 

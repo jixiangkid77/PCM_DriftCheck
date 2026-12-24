@@ -146,10 +146,22 @@ def main():
             a0 = (int(pc.sum()) + 64) // 128
             for w, (kind, share, sign, want) in enumerate(P["self_test"]):
                 a1 = 255 - a0 if kind == "square" else a0
-                lev = 1024 * share * sign * (LF[st][0] if kind == "mean" else math.sqrt(LF[st][1]) if kind == "square" else LF[st][2])
+                goal = share * (LF[st][0] * 400 if kind == "mean" else share * LF[st][1] * 1600 if kind == "square" else LF[st][2] * 4)
+                zs, have = [], 0
+                for j in range(100):
+                    if kind == "mean":                                        # running sums as near as possible to the line to the goal
+                        zs.append(int(np.rint(goal * (j + 1) / 100)) - have)
+                        have += zs[-1]
+                    elif kind == "square":                                    # the larger magnitude whenever the line allows it
+                        v = int(math.sqrt(goal / 100))
+                        v += have + (v + 1) ** 2 <= goal / 100 * (j + 1)
+                        have += v * v
+                        zs.append(v if j % 2 == 0 else -v)
+                    else:
+                        zs.append(int(np.rint(goal)) if j == 50 else 0)
+                zs = [sign * v for v in zs]
                 for g in range(A.K):
-                    form = [1.0] * 100 if kind == "mean" else [1.0 - 2 * (j % 2) for j in range(100)] if kind == "square" else [float(j == 50) for j in range(100)]
-                    r = [int(np.rint((y * lev + a1 * cb_[g]) / ca[g])) for y in form]
+                    r = [int(np.rint((v * 256 + a1 * cb_[g]) / ca[g])) for v in zs]
                     two, one = scalar(r, [a1] * 100, ca[g], cb_[g], LI[st])
                     nb[2][0] += 1
                     nb[2][1] += int(((two | one).any() == want) != Z[f"self_test_{b}"][c, i][w, g])
