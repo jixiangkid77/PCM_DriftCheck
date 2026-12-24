@@ -1,0 +1,46 @@
+[2026-12-25 04:09:51 JST] INFO E17.1 run 20261225_0409 starting (smoke=False, 3 rules, 3 decisions, 34 faults, 3 ages)
+[2026-12-25 04:19:59 JST] INFO job dev_6 done (114 s); 8 of 8, 608 s since the start
+[2026-12-25 04:20:04 JST] INFO job cal_8 done (1 s); 10 of 131, 613 s since the start
+[2026-12-25 04:20:10 JST] INFO job cal_19 done (1 s); 20 of 131, 619 s since the start
+[2026-12-25 04:20:17 JST] INFO job cal_29 done (2 s); 30 of 131, 625 s since the start
+[2026-12-25 04:20:25 JST] INFO job cal_39 done (2 s); 40 of 131, 633 s since the start
+[2026-12-25 04:20:32 JST] INFO job cal_49 done (1 s); 50 of 131, 641 s since the start
+[2026-12-25 04:20:40 JST] INFO job cal_59 done (1 s); 60 of 131, 648 s since the start
+[2026-12-25 04:20:47 JST] INFO job cal_69 done (1 s); 70 of 131, 655 s since the start
+[2026-12-25 04:22:30 JST] INFO job ev_8 done (20 s); 80 of 131, 759 s since the start
+[2026-12-25 04:24:09 JST] INFO job ev_19 done (22 s); 90 of 131, 858 s since the start
+[2026-12-25 04:25:36 JST] INFO job ev_29 done (16 s); 100 of 131, 945 s since the start
+[2026-12-25 04:26:50 JST] INFO job ev_39 done (10 s); 110 of 131, 1019 s since the start
+[2026-12-25 04:28:00 JST] INFO job ev_49 done (19 s); 120 of 131, 1088 s since the start
+[2026-12-25 04:29:18 JST] INFO job ev_59 done (23 s); 130 of 131, 1167 s since the start
+[2026-12-25 04:29:28 JST] INFO job ev_60 done (14 s); 131 of 131, 1177 s since the start
+[2026-12-25 04:50:30 JST] INFO R2: tile 0 computed again, every record equal: True
+[2026-12-25 04:50:30 JST] INFO p1_shrunk, short, t/t0 1: healthy groups reported within 1000 inferences 0.0125 (0.0074 to 0.0225)
+[2026-12-25 04:50:30 JST] INFO p1_shrunk, long, t/t0 1: healthy groups reported within 1000 inferences 0.0123 (0.0072 to 0.0275)
+[2026-12-25 04:50:30 JST] INFO p1_shrunk, both, t/t0 1: healthy groups reported within 1000 inferences 0.0110 (0.0067 to 0.0240)
+[2026-12-25 04:50:30 JST] INFO p1_shrunk, short, t/t0 100: healthy groups reported within 1000 inferences 0.0093 (0.0060 to 0.0168)
+[2026-12-25 04:50:30 JST] INFO p1_shrunk, long, t/t0 100: healthy groups reported within 1000 inferences 0.0097 (0.0058 to 0.0220)
+[2026-12-25 04:50:30 JST] INFO p1_shrunk, both, t/t0 100: healthy groups reported within 1000 inferences 0.0076 (0.0053 to 0.0179)
+[2026-12-25 04:50:30 JST] INFO p1_shrunk, short, t/t0 10000: healthy groups reported within 1000 inferences 0.0088 (0.0061 to 0.0146)
+[2026-12-25 04:50:30 JST] INFO p1_shrunk, long, t/t0 10000: healthy groups reported within 1000 inferences 0.0073 (0.0042 to 0.0157)
+[2026-12-25 04:50:30 JST] INFO p1_shrunk, both, t/t0 10000: healthy groups reported within 1000 inferences 0.0073 (0.0048 to 0.0137)
+[2026-12-25 04:50:30 JST] INFO data_line_open, short: 0.481 (0.405 to 0.560)
+[2026-12-25 04:50:30 JST] INFO data_line_open, long: 0.532 (0.449 to 0.635)
+[2026-12-25 04:50:30 JST] INFO data_line_open, both: 0.505 (0.431 to 0.602)
+[2026-12-25 04:50:30 JST] INFO data_dead, short: 0.134 (0.087 to 0.190)
+[2026-12-25 04:50:30 JST] INFO data_dead, long: 0.146 (0.096 to 0.231)
+[2026-12-25 04:50:30 JST] INFO data_dead, both: 0.138 (0.093 to 0.201)
+[2026-12-25 04:50:30 JST] INFO adc_5_1, short: 0.602 (0.514 to 0.699)
+[2026-12-25 04:50:30 JST] INFO adc_5_1, long: 0.743 (0.655 to 0.826)
+[2026-12-25 04:50:30 JST] INFO adc_5_1, both: 0.679 (0.584 to 0.790)
+[2026-12-25 04:50:30 JST] INFO adc_4_1, short: 0.185 (0.119 to 0.274)
+[2026-12-25 04:50:30 JST] INFO adc_4_1, long: 0.232 (0.158 to 0.322)
+[2026-12-25 04:50:30 JST] INFO adc_4_1, both: 0.199 (0.134 to 0.294)
+[2026-12-25 04:50:30 JST] INFO nine, short: 0.700 (0.668 to 0.734)
+[2026-12-25 04:50:30 JST] INFO nine, long: 0.746 (0.718 to 0.778)
+[2026-12-25 04:50:30 JST] INFO nine, both: 0.723 (0.695 to 0.763)
+[2026-12-25 04:50:30 JST] INFO P1 data_line_open reported within 1000 inferences, long minus short, p1_shrunk, t/t0 = 10000: +0.0511 (+0.0151 to +0.1101), p at most 0.0160, Holm 0.0160
+[2026-12-25 04:50:30 JST] INFO P2 adc_5_1 reported within 1000 inferences, long minus short, p1_shrunk, t/t0 = 10000: +0.1409 (+0.0980 to +0.1863), p at most 0.0020, Holm 0.0080
+[2026-12-25 04:50:30 JST] INFO P3 nine reported within 1000 inferences, long minus short, p1_shrunk, t/t0 = 10000: +0.0458 (+0.0308 to +0.0666), p at most 0.0020, Holm 0.0080
+[2026-12-25 04:50:30 JST] INFO P4 nine reported within 1000 inferences, both minus short, p1_shrunk, t/t0 = 10000: +0.0235 (+0.0139 to +0.0443), p at most 0.0020, Holm 0.0080
+[2026-12-25 04:50:30 JST] INFO E17.1 run 20261225_0409 finished (2439 s)

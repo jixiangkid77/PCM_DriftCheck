@@ -1,0 +1,15 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          30 values, 0 differ  ok
+B development chip 0: tile inputs of layer1 in the first 100 images                                    2944000 values, 0 differ [81 changed by rounding] ok
+B development chip 0: tile inputs of layer2 in the first 100 images                                    3573760 values, 0 differ [9354 changed by rounding] ok
+B development chip 0: tile inputs of layer3 in the first 100 images                                    4958464 values, 0 differ [90119 changed by rounding] ok
+B development chip 0: tile inputs of layer4 in the first 100 images                                    2678656 values, 0 differ [182099 changed by rounding] ok
+C development tile 35, chip 7: healthy groups                                                              768 values, 0 differ  ok
+C evaluation tile 0, chip 1: healthy groups                                                               1152 values, 0 differ  ok
+C evaluation tile 0, chip 1: faults                                                                       9792 values, 0 differ  ok
+C evaluation tile 60, chip 7: healthy groups                                                              2304 values, 0 differ  ok
+C evaluation tile 60, chip 7: faults                                                                      9792 values, 0 differ  ok
+D limits.csv                                                                                                96 values, 0 differ  ok
+D rates.csv with its intervals                                                                             405 values, 0 differ  ok
+D detection.csv with its intervals                                                                        2835 values, 0 differ  ok
+D primary.csv: estimates, intervals, p values                                                               20 values, 0 differ  ok
+R3 independent check: PASS (669 s)

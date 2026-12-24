@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"data_line_open reported within 1000 inferences, long minus short, p1_shrunk, t/t0 = 10000",0.05109397743813687,0.015129603887058595,0.11012185378693633,0.016,0.016
+P2,"adc_5_1 reported within 1000 inferences, long minus short, p1_shrunk, t/t0 = 10000",0.1408751819505094,0.09795252762263824,0.1862929558557216,0.002,0.008
+P3,"nine reported within 1000 inferences, long minus short, p1_shrunk, t/t0 = 10000",0.04575676249393501,0.03079510087548273,0.06661488195147647,0.002,0.008
+P4,"nine reported within 1000 inferences, both minus short, p1_shrunk, t/t0 = 10000",0.023460243813682724,0.013924534068027728,0.0442701812295145,0.002,0.008

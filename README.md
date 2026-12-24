@@ -13,7 +13,7 @@ holds the experiments that quantify the failure, derive the replacement rule
 
 ## Repository layout
 
-Every experiment has an id (E1, E1.1, ..., E17), and each top-level directory
+Every experiment has an id (E1, E1.1, ..., E17.1), and each top-level directory
 holds one folder per id, so everything about an experiment is found under the
 same folder name.
 
@@ -106,6 +106,7 @@ git history.
 | [E16](experiments/E16) | [`E16_nonideal.py`](experiments/E16/E16_nonideal.py) | the rule of E15.1 with its limits on arrays and converters that depart from those of the limits: two other device models, cells that did not converge, shared deviations, read noise with other correlations, gain errors, compression and offsets of the converters, temperature changes of 5 to 20 K, and all together | `20261224_1448`: [tables](results/E16/20261224_1448), [log](logs/E16/E16_20261224_1448.log) |
 | [E16.1](experiments/E16.1) | [`E16_1_departures.py`](experiments/E16.1/E16_1_departures.py) | the departures of E16 with the check and the limits per stage of E17, and changed images in use: darker, brighter, noisy, one image all the time | `20261225_0206`: [tables](results/E16.1/20261225_0206), [log](logs/E16.1/E16.1_20261225_0206.log) |
 | [E17](experiments/E17) | [`E17_running_network.py`](experiments/E17/E17_running_network.py) | the check in the running network: tile inputs from the drifting chip, layer gains from a probe read, limits per stage of the network, test inferences right after the probe, and errors of a single inference | `20261224_2358`: [tables](results/E17/20261224_2358), [log](logs/E17/E17_20261224_2358.log) |
+| [E17.1](experiments/E17.1) | [`E17_1_window.py`](experiments/E17.1/E17_1_window.py) | the window of the decision with the check of E17: ten windows of 100 inferences, one of 1000, or both, at the same share of healthy groups reported | `20261225_0409`: [tables](results/E17.1/20261225_0409), [log](logs/E17.1/E17.1_20261225_0409.log) |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
