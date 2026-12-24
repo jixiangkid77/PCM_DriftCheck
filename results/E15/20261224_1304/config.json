@@ -1,0 +1,404 @@
+{
+  "config": {
+    "seed_base": 20261250,
+    "t": [
+      1.0,
+      100.0,
+      10000.0,
+      1000000.0
+    ],
+    "adc_bits_data": 8,
+    "adc_bits_ck": 10,
+    "fs_margin": 1.1,
+    "probe_range": 0.9,
+    "probe_reads": 16,
+    "directions": 4,
+    "n_learn": 512,
+    "n_test": 256,
+    "ridge": 0.01,
+    "cal_runs": [
+      40,
+      100
+    ],
+    "eval_runs": [
+      8,
+      1000
+    ],
+    "design_draws": 16,
+    "fpr0": 0.01,
+    "cusum_k": 0.35,
+    "h_grid": [
+      0.25,
+      400.0,
+      64
+    ],
+    "h_fine": 33,
+    "window": 100,
+    "alpha_window": 0.01,
+    "first_image": 3000,
+    "n_images": 500,
+    "t_primary": 10000.0,
+    "n_boot": 2000,
+    "level": 0.95,
+    "max_draws": 8,
+    "workers": 2
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E15",
+    "resume": null
+  },
+  "generated_jst": "2026-12-24 13:04:57 JST",
+  "runstamp": "20261224_1304",
+  "plan": {
+    "e15": {
+      "seed_base": 20261250,
+      "t": [
+        1.0,
+        100.0,
+        10000.0,
+        1000000.0
+      ],
+      "adc_bits_data": 8,
+      "adc_bits_ck": 10,
+      "fs_margin": 1.1,
+      "probe_range": 0.9,
+      "probe_reads": 16,
+      "directions": 4,
+      "n_learn": 512,
+      "n_test": 256,
+      "ridge": 0.01,
+      "cal_runs": [
+        40,
+        100
+      ],
+      "eval_runs": [
+        8,
+        1000
+      ],
+      "design_draws": 16,
+      "fpr0": 0.01,
+      "cusum_k": 0.35,
+      "h_grid": [
+        0.25,
+        400.0,
+        64
+      ],
+      "h_fine": 33,
+      "window": 100,
+      "alpha_window": 0.01,
+      "first_image": 3000,
+      "n_images": 500,
+      "t_primary": 10000.0,
+      "n_boot": 2000,
+      "level": 0.95,
+      "max_draws": 8,
+      "workers": 2
+    },
+    "e14": {
+      "seed_base": 20261236,
+      "model": "hermes1",
+      "g_min": 0.05,
+      "m": 16,
+      "c": 1,
+      "tile": 128,
+      "act_quantile": 0.999,
+      "dac_bits": 8,
+      "n_cal_img": 500,
+      "n_eval_img": 500,
+      "n_acc_img": 2000,
+      "n_cal": 2000,
+      "n_eval": 2000,
+      "blocks_per_layer": 4,
+      "group8": 8,
+      "acc_seeds": [
+        0,
+        1,
+        2
+      ],
+      "acc_t": [
+        1.0,
+        100.0,
+        10000.0,
+        1000000.0
+      ],
+      "n_deciles": 10,
+      "fpr0": 0.01,
+      "fpr_budget_ucb": 0.015,
+      "n_boot": 2000,
+      "level": 0.95,
+      "batch": 100,
+      "workers": 2,
+      "r2_blocks": 2
+    },
+    "offsets": [
+      "none",
+      "p1",
+      "p4",
+      "rows",
+      "dig",
+      "dig_p1"
+    ],
+    "rules": [
+      [
+        "none_const_mr",
+        "none",
+        "const",
+        "mr",
+        "pool"
+      ],
+      [
+        "none_meas_mr",
+        "none",
+        "meas",
+        "mr",
+        "pool"
+      ],
+      [
+        "p1_const_mr",
+        "p1",
+        "const",
+        "mr",
+        "pool"
+      ],
+      [
+        "p1_meas_mr",
+        "p1",
+        "meas",
+        "mr",
+        "pool"
+      ],
+      [
+        "p4_const_mr",
+        "p4",
+        "const",
+        "mr",
+        "pool"
+      ],
+      [
+        "p4_meas_mr",
+        "p4",
+        "meas",
+        "mr",
+        "pool"
+      ],
+      [
+        "rows_const_mr",
+        "rows",
+        "const",
+        "mr",
+        "pool"
+      ],
+      [
+        "rows_meas_mr",
+        "rows",
+        "meas",
+        "mr",
+        "pool"
+      ],
+      [
+        "dig_const_mr",
+        "dig",
+        "const",
+        "mr",
+        "pool"
+      ],
+      [
+        "dig_meas_mr",
+        "dig",
+        "meas",
+        "mr",
+        "pool"
+      ],
+      [
+        "dig_p1_const_mr",
+        "dig_p1",
+        "const",
+        "mr",
+        "pool"
+      ],
+      [
+        "dig_p1_meas_mr",
+        "dig_p1",
+        "meas",
+        "mr",
+        "pool"
+      ],
+      [
+        "none_const_band",
+        "none",
+        "const",
+        "band",
+        "pool"
+      ],
+      [
+        "none_meas_band",
+        "none",
+        "meas",
+        "band",
+        "pool"
+      ],
+      [
+        "p1_meas_band",
+        "p1",
+        "meas",
+        "band",
+        "pool"
+      ],
+      [
+        "p1_meas_cusum",
+        "p1",
+        "meas",
+        "cusum",
+        "pool"
+      ],
+      [
+        "none_meas_comb",
+        "none",
+        "meas",
+        "comb",
+        "pool"
+      ],
+      [
+        "p1_const_comb",
+        "p1",
+        "const",
+        "comb",
+        "pool"
+      ],
+      [
+        "p1_meas_comb",
+        "p1",
+        "meas",
+        "comb",
+        "pool"
+      ],
+      [
+        "rows_meas_comb",
+        "rows",
+        "meas",
+        "comb",
+        "pool"
+      ],
+      [
+        "p1_law_mr",
+        "p1",
+        "law",
+        "mr",
+        "pool"
+      ],
+      [
+        "none_law_mr",
+        "none",
+        "law",
+        "mr",
+        "pool"
+      ],
+      [
+        "none_const_band_array",
+        "none",
+        "const",
+        "band",
+        "array"
+      ],
+      [
+        "none_law_band_array",
+        "none",
+        "law",
+        "band",
+        "array"
+      ],
+      [
+        "p1_meas_mr_array",
+        "p1",
+        "meas",
+        "mr",
+        "array"
+      ],
+      [
+        "p1_law_comb_array",
+        "p1",
+        "law",
+        "comb",
+        "array"
+      ]
+    ],
+    "reads": [
+      "state",
+      "white"
+    ],
+    "faults": [
+      "data_line_open",
+      "data_pair_open",
+      "data_group8_stuck",
+      "checksum_line_open",
+      "checksum_device_stuck",
+      "adc_7_0",
+      "adc_7_1",
+      "adc_6_0",
+      "adc_6_1",
+      "adc_5_0",
+      "adc_5_1",
+      "adc_4_0",
+      "adc_4_1"
+    ],
+    "sets": [
+      [
+        "dev",
+        "hwa",
+        "e14",
+        "e14",
+        4
+      ],
+      [
+        "held",
+        "hwa",
+        "other",
+        "new",
+        8
+      ],
+      [
+        "plain",
+        "plain",
+        "e14",
+        "new",
+        4
+      ]
+    ],
+    "main": "p1_meas_mr",
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E15/E15_rule_design.py": "5d994f5460d47d50e5dfb28cc22526277a8e92d8b53b7a9478acbbeaf81277ad",
+    "experiments/E15/E15_config.py": "f7c6bbd7ded5a4301dde0193f721a10ca07687add834fec3a214b8f03a31c74e",
+    "experiments/E15/E15_protocol.md": "9cf475cb915feff2b5175d5778275e29c24707eb4a36d979119c11c14aad2f4b",
+    "experiments/E15/independent/e15_check.py": "2edf137b772d58c78b4df5b7aa16396f6671209a233b23771d62f0a623083430",
+    "experiments/E14.1/E14_1_probe_rules.py": "73b3ce07ec17ec555a879939459fa0b5d202a44565e9e60e2aac8793fac7dc21",
+    "experiments/E14.1/E14_1_config.py": "0026df75aa3997c415fab3381b670266e0bd8a5be191ea1cac04c6b4dc757d8b",
+    "experiments/E14.1/independent/e141_check.py": "5cce13c1eca6c181d507aa83e0e630dbef6c15d280470999e71543eb75a00898",
+    "experiments/E14/E14_workload.py": "12846f6ba18288cb3c95cc777515e0d04279b5f8e677b07dedca14999ad5cac8",
+    "experiments/E14/E14_config.py": "10a53290e03cbe39b2e17580e1dc315df0686d23028175d05ce7e9605b6f4ce1",
+    "experiments/E11/E11_false_alarm_control.py": "c33e114f654da9d154629b9985a5cf31b22429b5a2de3151dd44a9d77d164162",
+    "experiments/E11/E11_config.py": "bb2898168d8a9803575dd7b0fc41727be1007413707f0a34f1565484f0cd5c54",
+    "experiments/E10/E10_detection_bound.py": "46db35555e0e195032b35cd46919f28e821e7490cff51cf00cd825ff6d9ede59",
+    "experiments/E10/E10_config.py": "1da24b083b92f6323fd8b9659481d1730d7626f8fc6fd359a7f2786a464162b2",
+    "experiments/E9/E9_measured_statistics.py": "62cf6f7dc047f3b3d4d5305005aa6b283d769d9c107669e0a530e98b563d0bc0",
+    "experiments/E9/E9_config.py": "e2c57350b6831734d10549d33a999fa0ece497261fb31278935b94b00e2bfd5c",
+    "experiments/E3.1/E3_1_backtest_scale.py": "5af0bff681b8a394f49d2bd7286f324390c271f478f160ce4f023edcc41f0e20",
+    "experiments/E3.1/E3_1_config.py": "b75df4477073949455e5ab7f321f733cc6088bcee028b8540507e4859fd9b499",
+    "experiments/E3/E3_config.py": "03685dc4f68f53dd857e912df16c3aac56e392beffd41a7f2368e66845d8f52b",
+    "experiments/E1/E1_config.py": "7eb5d6b42acb23c9adb5e24b499c3bbd2ca34afa4c98a94a6dc54e58d120fef6",
+    "src/pcm_drift/__init__.py": "ebf31db83a4293117786631e51a194a704d21008609cbe1472494e0c5942767a",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "3ab73b10a6b7fb577128c234a24558e41ecb3665862b8d6af3b2e1228307f315",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936",
+    "src/pcm_drift/measured_model.py": "e4ba7874c28f683722ecce7b76b2721775090ec844d348153691dda485451f7e"
+  }
+}

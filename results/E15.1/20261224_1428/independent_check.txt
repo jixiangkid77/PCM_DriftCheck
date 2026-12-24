@@ -1,0 +1,27 @@
+Independent check of E15.1 run 20261224_1428
+A plan: rules, main rule, reads, sets equal the plan file                                          ok
+A plan: parameters equal the plan files                                                            ok
+A hashed inputs of config.json equal the files or a version of them in the history               27 values, 0 differ  ok
+B set dev: DAC codes of the inputs (1717 differ, by 1 step at most; single precision)            457605120 values, 0 differ  ok
+B set fresh: DAC codes of the inputs (2057 differ, by 1 step at most; single precision)          547684352 values, 0 differ  ok
+A 35 of 61 blocks on tiles not used before; used tiles only in layer1.0.conv1, layer1.0.conv2, layer1.1.conv1, layer1.1.conv2, layer2.0.conv1, layer3.0.shortcut, layer4.0.shortcut 61 values, 0 differ  ok
+A records of every block present                                                                 61 values, 0 differ  ok
+B limits from every development array                                                            48 values, 0 differ, worst 0.00e+00  ok
+C limits.csv                                                                                     48 values, 0 differ, worst 0.00e+00  ok
+R0: limits of the spread array against E15's limits.csv                                          16 values, 0 differ, worst 0.00e+00  ok
+B fresh block 2 draw 6: mean squares per group                                                   256 values, 0 differ  ok
+B fresh block 2 draw 6: windows, healthy groups                                                  30720 values, 0 differ  ok
+B fresh block 2 draw 6: windows, faulty groups                                                   99840 values, 0 differ  ok
+B fresh block 30 draw 0: mean squares per group                                                  512 values, 0 differ  ok
+B fresh block 30 draw 0: windows, healthy groups                                                 61440 values, 0 differ  ok
+B fresh block 30 draw 0: windows, faulty groups                                                  99840 values, 0 differ  ok
+B fresh block 58 draw 3: mean squares per group                                                  512 values, 0 differ  ok
+B fresh block 58 draw 3: windows, healthy groups                                                 61440 values, 0 differ  ok
+B fresh block 58 draw 3: windows, faulty groups                                                  99840 values, 0 differ  ok
+A run log: R2 reports equality                                                                   1 values, 0 differ  ok
+C tables: one row per rule, read treatment, age (and fault)                                        ok
+C fpr.csv, detection.csv, nine.csv: every estimate and matched limit                             3168 values, 0 differ, worst 4.23e-16  ok
+C fpr.csv, detection.csv, nine.csv: intervals of the rows drawn and of the primary claims        1682 values, 0 differ, worst 4.19e-15  ok
+C primary.csv: estimates, intervals, p, Holm                                                     20 values, 0 differ, worst 1.12e-14  ok
+C run log: the lines of the primary claims equal primary.csv                                     4 values, 0 differ  ok
+R3 independent check: PASS

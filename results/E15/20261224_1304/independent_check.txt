@@ -1,0 +1,71 @@
+Independent check of E15 run 20261224_1304
+A plan: rules, offsets, reads, faults, sets equal the plan file                                    ok
+A plan: parameters equal the plan file                                                             ok
+A data/E14 files equal E14's frozen SHA-256                                                      5 values, 0 differ  ok
+A hashed inputs of config.json equal the files or a version of them in the history               30 values, 0 differ  ok
+B set dev: DAC codes of the inputs (1717 differ, by 1 step at most; single precision)            457605120 values, 0 differ  ok
+B set held: DAC codes of the inputs (3568 differ, by 1 step at most; single precision)           915210240 values, 0 differ  ok
+B set plain: DAC codes of the inputs (1619 differ, by 1 step at most; single precision)          457605120 values, 0 differ  ok
+A held-out tiles shared with the development set only in layers without others (layer1.0.conv1, layer1.0.conv2, layer1.1.conv1, layer1.1.conv2, layer2.0.conv1, layer3.0.shortcut) 70 values, 0 differ  ok
+A records of every block present                                                                 210 values, 0 differ  ok
+B pooled limits, read noise state: 1984 groups of the development arrays, six limits per offset estimate 36 values, 0 differ  ok
+B pooled limits, read noise white: 1984 groups of the development arrays, six limits per offset estimate 36 values, 0 differ  ok
+C limits.csv                                                                                     72 values, 0 differ, worst 0.00e+00  ok
+B dev block 2 draw 3: scale of the law                                                           8 values, 0 differ  ok
+B dev block 2 draw 3: site                                                                       1 values, 0 differ  ok
+B dev block 2 draw 3: limits of the array                                                        4 values, 0 differ  ok
+B dev block 2 draw 3: windows, calibration                                                       8320 values, 0 differ  ok
+B dev block 2 draw 3: spread measured at the renewal, and in use                                 96 values, 0 differ  ok
+B dev block 2 draw 3: inferences in which a fault changes a code, clipped codes                  112 values, 0 differ  ok
+B dev block 2 draw 3: windows, healthy groups                                                    66560 values, 0 differ  ok
+B dev block 2 draw 3: windows, group with a fault                                                216320 values, 0 differ  ok
+B held block 1 draw 7: scale of the law                                                          8 values, 0 differ  ok
+B held block 1 draw 7: site                                                                      1 values, 0 differ  ok
+B held block 1 draw 7: limits of the array                                                       4 values, 0 differ  ok
+B held block 1 draw 7: windows, calibration                                                      8320 values, 0 differ  ok
+B held block 1 draw 7: spread measured at the renewal, and in use                                96 values, 0 differ  ok
+B held block 1 draw 7: inferences in which a fault changes a code, clipped codes                 112 values, 0 differ  ok
+B held block 1 draw 7: windows, healthy groups                                                   66560 values, 0 differ  ok
+B held block 1 draw 7: windows, group with a fault                                               216320 values, 0 differ  ok
+B held block 20 draw 2: scale of the law                                                         8 values, 0 differ  ok
+B held block 20 draw 2: site                                                                     1 values, 0 differ  ok
+B held block 20 draw 2: limits of the array                                                      4 values, 0 differ  ok
+B held block 20 draw 2: windows, calibration                                                     16640 values, 0 differ  ok
+B held block 20 draw 2: spread measured at the renewal, and in use                               96 values, 0 differ  ok
+B held block 20 draw 2: inferences in which a fault changes a code, clipped codes                112 values, 0 differ  ok
+B held block 20 draw 2: windows, healthy groups                                                  133120 values, 0 differ  ok
+B held block 20 draw 2: windows, group with a fault                                              216320 values, 0 differ  ok
+B held block 40 draw 5: scale of the law                                                         8 values, 0 differ  ok
+B held block 40 draw 5: site                                                                     1 values, 0 differ  ok
+B held block 40 draw 5: limits of the array                                                      4 values, 0 differ  ok
+B held block 40 draw 5: windows, calibration                                                     16640 values, 0 differ  ok
+B held block 40 draw 5: spread measured at the renewal, and in use                               96 values, 0 differ  ok
+B held block 40 draw 5: inferences in which a fault changes a code, clipped codes                112 values, 0 differ  ok
+B held block 40 draw 5: windows, healthy groups                                                  133120 values, 0 differ  ok
+B held block 40 draw 5: windows, group with a fault                                              216320 values, 0 differ  ok
+B plain block 11 draw 0: scale of the law                                                        8 values, 0 differ  ok
+B plain block 11 draw 0: site                                                                    1 values, 0 differ  ok
+B plain block 11 draw 0: limits of the array                                                     4 values, 0 differ  ok
+B plain block 11 draw 0: windows, calibration                                                    8320 values, 0 differ  ok
+B plain block 11 draw 0: spread measured at the renewal, and in use                              96 values, 0 differ  ok
+B plain block 11 draw 0: inferences in which a fault changes a code, clipped codes               112 values, 0 differ  ok
+B plain block 11 draw 0: windows, healthy groups                                                 66560 values, 0 differ  ok
+B plain block 11 draw 0: windows, group with a fault                                             216320 values, 0 differ  ok
+B plain block 50 draw 3: scale of the law                                                        8 values, 0 differ  ok
+B plain block 50 draw 3: site                                                                    1 values, 0 differ  ok
+B plain block 50 draw 3: limits of the array                                                     4 values, 0 differ  ok
+B plain block 50 draw 3: windows, calibration                                                    16640 values, 0 differ  ok
+B plain block 50 draw 3: spread measured at the renewal, and in use                              96 values, 0 differ  ok
+B plain block 50 draw 3: inferences in which a fault changes a code, clipped codes               112 values, 0 differ  ok
+B plain block 50 draw 3: windows, healthy groups                                                 133120 values, 0 differ  ok
+B plain block 50 draw 3: windows, group with a fault                                             216320 values, 0 differ  ok
+A run log: R2 reports equality                                                                   1 values, 0 differ  ok
+C fpr.csv, detection.csv: every estimate, limit and count k                                      19872 values, 0 differ, worst 0.00e+00  ok
+C fpr.csv, detection.csv: intervals of the rows drawn and of the primary claims                  1456 values, 0 differ, worst 3.93e-14  ok
+C groups.csv                                                                                     1408 values, 0 differ, worst 0.00e+00  ok
+C arrays.csv                                                                                     9984 values, 0 differ, worst 0.00e+00  ok
+C spread.csv                                                                                     576 values, 0 differ, worst 0.00e+00  ok
+C cost.csv: products and coefficients of a 128 x 128 tile                                        18 values, 0 differ, worst 0.00e+00  ok
+C primary.csv: estimates, intervals, p, Holm                                                     35 values, 0 differ, worst 1.89e-14  ok
+C run log: the lines of the primary claims equal primary.csv                                     7 values, 0 differ  ok
+R3 independent check: PASS

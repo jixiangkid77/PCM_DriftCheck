@@ -39,5 +39,43 @@ Plan: `experiments/E15/E15_config.py`; code: `experiments/E15/E15_rule_design.py
 - In the same trials (`none`, `p1`, `p4`, `rows`; read noise `state`) `window_rate` with the measured scale was 0.8 to 1.4 % at every age, with single blocks up to 16 %, and with the constant scale 0.3 to 0.6 % at 10^4 t0; the learned rows found the data line open in 0.55 of the windows, with white read noise in 1.00.
 - No trial used the images or tiles of `held` with their seeds, or the network `plain`, except the smoke run of this code, which was read only on `dev`.
 
-## Results
-(after the run)
+## Record
+- Formal run `20261224_1304` (frozen at commit 0bd2435), 4981 s in one segment. Outputs in `results/E15/20261224_1304/`, log `logs/E15/E15_20261224_1304.log`. The smoke run of the code and its check passed.
+- R0, R2 PASS; largest share of clipped codes in a healthy array dev 7.79e-04, held 6.41e-04, plain 1.23e-04. R3 (`e15_check.py`): 69 items agree, PASS (the pooled limits from all 280 development arrays; six arrays rebuilt with every rule, age, read treatment and fault). R4 PASS.
+- Unless noted: set `held` (70 blocks x 8 draws), one read state per occasion, 10^4 t0, detection at a window rate of exactly 1 %; "nine" is the mean over the data line open and the eight converter faults.
+- **Primary claims** (Holm over seven):
+  - P1: with the limits of the development arrays `p1_meas_mr` reports 0.76 % of the windows of healthy groups, -0.24 points from 1 % (-0.45 to +0.12), p 0.167.
+  - P2: data line open 0.262 against 0.062 with `none_const_mr`, +0.200 (+0.162 to +0.245), Holm p 0.004. P3: bit 5 stuck at 1 0.373 against 0.027, +0.346 (+0.281 to +0.402), p 0.009.
+  - P4: the scale measured at the renewal against the one of t0, nine: +0.040 (+0.029 to +0.059), p 0.004. P5: the two sums of a window against the band with the CUSUM and a count: +0.009 (+0.001 to +0.013), p 0.115; the simpler decision detects no less.
+  - P6: learned rows against one probe, nine: +0.177 (+0.151 to +0.197), p 0.009. P7: the measured scale against the one from the device model, windows reported: -0.06 points (-0.13 to 0.00), p 0.115.
+- **Windows of healthy groups reported with the limits of t0**, t0, 10^2, 10^4, 10^6 t0 (%):
+
+| rule | `held` | `held`, read noise white | `plain` |
+|---|---|---|---|
+| `none_const_mr` | 0.37, 0.31, 0.81, 1.34 | 0.48, 0.40, 1.07, 1.86 | 0.37, 0.03, 0.01, 0.00 |
+| `none_meas_mr` | 0.37, 0.61, 0.83, 0.83 | 0.48, 0.69, 1.15, 1.37 | 0.37, 0.28, 0.29, 0.38 |
+| `p1_const_mr` | 0.70, 0.35, 0.28, 0.28 | 0.64, 0.27, 0.37, 0.55 | 0.51, 0.09, 0.03, 0.01 |
+| `p1_meas_mr` | 0.70, 0.79, 0.76, 0.76 | 0.64, 0.72, 1.03, 1.24 | 0.51, 0.41, 0.50, 0.48 |
+| `p1_law_mr` | 0.70, 0.91, 0.82, 0.85 | 0.64, 0.78, 1.12, 1.44 | 0.51, 0.56, 0.64, 0.67 |
+| `rows_meas_mr` | 0.68, 0.67, 0.65, 0.56 | 0.74, 2.13, 1.30, 0.94 | 0.63, 0.45, 0.70, 0.51 |
+| `p1_law_comb_array` (E14.1's rule, limits of each array) | 1.18, 1.62, 1.67, 1.85 | 0.80, 1.03, 1.58, 2.06 | 1.00, 1.17, 1.22, 1.43 |
+| `none_law_band_array` (the band, limits of each array) | 1.17, 1.92, 2.59, 2.88 | 1.03, 1.96, 2.84, 3.26 | 0.96, 1.27, 1.39, 1.93 |
+
+  A scale kept from t0 leaves its operating point in either direction: it rises to 1.34 % on one network and falls to 0 on the other. Limits from the 40 calibration windows of a single array are worse than pooled ones: `p1_meas_mr_array` reports 2.6 to 3.4 %. The average hides blocks: with `p1_meas_mr` the largest block is at 10.6 %.
+- **Detection** (nine; data line open; bit 7 at 0; bit 6 at 1; bit 5 at 1; checksum device stuck):
+
+| offset, `meas_mr` | nine | line | bit 7 | bit 6 | bit 5 | checksum device | products per inference of a tile |
+|---|---|---|---|---|---|---|---|
+| `none`, scale of t0 | 0.360 | 0.062 | 0.938 | 0.364 | 0.027 | 0.299 | 0 |
+| `none` | 0.437 | 0.095 | 0.958 | 0.583 | 0.074 | 0.490 | 0 |
+| `p1` | 0.561 | 0.262 | 0.980 | 0.840 | 0.373 | 0.635 | 8 |
+| `p4` | 0.599 | 0.301 | 0.983 | 0.871 | 0.464 | 0.699 | 544 |
+| `rows` | 0.738 | 0.546 | 0.987 | 0.931 | 0.772 | 0.826 | 1024 |
+| `dig` | 0.716 | 0.517 | 0.987 | 0.926 | 0.781 | no checksum column | 1024 |
+| `dig_p1` | 0.799 | 0.659 | 0.989 | 0.949 | 0.874 | no checksum column | 1032 |
+
+  Where 6.3 % of the products of the tile are acceptable in digital, the checksum formed in digital with one probe detects most, and needs no checksum columns. With read noise new in every inference the learned rows find nearly everything (nine 0.966, line 0.993), `p1` 0.625 and 0.429.
+- The other network (`plain`): nine 0.276 (`none_const_mr`), 0.360 (`p1`), 0.564 (`rows`), 0.748 (`dig_p1`); every rule detects less there.
+- **Spread over the arrays** (`arrays.csv`): the data line open is found in at most 5 % of the windows in 47 % of the arrays with `p1` (85 % with `none_const_mr`, 23 % with `rows`) and in at least 95 % in 11 %; weighted by the tiles of the network its mean is 0.098 instead of 0.262, since most tiles lie in layer4. Bit 6 at 1: median 0.988, 63 % of the arrays above 95 %.
+- **Spread over the groups** (`groups.csv`, single alarms, `p1_meas_comb`, nominal rate 1 %, measured 0.98 to 1.00 % at every age): 0.3 % of the groups never alarm, 10.3 % are above 2 % and 0.03 % above 10 % (largest 12.9 %); for the constant band without a probe 18.8 % never alarm and the largest is at 42.5 %.
+- Records (`records/*.npz`) are not in the history; they are attached to the releases of this repository.

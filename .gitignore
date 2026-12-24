@@ -54,3 +54,7 @@ data/E14/
 
 # E6.3 vector files (release assets)
 results/E6.3/*/rtl/*.hex
+
+# intermediate files of a run
+results/**/partial/*.npy
+results/**/partial/*.done

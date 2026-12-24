@@ -1,0 +1,7 @@
+offset,products_per_inference,share_of_tile_products,coefficients,input_sum,probe_reads_per_renewal,fault_free_inferences_per_renewal,checksum_columns
+none,0,0.0,0,0,0,256,8
+p1,8,0.00048828125,8,1,1,256,8
+p4,544,0.033203125,544,0,8,256,8
+rows,1024,0.0625,1024,0,0,768,8
+dig,1024,0.0625,1024,0,1,256,0
+dig_p1,1032,0.06298828125,1032,1,1,256,0
