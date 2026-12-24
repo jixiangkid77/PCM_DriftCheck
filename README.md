@@ -13,7 +13,7 @@ holds the experiments that quantify the failure, derive the replacement rule
 
 ## Repository layout
 
-Every experiment has an id (E1, E1.1, ..., E15), and each top-level directory
+Every experiment has an id (E1, E1.1, ..., E15.1), and each top-level directory
 holds one folder per id, so everything about an experiment is found under the
 same folder name.
 
@@ -94,6 +94,7 @@ git history.
 | [E14](experiments/E14) | [`E14_workload.py`](experiments/E14/E14_workload.py) | the band on 70 blocks of a ResNet-18 trained on CIFAR-10 (conventionally, and retrained with forward noise and per-layer clipping), with the network's own activations as inputs; E11's rho(t) against rho(t) from the block's own weights; faults of one group per block and faults in every tile, against the accuracy cost of the device noise | `20261221_0007`: [tables](results/E14/20261221_0007), [log](logs/E14/E14_20261221_0007.log) |
 | [E14.1](experiments/E14.1) | [`E14_1_probe_rules.py`](experiments/E14.1/E14_1_probe_rules.py) | the residual corrected by a probe input, checked by the band and by a CUSUM, on 560 arrays of the retrained network (E14's blocks, eight device draws each) with 8-bit data and 10-bit checksum columns and activations in their order of arrival; open bit lines and stuck ADC bits, detection against the accuracy cost of the same faults in every tile and one at a time | `20261224_0223`: [tables](results/E14.1/20261224_0223), [log](logs/E14.1/E14.1_20261224_0223.log) |
 | [E15](experiments/E15) | [`E15_rule_design.py`](experiments/E15/E15_rule_design.py) | what the check should subtract from the residual (nothing, one probe, four probes, an offset learned from normal inferences, a checksum formed in digital), how it should follow the spread (constant, measured at the renewal, device model) and how it should decide (band, CUSUM, sums of a window), with limits from development arrays only, on tiles, images and a network that no earlier experiment used | in progress |
+| [E15.1](experiments/E15.1) | [`E15_1_group_spread.py`](experiments/E15.1/E15_1_group_spread.py) | E15's rule with the spread of the statistic measured per group instead of for the whole array, on tiles, device draws and images that E15 did not use | in progress |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
