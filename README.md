@@ -153,7 +153,7 @@ network weights and the test set of E14 to E16 in `data/E14/`. A check reads the
 tables and records of its run:
 
 ```bash
-python experiments/E9.3/independent/e93_check.py --run results/E9.3/20261224_0231
+python experiments/E3.3/independent/e33_check.py --run results/E3.3/20261224_0328
 ```
 
 The checks of the runs on the trained network from E14.1 on, and of E6.5, E6.6,
