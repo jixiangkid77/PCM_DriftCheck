@@ -1,0 +1,25 @@
+Independent check of E12.2 run 20261224_1654
+A plan: policies, faults, bursts, limits equal the plan file                                       ok
+A plan: parameters equal the plan files                                                            ok
+A hashed inputs of config.json equal the files or a version of them in the history               33 values, 0 differ  ok
+B set dev: DAC codes of the inputs (1717 differ, by 1 step at most; single precision)            457605120 values, 0 differ  ok
+B set fresh: DAC codes of the inputs (2057 differ, by 1 step at most; single precision)          547684352 values, 0 differ  ok
+A records of every job present                                                                   131 values, 0 differ  ok
+B tolerances from every development array                                                        3 values, 0 differ, worst 7.96e-16  ok
+B block 7 draw 1: no fault: reports, confirmations, first confirmation                           288 values, 0 differ  ok
+B block 7 draw 1: faults: first confirmation                                                     384 values, 0 differ  ok
+B block 7 draw 1: bursts confirmed                                                               3072 values, 0 differ  ok
+B block 38 draw 3: no fault: reports, confirmations, first confirmation                          576 values, 0 differ  ok
+B block 38 draw 3: faults: first confirmation                                                    384 values, 0 differ  ok
+B block 38 draw 3: bursts confirmed                                                              3072 values, 0 differ  ok
+B block 57 draw 0: no fault: reports, confirmations, first confirmation                          576 values, 0 differ  ok
+B block 57 draw 0: faults: first confirmation                                                    384 values, 0 differ  ok
+B block 57 draw 0: bursts confirmed                                                              3072 values, 0 differ  ok
+A run log: R2 reports equality                                                                   1 values, 0 differ  ok
+C healthy.csv                                                                                    312 values, 0 differ, worst 1.52e-14  ok
+C found.csv: shares and intervals                                                                3456 values, 0 differ, worst 1.73e-13  ok
+C found.csv: median times                                                                        384 values, 0 differ  ok
+C bursts.csv                                                                                     1152 values, 0 differ, worst 4.36e-15  ok
+C primary.csv: estimates, intervals, p, Holm                                                     30 values, 0 differ, worst 3.79e-14  ok
+C run log: the lines of the primary claims equal primary.csv                                     6 values, 0 differ  ok
+R3 independent check: PASS
