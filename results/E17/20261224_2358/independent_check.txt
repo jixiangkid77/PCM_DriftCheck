@@ -1,0 +1,27 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          31 values, 0 differ  ok
+B chip 0, t/t0 10000: gains of the layers                                                                   21 values, 0 differ  ok
+B chip 0, t/t0 10000: predictions of the first images                                                      100 values, 0 differ  ok
+B chip 0, t/t0 10000: tile inputs of layer1 at the positions in these images                           4096000 values, 0 differ [159 changed by rounding, 3.9e-05] ok
+B chip 0, t/t0 10000: tile inputs of layer2 at the positions in these images                           1536000 values, 0 differ [473 changed by rounding, 3.1e-04] ok
+B chip 0, t/t0 10000: tile inputs of layer3 at the positions in these images                           3730944 values, 0 differ [48749 changed by rounding, 1.3e-02] ok
+B chip 0, t/t0 10000: tile inputs of layer4 at the positions in these images                           3598464 values, 0 differ [244462 changed by rounding, 6.8e-02] ok
+C tile 0, chip 7: healthy windows, every arm, rule and age                                               69120 values, 0 differ  ok
+C tile 0, chip 7: faulty group, every arm, rule, age and fault                                          224640 values, 0 differ  ok
+C tile 30, chip 0: healthy windows, every arm, rule and age                                             138240 values, 0 differ  ok
+C tile 30, chip 0: faulty group, every arm, rule, age and fault                                         224640 values, 0 differ  ok
+C tile 60, chip 1: healthy windows, every arm, rule and age                                             138240 values, 0 differ  ok
+C tile 60, chip 1: faulty group, every arm, rule, age and fault                                         224640 values, 0 differ  ok
+C development tile 23, chip 1: window statistics at t0                                                   17280 values, 0 differ  ok
+D limits.csv                                                                                               270 values, 0 differ  ok
+D rates.csv: windows of healthy groups reported, per stage and over the network                            760 values, 0 differ  ok
+D load.csv                                                                                                 304 values, 0 differ  ok
+D detection.csv                                                                                          10608 values, 0 differ  ok
+D nine.csv                                                                                                  96 values, 0 differ  ok
+D accuracy.csv with its intervals                                                                           40 values, 0 differ  ok
+D P1: +0.2123 (+0.1685 to +0.2545) from 1000 replicates, table +0.2123 (+0.1685 to +0.2545) ok
+D P2: -0.0029 (-0.0049 to +0.0009) from 200 replicates, table -0.0029 (-0.0048 to +0.0004) ok
+D P3: -0.0010 (-0.0024 to -0.0002) from 200 replicates, table -0.0010 (-0.0023 to -0.0000) ok
+D P4: +0.3112 (+0.2442 to +0.4010) from 200 replicates, table +0.3112 (+0.2442 to +0.3910) ok
+D P5: +0.2035 (+0.1881 to +0.2199) from 60 replicates, table +0.2035 (+0.1824 to +0.2225) ok
+D P6: +0.2086 (+0.1871 to +0.2233) from 60 replicates, table +0.2086 (+0.1919 to +0.2268) ok
+R3 independent check: PASS (446 s)

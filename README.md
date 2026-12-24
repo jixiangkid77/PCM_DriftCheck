@@ -13,7 +13,7 @@ holds the experiments that quantify the failure, derive the replacement rule
 
 ## Repository layout
 
-Every experiment has an id (E1, E1.1, ..., E16), and each top-level directory
+Every experiment has an id (E1, E1.1, ..., E17), and each top-level directory
 holds one folder per id, so everything about an experiment is found under the
 same folder name.
 
@@ -101,6 +101,7 @@ git history.
 | [E15](experiments/E15) | [`E15_rule_design.py`](experiments/E15/E15_rule_design.py) | what the check should subtract from the residual (nothing, one probe, four probes, an offset learned from normal inferences, a checksum formed in digital), how it should follow the spread (constant, measured at the renewal, device model) and how it should decide (band, CUSUM, sums of a window), with limits from development arrays only, on tiles, images and a network that no earlier experiment used | `20261224_1304`: [tables](results/E15/20261224_1304), [log](logs/E15/E15_20261224_1304.log) |
 | [E15.1](experiments/E15.1) | [`E15_1_group_spread.py`](experiments/E15.1/E15_1_group_spread.py) | E15's rule with the spread of the statistic measured per group instead of for the whole array, on tiles, device draws and images that E15 did not use | `20261224_1428`: [tables](results/E15.1/20261224_1428), [log](logs/E15.1/E15.1_20261224_1428.log) |
 | [E16](experiments/E16) | [`E16_nonideal.py`](experiments/E16/E16_nonideal.py) | the rule of E15.1 with its limits on arrays and converters that depart from those of the limits: two other device models, cells that did not converge, shared deviations, read noise with other correlations, gain errors, compression and offsets of the converters, temperature changes of 5 to 20 K, and all together | `20261224_1448`: [tables](results/E16/20261224_1448), [log](logs/E16/E16_20261224_1448.log) |
+| [E17](experiments/E17) | [`E17_running_network.py`](experiments/E17/E17_running_network.py) | the check in the running network: tile inputs from the drifting chip, layer gains from a probe read, limits per stage of the network, test inferences right after the probe, and errors of a single inference | `20261224_2358`: [tables](results/E17/20261224_2358), [log](logs/E17/E17_20261224_2358.log) |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
@@ -149,7 +150,7 @@ The header of each later script (E1.1, E2.1, E3.1 and on) gives its commands,
 with `--smoke` for a short pipeline check where there is one. What a script
 reads from earlier runs is in the release `run-records`, whose text says where
 each archive unpacks: per-array records in `results/<id>/<run>/records/`, the
-network weights and the test set of E14 to E16 in `data/E14/`. A check reads the
+network weights and the test set of E14 to E17 in `data/E14/`. A check reads the
 tables and records of its run:
 
 ```bash
@@ -158,7 +159,7 @@ python experiments/E3.3/independent/e33_check.py --run results/E3.3/20261224_032
 
 The checks of the runs on the trained network from E14.1 on, and of E6.5, E6.6,
 E12.1 and E12.2, also read the 8-bit input codes of the run
-(`results/<id>/<run>/partial/prep*.npz`), which are in the release too: codes
+(`results/<id>/<run>/partial/*.npz`), which are in the release too: codes
 computed again can differ by one step where an activation lies on a rounding
 limit, and the check then reports differences.
 

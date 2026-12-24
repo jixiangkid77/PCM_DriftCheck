@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"accuracy, gain of the probe minus gain of the summed current, t/t0 = 10000",0.21225000000000005,0.16849999999999998,0.25451875,0.002,0.012
+P2,"windows of healthy groups reported over the network, p1_shrunk, limits per stage, minus 0.01, t/t0 = 10000",-0.0028679051334877335,-0.00481375253870482,0.00035876655415301666,0.086,0.086
+P3,"the same, inputs from the chip minus inputs from the network without devices, t/t0 = 10000",-0.0009876884895717985,-0.0022997676311793465,-4.4710872322172094e-05,0.042,0.084
+P4,"data line open by tiles, p1_shrunk, limits per stage minus one pair, t/t0 = 10000",0.3111933679039301,0.24419000901729163,0.39098050259237976,0.002,0.012
+P5,"nine faults by tiles at 1 % of the healthy windows of every stage, p1_shrunk minus none_const, t/t0 = 10000",0.20352895540190852,0.1824439179173753,0.22245316618662828,0.002,0.012
+P6,"the same, dig_p1_shrunk minus p1_shrunk, t/t0 = 10000",0.20861358765971216,0.19191776640554364,0.2267879228399815,0.002,0.012
