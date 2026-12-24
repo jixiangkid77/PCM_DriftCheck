@@ -13,7 +13,7 @@ holds the experiments that quantify the failure, derive the replacement rule
 
 ## Repository layout
 
-Every experiment has an id (E1, E1.1, ..., E15.1), and each top-level directory
+Every experiment has an id (E1, E1.1, ..., E16), and each top-level directory
 holds one folder per id, so everything about an experiment is found under the
 same folder name.
 
@@ -93,8 +93,10 @@ git history.
 | [E13.1](experiments/E13.1) | [`E13_1_probe_correlated.py`](experiments/E13.1/E13_1_probe_correlated.py) | the probe-corrected rules under E13's shared deviations when the shared fraction is not known: scale over the age from the law for independent devices, or measured on 256 test inputs; false-alarm rate and window power | `20261224_0303`: [tables](results/E13.1/20261224_0303), [log](logs/E13.1/E13.1_20261224_0303.log) |
 | [E14](experiments/E14) | [`E14_workload.py`](experiments/E14/E14_workload.py) | the band on 70 blocks of a ResNet-18 trained on CIFAR-10 (conventionally, and retrained with forward noise and per-layer clipping), with the network's own activations as inputs; E11's rho(t) against rho(t) from the block's own weights; faults of one group per block and faults in every tile, against the accuracy cost of the device noise | `20261221_0007`: [tables](results/E14/20261221_0007), [log](logs/E14/E14_20261221_0007.log) |
 | [E14.1](experiments/E14.1) | [`E14_1_probe_rules.py`](experiments/E14.1/E14_1_probe_rules.py) | the residual corrected by a probe input, checked by the band and by a CUSUM, on 560 arrays of the retrained network (E14's blocks, eight device draws each) with 8-bit data and 10-bit checksum columns and activations in their order of arrival; open bit lines and stuck ADC bits, detection against the accuracy cost of the same faults in every tile and one at a time | `20261224_0223`: [tables](results/E14.1/20261224_0223), [log](logs/E14.1/E14.1_20261224_0223.log) |
+| [E14.2](experiments/E14.2) | [`E14_2_faults.py`](experiments/E14.2/E14_2_faults.py) | 34 fault classes of data and checksum columns, converters and rows with the rule of E15.1: found in use, found by comparing a renewal of the probe with the one before, and after a renewal that took place with the fault; accuracy with one fault in every tile | in progress |
 | [E15](experiments/E15) | [`E15_rule_design.py`](experiments/E15/E15_rule_design.py) | what the check should subtract from the residual (nothing, one probe, four probes, an offset learned from normal inferences, a checksum formed in digital), how it should follow the spread (constant, measured at the renewal, device model) and how it should decide (band, CUSUM, sums of a window), with limits from development arrays only, on tiles, images and a network that no earlier experiment used | in progress |
 | [E15.1](experiments/E15.1) | [`E15_1_group_spread.py`](experiments/E15.1/E15_1_group_spread.py) | E15's rule with the spread of the statistic measured per group instead of for the whole array, on tiles, device draws and images that E15 did not use | in progress |
+| [E16](experiments/E16) | [`E16_nonideal.py`](experiments/E16/E16_nonideal.py) | the rule of E15.1 with its limits on arrays and converters that depart from those of the limits: two other device models, cells that did not converge, shared deviations, read noise with other correlations, gain errors, compression and offsets of the converters, temperature changes of 5 to 20 K, and all together | in progress |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
