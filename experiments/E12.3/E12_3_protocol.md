@@ -28,3 +28,36 @@ Plan: `experiments/E12.3/E12_3_config.py`; code: `experiments/E12.3/E12_3_confir
 - A smoke run on E17's smoke run (18 development tiles, one chip with faults, two ages, a second check after 500 inferences): healthy groups per image at 10^4 t0 reported 50, caught 3.5, declared 0.4 with `online_p1`. Within 1000 inferences `bits_100` caught 0.89 to 0.96 of the stuck bits, dead columns and open lines, `online_p1` 0.98 to 1.00 of the bits 7 and 6 and of the open lines, 0.54 of the dead columns and 0.44 and 0.78 of the bit 4 faults; within 100 inferences 0 to 0.21 against 0.78 to 1.00 for the bits 7 and 6.
 
 ## Record
+- Formal run `20261225_0145` (frozen at commit 92dbe45), 1234 s in one segment. Outputs in `results/E12.3/20261225_0145/`, log `logs/E12.3/E12.3_20261225_0145.log`. The smoke run of the code and its check passed.
+- R2 PASS. R3 (`e123_check.py`): every item agrees, PASS. R4 PASS.
+- **Primary claims** (10^4 t0; Holm over six; p at most): P1 +0.640 (0.542 to 0.739), p 0.012. P2 +0.705 (0.617 to 0.791), p 0.012. P3 -0.013 (-0.110 to +0.077), p 0.79: no difference found. P4 +0.719 (0.656 to 0.781), p 0.012. P5 -1.08 healthy groups per image (-1.77 to -0.50), p 0.012. P6 -0.114 (-0.218 to -0.017), p 0.040.
+
+| healthy groups per image, 10^4 t0 | products per inference and group | reported | caught | declared (upper end of the interval) |
+|---|---|---|---|---|
+| `online_p1` | 4.39 | 22.7 | 1.08 | 0.006 (0.019) |
+| `online_dig` | 133.2 | 36.3 | 0.51 | 0.013 (0.032) |
+| `periodic` | 4.70 | 0.98 | 0.16 | 0.006 (0.019) |
+| `probe` | 0.05 | 0.84 | 0 | 0 |
+| `bits_1000` | 0.18 | 2.99 | 0 | 0 |
+| `bits_100` | 0.97 | 15.8 | 0.03 | 0 |
+| `probe+bits` | 1.02 | 16.7 | 0.03 | 0 |
+| `online_p1+probe` | 4.44 | 23.5 | 1.08 | 0.006 (0.019) |
+
+- At t0 and 10^2 t0 `online_p1` reports 27.6 and 27.3 healthy groups per image, catches 0.49 and 0.73 and declares 0 and 0.007. The second check, 1000 inferences later, removes all but one in 170 of the groups that pass the first at 10^4 t0.
+- **Faults that last** (10^4 t0; caught within 100, 1000, 6000 inferences; declared):
+
+| fault | `online_p1` | `online_dig` | `periodic` | `bits_100` | `probe+bits` | `online_p1+probe` |
+|---|---|---|---|---|---|---|
+| data line open | 0.21, 0.78, 0.89; 0.86 | 0.65, 0.96, 0.98; 0.97 | 0.05, 0.56, 0.90; 0.81 | 0.01, 0.89, 0.97; 0.95 | 0.07, 0.97, 1.00; 0.98 | 0.26, 0.92, 0.99; 0.95 |
+| data column gives 0 | 0.05, 0.26, 0.50; 0.39 | 0.37, 0.87, 0.96; 0.94 | 0.02, 0.30, 0.80; 0.65 | 0.02, 0.97, 0.98; 0.97 | 0.03, 0.99, 0.99; 0.99 | 0.06, 0.48, 0.69; 0.58 |
+| bit 7 at 0 | 0.99, 1.00, 1.00; 1.00 | 0.99, 1.00, 1.00; 1.00 | 0.07, 0.79, 0.99; 0.98 | 0.02, 0.94, 0.96; 0.96 | 0.07, 0.98, 0.99; 0.99 | 0.99, 1.00, 1.00; 1.00 |
+| bit 6 at 1 | 0.73, 0.99, 1.00; 0.99 | 0.93, 1.00, 1.00; 1.00 | 0.09, 0.60, 0.98; 0.90 | 0.03, 0.94, 0.95; 0.95 | 0.04, 0.96, 0.97; 0.97 | 0.73, 0.99, 1.00; 0.99 |
+| bit 5 at 1 | 0.31, 0.74, 0.91; 0.90 | 0.81, 0.99, 1.00; 1.00 | 0.10, 0.63, 0.98; 0.94 | 0.03, 0.95, 0.96; 0.96 | 0.06, 0.96, 0.98; 0.97 | 0.33, 0.83, 0.98; 0.94 |
+| bit 4 at 1 | 0.02, 0.30, 0.49; 0.40 | 0.34, 0.87, 0.96; 0.93 | 0.06, 0.48, 0.87; 0.79 | 0.01, 0.97, 0.97; 0.97 | 0.02, 0.97, 0.98; 0.97 | 0.02, 0.43, 0.58; 0.53 |
+| eight data devices stuck | 0.00, 0.03, 0.17; 0.04 | 0.10, 0.50, 0.79; 0.31 | 0.00, 0.05, 0.18; 0.05 | 0.00, 0.01, 0.02; 0.00 | 0.00, 0.01, 0.07; 0.02 | 0.00, 0.03, 0.20; 0.06 |
+| checksum line open | 0.73, 0.92, 0.96; 0.85 | 0.01, 0.04, 0.13; 0.13 | 0.05, 0.39, 0.71; 0.60 | 0.01, 0.03, 0.14; 0.09 | 0.04, 0.48, 0.85; 0.70 | 0.73, 0.92, 0.96; 0.85 |
+
+- **Faults present for 50, 100, 200, 500 inferences** (10^4 t0; caught while present): bit 6 at 1 `online_p1` 0.51, 0.77, 0.89, 0.97, `online_dig` 0.86, 0.93, 0.98, 0.99, `periodic` 0.03, 0.09, 0.16, 0.38, `bits_100` 0.00, 0.03, 0.77, 0.93; bit 5 at 1 `online_p1` 0.10, 0.27, 0.50, 0.66, `bits_100` 0.00, 0.02, 0.78, 0.94; data line open `online_p1` 0.05, 0.22, 0.46, 0.64, `online_dig` 0.35, 0.62, 0.79, 0.90, `bits_100` 0.00, 0.01, 0.66, 0.87.
+- **Reading**. Within about 100 inferences the analog checksum with one probe finds bits 7 and 6 of a converter and the faults of its own line, which nothing cheaper does; a check at regular intervals with a period of 441 inferences can catch at most about a fifth of the faults within 100 inferences. From about 200 inferences on a monitor of the converter bits with a window of 100 and a probe read every 1000 inferences finds as many or more of the data faults with a quarter of the products. It does not replace the checksum for faults of the checksum line. The checksum formed in digital finds the most in every class of data faults for 30 times the products of `online_p1`, 6.5 % of the group's own products.
+- Products are digital multiplications only; checksum columns, their converters, the checker and the monitor are hardware apart (E6.5, E6.6).
+- Records (`records/*.npz`) are not in the history; they are attached to the releases of this repository.

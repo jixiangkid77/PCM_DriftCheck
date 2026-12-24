@@ -1,0 +1,31 @@
+[2026-12-25 01:45:44 JST] INFO E12.3 run 20261225_0145 starting (smoke=False, 8 policies, 16 faults, 3 ages)
+[2026-12-25 01:47:02 JST] INFO job dev_9 done (3 s); 10 of 70, 79 s since the start
+[2026-12-25 01:47:12 JST] INFO job dev_19 done (3 s); 20 of 70, 89 s since the start
+[2026-12-25 01:47:24 JST] INFO job dev_29 done (2 s); 30 of 70, 100 s since the start
+[2026-12-25 01:47:36 JST] INFO job dev_39 done (3 s); 40 of 70, 113 s since the start
+[2026-12-25 01:47:50 JST] INFO job dev_49 done (3 s); 50 of 70, 127 s since the start
+[2026-12-25 01:48:07 JST] INFO job dev_59 done (3 s); 60 of 70, 143 s since the start
+[2026-12-25 01:48:21 JST] INFO job dev_69 done (2 s); 70 of 70, 157 s since the start
+[2026-12-25 01:51:44 JST] INFO job tile_9 done (31 s); 10 of 61, 360 s since the start
+[2026-12-25 01:54:41 JST] INFO job tile_19 done (35 s); 20 of 61, 538 s since the start
+[2026-12-25 01:57:28 JST] INFO job tile_29 done (28 s); 30 of 61, 704 s since the start
+[2026-12-25 02:00:09 JST] INFO job tile_39 done (33 s); 40 of 61, 865 s since the start
+[2026-12-25 02:03:02 JST] INFO job tile_49 done (31 s); 50 of 61, 1039 s since the start
+[2026-12-25 02:05:31 JST] INFO job tile_59 done (52 s); 60 of 61, 1187 s since the start
+[2026-12-25 02:05:48 JST] INFO job tile_60 done (30 s); 61 of 61, 1204 s since the start
+[2026-12-25 02:06:18 JST] INFO R2: tile 0 computed again, every record equal: True
+[2026-12-25 02:06:18 JST] INFO online_p1: 4.39 products per inference and group; healthy groups per image reported 22.70, caught 1.084, declared 0.006
+[2026-12-25 02:06:18 JST] INFO online_dig: 133.22 products per inference and group; healthy groups per image reported 36.35, caught 0.512, declared 0.013
+[2026-12-25 02:06:18 JST] INFO periodic: 4.70 products per inference and group; healthy groups per image reported 0.98, caught 0.164, declared 0.006
+[2026-12-25 02:06:18 JST] INFO probe: 0.05 products per inference and group; healthy groups per image reported 0.84, caught 0.000, declared 0.000
+[2026-12-25 02:06:18 JST] INFO bits_1000: 0.18 products per inference and group; healthy groups per image reported 2.99, caught 0.000, declared 0.000
+[2026-12-25 02:06:18 JST] INFO bits_100: 0.97 products per inference and group; healthy groups per image reported 15.82, caught 0.026, declared 0.000
+[2026-12-25 02:06:18 JST] INFO probe+bits: 1.02 products per inference and group; healthy groups per image reported 16.66, caught 0.026, declared 0.000
+[2026-12-25 02:06:18 JST] INFO online_p1+probe: 4.44 products per inference and group; healthy groups per image reported 23.54, caught 1.084, declared 0.006
+[2026-12-25 02:06:18 JST] INFO P1 adc_6_1 caught within 100 inferences, online_p1 minus periodic, t/t0 = 10000: +0.6396 (+0.5418 to +0.7385), p at most 0.0020, Holm 0.0120
+[2026-12-25 02:06:18 JST] INFO P2 adc_6_1 caught within 100 inferences, online_p1 minus bits_100, t/t0 = 10000: +0.7052 (+0.6175 to +0.7908), p at most 0.0020, Holm 0.0120
+[2026-12-25 02:06:18 JST] INFO P3 data_line_open caught within 6000 inferences, online_p1 minus periodic, t/t0 = 10000: -0.0131 (-0.1101 to +0.0766), p at most 0.7880, Holm 0.7880
+[2026-12-25 02:06:18 JST] INFO P4 adc_6_1 present for 100 inferences, online_p1 minus probe+bits, t/t0 = 10000: +0.7190 (+0.6561 to +0.7808), p at most 0.0020, Holm 0.0120
+[2026-12-25 02:06:18 JST] INFO P5 healthy groups per image, declared minus caught, online_p1, t/t0 = 10000: -1.0780 (-1.7697 to -0.5044), p at most 0.0020, Holm 0.0120
+[2026-12-25 02:06:18 JST] INFO P6 data_line_open caught within 1000 inferences, online_p1 minus bits_100, t/t0 = 10000: -0.1143 (-0.2180 to -0.0172), p at most 0.0200, Holm 0.0400
+[2026-12-25 02:06:18 JST] INFO E12.3 run 20261225_0145 finished (1234 s)

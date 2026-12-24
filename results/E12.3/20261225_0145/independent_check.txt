@@ -1,0 +1,11 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          31 values, 0 differ  ok
+B development tile 35: check statistics and bit shares                                                  290816 values, 0 differ  ok
+B tolerances.csv                                                                                            16 values, 0 differ  ok
+C healthy: every policy for three arrays                                                                  1440 values, 0 differ  ok
+C faults: every policy for three arrays                                                                   2304 values, 0 differ  ok
+C bursts: every policy for three arrays                                                                   9216 values, 0 differ  ok
+D healthy.csv with its intervals                                                                           264 values, 0 differ  ok
+D found.csv with its intervals                                                                            4992 values, 0 differ  ok
+D bursts.csv with its intervals                                                                           1152 values, 0 differ  ok
+D primary.csv: estimates, intervals, p values                                                               30 values, 0 differ  ok
+R3 independent check: PASS (19 s)

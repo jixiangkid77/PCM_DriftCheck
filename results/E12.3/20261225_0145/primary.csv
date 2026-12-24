@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"adc_6_1 caught within 100 inferences, online_p1 minus periodic, t/t0 = 10000",0.6395560407569141,0.5417565431477053,0.7384535462686327,0.002,0.012
+P2,"adc_6_1 caught within 100 inferences, online_p1 minus bits_100, t/t0 = 10000",0.7052401746724891,0.6174886604819937,0.7907830509682362,0.002,0.012
+P3,"data_line_open caught within 6000 inferences, online_p1 minus periodic, t/t0 = 10000",-0.013100436681222738,-0.1101347630173564,0.07656855616734898,0.788,0.788
+P4,"adc_6_1 present for 100 inferences, online_p1 minus probe+bits, t/t0 = 10000",0.7190229257641921,0.6561479671146818,0.7807976028249928,0.002,0.012
+P5,"healthy groups per image, declared minus caught, online_p1, t/t0 = 10000",-1.0780486421130953,-1.7696750410776287,-0.5044173308841765,0.002,0.012
+P6,"data_line_open caught within 1000 inferences, online_p1 minus bits_100, t/t0 = 10000",-0.11426491994177579,-0.21804443950773567,-0.017205943275971997,0.02,0.04
