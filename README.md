@@ -174,7 +174,7 @@ or those of E17 for the runs on its arrays (E6.7, E12.3 to E12.5, E14.5, E14.6,
 E16.2). Codes computed again can differ by one step where an activation lies on a
 rounding limit, and the check then reports differences.
 
-E6 to E6.7 and E8.2 additionally need Icarus Verilog, yosys and OpenSTA (E6.1:
+E6, E6.1, E6.3, E6.5 to E6.7 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
 yosys and OpenSTA; E8.2: Icarus Verilog and yosys, called directly). With yosys 0.33 the E6 netlist
 `synth/E6/out/drift_checker_8_4_c1.v` is reproduced byte for byte. The liberty file
 `sky130_fd_sc_hd__tt_025C_1v80.lib` is **not** included here; take it from the
