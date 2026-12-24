@@ -50,9 +50,8 @@ experiments so that every comparison runs on the same code. Each script loads
 its plan, calls the library and writes one run directory; later experiments
 import the plans and functions of earlier ones by file name.
 
-The runs up to `20261221_1430` were made before the files were sorted into these
-folders. The file hashes in their `config.json` refer to the tag
-`records-20261221`; since then only paths have changed.
+The file hashes in the `config.json` of a run are those of the files at the time
+of that run.
 
 ## Experiments
 
