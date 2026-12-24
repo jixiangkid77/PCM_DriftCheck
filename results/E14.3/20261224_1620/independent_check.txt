@@ -1,0 +1,21 @@
+Independent check of E14.3 run 20261224_1620
+A plan: rules, cases, weights, limits, sites equal the plan file and the protocol                  ok
+A order of the cases                                                                             9 values, 0 differ  ok
+A plan: parameters equal the plan files, 70 blocks                                                 ok
+A hashed inputs of config.json equal the files or a version of them in the history               27 values, 0 differ  ok
+A records of every block present                                                                 70 values, 0 differ  ok
+B DAC codes of the inputs (2412 differ, by 1 step at most; single precision)                     628490240 values, 0 differ  ok
+B block 3 draw 5: windows, healthy groups                                                        3840 values, 0 differ  ok
+B block 3 draw 5: windows, faulty group                                                          8640 values, 0 differ  ok
+B block 9 draw 0: windows, healthy groups                                                        3840 values, 0 differ  ok
+B block 9 draw 0: windows, faulty group                                                          8640 values, 0 differ  ok
+B block 33 draw 7: windows, healthy groups                                                       7680 values, 0 differ  ok
+B block 33 draw 7: windows, faulty group                                                         8640 values, 0 differ  ok
+B block 64 draw 2: windows, healthy groups                                                       7680 values, 0 differ  ok
+B block 64 draw 2: windows, faulty group                                                         8640 values, 0 differ  ok
+A run log: R2 reports equality                                                                   1 values, 0 differ  ok
+C tables: number of rows                                                                           ok
+C sites.csv, coverage.csv, stages.csv, per_image.csv: every value and interval                   8028 values, 0 differ, worst 6.55e-15  ok
+C primary.csv: estimates, intervals, p, Holm                                                     20 values, 0 differ, worst 1.35e-14  ok
+C run log: the lines of the primary claims equal primary.csv                                     4 values, 0 differ  ok
+R3 independent check: PASS
