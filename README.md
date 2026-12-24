@@ -167,13 +167,14 @@ tables and records of its run:
 python experiments/E3.3/independent/e33_check.py --run results/E3.3/20261224_0328
 ```
 
-The checks of the runs on the trained network from E14.1 on, and of E6.5, E6.6,
-E12.1 and E12.2, also read the 8-bit input codes of the run
-(`results/<id>/<run>/partial/*.npz`), which are in the release too: codes
-computed again can differ by one step where an activation lies on a rounding
-limit, and the check then reports differences.
+The checks of the runs on the trained network from E14.1 on, of E6.5 to E6.7 and
+of E12.1 to E12.5 also read the 8-bit input codes of a run
+(`results/<id>/<run>/partial/*.npz`), which are in the release too: their own,
+or those of E17 for the runs on its arrays (E6.7, E12.3 to E12.5, E14.5, E14.6,
+E16.2). Codes computed again can differ by one step where an activation lies on a
+rounding limit, and the check then reports differences.
 
-E6, E6.1 and E8.2 additionally need Icarus Verilog, yosys and OpenSTA (E6.1:
+E6 to E6.7 and E8.2 additionally need Icarus Verilog, yosys and OpenSTA (E6.1:
 yosys and OpenSTA; E8.2: Icarus Verilog and yosys, called directly). With yosys 0.33 the E6 netlist
 `synth/E6/out/drift_checker_8_4_c1.v` is reproduced byte for byte. The liberty file
 `sky130_fd_sc_hd__tt_025C_1v80.lib` is **not** included here; take it from the
