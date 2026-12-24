@@ -13,7 +13,7 @@ holds the experiments that quantify the failure, derive the replacement rule
 
 ## Repository layout
 
-Every experiment has an id (E1, E1.1, ..., E14.1), and each top-level directory
+Every experiment has an id (E1, E1.1, ..., E15), and each top-level directory
 holds one folder per id, so everything about an experiment is found under the
 same folder name.
 
@@ -32,7 +32,7 @@ PCM_DriftCheck/
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and timing reports in out/
 ├── figures/             make_paper_figs.py and the figures it produces
 ├── src/pcm_drift/       shared library: drift_model, devices, measured_model, crossbar,
-│                        encodings, checksum, faults, metrics, model, io_utils
+│                        encodings, checksum, faults, metrics, model, io_utils, provenance
 └── third_party/         unmodified aihwkit 1.2.0 noise-model files (MIT), read by the E9 check G1
 ```
 
@@ -51,7 +51,8 @@ its plan, calls the library and writes one run directory; later experiments
 import the plans and functions of earlier ones by file name.
 
 The file hashes in the `config.json` of a run are those of the files at the time
-of that run.
+of that run; `pcm_drift.provenance` finds the version with a given hash in the
+git history.
 
 ## Experiments
 
@@ -92,6 +93,7 @@ of that run.
 | [E13.1](experiments/E13.1) | [`E13_1_probe_correlated.py`](experiments/E13.1/E13_1_probe_correlated.py) | the probe-corrected rules under E13's shared deviations when the shared fraction is not known: scale over the age from the law for independent devices, or measured on 256 test inputs; false-alarm rate and window power | `20261224_0303`: [tables](results/E13.1/20261224_0303), [log](logs/E13.1/E13.1_20261224_0303.log) |
 | [E14](experiments/E14) | [`E14_workload.py`](experiments/E14/E14_workload.py) | the band on 70 blocks of a ResNet-18 trained on CIFAR-10 (conventionally, and retrained with forward noise and per-layer clipping), with the network's own activations as inputs; E11's rho(t) against rho(t) from the block's own weights; faults of one group per block and faults in every tile, against the accuracy cost of the device noise | `20261221_0007`: [tables](results/E14/20261221_0007), [log](logs/E14/E14_20261221_0007.log) |
 | [E14.1](experiments/E14.1) | [`E14_1_probe_rules.py`](experiments/E14.1/E14_1_probe_rules.py) | the residual corrected by a probe input, checked by the band and by a CUSUM, on 560 arrays of the retrained network (E14's blocks, eight device draws each) with 8-bit data and 10-bit checksum columns and activations in their order of arrival; open bit lines and stuck ADC bits, detection against the accuracy cost of the same faults in every tile and one at a time | `20261224_0223`: [tables](results/E14.1/20261224_0223), [log](logs/E14.1/E14.1_20261224_0223.log) |
+| [E15](experiments/E15) | [`E15_rule_design.py`](experiments/E15/E15_rule_design.py) | what the check should subtract from the residual (nothing, one probe, four probes, an offset learned from normal inferences, a checksum formed in digital), how it should follow the spread (constant, measured at the renewal, device model) and how it should decide (band, CUSUM, sums of a window), with limits from development arrays only, on tiles, images and a network that no earlier experiment used | in progress |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
