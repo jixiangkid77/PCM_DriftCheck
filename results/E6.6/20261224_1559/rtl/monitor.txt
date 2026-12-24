@@ -1,0 +1,2 @@
+RESULT 0 mismatches of 198 windows, 189 with a bit that kept one value
+tb/E6.6/tb_bit_monitor.v:38: $finish called at 225536000 (1ps)

@@ -1,0 +1,48 @@
+{
+  "checker_top_8_4_nsl5": {
+    "parameters": {
+      "BY": 8,
+      "LOGM": 4,
+      "NSL": 5
+    },
+    "cells": 790,
+    "area_um2": 7333.2832,
+    "GE": 1953.6666666666665,
+    "flip_flops": 1,
+    "worst_slack_ns": 3.028,
+    "fmax_mhz": 143.4308663224326,
+    "power_mw": 0.64851
+  },
+  "window_checker": {
+    "parameters": {},
+    "cells": 3236,
+    "area_um2": 30656.9024,
+    "GE": 8167.333333333333,
+    "flip_flops": 458,
+    "worst_slack_ns": 0.875,
+    "fmax_mhz": 109.58904109589041,
+    "power_mw": 4.3242
+  },
+  "input_sum": {
+    "parameters": {
+      "NP": 8
+    },
+    "cells": 290,
+    "area_um2": 2693.8336,
+    "GE": 717.6666666666666,
+    "flip_flops": 15,
+    "worst_slack_ns": 4.421,
+    "fmax_mhz": 179.24359204158452,
+    "power_mw": 0.29411
+  },
+  "bit_monitor": {
+    "parameters": {},
+    "cells": 2040,
+    "area_um2": 34894.7168,
+    "GE": 9296.333333333334,
+    "flip_flops": 1611,
+    "worst_slack_ns": 7.33,
+    "fmax_mhz": 374.53183520599254,
+    "power_mw": 7.6734
+  }
+}

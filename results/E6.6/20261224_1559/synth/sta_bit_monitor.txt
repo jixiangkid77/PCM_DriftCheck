@@ -1,0 +1,47 @@
+OpenSTA 3.2.0 cff148051c Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning 441: sta_bit_monitor.tcl line 1, set_input_delay relative to a clock defined on the same port/pin not allowed.
+Startpoint: _2131_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2132_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ _2131_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   2.312    2.312 ^ _2131_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.000    2.312 ^ _2132_/D (sky130_fd_sc_hd__dfxtp_1)
+            2.312   data arrival time
+
+  10.000   10.000   clock clk (rise edge)
+   0.000   10.000   clock network delay (ideal)
+   0.000   10.000   clock reconvergence pessimism
+           10.000 ^ _2132_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.358    9.642   library setup time
+            9.642   data required time
+-----------------------------------------------------------
+            9.642   data required time
+           -2.312   data arrival time
+-----------------------------------------------------------
+            7.330   slack (MET)
+
+
+worst slack max 7.330
+Warning 2402: power activity propagation through registers did not converge after 50 passes.
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential           7.4016e-03 1.4807e-04 1.3542e-08 7.5497e-03  98.4%
+Combinational        8.5330e-05 3.8403e-05 1.0656e-09 1.2373e-04   1.6%
+Clock                0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00   0.0%
+Macro                0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00   0.0%
+Pad                  0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00   0.0%
+----------------------------------------------------------------
+Total                7.4870e-03 1.8647e-04 1.4608e-08 7.6734e-03 100.0%
+                          97.6%       2.4%       0.0%

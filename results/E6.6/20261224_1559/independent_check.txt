@@ -1,0 +1,24 @@
+Independent check of E6.6 run 20261224_1559
+A plan: faults, blocks to synthesize, self-test, limits equal the plan file                        ok
+A plan: parameters equal the plan files                                                            ok
+A hashed inputs of config.json equal the files or a version of them in the history               36 values, 0 differ  ok
+B set fresh: DAC codes of the inputs (2057 differ, by 1 step at most; single precision)          547684352 values, 0 differ  ok
+B block 4 draw 0: windows of the integer model                                                   2160 values, 0 differ  ok
+B block 4 draw 0: windows of the float rule                                                      2160 values, 0 differ  ok
+B block 4 draw 0: self-test                                                                      72 values, 0 differ  ok
+B block 30 draw 2: windows of the integer model                                                  3120 values, 0 differ  ok
+B block 30 draw 2: windows of the float rule                                                     3120 values, 0 differ  ok
+B block 30 draw 2: self-test                                                                     144 values, 0 differ  ok
+B block 55 draw 3: windows of the integer model                                                  3120 values, 0 differ  ok
+B block 55 draw 3: windows of the float rule                                                     3120 values, 0 differ  ok
+B block 55 draw 3: self-test                                                                     144 values, 0 differ  ok
+D windows.csv: shares, differences, intervals                                                    126 values, 0 differ, worst 7.77e-16  ok
+D G2 as in the log (largest difference 0.00012)                                                  1 values, 0 differ  ok
+D registers.csv                                                                                  161 values, 0 differ, worst 0.00e+00  ok
+C RTL against the scalar model on random codes, registers and limits                             4800 values, 0 differ  ok
+C register faults simulated again                                                                905 values, 0 differ  ok
+C RTL report of the run: no mismatch                                                             28800 values, 0 differ  ok
+C monitor of the converter bits simulated again: same report, no mismatch                        198 values, 0 differ  ok
+D area.json against the synthesis and timing reports                                             20 values, 0 differ  ok
+C synthesis repeated: netlists equal                                                             4 values, 0 differ  ok
+R3 independent check: PASS
