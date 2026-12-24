@@ -1,0 +1,9 @@
+read_verilog -sv rtl/E6.7/window_checker.v
+chparam -set LOGK 2 window_checker
+hierarchy -top window_checker
+synth -top window_checker
+dfflibmap -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+opt_clean
+stat -liberty synth/sky130_fd_sc_hd__tt_025C_1v80.lib
+write_verilog -noattr results/E6.7/20261225_0705/synth/window_checker_4.v

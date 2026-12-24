@@ -1,0 +1,237 @@
+{
+  "config": {
+    "t": [
+      1.0,
+      100.0,
+      10000.0
+    ],
+    "chips": 4,
+    "logm": 4,
+    "logk": 3,
+    "bd": 8,
+    "bc": 10,
+    "wa": 8,
+    "wp": 8,
+    "wb": 10,
+    "fa": 8,
+    "fz": 2,
+    "wz": 8,
+    "ws": 11,
+    "wq": 14,
+    "window": 100,
+    "rtl_cases": 8,
+    "rtl_inferences": 600,
+    "rtl_t": 10000.0,
+    "stuck_inferences": 200,
+    "clock_ns": 10.0,
+    "activity": 0.2,
+    "g2_rate": 0.001,
+    "seed": 20261266,
+    "n_boot": 1000,
+    "level": 0.95,
+    "workers": 2
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E6.7",
+    "resume": null
+  },
+  "generated_jst": "2026-12-25 07:05:33 JST",
+  "runstamp": "20261225_0705",
+  "plan": {
+    "e6_7": {
+      "t": [
+        1.0,
+        100.0,
+        10000.0
+      ],
+      "chips": 4,
+      "logm": 4,
+      "logk": 3,
+      "bd": 8,
+      "bc": 10,
+      "wa": 8,
+      "wp": 8,
+      "wb": 10,
+      "fa": 8,
+      "fz": 2,
+      "wz": 8,
+      "ws": 11,
+      "wq": 14,
+      "window": 100,
+      "rtl_cases": 8,
+      "rtl_inferences": 600,
+      "rtl_t": 10000.0,
+      "stuck_inferences": 200,
+      "clock_ns": 10.0,
+      "activity": 0.2,
+      "g2_rate": 0.001,
+      "seed": 20261266,
+      "n_boot": 1000,
+      "level": 0.95,
+      "workers": 2
+    },
+    "e17_run": "20261224_2358",
+    "faults": [
+      "data_line_open",
+      "adc_7_0",
+      "adc_6_1",
+      "adc_5_1",
+      "checksum_device_stuck",
+      "flip_7"
+    ],
+    "variants": [
+      [
+        "checker_top_8_4_nsl5",
+        "checker_top",
+        [
+          "E6/drift_checker.v",
+          "E6/pwl_band.v",
+          "E6/checker_top.v"
+        ],
+        [
+          [
+            "BY",
+            8
+          ],
+          [
+            "LOGM",
+            4
+          ],
+          [
+            "NSL",
+            5
+          ]
+        ]
+      ],
+      [
+        "window_checker",
+        "window_checker",
+        [
+          "E6.7/window_checker.v"
+        ],
+        []
+      ],
+      [
+        "window_checker_4",
+        "window_checker",
+        [
+          "E6.7/window_checker.v"
+        ],
+        [
+          [
+            "LOGK",
+            2
+          ]
+        ]
+      ],
+      [
+        "input_sum",
+        "input_sum",
+        [
+          "E6.5/input_sum.v"
+        ],
+        [
+          [
+            "NP",
+            8
+          ]
+        ]
+      ]
+    ],
+    "self_test": [
+      [
+        "mean",
+        0.85,
+        1,
+        false
+      ],
+      [
+        "mean",
+        0.85,
+        -1,
+        false
+      ],
+      [
+        "mean",
+        1.15,
+        1,
+        true
+      ],
+      [
+        "mean",
+        1.15,
+        -1,
+        true
+      ],
+      [
+        "square",
+        0.85,
+        1,
+        false
+      ],
+      [
+        "square",
+        1.15,
+        1,
+        true
+      ],
+      [
+        "one",
+        0.85,
+        1,
+        false
+      ],
+      [
+        "one",
+        1.15,
+        -1,
+        true
+      ]
+    ],
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E6.7/E6_7_stage_checker.py": "6dbdcd66733cda4837cffd36107c7dcf4c5a54f0e5e08b24dd6ab61a677eefef",
+    "experiments/E6.7/E6_7_config.py": "17a55784bf382188afebd8300e13b2f56c5e8fca91bb4ea57414bb6e4a139855",
+    "experiments/E6.7/E6_7_protocol.md": "6ac5d8587f2bbfb4744dd0a22ff59002895bf6507e7daf6d66bf26222a64ba56",
+    "experiments/E6.7/independent/e67_check.py": "b003c071ea1d6bf0df0a3df63a6c750ed5e4e642093a4c93b1714c86e1f541fb",
+    "experiments/E6.6/E6_6_window_checker.py": "5c64cefe8192bdac2f938e34f2a49d0662ae7613a31a445d52e0b94eeba13cf8",
+    "experiments/E6.6/E6_6_config.py": "331220486b31aced769c1c2859691f92c908f4f0ebc13aca4987f5a3ebf7036d",
+    "experiments/E14.4/E14_4_costly_faults.py": "7ed66c8d2ddf4d21b56f6bdb9ccd813a2644dc2467e49251fa12a47a5c9e8130",
+    "experiments/E14.4/E14_4_config.py": "f1b1d32f253bc4cb6ec19818a75c27bd042537cc66240cf828c0008179507776",
+    "experiments/E17/E17_running_network.py": "8adb87c8705433175440c12110a8f11fd002252b488c64eac22daa93586480c6",
+    "experiments/E17/E17_config.py": "3a17d6a0a092a4867553934808eb3f7ffd17dec91be845ffae89ead15a3ad373",
+    "experiments/E14.2/E14_2_faults.py": "7f6003af16334c57766446198de0429c8f38e3fcc1828cc38cedca77229ce9f1",
+    "experiments/E14.2/E14_2_config.py": "d57371cd6af998df5c4e6386defa4d09e4e14bafd783101e087939f05c18689a",
+    "experiments/E15.1/E15_1_group_spread.py": "cd585a9b378b73b33e440065c367265b3d8f34fde8ed28daa571fffc60fb19e5",
+    "experiments/E15.1/E15_1_config.py": "7f538bfd9d09282234334c578e7d1443188bac1dffe89a46234a5f79a24e7887",
+    "experiments/E15/E15_rule_design.py": "5d994f5460d47d50e5dfb28cc22526277a8e92d8b53b7a9478acbbeaf81277ad",
+    "experiments/E15/E15_config.py": "f7c6bbd7ded5a4301dde0193f721a10ca07687add834fec3a214b8f03a31c74e",
+    "experiments/E14.1/E14_1_probe_rules.py": "73b3ce07ec17ec555a879939459fa0b5d202a44565e9e60e2aac8793fac7dc21",
+    "experiments/E14.1/E14_1_config.py": "0026df75aa3997c415fab3381b670266e0bd8a5be191ea1cac04c6b4dc757d8b",
+    "experiments/E14/E14_workload.py": "12846f6ba18288cb3c95cc777515e0d04279b5f8e677b07dedca14999ad5cac8",
+    "experiments/E14/E14_config.py": "10a53290e03cbe39b2e17580e1dc315df0686d23028175d05ce7e9605b6f4ce1",
+    "src/pcm_drift/__init__.py": "ebf31db83a4293117786631e51a194a704d21008609cbe1472494e0c5942767a",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "3ab73b10a6b7fb577128c234a24558e41ecb3665862b8d6af3b2e1228307f315",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936",
+    "src/pcm_drift/measured_model.py": "e4ba7874c28f683722ecce7b76b2721775090ec844d348153691dda485451f7e",
+    "rtl/E6.7/window_checker.v": "628019ab7bc5477ce97ebe500011f866d8187e2c04f63e2a81e63ee9d91d0e3f",
+    "rtl/E6.5/input_sum.v": "3aa2eb3da51823475fe209cb7510c36e4c0429abce0aa799109fd5654984a708",
+    "tb/E6.7/tb_window_checker.v": "bdacb17b00f773f4abc44969f34cfbef385c0f00e9387302d4b11e60ff2f2799",
+    "tb/E6.7/tb_registers.v": "39281206f956d8333a643da6c1a90447204d2ad0ab745dd232301d56a3943f8f",
+    "rtl/E6/drift_checker.v": "ef01423f9ac0a9772129ee6b53b610fc9a4c6623c0d89864f5635bd0a44a01b7",
+    "rtl/E6/pwl_band.v": "265545f57af1caef49dd06d16be18f9523d840def86c0a69bac66a13a76458b9",
+    "rtl/E6/checker_top.v": "d7ca6549410ead4c6d8ca99a84464b9d3b6db1ba2840dfcd6743548b881afa8d",
+    "rtl/E6/pwl_case.vh": "b0c87641a7db4c84f4f0fd8fc34a0995b179b2062b6910f60bc2d66b0e79d973",
+    "results/E17/20261224_2358/limits.csv": "aff421e7bb36b9b2b59919c22673984f18d2a9154fde41486574fa57b6eebfd6"
+  }
+}

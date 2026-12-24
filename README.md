@@ -27,8 +27,8 @@ PCM_DriftCheck/
 │   └── partial/         one file per configuration or job, written as the run progresses
 ├── logs/<id>/           log of every run
 ├── rtl/<id>/            design files: E6 checker, E6.3 checker with writable band tables, E6.5 checker
-│                        with probe correction and CUSUM, E6.6 checker with window sums, E8.2 online
-│                        estimators (cost reference)
+│                        with probe correction and CUSUM, E6.6 and E6.7 checkers with window sums, E8.2
+│                        online estimators (cost reference)
 ├── tb/<id>/             testbenches and vectors of the same designs
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and timing reports in out/
 ├── figures/             make_paper_figs.py and the figures it produces
@@ -78,6 +78,7 @@ git history.
 | [E6.4](experiments/E6.4) | [`E6_4_mixed_width.py`](experiments/E6.4/E6_4_mixed_width.py) | the digitized checker with 10-bit checksum columns and 8-bit data columns, and with every column at 10 bits, through E6's design procedure and the PWL band evaluator, backtested on E3.1's arrays against the float band | `20261220_1914`: [tables](results/E6.4/20261220_1914), [log](logs/E6.4/E6.4_20261220_1914.log) |
 | [E6.5](experiments/E6.5) | [`E6_5_probe_checker.py`](experiments/E6.5/E6_5_probe_checker.py) | the probe-corrected band and CUSUM of E14.1 in hardware: widths and an integer model on E14.1's 560 arrays against the float rule, bit-true RTL simulation, sky130 area, timing and power against the checker of E6.1 | `20261224_0617`: [tables](results/E6.5/20261224_0617), [log](logs/E6.5/E6.5_20261224_0617.log) |
 | [E6.6](experiments/E6.6) | [`E6_6_window_checker.py`](experiments/E6.6/E6_6_window_checker.py) | the rule of E15.1 in hardware: widths and an integer model on E15.1's arrays against the float rule, bit-true RTL simulation, every register bit stuck at 0 and at 1 with a self-test for the renewal, sky130 area, timing and power against the checker of E6.1 and against a monitor of the converter bits | `20261224_1559`: [tables](results/E6.6/20261224_1559), [log](logs/E6.6/E6.6_20261224_1559.log) |
+| [E6.7](experiments/E6.7) | [`E6_7_stage_checker.py`](experiments/E6.7/E6_7_stage_checker.py) | the rule of E17 in hardware: wider sums for limits per stage, a limit on a single inference, integer model on E17's arrays, bit-true RTL simulation, register faults with a self-test, sky130 area, timing and power | `20261225_0705`: [tables](results/E6.7/20261225_0705), [log](logs/E6.7/E6.7_20261225_0705.log) |
 | [E8](experiments/E8) | [`E8_published_baselines.py`](experiments/E8/E8_published_baselines.py) | the band against the published decision rules (exact equality, constant tolerance, mean tracking, online variance-adaptive thresholds) on the E3 ensembles and the E4 fault set | `20261220_0231`: [log](logs/E8/E8_20261220_0231.log) |
 | [E8.1](experiments/E8.1) | [`E8_1_transient.py`](experiments/E8.1/E8_1_transient.py) | exploratory: excess alarms after a fault appears, band vs online estimators | `20261220_0233`: [log](logs/E8.1/E8.1_20261220_0233.log) |
 | [E8.2](experiments/E8.2) | [`E8_2_online_hw.py`](experiments/E8.2/E8_2_online_hw.py) | RTL, bit-true check and synthesis of the online estimators as a cost reference | `20261220_0233`: [log](logs/E8.2/E8.2_20261220_0233.log) |
