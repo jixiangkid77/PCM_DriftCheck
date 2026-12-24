@@ -89,6 +89,7 @@ sys.path[:0] = [str(d) for d in sorted((ROOT / "experiments").glob("E*"))]
 
 import pcm_drift  # noqa: E402
 from pcm_drift import checksum, encodings, model  # noqa: E402
+from pcm_drift.provenance import present_names, same_version  # noqa: E402
 from E1_config import E1Config  # noqa: E402
 from E3_config import E3Config  # noqa: E402
 from E3_1_config import E31Config  # noqa: E402
@@ -703,24 +704,23 @@ def main() -> int:
                   bool(mm) and mm.group(1) == run.name and (mm.group(2) == "True") == smoke
                   and (int(mm.group(3)), int(mm.group(4)), int(mm.group(5)), int(mm.group(6)))
                   == (n_cal, A, N, len(names)))
-        mm = re.search(r"INFO (\d+) of (\d+) evaluation arrays", text)
+        mm = ([None] + list(re.finditer(r"INFO (\d+) of (\d+) evaluation arrays", text)))[-1]        # the last progress line
         rep.check("progress line of the run's log: evaluation arrays", mm.group(0) if mm else "missing",
                   bool(mm) and int(mm.group(1)) == A and int(mm.group(2)) == A)
         rep.check("last line of the run's log names this run", "traces to " + f"results/E6.4/{run.name}",
                   f"traces to results/E6.4/{run.name}" in text.strip().splitlines()[-1] and "complete in" in text.strip().splitlines()[-1])
     else:
         rep.check("run's log found", rel(log_path), False)
-    hashes = conf.get("input_sha256", {}) or {}
+    hashes = present_names(conf.get("input_sha256", {}) or {})
     missing = [f for f in REQUIRED_INPUTS if f not in hashes]
     n_rec, bad_files = 0, []
     for name, h in hashes.items():
         if name in (SELF, RUN_CODE):
             continue
         n_rec += 1
-        f = ROOT / name
-        if h is None or not f.exists() or sha256(f) != h:
+        if not same_version(ROOT, name, h):
             bad_files.append(name)
-    rep.check("input files recorded in config.json unchanged since the run (run code and this file excepted)",
+    rep.check("input files recorded in config.json: the files or a version of them in the history (run code and this file excepted)",
               f"{n_rec} files, {len(bad_files)} differ" + (f" ({', '.join(bad_files)})" if bad_files else "")
               + (f"; not recorded: {', '.join(missing)}" if missing else ""),
               n_rec > 0 and not bad_files and not missing)

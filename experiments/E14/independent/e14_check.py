@@ -109,6 +109,7 @@ sys.path.insert(0, str(REPO / "src"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 
 from pcm_drift.devices import MODELS  # noqa: E402
+from pcm_drift.provenance import present_names, same_version  # noqa: E402
 from E9_config import E9Config  # noqa: E402
 from E11_config import VARIANTS as E11_VARIANTS, E11Config  # noqa: E402
 from E11_false_alarm_control import build_laws  # noqa: E402
@@ -1128,13 +1129,13 @@ def main():
     for n, s in SCRIPT_SHA256.items():
         rep.flag(f"experiments/E14/{n} equals the frozen SHA-256", sha256(REPO / "experiments" / "E14" / n) == s, n)
     bad, seen = [], 0
-    for k, v in cfgj["input_sha256"].items():
+    for k, v in present_names(cfgj["input_sha256"]).items():
         if k in ("experiments/E14/E14_workload.py", "experiments/E14/independent/e14_check.py"):
             continue
         seen += 1
-        if v is None or not (REPO / k).exists() or sha256(REPO / k) != v:
+        if not same_version(REPO, k, v):
             bad.append(k)
-    rep.count("config.json: hashed inputs (code, plans, E11 run files) equal the files now", len(bad), seen,
+    rep.count("config.json: hashed inputs (code, plans, E11 run files) equal the files or a version of them in the history", len(bad), seen,
               ", ".join(bad))
     need = ["config.json", "layers.csv", "blocks.csv", "fpr.csv", "deciles.csv", "detection.csv", "accuracy.csv",
             "acc_contrasts.csv", "primary.csv", "records/detection.npz", "partial/detection.json"]
@@ -1327,6 +1328,15 @@ def main():
                                                         blocks[bi][2]:blocks[bi][2] + blocks[bi][3]], laws, P)
             if changed:
                 changed_all.append(f"{n} block {bi}: {len(changed)} code(s) {changed}")
+            if not agrees(mine, rec):                # more codes at a boundary than the search covers: the run's codes, each
+                import code_boundary                 # difference within 1e-3 codes of a boundary
+                (rc, uc), (re_, ue) = code_boundary.run_codes(n, bi, blocks, aq[n], code_boundary.E14Config())
+                far = [float(np.abs(u - np.floor(u) - 0.5)[a != b].max(initial=0.0)) for a, b, u in ((cc, rc, uc), (ce, re_, ue))]
+                nd = int((cc != rc).sum() + (ce != re_).sum())
+                rep.flag("blocks rebuilt with the run's DAC codes: every code that differs lies within 1e-3 codes of a rounding boundary",
+                         max(far) <= 1e-3, f"{n} block {bi}: {nd} codes, farthest {max(far):.1e}")
+                changed_all.append(f"{n} block {bi}: {nd} codes of the run (at most {max(far):.1e} codes from a boundary)")
+                mine = rebuild(rc, re_)
             tag = f"{n} block {bi}"
             for k in ("fpr", "dec", "det", "dec_n", "K", "n_eval"):
                 rep.exact(f"blocks rebuilt: {k} (counts, integer)", mine[k], rec[k], tag)

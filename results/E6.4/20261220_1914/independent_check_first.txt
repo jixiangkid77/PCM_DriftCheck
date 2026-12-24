@@ -1,0 +1,133 @@
+R3 independent check of E6.4 run 20261220_1914 (results/E6.4/20261220_1914)
+written from experiments/E6_4_protocol.md and the frozen plan; the experiment code is not used
+
+[plan]
+  E6_2_config: n_cal, n_eval, bootstrap branch, replicates, level 500, 500, 62, 2000, 0.95  agree
+  E6_config: slice sigma_nu, m, c; bit widths; main              0.02, 16, 1; [6, 8, 10]; 8  agree
+  E6_config: PWL 2^5 segments, 8 interpolation bits, f = 3       5, 8, 3  agree
+  E6_config: FPR0 0.01, gate 0.005                               0.01, 0.005  agree
+  E3_config: t/t0 = 10^0 ... 10^8, seed base                     9 points, 20260821  agree
+  E3_1_config: N, branches (cal 15/16, eval 25/26)               2000, 15/16, 25/26  agree
+  E1_config: R = C = 128                                         128, 128  agree
+  E6_4_config: VARIANTS                                          ['b8_pwl', 'b10_register', 'b10_pwl', 'ck10_d8_pwl', 'ck10_d8_register']  agree
+  E6_4_config: R0 reference run                                  20261220_1350  agree
+  config.json: config = E6_4_config, e6 = E6_config, e62 = E6_2_config all fields  agree
+  config.json: variants = E6_4_config.VARIANTS                   5 variants  agree
+  config.json: runstamp = run directory; smoke flag agrees with the name 20261220_1914, smoke False  agree
+  config.json: pcm_drift version                                 0.3.2  agree
+  config.json: full sizes (calibration, evaluation, inferences, replicates) 500, 500, 2000, 2000  agree
+
+[files]
+  design.json, fpr_bittrue.csv, band_error.csv, records/counts.npz present  agree
+  fpr_bittrue.csv columns                                        17 columns  agree
+  band_error.csv columns                                         6 columns  agree
+  fpr_bittrue.csv: one row per (variant, t)                      45 rows, 45 expected  agree
+  records/counts.npz: arrays present                             14 arrays, missing []  agree
+  records: counts (arrays, t), groups (arrays, t, K), weights (replicates, arrays) (500, 9), (500, 9, 8), (2000, 500)  agree
+
+[calibration] 500 calibration arrays, N 2000
+  theta0: 99 % of |s r| at t0 (calibration arrays)               1 values, 0 differ, worst 0.0e+00; 0.06946698658168314  agree
+  FS = 2 max |s y| at t0                                         1 values, 0 differ, worst 0.0e+00; 34.31010420080029  agree
+  q_b = FS / 2^b (b = 8, 10)                                     2 values, 0 differ, worst 0.0e+00  agree
+  design.json: variants                                          ['b8_pwl', 'b10_register', 'b10_pwl', 'ck10_d8_pwl', 'ck10_d8_register']  agree
+  design.json b8_pwl: bits, mode, theta0_code, W_R, shift, residual width theta0_code 13.0, W_R 17, shift 0, residual 13 bits  agree
+  design.json b8_pwl: threshold at t0 over the float band        1 values, 0 differ, worst 0.0e+00; 1.5676  agree
+  design.json b8_pwl: PWL coefficients (32 base, 32 dlt) and range check base 104 ... 1338, dlt 8 ... 57, fit True  agree
+  design.json b8_pwl: largest PWL error                          1 values, 0 differ, worst 0.0e+00; 0.01416  agree
+  design.json b10_register: bits, mode, theta0_code, W_R, shift, residual width theta0_code 35.0, W_R 19, shift 0, residual 15 bits  agree
+  design.json b10_register: threshold at t0 over the float band  1 values, 0 differ, worst 0.0e+00; 1.0551  agree
+  design.json b10_register: no PWL fields (register mode)          agree
+  design.json b10_pwl: bits, mode, theta0_code, W_R, shift, residual width theta0_code 35.0, W_R 19, shift 0, residual 15 bits  agree
+  design.json b10_pwl: threshold at t0 over the float band       1 values, 0 differ, worst 0.0e+00; 1.0551  agree
+  design.json b10_pwl: PWL coefficients (32 base, 32 dlt) and range check base 280 ... 6021, dlt 58 ... 256, fit True  agree
+  design.json b10_pwl: largest PWL error                         1 values, 0 differ, worst 0.0e+00; 0.04082  agree
+  design.json ck10_d8_pwl: bits, mode, theta0_code, W_R, shift, residual width theta0_code 36.0, W_R 19, shift 2, residual 15 bits  agree
+  design.json ck10_d8_pwl: threshold at t0 over the float band   1 values, 0 differ, worst 0.0e+00; 1.0852  agree
+  design.json ck10_d8_pwl: PWL coefficients (32 base, 32 dlt) and range check base 288 ... 5889, dlt 54 ... 251, fit True  agree
+  design.json ck10_d8_pwl: largest PWL error                     1 values, 0 differ, worst 0.0e+00; 0.03581  agree
+  design.json ck10_d8_register: bits, mode, theta0_code, W_R, shift, residual width theta0_code 36.0, W_R 19, shift 2, residual 15 bits  agree
+  design.json ck10_d8_register: threshold at t0 over the float band 1 values, 0 differ, worst 0.0e+00; 1.0852  agree
+  design.json ck10_d8_register: no PWL fields (register mode)      agree
+  design.json: n_seg, u_bits, f_frac_bits                        32, 8, 3  agree
+  band_error.csv: L, t_rel, f_exact, f_hw, eps_f (481 points per PWL variant) 7215 values, 0 differ, worst 7.1e-10; 1443 rows  agree
+  fpr_bittrue.csv b8_pwl: bits, mode, f_int per t                104 ... 1394  agree
+  fpr_bittrue.csv b8_pwl: threshold over the float band          9 values, 0 differ, worst 7.6e-16  agree
+  fpr_bittrue.csv b10_register: bits, mode, f_int per t          280 ... 6277  agree
+  fpr_bittrue.csv b10_register: threshold over the float band    9 values, 0 differ, worst 6.7e-16  agree
+  fpr_bittrue.csv b10_pwl: bits, mode, f_int per t               280 ... 6276  agree
+  fpr_bittrue.csv b10_pwl: threshold over the float band         9 values, 0 differ, worst 7.9e-16  agree
+  fpr_bittrue.csv ck10_d8_pwl: bits, mode, f_int per t           288 ... 6139  agree
+  fpr_bittrue.csv ck10_d8_pwl: threshold over the float band     9 values, 0 differ, worst 6.9e-16  agree
+  fpr_bittrue.csv ck10_d8_register: bits, mode, f_int per t      288 ... 6140  agree
+  fpr_bittrue.csv ck10_d8_register: threshold over the float band 9 values, 0 differ, worst 6.9e-16  agree
+
+[evaluation] 500 evaluation arrays, 500 rebuilt, 9 times, K 8
+  cnt_float_groups: arrays 0 ... 499 (rebuilt)                   36000 values, 0 differ, worst 0.0e+00; sum here 1009469, stored 1009469  agree
+  cnt_bittrue_b8_pwl: arrays 0 ... 499 (rebuilt)                 4500 values, 0 differ, worst 0.0e+00; sum here 1801929, stored 1801929  agree
+  cnt_bittrue_b10_register: arrays 0 ... 499 (rebuilt)           4500 values, 0 differ, worst 0.0e+00; sum here 1034458, stored 1034458  agree
+  cnt_bittrue_b10_pwl: arrays 0 ... 499 (rebuilt)                4500 values, 0 differ, worst 0.0e+00; sum here 1034458, stored 1034458  agree
+  cnt_bittrue_ck10_d8_pwl: arrays 0 ... 499 (rebuilt)            4500 values, 0 differ, worst 0.0e+00; sum here 1161049, stored 1161049  agree
+  cnt_bittrue_ck10_d8_register: arrays 0 ... 499 (rebuilt)       4500 values, 0 differ, worst 0.0e+00; sum here 1161049, stored 1161049  agree
+  clipped_b8_pwl: arrays 0 ... 499 (rebuilt)                     4500 values, 0 differ, worst 0.0e+00; sum here 771414, stored 771414  agree
+  clipped_b10_register: arrays 0 ... 499 (rebuilt)               4500 values, 0 differ, worst 0.0e+00; sum here 742240, stored 742240  agree
+  clipped_b10_pwl: arrays 0 ... 499 (rebuilt)                    4500 values, 0 differ, worst 0.0e+00; sum here 742240, stored 742240  agree
+  clipped_ck10_d8_pwl: arrays 0 ... 499 (rebuilt)                4500 values, 0 differ, worst 0.0e+00; sum here 771414, stored 771414  agree
+  clipped_ck10_d8_register: arrays 0 ... 499 (rebuilt)           4500 values, 0 differ, worst 0.0e+00; sum here 771414, stored 771414  agree
+  cnt_float = stored group counts summed (all arrays)            4500 values, 0 differ, worst 0.0e+00  agree
+  stored counts within [0, N K] (clipped within [0, N (C + K)])  all arrays  agree
+
+[rates] 2000 bootstrap replicates
+  bootstrap weights regenerated = stored                         1000000 values, 0 differ  agree
+  b8_pwl: bit-true rate and interval                             27 values, 0 differ, worst 0.0e+00; rates 0.01002 ... 0.03028  agree
+  b8_pwl: float rate and interval                                27 values, 0 differ, worst 0.0e+00  agree
+  b8_pwl: paired difference and interval                         27 values, 0 differ, worst 4.2e-16; -0.00103 ... +0.01358  agree
+  b8_pwl: clipped code share                                     9 values, 0 differ, worst 0.0e+00; at most 3.259e-03  agree
+  b10_register: bit-true rate and interval                       27 values, 0 differ, worst 0.0e+00; rates 0.01039 ... 0.01842  agree
+  b10_register: float rate and interval                          27 values, 0 differ, worst 0.0e+00  agree
+  b10_register: paired difference and interval                   27 values, 0 differ, worst 5.6e-15; -0.00066 ... +0.00083  agree
+  b10_register: clipped code share                               9 values, 0 differ, worst 0.0e+00; at most 3.152e-03  agree
+  b10_pwl: bit-true rate and interval                            27 values, 0 differ, worst 0.0e+00; rates 0.01039 ... 0.01842  agree
+  b10_pwl: float rate and interval                               27 values, 0 differ, worst 0.0e+00  agree
+  b10_pwl: paired difference and interval                        27 values, 0 differ, worst 5.6e-15; -0.00066 ... +0.00083  agree
+  b10_pwl: clipped code share                                    9 values, 0 differ, worst 0.0e+00; at most 3.152e-03  agree
+  ck10_d8_pwl: bit-true rate and interval                        27 values, 0 differ, worst 0.0e+00; rates 0.00886 ... 0.02048  agree
+  ck10_d8_pwl: float rate and interval                           27 values, 0 differ, worst 0.0e+00  agree
+  ck10_d8_pwl: paired difference and interval                    27 values, 0 differ, worst 1.2e-15; -0.00218 ... +0.00331  agree
+  ck10_d8_pwl: clipped code share                                9 values, 0 differ, worst 0.0e+00; at most 3.259e-03  agree
+  ck10_d8_register: bit-true rate and interval                   27 values, 0 differ, worst 0.0e+00; rates 0.00886 ... 0.02048  agree
+  ck10_d8_register: float rate and interval                      27 values, 0 differ, worst 0.0e+00  agree
+  ck10_d8_register: paired difference and interval               27 values, 0 differ, worst 1.2e-15; -0.00218 ... +0.00331  agree
+  ck10_d8_register: clipped code share                           9 values, 0 differ, worst 0.0e+00; at most 3.259e-03  agree
+  gate of E6, b8_pwl: |bit-true - float| <= 0.005 at every t     largest 0.01358 at t/t0 1000  gate FAIL
+  gate of E6, b10_register: |bit-true - float| <= 0.005 at every t largest 0.00083 at t/t0 10  gate PASS
+  gate of E6, b10_pwl: |bit-true - float| <= 0.005 at every t    largest 0.00083 at t/t0 10  gate PASS
+  gate of E6, ck10_d8_pwl: |bit-true - float| <= 0.005 at every t largest 0.00331 at t/t0 100  gate PASS
+  gate of E6, ck10_d8_register: |bit-true - float| <= 0.005 at every t largest 0.00331 at t/t0 100  gate PASS
+
+[R0]
+  R0: theta0 = E6.2                                              0.06946698658168314 vs 0.06946698658168314  agree
+  R0: FS = E6.2                                                  34.31010420080029 vs 34.31010420080029  agree
+  R0: theta0_code at 8 bits (b8_pwl) and 10 bits (b10_register) = E6.2 13.0, 35.0 vs 13.0, 35.0  agree
+  R0: 8-bit PWL coefficients = E6.2                              32 base and 32 dlt  agree
+  R0: cnt_float_groups = E6.2 cnt_float_groups                   36000 values, 0 differ, worst 0.0e+00  agree
+  R0: cnt_float = E6.2 cnt_float                                 4500 values, 0 differ, worst 0.0e+00  agree
+  R0: cnt_bittrue_b8_pwl = E6.2 cnt_bittrue_8                    4500 values, 0 differ, worst 0.0e+00  agree
+  R0: cnt_bittrue_b10_register = E6.2 cnt_bittrue_10             4500 values, 0 differ, worst 0.0e+00  agree
+  R0: clipped_b8_pwl = E6.2 clipped_8                            4500 values, 0 differ, worst 0.0e+00  agree
+  R0: clipped_b10_register = E6.2 clipped_10                     4500 values, 0 differ, worst 0.0e+00  agree
+
+[run]
+  calibration line of the run's log                              theta0 0.06946698658, FS 34.3101, in range True  agree
+  per-row lines of the run's log = fpr_bittrue.csv               45 lines, 0 differ  agree
+  gate lines of the run's log                                    5 lines, 0 differ  agree
+  R1 line of the run's log; mixed-width variance at equal steps  log PASS; here worst relative difference 1.3e-16  agree
+  R0 line of the run's log agrees                                log PASS; here PASS  agree
+  R4 line of the run's log; coefficients fit W_R                 log PASS; here fit True  agree
+  first line of the run's log: stamp, smoke flag, sizes          E6.4 run 20261220_1914 starting (smoke=False, 500 calibration and 500 evaluation arrays, 2000 inferences, 5 variants)  agree
+  progress line of the run's log: evaluation arrays              INFO 100 of 500 evaluation arrays  DIFFER
+  last line of the run's log names this run                      traces to results/E6.4/20261220_1914  agree
+  input files recorded in config.json unchanged since the run (run code and this file excepted) 21 files, 0 differ  agree
+
+107 items agree, 1 differ
+the gate of E6 fails as recomputed here (b8_pwl); it is reported, and the verdict below is the agreement of the run with the recomputation
+R3 independent check: FAIL

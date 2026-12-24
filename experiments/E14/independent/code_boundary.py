@@ -62,6 +62,21 @@ def run_raw(net, blocks, sel, idx, pos, aq, e14):
     return raw
 
 
+def run_codes(net, bi, blocks, aq, e14):
+    """Calibration and evaluation codes of one block in the run's arithmetic, and the values before rounding."""
+    Wt, T, R = W.load_inputs(net)
+    specs = W.layer_specs(Wt)
+    M0 = {n: W.as_matrix(Wt[sp[0]]) for n, sp in specs.items()}
+    cal_idx, ev_idx, _ = W.splits(e14, len(T["y"]))
+    hw = W.output_sizes(Wt, M0, specs, T, R, cal_idx)
+    out = []
+    for part, (idx, n) in enumerate(((cal_idx, e14.n_cal), (ev_idx, e14.n_eval))):
+        pos = W.sample_positions(blocks, specs, hw, len(idx), n, e14, part)
+        u = np.clip(run_raw(net, blocks, [bi], idx, pos, aq, e14)[bi] / aq[blocks[bi][0]], 0.0, 1.0) * (2 ** e14.dac_bits - 1)
+        out.append((np.round(u).astype(np.uint8), u))
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)

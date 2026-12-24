@@ -150,6 +150,7 @@ sys.path.insert(0, str(REPO / "src"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 
 from pcm_drift import checksum, encodings  # noqa: E402
+from pcm_drift.provenance import present_names, same_version  # noqa: E402
 from E1_config import E1Config  # noqa: E402
 from E3_config import E3Config  # noqa: E402
 from E3_1_config import E31Config  # noqa: E402
@@ -659,18 +660,16 @@ def check_plan(chk, P):
 def check_hashes(chk, P):
     """Every hashed input of the run, except the experiment code (not read here) and this script, has
     the hash recorded at the start of the run."""
-    rec = P.cj.get("input_sha256", {})
+    rec = present_names(P.cj.get("input_sha256", {}))
     bad, n = [], 0
     for k, v in rec.items():
         if k in (CODE_UNDER_TEST, THIS_SCRIPT):
             continue
-        p = REPO / k
-        cur = sha256(p) if p.exists() else None
         n += 1
-        if cur != v:
+        if not same_version(REPO, k, v):
             bad.append(k)
     chk.flag("files: hashed inputs of the run (plan, protocol, E3.2/E3.1/E3/E1/E9/E10/E11 modules, library) "
-             "equal the files now", n > 0 and not bad, ", ".join(bad) or "none recorded")
+             "equal the files or a version of them in the history", n > 0 and not bad, ", ".join(bad) or "none recorded")
     for need in ("experiments/E8.3/E8_3_config.py", "experiments/E8.3/E8_3_protocol.md", "experiments/E3.1/E3_1_backtest_scale.py",
                  "experiments/E3.2/E3_2_ratio_robustness.py", "experiments/E11/E11_false_alarm_control.py",
                  "src/pcm_drift/encodings.py", "src/pcm_drift/checksum.py", "src/pcm_drift/model.py"):
@@ -1854,7 +1853,7 @@ def check_primary(chk, P, tabs, prim, ties):
         xs[ro] = (X[:, 4 * i1 + 2] - X[:, 4 * i2 + 2], arr)
     chk.flag("primary: P1 per trial equal for both readouts at t0", np.array_equal(xs["ratio"][0], xs["direct"][0]))
     x, arr = xs["direct"]
-    e, Rr, Jj = replicate_means(x[:, None], arr, cx.n_eval, cx.we)
+    e, Rr, Jj = replicate_means(x[:, None], arr, cx.n_eval, cx.we, drop_empty=True)      # arrays holding trials, as in det_contrasts.csv
     mine["P1", "both"] = (e[0], Rr[:, 0], [Jj[:, 0]], "eval_only_thresholds_fixed",
                           "cusum_probe (onset) minus probe (onset)", "window power at n = 10, data_offset_0.3", t0)
     for ro in READOUTS:

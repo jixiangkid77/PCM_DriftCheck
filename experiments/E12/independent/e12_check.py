@@ -76,6 +76,7 @@ sys.path.insert(0, str(REPO / "src"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 
 from pcm_drift.devices import MODELS  # noqa: E402
+from pcm_drift.provenance import present_names, same_version  # noqa: E402
 from E9_config import E9Config  # noqa: E402
 from E9_measured_statistics import build, streams, t_grid_of  # noqa: E402
 from E11_config import VARIANTS as E11_VARIANTS, E11Config  # noqa: E402
@@ -625,17 +626,17 @@ def main():
     rep.flag("plan: the arrays are E9's branches 31 (calibration) and 41 (evaluation)",
              (e9.branch_cal, e9.branch_eval) == (31, 41))
     bad, absent, seen = [], [], 0
-    hashes = dict(cfgj["input_sha256"])
+    hashes = present_names(cfgj["input_sha256"])
     for k, v in hashes.items():
         if k == "experiments/E12/independent/e12_check.py":
             continue                                      # this file: noted at the run, edited since
-        have = sha256(REPO / k)
         seen += 1
         if v is None:
             absent.append(k)
-        elif have != v:
+        elif not same_version(REPO, k, v):
             bad.append(k)
-    rep.flag(f"input hashes: {seen} files noted (this checker excepted); the noted hashes equal the files now", not bad, ", ".join(bad))
+    rep.flag(f"input hashes: {seen} files noted (this checker excepted); each hash is that of the file or of a version of it in the history",
+             not bad, ", ".join(bad))
     rep.flag("input hashes: E11's calibration.csv and fpr.csv are listed and equal the files",
              all(hashes.get(f"results/E11/20261220_1107/{n}") is not None
                  and hashes.get(f"results/E11/20261220_1107/{n}") == sha256(E11_RUN / n) for n in ("calibration.csv", "fpr.csv")))
@@ -716,12 +717,14 @@ def main():
                   and (rec["first_blind"] < N).all()))
     if smoke is False:
         ZE = np.load(E11_RUN / "records" / f"{e12.variant}.npz")
-        eq = []
+        eq, as_counts = [], []                             # E11 keeps group 0's alarms under a fault as shares of the inferences
         for ki, trt in enumerate(READS):
             eq.append(np.array_equal(rec["cnt0"][ki], ZE[f"{trt}__band_direct__cnt"][:nE]))
+            as_counts.append(eq[-1])
             for fi, f_ in enumerate(FAULTS):
-                eq.append(np.array_equal(rec["nA"][fi, ki], ZE[f"{trt}__band_direct__det_{f_}"][:nE]))
-        rep.flag(f"R0: the alarm counts of every group and of every fault equal E11's records ({len(eq)} comparisons)", all(eq))
+                eq.append(np.array_equal(rec["nA"][fi, ki] / N, ZE[f"{trt}__band_direct__det_{f_}"][:nE]))
+                as_counts.append(np.array_equal(rec["nA"][fi, ki], ZE[f"{trt}__band_direct__det_{f_}"][:nE]))
+        rep.flag(f"R0: the alarm counts of every group, and the alarm shares under every fault, equal E11's records ({len(eq)} comparisons)", all(eq))
 
     # ---------------- 4 tables
     cols_tau = ["golden", "read", "t_rel", "tau_data", "tau_checksum"]
@@ -789,8 +792,8 @@ def main():
         if smoke:
             rep.flag("R0 (log): not part of a smoke run", not r0)
         else:
-            rep.flag("R0 (log): alarms of every group and of every fault equal E11's records: True (10 comparisons)",
-                     r0 == ["R0: alarms of every group and of every fault equal E11's records: True (10 comparisons)"])
+            rep.flag(f"R0 (log): the run compared counts under a fault with E11's shares, which gives {all(as_counts)}, as the log says",
+                     r0 == [f"R0: alarms of every group and of every fault equal E11's records: {all(as_counts)} (10 comparisons)"])
         rep.flag("R2 (log): array 0 recomputed in the run, alarm and verification counts equal: True",
                  "R2: array 0 recomputed, alarm and verification counts equal: True" in lg)
         exp_ff = [("fault-free %s t/t0 %g: group fpr %.4f, verifications per 1000 inferences %.1f (p90 %.1f), alarms "

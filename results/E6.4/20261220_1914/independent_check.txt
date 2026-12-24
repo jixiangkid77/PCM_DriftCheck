@@ -1,5 +1,5 @@
 R3 independent check of E6.4 run 20261220_1914 (results/E6.4/20261220_1914)
-written from experiments/E6_4_protocol.md and the frozen plan; the experiment code is not used
+written from experiments/E6.4/E6_4_protocol.md and the frozen plan; the experiment code is not used
 
 [plan]
   E6_2_config: n_cal, n_eval, bootstrap branch, replicates, level 500, 500, 62, 2000, 0.95  agree
@@ -124,10 +124,10 @@ written from experiments/E6_4_protocol.md and the frozen plan; the experiment co
   R0 line of the run's log agrees                                log PASS; here PASS  agree
   R4 line of the run's log; coefficients fit W_R                 log PASS; here fit True  agree
   first line of the run's log: stamp, smoke flag, sizes          E6.4 run 20261220_1914 starting (smoke=False, 500 calibration and 500 evaluation arrays, 2000 inferences, 5 variants)  agree
-  progress line of the run's log: evaluation arrays              INFO 100 of 500 evaluation arrays  DIFFER
+  progress line of the run's log: evaluation arrays              INFO 500 of 500 evaluation arrays  agree
   last line of the run's log names this run                      traces to results/E6.4/20261220_1914  agree
-  input files recorded in config.json unchanged since the run (run code and this file excepted) 21 files, 0 differ  agree
+  input files recorded in config.json: the files or a version of them in the history (run code and this file excepted) 21 files, 0 differ  agree
 
-107 items agree, 1 differ
+108 items agree, 0 differ
 the gate of E6 fails as recomputed here (b8_pwl); it is reported, and the verdict below is the agreement of the run with the recomputation
-R3 independent check: FAIL
+R3 independent check: PASS

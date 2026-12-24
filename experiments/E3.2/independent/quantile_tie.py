@@ -27,13 +27,8 @@ from E3_1_config import E31Config  # noqa: E402
 import E3_1_backtest_scale as e31b  # noqa: E402
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--conf", required=True, help="sigma_nu,m,c of encoding b")
-    ap.add_argument("--out", default=None)
-    args = ap.parse_args()
-    sig, m, c = (float(v) for v in args.conf.split(","))
-    m, c = int(m), int(c)
+def pooled(sig, m, c):
+    """Sorted pooled calibration values of a configuration of encoding b."""
     cfg, e3, e31 = E1Config(), E3Config(), E31Config()
     vals = []
     for a in range(e31.n_cal):
@@ -41,9 +36,19 @@ def main() -> int:
                                             e31.branch_cal_inputs, cfg, e3, e31.n_mvm)
         u0 = e31b.array_stats(state, layout, X, [1.0], cfg, True, [0.0])[0][0]
         vals.append(np.abs(u0).ravel())
-    v = np.sort(np.concatenate(vals))
+    return np.sort(np.concatenate(vals))
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--conf", required=True, help="sigma_nu,m,c of encoding b")
+    ap.add_argument("--out", default=None)
+    args = ap.parse_args()
+    sig, m, c = (float(v) for v in args.conf.split(","))
+    m, c = int(m), int(c)
+    v = pooled(sig, m, c)
     n = v.size
-    level = 1.0 - e3.fpr0
+    level = 1.0 - E3Config().fpr0
     theta = float(np.quantile(v, level))
     k = int(math.floor(level * (n - 1)))
     lines = [

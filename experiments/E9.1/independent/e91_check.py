@@ -1371,7 +1371,14 @@ def kstar_of(Tn, counts, alpha):
     mt = (mult.astype(float) @ Tn[u]) / counts.size
     k = int(np.argmax(mt <= alpha))
     near = abs(mt[k] - alpha) <= 1e-9 * alpha or (k > 0 and abs(mt[k - 1] - alpha) <= 1e-9 * alpha)
-    return k, float(mt[k]), bool(near)
+    return k, mt, bool(near)
+
+
+def same_threshold(k, given, mt, alpha):
+    """Whether two thresholds differ only on a range of k over which the mean tail equals the level to 1e-9
+    (a few instances with high rates contribute 1 / A each): the smallest k there depends on the rounding."""
+    lo, hi = min(k, given), max(k, given)
+    return bool((np.abs(mt[lo:hi] - alpha) <= 1e-9 * alpha).all()) and mt[hi] <= alpha * (1 + 1e-9)
 
 
 def boot_weights(ctx, cf, A):
@@ -1394,15 +1401,16 @@ def boot_ci(W, x, level):
     return lo.reshape(nc, T), hi.reshape(nc, T)
 
 
-def summarize(ctx, cf, Z, W):
-    """Every value of detection.csv, keep.csv, dmin.csv and fault_free.csv recomputed from the records."""
+def summarize(ctx, cf, Z, W, run_k):
+    """Every value of detection.csv, keep.csv, dmin.csv and fault_free.csv recomputed from the records.
+    run_k: the thresholds k*(n) of detection.csv, taken where they are the same up to rounding (same_threshold)."""
     e91 = ctx.e91
     A, N, T, C, K = ctx.n_eval, ctx.N, cf.T, ctx.C, cf.K
     grid = [int(n) for n in e91.n_grid if int(n) <= N]
     rep = [int(n) for n in e91.n_report if int(n) <= N]
     alpha = float(e91.alpha_window)
     lev = float(e91.ci_level)
-    out = {"det": {}, "keep": {}, "dmin": {}, "ff": {}, "near_k": 0, "near_p": 0}
+    out = {"det": {}, "keep": {}, "dmin": {}, "ff": {}, "near_k": 0, "near_p": 0, "same_k": 0}
     blocks = {}
     for ro in e91.readouts:
         for dp in e91.datapaths:
@@ -1429,7 +1437,11 @@ def summarize(ctx, cf, Z, W):
                         if key not in cache:
                             cache[key] = kstar_of(Tn, v, alpha)
                             out["near_k"] += cache[key][2]
-                        kst[c_, t_], wfa[c_, t_], _ = cache[key]
+                        k_, mt, _ = cache[key]
+                        given = run_k.get((ro, dp, ctx.names[B["ci"][c_]], tkey(cf.t_grid[t_]), level, n), k_)
+                        if given != k_ and same_threshold(k_, given, mt, alpha):
+                            k_, out["same_k"] = given, out["same_k"] + 1
+                        kst[c_, t_], wfa[c_, t_] = k_, mt[k_]
                 pw = Tn[pcnt, kst[:, None, :]]
                 B["pm"][(level, n)] = pw.mean(axis=1)
                 if n in rep:
@@ -1905,7 +1917,7 @@ def check_log(chk, log_path, ctx, confs, tabs, cals, sigs, n90t0, audit_rows):
         m_ = re.search(rf"INFO {re.escape(cf.name)}: theta0 (\S+) \(", text)
         chk.flag("run log: theta0 per configuration", bool(m_) and printed_ok(m_.group(1), cal["theta0"]),
                  f"{cf.name}: {m_.group(1) if m_ else 'line not found'} vs {cal['theta0']:.12g}")
-        m_ = re.search(rf"INFO {re.escape(cf.name)}: (\d+) of (\d+) evaluation arrays", text)
+        m_ = ([None] + list(re.finditer(rf"INFO {re.escape(cf.name)}: (\d+) of (\d+) evaluation arrays", text)))[-1]   # the last one
         chk.flag("run log: every evaluation array done",
                  bool(m_) and int(m_.group(1)) == int(m_.group(2)) == ctx.n_eval,
                  f"{cf.name}: {m_.groups() if m_ else 'line not found'}")
@@ -2044,12 +2056,16 @@ def main(argv=None):
         check_record_identities(chk, ctx, cf, Z)
         tc = time.perf_counter()
         W = boot_weights(ctx, cf, ctx.n_eval)
-        S = summarize(ctx, cf, Z, W)
+        run_k = {(r["readout"], r["datapath"], r["class"], tkey(r["t_rel"]), lv, int(c.rsplit("_", 1)[1])): int(float(r[c]))
+                 for r in tabs.rows.get("detection.csv", []) if r["configuration"] == cf.name
+                 for lv in ("group", "array") for c in r if c.startswith(f"kstar_{lv}_") and r[c] not in ("", "nan")}
+        S = summarize(ctx, cf, Z, W, run_k)
         check_summaries(chk, tabs, ctx, cf, S)
         for (ro, dp, cl, lv), kr in S["keep"].items():
             n90t0[(cf.name, ro, dp, cl, lv)] = kr["n90_t0"]
         chk.note(f"(info) {cf.name}: boundary cases of the count rule",
-                 f"{S['near_k']} k* within 1e-9 of the level, {S['near_p']} mean powers within 1e-12 of 0.9")
+                 f"{S['near_k']} k* within 1e-9 of the level, {S['near_p']} mean powers within 1e-12 of 0.9, {S['same_k']} k* "
+                 "taken from the run on a range of k where the mean tail equals the level")
         say(f"#   {cf.name}: summaries recomputed ({time.perf_counter() - tc:.0f} s)")
         check_r0(chk, ctx, cf, Z, parts)
         del Z

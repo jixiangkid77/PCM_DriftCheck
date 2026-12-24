@@ -105,6 +105,7 @@ sys.path.insert(0, str(REPO / "src"))
 sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 
 from pcm_drift import checksum, encodings  # noqa: E402
+from pcm_drift.provenance import present_names, same_version  # noqa: E402
 from E1_config import E1Config  # noqa: E402
 from E3_config import E3Config  # noqa: E402
 from E3_1_config import E31Config  # noqa: E402
@@ -147,7 +148,7 @@ NEEDED_INPUTS = ("experiments/E8.4/E8_4_config.py", "experiments/E8.4/E8_4_proto
                  "src/pcm_drift/encodings.py", "src/pcm_drift/checksum.py", "src/pcm_drift/model.py")
 R0_E83 = "results/E8.3/{run}/calibration.csv"
 R0_E31 = "results/E3.1/{run}/counts/b_s0.02_m16_c1_ratio.npz"
-DEFAULT_FULL_TRIALS = 100
+DEFAULT_FULL_TRIALS = 2000
 INTERVAL_LABEL = "eval_only_thresholds_fixed"
 CAL_CLASSES = ("plain", "probe", "ewma_g6", "ewma_g10", "ewma_p6", "ewma_p10", "cusum_h_k0.35", "cusum_h_k1",
                "sigma_p0")
@@ -428,18 +429,16 @@ def check_plan(chk, P):
 def check_hashes(chk, P):
     """Every hashed input of the run, except the experiment code (not read here) and this script, has the hash
     it had at the start of the run."""
-    rec = P.cj.get("input_sha256", {})
+    rec = present_names(P.cj.get("input_sha256", {}))
     bad, n = [], 0
     for k, v in rec.items():
         if k in (CODE_UNDER_TEST, THIS_SCRIPT):
             continue
-        p = REPO / k
-        cur = sha256(p) if p.exists() else None
         n += 1
-        if cur != v:
+        if not same_version(REPO, k, v):
             bad.append(k)
     chk.flag("files: hashed inputs of the run (plan, protocol, E8.3, E3.2/E3.1/E3/E1 and E9 to E11 modules, "
-             "library) equal the files now", n > 0 and not bad, ", ".join(bad) or "none recorded")
+             "library) equal the files or a version of them in the history", n > 0 and not bad, ", ".join(bad) or "none recorded")
     for need in NEEDED_INPUTS:
         chk.flag("files: the inputs used here are among the run's hashed inputs", need in rec, need)
     chk.flag("files: the experiment code is among the run's hashed inputs (its hash is not compared)",
@@ -814,7 +813,7 @@ def check_log(chk, P, log_path, th, ntab, ncal, nkeys, r1_ok, r0_ok, hashes_ok, 
              "of the records",
              len(wr) == 1 and wr[0] == f"written: transient.csv ({ntab} rows), calibration.csv ({ncal}), "
              f"records/trajectories.npz ({nkeys} arrays)", wr[0] if wr else "none")
-    pat = re.compile(r"^t/t0 (\S+) (\S+) (\w+): excess rate first 16 (\S+), 1024-4096 (\S+); excess alarms at 256 "
+    pat = re.compile(r"^t/t0 (\S+) (\S+) (\w+): excess rate first 16 (\S+), 1024-4096 (\S+); excess alarms at (\d+) "
                      r"(\S+) \[(\S+), (\S+)\]$")
     seen = 0
     bad = []
@@ -834,9 +833,9 @@ def check_log(chk, P, log_path, th, ntab, ncal, nkeys, r1_ok, r0_ok, hashes_ok, 
             c2 = num_close(m.group(5), fnum(r[f"excess_rate_1024_{hi_w}"]))
         else:
             c2 = m.group(5) == "-"
-        c3 = num_close(m.group(6), fnum(r["excess_alarms_256"]))
-        c4 = num_close(m.group(7), fnum(r["excess_alarms_256_lo"])) and num_close(m.group(8),
-                                                                                  fnum(r["excess_alarms_256_hi"]))
+        q = f"excess_alarms_{m.group(6)}"
+        c3 = q in r and num_close(m.group(7), fnum(r[q]))
+        c4 = c3 and num_close(m.group(8), fnum(r[q + "_lo"])) and num_close(m.group(9), fnum(r[q + "_hi"]))
         if not (c1 and c2 and c3 and c4):
             bad.append(ln)
     want = len(P.t_list) * nf * len(P.rules)
@@ -847,7 +846,7 @@ def check_log(chk, P, log_path, th, ntab, ncal, nkeys, r1_ok, r0_ok, hashes_ok, 
         ls = [ln for ln in lines if ln.startswith(tag + " ")]
         chk.flag(f"log: the {label} line says {'PASS' if ok_mine else 'FAIL'}, as rebuilt here",
                  len(ls) == 1 and ls[0].rstrip().endswith("PASS") == bool(ok_mine), ls[0] if ls else "none")
-    ls = [ln for ln in lines if ln.startswith("R0 ")]
+    ls = [ln for ln in lines if ln.startswith("R0 " if P.smoke else "R0 reproduction of E8.3 and E3.1:")]
     if P.smoke:
         chk.flag("log: the R0 line says it does not apply to a smoke run", len(ls) == 1 and "not applicable" in ls[0],
                  ls[0] if ls else "none")
@@ -1061,7 +1060,7 @@ def check_alarms(chk, P, th, lw, arrs, trials, Z, chunk, say):
                                       Z[pre + "first_f"][lo:hi].astype(np.int64), where)
                             chk.exact("alarms: first alarms of the fault-free stream", S["fh"],
                                       Z[pre + "first_h"][lo:hi].astype(np.int64), where)
-                            if lo == 0 and hi == nt:
+                            if lo == 0 and hi == nt == P.n_trials_fault[fname]:
                                 chk.rel("alarms: excess trajectory equals the mean of the rebuilt per-trial excess "
                                         "(every trial of the fault rebuilt)",
                                         S["ex"][:, fi].sum(axis=0) / nt, Z[pre + "excess"], TOL_REC, where)

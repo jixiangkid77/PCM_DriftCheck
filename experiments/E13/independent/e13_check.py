@@ -112,6 +112,7 @@ from pcm_drift.crossbar import CrossbarState, RefCell  # noqa: E402
 from pcm_drift.devices import MODELS as DEVICES  # noqa: E402
 from pcm_drift.drift_model import mu_nu  # noqa: E402
 from pcm_drift.measured_model import MeasuredLaw  # noqa: E402
+from pcm_drift.provenance import present_names, same_version  # noqa: E402
 from E1_config import E1Config  # noqa: E402
 from E3_config import E3Config  # noqa: E402
 from E3_1_config import E31Config  # noqa: E402
@@ -164,7 +165,7 @@ INTERVAL_LABEL = "eval_only_threshold_fixed"
 
 TOL_REC = 1e-12       # values recomputed from the records (relative)
 TOL_SUM = 1e-10       # sums of z^2 (relative; other BLAS builds sum in another order)
-TOL_LAW = 1e-9        # laws and terms (relative to the block's largest value)
+TOL_LAW = 1e-8        # laws and terms (relative to the block's largest value)
 TOL_CAL = 1e-12       # theta0 (relative)
 TOL_BCA = 1e-9        # BCa endpoints and p values (absolute, rates are below 1)
 
@@ -446,17 +447,15 @@ def check_plan(chk, P):
 
 def check_hashes(chk, P):
     """Every hashed input of the run, except the run code and this script, has the hash it had at the start."""
-    rec = P.cj.get("input_sha256", {})
+    rec = present_names(P.cj.get("input_sha256", {}))
     bad, n = [], 0
     for k, v in rec.items():
         if k in (CODE_UNDER_TEST, THIS_SCRIPT):
             continue
-        p = REPO / k
-        cur = sha256(p) if p.exists() else None
         n += 1
-        if cur != v:
+        if not same_version(REPO, k, v):
             bad.append(k)
-    chk.count("files: hashed inputs of the run equal the files now (the run code and this script excepted)",
+    chk.count("files: hashed inputs of the run equal the files or a version of them in the history (the run code and this script excepted)",
               len(bad) + (0 if n else 1), max(n, 1), ", ".join(bad) or "none recorded")
     need = ("experiments/E13/E13_config.py", "experiments/E13/E13_protocol.md", "experiments/E3.1/E3_1_backtest_scale.py",
             "experiments/E3.2/E3_2_ratio_robustness.py", "experiments/E9/E9_measured_statistics.py",

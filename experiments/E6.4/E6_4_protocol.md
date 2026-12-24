@@ -34,7 +34,7 @@ Plan: `experiments/E6.4/E6_4_config.py`; code: `experiments/E6.4/E6_4_mixed_widt
 ## Record
 - Formal run `20261220_1914` (frozen at commit 3521dd8), 77 s. Outputs in `results/E6.4/20261220_1914/`, log `logs/E6.4/E6.4_20261220_1914.log`, output of the independent check in `independent_check.txt`. The smoke run of the frozen code (`20261220_1907_smoke`) and its check passed.
 - R0: theta0, FS, the float counts, the 8-bit PWL coefficients and counts, theta0_code at 8 and 10 bits and the 10-bit register counts equal to E6.2: PASS. R1 PASS. R4 PASS (the PWL coefficients of every variant fit W_R).
-- R3 (`e64_check.py`, about 3 minutes): 107 items agree; 1 differs. The check reads the first progress line of the log ("100 of 500 evaluation arrays") as the last; the log ends the progress lines with "500 of 500 evaluation arrays". Every recomputed number equals the run's.
+- R3 (`e64_check.py`, about 3 minutes): 107 items agree; 1 differs. The check reads the first progress line of the log ("100 of 500 evaluation arrays") as the last; the log ends the progress lines with "500 of 500 evaluation arrays". Every recomputed number equals the run's. The check was corrected to read the last progress line and repeated: 108 items agree, PASS (`independent_check.txt`; the first report is `independent_check_first.txt`).
 - Gate of E6 (largest |bit-true - float| over t):
   - `b8_pwl` 0.0136: FAIL, as in E6.2.
   - `b10_register` and `b10_pwl` 0.0008: PASS.

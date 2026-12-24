@@ -120,11 +120,13 @@ sys.path[:0] = [str(d) for d in sorted((REPO / "experiments").glob("E*"))]
 
 from pcm_drift import checksum, encodings, model  # noqa: E402
 from pcm_drift.drift_model import conductance_at, mu_nu  # noqa: E402
+from pcm_drift.provenance import present_names, same_version  # noqa: E402
 from E1_config import E1Config  # noqa: E402
 from E3_config import E3Config  # noqa: E402
 from E3_1_config import E31Config  # noqa: E402
 from E3_2_config import E32Config, RULES as PLAN_RULES  # noqa: E402
 from E3_validity_domain_scan import physics_params  # noqa: E402
+import quantile_tie  # noqa: E402
 from E3_1_backtest_scale import (ENC_ID, bca_interval, binom_tail, build_array,  # noqa: E402
                                  edges_of, percentile_interval, quantile_from_hist, spreads)
 from E9_measured_statistics import window_top  # noqa: E402
@@ -700,19 +702,17 @@ def check_plan(chk, cj, plan, smoke):
 def check_hashes(chk, cj):
     """Every hashed input of the run, except the experiment code (not read here) and this script,
     has the hash recorded at the start of the run."""
-    rec = cj.get("input_sha256", {})
+    rec = present_names(cj.get("input_sha256", {}))
     bad = []
     n = 0
     for k, v in rec.items():
         if k in (CODE_UNDER_TEST, THIS_SCRIPT):
             continue
-        p = REPO / k
-        cur = sha256(p) if p.exists() else None
         n += 1
-        if cur != v:
+        if not same_version(REPO, k, v):
             bad.append(k)
     chk.flag("files: hashed inputs of the run (library, configs, protocol, E3.1/E3/E1/E9 modules) "
-             "equal the files used here", n > 0 and not bad, ", ".join(bad) or "none recorded")
+             "equal the files or a version of them in the history", n > 0 and not bad, ", ".join(bad) or "none recorded")
     for need in ("experiments/E3.2/E3_2_config.py", "experiments/E3.2/E3_2_protocol.md", "experiments/E3.1/E3_1_backtest_scale.py",
                  "experiments/E9/E9_measured_statistics.py", "src/pcm_drift/model.py", "src/pcm_drift/encodings.py"):
         chk.flag("files: the inputs used here are among the run's hashed inputs", need in rec, need)
@@ -1126,8 +1126,14 @@ def check_records(chk, conf, list_index, Z, tabs, rules, tg, e31, e32, N, K, log
                   np.full(n_cal, N * K), f"{tag} {cl}")
         n_pool = n_cal * N * K
         above = int(h.sum(axis=0)[mid + 1:].sum())
+        want = n_pool - int(math.floor(level * (n_pool - 1))) - 1             # without equal values at the quantile
+        if above < want and cl == "plain":
+            v = quantile_tie.pooled(conf[0], int(conf[1]), int(conf[2]))
+            theta = float(np.quantile(v, level))
+            want = int((v > theta).sum())
+            chk.note("(note) equal values at the quantile", f"{tag} {cl}: {int((v == theta).sum())} values equal theta, {want} above it")
         chk.exact("records: theta is the linear (1 - FPR0) quantile: values above it in the histograms",
-                  above, n_pool - int(math.floor(level * (n_pool - 1))) - 1, f"{tag} {cl}")
+                  above, want, f"{tag} {cl}")
 
     # ---- bootstrap weights
     found = None

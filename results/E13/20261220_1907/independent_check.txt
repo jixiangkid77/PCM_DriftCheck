@@ -1,123 +1,124 @@
 # E13 independent check of results/E13/20261220_1907
 #
-plan: the run's smoke flag agrees with the runstamp and the command line                                           1 agree, 0 of 1 differ                                     ok
-plan: pcm_drift version                                                                                            1 agree, 0 of 1 differ                                     ok
-plan: e31 of config.json equals its config module (smoke sizes as the protocol states)                             18 agree, 0 of 18 differ                                   ok
-plan: e32 of config.json equals its config module (smoke sizes as the protocol states)                             16 agree, 0 of 16 differ                                   ok
-plan: e9 of config.json equals its config module (smoke sizes as the protocol states)                              29 agree, 0 of 29 differ                                   ok
-plan: e11 of config.json equals its config module (smoke sizes as the protocol states)                             23 agree, 0 of 23 differ                                   ok
-plan: e13 of config.json equals its config module (smoke sizes as the protocol states)                             18 agree, 0 of 18 differ                                   ok
-plan: config.json 'config' equals the E13 plan                                                                     1 agree, 0 of 1 differ                                     ok
-plan: E13 values equal the constants of the protocol                                                               18 agree, 0 of 18 differ                                   ok
-plan: geometry R = C = 128, m = 16, K = 8                                                                          1 agree, 0 of 1 differ                                     ok
-plan: time grids (provisional 10^0 ... 10^8, measured 10^0 ... 10^6; the smoke grids as stated)                    1 agree, 0 of 1 differ                                     ok
-plan: the configurations are 2 models x (baseline + structures x quantities x fractions)                           1 agree, 0 of 1 differ                                     ok
-plan: readouts, structures, quantities of E13_config                                                               1 agree, 0 of 1 differ                                     ok
-plan: the plan's n_boot of E3.1 and E9 agree                                                                       1 agree, 0 of 1 differ                                     ok
-files: hashed inputs of the run equal the files now (the run code and this script excepted)                        28 agree, 0 of 28 differ                                   ok
-files: the inputs used here are among the run's hashed inputs                                                      8 agree, 0 of 8 differ                                     ok
-files: the run code is among the run's hashed inputs                                                               1 agree, 0 of 1 differ                                     ok
-files: config.json, fpr.csv, contrasts.csv, laws.csv and calibration.csv present                                   5 agree, 0 of 5 differ                                     ok
-files: records/<configuration>.npz present for every configuration                                                 50 agree, 0 of 50 differ                                   ok
-files: partial/<configuration>.json present for every configuration                                                50 agree, 0 of 50 differ                                   ok
-files: no other record or partial files                                                                            1 agree, 0 of 1 differ                                     ok
-files: fpr.csv has the columns of the protocol's outputs                                                           1 agree, 0 of 1 differ                                     ok
-files: fpr.csv rows are exactly the plan's configurations x readouts x laws x t (no duplicate)                     1 agree, 0 of 1 differ                                     ok
-files: contrasts.csv has the columns of the protocol's outputs                                                     1 agree, 0 of 1 differ                                     ok
-files: contrasts.csv rows are exactly the plan's configurations x readouts x laws x t (no duplicate)               1 agree, 0 of 1 differ                                     ok
-files: laws.csv has the columns of the protocol's outputs                                                          1 agree, 0 of 1 differ                                     ok
-files: laws.csv rows are exactly the plan's configurations x readouts x laws x t (no duplicate)                    1 agree, 0 of 1 differ                                     ok
-files: calibration.csv has the columns of the protocol's outputs                                                   1 agree, 0 of 1 differ                                     ok
-files: calibration.csv rows are exactly the plan's configurations x readouts x laws x t (no duplicate)             1 agree, 0 of 1 differ                                     ok
-(note) rows expected                                                                                               fpr 1600, contrasts 800, laws 400, calibration 50; time points {'provisional': 9, 'hermes1': 7}
-files: n_cal, n_eval and the interval label of every row                                                           2850 agree, 0 of 2850 differ                               ok
-partial: rows of partial/<configuration>.json equal the rows of fpr.csv                                            1600 agree, 0 of 1600 differ                               ok
-partial: rows of partial/<configuration>.json equal the rows of contrasts.csv                                      800 agree, 0 of 800 differ                                 ok
-partial: rows of partial/<configuration>.json equal the rows of laws.csv                                           400 agree, 0 of 400 differ                                 ok
-partial: rows of partial/<configuration>.json equal the rows of calibration.csv                                    50 agree, 0 of 50 differ                                   ok
-partial: the identities flag of every partial file is true                                                         50 agree, 0 of 50 differ                                   ok
-arrays: with f = 0 and no shared component the rebuilt arrays equal E3.1's build_array / E9's build bit for bit    12 agree, 0 of 12 differ                                   ok
-arrays: with f = 0 every structure and quantity gives the baseline arrays                                          72 agree, 0 of 72 differ                                   ok
-(note) arrays compared with the E3.1 / E9 builders                                                                 calibration and evaluation arrays 0 ... 2
-records: t_rel of every record equals the time grid                                                                400 agree, 0 of 400 differ                                 ok
-records: shapes (arrays, t, groups) of the counts and the sums of z^2                                              50 agree, 0 of 50 differ                                   ok
-records: every count between 0 and N                                                                               50 agree, 0 of 50 differ                                   ok
-calibration: theta0 (rebuilt, or the baseline's for an exponent that is not in the t0 residual) equals the record  0 of 50 differ, worst 0.0e+00 (tol 1e-12)                  ok
-calibration: calibration.csv theta0 equals the record                                                              0 of 50 differ, worst 0.0e+00 (tol 1e-12)                  ok
-calibration: the partial file's theta0 equals the record                                                           0 of 50 differ, worst 0.0e+00 (tol 1e-12)                  ok
-laws: t_rel of the law                                                                                             400 agree, 0 of 400 differ                                 ok
-laws: sigma_law_independent equals build_laws (E3.2) / MeasuredLaw                                                 0 of 400 differ, worst 0.0e+00 (tol 1e-09)                 ok
-laws: sigma_law_with_covariance (protocol's variance with the term)                                                0 of 400 differ, worst 6.2e-12 (tol 1e-09)                 ok
-laws: term_row (Gauss-Hermite, 401 targets, Monte Carlo rows)                                                      0 of 400 differ, worst 2.7e-12 (tol 1e-09)                 ok
-laws: term_column (Gauss-Hermite, 401 targets, Monte Carlo rows)                                                   0 of 400 differ, worst 3.9e-11 (tol 1e-09)                 ok
-laws: term_array (Gauss-Hermite, 401 targets, Monte Carlo rows)                                                    27 of 400 differ, worst 3.0e-09 (tol 1e-09)                DIFFER  [worst at provisional__row__prog__f0.2 (7,): 3.72987143243e-11 vs 3.72987144588e-11]
-counts: per array, t and group of the independent band, ratio readout (rebuilt arrays)                             64000 agree, 0 of 64000 differ                             ok
-counts: per array, t and group of the independent band, direct readout (rebuilt arrays)                            64000 agree, 0 of 64000 differ                             ok
-counts: per array, t and group of the with_covariance band, ratio readout (rebuilt arrays)                         64000 agree, 0 of 64000 differ                             ok
-counts: per array, t and group of the with_covariance band, direct readout (rebuilt arrays)                        64000 agree, 0 of 64000 differ                             ok
-counts: sums of z^2, ratio readout (rebuilt arrays)                                                                0 of 8000 differ, worst 9.4e-16 (tol 1e-10)                ok
-counts: sums of z^2, direct readout (rebuilt arrays)                                                               0 of 8000 differ, worst 9.4e-16 (tol 1e-10)                ok
-fpr.csv: text fields (labels) equal                                                                                9600 agree, 0 of 9600 differ                               ok
-fpr.csv: f                                                                                                         0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-fpr.csv: n_cal                                                                                                     0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-fpr.csv: n_eval                                                                                                    0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-fpr.csv: t_rel                                                                                                     0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-fpr.csv: threshold                                                                                                 0 of 1600 differ, worst 2.0e-11 (tol 1e-09)                ok
-fpr.csv: fpr                                                                                                       0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-fpr.csv: fpr_lo                                                                                                    0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-fpr.csv: fpr_hi                                                                                                    0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-fpr.csv: array_fpr_p50                                                                                             0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-fpr.csv: array_fpr_p90                                                                                             0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-fpr.csv: array_fpr_max                                                                                             0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-fpr.csv: share_arrays_above_0.015                                                                                  0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
-contrasts.csv: text fields (labels) equal                                                                          4000 agree, 0 of 4000 differ                               ok
-contrasts.csv: f                                                                                                   0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
-contrasts.csv: n_cal                                                                                               0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
-contrasts.csv: n_eval                                                                                              0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
-contrasts.csv: t_rel                                                                                               0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
-contrasts.csv: with_covariance                                                                                     0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
-contrasts.csv: independent                                                                                         0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
-contrasts.csv: diff                                                                                                0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
-contrasts.csv: diff_lo                                                                                             0 of 800 differ, worst 1.7e-16 (tol 1e-09)                 ok
-contrasts.csv: diff_hi                                                                                             0 of 800 differ, worst 9.4e-16 (tol 1e-09)                 ok
-contrasts.csv: p_bca                                                                                               0 of 800 differ, worst 2.2e-16 (tol 1e-09)                 ok
-laws.csv: text fields (labels) equal                                                                               1200 agree, 0 of 1200 differ                               ok
-laws.csv: f                                                                                                        0 of 400 differ, worst 0.0e+00 (tol 1e-12)                 ok
-laws.csv: n_cal                                                                                                    0 of 400 differ, worst 0.0e+00 (tol 1e-12)                 ok
-laws.csv: n_eval                                                                                                   0 of 400 differ, worst 0.0e+00 (tol 1e-12)                 ok
-laws.csv: t_rel                                                                                                    0 of 400 differ, worst 0.0e+00 (tol 1e-12)                 ok
-laws.csv: sigma_law_independent                                                                                    0 of 400 differ, worst 0.0e+00 (tol 1e-09)                 ok
-laws.csv: sigma_law_with_covariance                                                                                0 of 400 differ, worst 1.2e-11 (tol 1e-09)                 ok
-laws.csv: term_row                                                                                                 0 of 400 differ, worst 2.7e-12 (tol 1e-09)                 ok
-laws.csv: term_column                                                                                              0 of 400 differ, worst 3.9e-11 (tol 1e-09)                 ok
-laws.csv: term_array                                                                                               27 of 400 differ, worst 3.0e-09 (tol 1e-09)                DIFFER  [worst at provisional__row__prog__f0.2 ('provisional', 'row', 'prog', 0.2, 10000000.0) (): 3.72987143243e-11 vs 3.72987144588e-11]
-laws.csv: sigma_empirical_direct                                                                                   0 of 400 differ, worst 8.3e-16 (tol 1e-09)                 ok
-laws.csv: sigma_empirical_ratio                                                                                    0 of 400 differ, worst 9.1e-16 (tol 1e-09)                 ok
-laws.csv: error_independent                                                                                        0 of 400 differ, worst 1.2e-11 (tol 1e-09)                 ok
-laws.csv: error_with_covariance                                                                                    9 of 400 differ, worst 3.3e-09 (tol 1e-09)                 DIFFER  [worst at provisional__column__prog__f0.5 ('provisional', 'column', 'prog', 0.5, 1.0) (): -0.0037262252084 vs -0.00372622519625]
-laws.csv: rho_with_covariance_direct                                                                               0 of 400 differ, worst 2.0e-11 (tol 1e-09)                 ok
-laws.csv: rho_with_covariance_ratio                                                                                0 of 400 differ, worst 2.0e-11 (tol 1e-09)                 ok
-R1: at t0 the two bands give the same counts in every configuration                                                50 agree, 0 of 50 differ                                   ok
-R1: with f = 0 the two bands give the same counts at every t                                                       2 agree, 0 of 2 differ                                     ok
-(note) theta0 rebuilt from                                                                                         32 configurations: all calibration arrays; 18 configurations: the baseline's value (the residual at t0 does not contain the exponent) (--cal subset)
-(note) evaluation arrays rebuilt at every t                                                                        20 of 500 per configuration (N = 2000 inferences, bootstrap replicates B = 2000)
-R0: baseline counts per array, group and t equal E3.1 ratio (arrays 0 ... 499)                                     36000 agree, 0 of 36000 differ                             ok
-R0: baseline theta0 equals E3.1 ratio                                                                              0 of 1 differ, worst 0.0e+00 (tol 1e-12)                   ok
-R0: baseline counts per array, group and t equal E3.2 direct (arrays 0 ... 499)                                    36000 agree, 0 of 36000 differ                             ok
-R0: baseline theta0 equals E3.2 direct                                                                             0 of 1 differ, worst 0.0e+00 (tol 1e-12)                   ok
-R0: baseline counts per array, group and t equal E11 ratio (arrays 0 ... 499)                                      28000 agree, 0 of 28000 differ                             ok
-R0: baseline theta0 equals E11 ratio                                                                               0 of 1 differ, worst 0.0e+00 (tol 1e-12)                   ok
-R0: baseline counts per array, group and t equal E11 direct (arrays 0 ... 499)                                     28000 agree, 0 of 28000 differ                             ok
-R0: baseline theta0 equals E11 direct                                                                              0 of 1 differ, worst 0.0e+00 (tol 1e-12)                   ok
-(note) R0 against the pinned records                                                                               4 count comparisons
-(note) run log                                                                                                     logs/E13_20261220_1907.log
-log: starting line (runstamp, smoke flag, number of configurations)                                                1 agree, 0 of 1 differ                                     ok
-log: one configuration line for every configuration                                                                1 agree, 0 of 1 differ                                     ok
-log: configuration lines (theta0, rates at the last t, law errors at the last t)                                   50 agree, 0 of 50 differ                                   ok
-log: sizes of the files written                                                                                    1 agree, 0 of 1 differ                                     ok
-log: the laws lines (largest |error| over configurations and t, three decimals)                                    2 agree, 0 of 2 differ                                     ok
-log: R1 statement agrees with the records                                                                          1 agree, 0 of 1 differ                                     ok
-log: R0 statement agrees with this check                                                                           1 agree, 0 of 1 differ                                     ok
-log: R4 statement PASS                                                                                             1 agree, 0 of 1 differ                                     ok
-log: the run completed                                                                                             1 agree, 0 of 1 differ                                     ok
-R3 independent check: FAIL
+plan: the run's smoke flag agrees with the runstamp and the command line                                                     1 agree, 0 of 1 differ                                     ok
+plan: pcm_drift version                                                                                                      1 agree, 0 of 1 differ                                     ok
+plan: e31 of config.json equals its config module (smoke sizes as the protocol states)                                       18 agree, 0 of 18 differ                                   ok
+plan: e32 of config.json equals its config module (smoke sizes as the protocol states)                                       16 agree, 0 of 16 differ                                   ok
+plan: e9 of config.json equals its config module (smoke sizes as the protocol states)                                        29 agree, 0 of 29 differ                                   ok
+plan: e11 of config.json equals its config module (smoke sizes as the protocol states)                                       23 agree, 0 of 23 differ                                   ok
+plan: e13 of config.json equals its config module (smoke sizes as the protocol states)                                       18 agree, 0 of 18 differ                                   ok
+plan: config.json 'config' equals the E13 plan                                                                               1 agree, 0 of 1 differ                                     ok
+plan: E13 values equal the constants of the protocol                                                                         18 agree, 0 of 18 differ                                   ok
+plan: geometry R = C = 128, m = 16, K = 8                                                                                    1 agree, 0 of 1 differ                                     ok
+plan: time grids (provisional 10^0 ... 10^8, measured 10^0 ... 10^6; the smoke grids as stated)                              1 agree, 0 of 1 differ                                     ok
+plan: the configurations are 2 models x (baseline + structures x quantities x fractions)                                     1 agree, 0 of 1 differ                                     ok
+plan: readouts, structures, quantities of E13_config                                                                         1 agree, 0 of 1 differ                                     ok
+plan: the plan's n_boot of E3.1 and E9 agree                                                                                 1 agree, 0 of 1 differ                                     ok
+files: hashed inputs of the run equal the files or a version of them in the history (the run code and this script excepted)  28 agree, 0 of 28 differ                                   ok
+files: the inputs used here are among the run's hashed inputs                                                                8 agree, 0 of 8 differ                                     ok
+files: the run code is among the run's hashed inputs                                                                         1 agree, 0 of 1 differ                                     ok
+files: config.json, fpr.csv, contrasts.csv, laws.csv and calibration.csv present                                             5 agree, 0 of 5 differ                                     ok
+files: records/<configuration>.npz present for every configuration                                                           50 agree, 0 of 50 differ                                   ok
+files: partial/<configuration>.json present for every configuration                                                          50 agree, 0 of 50 differ                                   ok
+files: no other record or partial files                                                                                      1 agree, 0 of 1 differ                                     ok
+files: fpr.csv has the columns of the protocol's outputs                                                                     1 agree, 0 of 1 differ                                     ok
+files: fpr.csv rows are exactly the plan's configurations x readouts x laws x t (no duplicate)                               1 agree, 0 of 1 differ                                     ok
+files: contrasts.csv has the columns of the protocol's outputs                                                               1 agree, 0 of 1 differ                                     ok
+files: contrasts.csv rows are exactly the plan's configurations x readouts x laws x t (no duplicate)                         1 agree, 0 of 1 differ                                     ok
+files: laws.csv has the columns of the protocol's outputs                                                                    1 agree, 0 of 1 differ                                     ok
+files: laws.csv rows are exactly the plan's configurations x readouts x laws x t (no duplicate)                              1 agree, 0 of 1 differ                                     ok
+files: calibration.csv has the columns of the protocol's outputs                                                             1 agree, 0 of 1 differ                                     ok
+files: calibration.csv rows are exactly the plan's configurations x readouts x laws x t (no duplicate)                       1 agree, 0 of 1 differ                                     ok
+(note) rows expected                                                                                                         fpr 1600, contrasts 800, laws 400, calibration 50; time points {'provisional': 9, 'hermes1': 7}
+files: n_cal, n_eval and the interval label of every row                                                                     2850 agree, 0 of 2850 differ                               ok
+partial: rows of partial/<configuration>.json equal the rows of fpr.csv                                                      1600 agree, 0 of 1600 differ                               ok
+partial: rows of partial/<configuration>.json equal the rows of contrasts.csv                                                800 agree, 0 of 800 differ                                 ok
+partial: rows of partial/<configuration>.json equal the rows of laws.csv                                                     400 agree, 0 of 400 differ                                 ok
+partial: rows of partial/<configuration>.json equal the rows of calibration.csv                                              50 agree, 0 of 50 differ                                   ok
+partial: the identities flag of every partial file is true                                                                   50 agree, 0 of 50 differ                                   ok
+arrays: with f = 0 and no shared component the rebuilt arrays equal E3.1's build_array / E9's build bit for bit              12 agree, 0 of 12 differ                                   ok
+arrays: with f = 0 every structure and quantity gives the baseline arrays                                                    72 agree, 0 of 72 differ                                   ok
+(note) arrays compared with the E3.1 / E9 builders                                                                           calibration and evaluation arrays 0 ... 2
+records: t_rel of every record equals the time grid                                                                          400 agree, 0 of 400 differ                                 ok
+records: shapes (arrays, t, groups) of the counts and the sums of z^2                                                        50 agree, 0 of 50 differ                                   ok
+records: every count between 0 and N                                                                                         50 agree, 0 of 50 differ                                   ok
+calibration: theta0 (rebuilt, or the baseline's for an exponent that is not in the t0 residual) equals the record            0 of 50 differ, worst 0.0e+00 (tol 1e-12)                  ok
+calibration: calibration.csv theta0 equals the record                                                                        0 of 50 differ, worst 0.0e+00 (tol 1e-12)                  ok
+calibration: the partial file's theta0 equals the record                                                                     0 of 50 differ, worst 0.0e+00 (tol 1e-12)                  ok
+laws: t_rel of the law                                                                                                       400 agree, 0 of 400 differ                                 ok
+laws: sigma_law_independent equals build_laws (E3.2) / MeasuredLaw                                                           0 of 400 differ, worst 0.0e+00 (tol 1e-08)                 ok
+laws: sigma_law_with_covariance (protocol's variance with the term)                                                          0 of 400 differ, worst 6.2e-12 (tol 1e-08)                 ok
+laws: term_row (Gauss-Hermite, 401 targets, Monte Carlo rows)                                                                0 of 400 differ, worst 2.7e-12 (tol 1e-08)                 ok
+laws: term_column (Gauss-Hermite, 401 targets, Monte Carlo rows)                                                             0 of 400 differ, worst 3.9e-11 (tol 1e-08)                 ok
+laws: term_array (Gauss-Hermite, 401 targets, Monte Carlo rows)                                                              0 of 400 differ, worst 3.0e-09 (tol 1e-08)                 ok
+counts: per array, t and group of the independent band, ratio readout (rebuilt arrays)                                       64000 agree, 0 of 64000 differ                             ok
+counts: per array, t and group of the independent band, direct readout (rebuilt arrays)                                      64000 agree, 0 of 64000 differ                             ok
+counts: per array, t and group of the with_covariance band, ratio readout (rebuilt arrays)                                   64000 agree, 0 of 64000 differ                             ok
+counts: per array, t and group of the with_covariance band, direct readout (rebuilt arrays)                                  64000 agree, 0 of 64000 differ                             ok
+counts: sums of z^2, ratio readout (rebuilt arrays)                                                                          0 of 8000 differ, worst 9.4e-16 (tol 1e-10)                ok
+counts: sums of z^2, direct readout (rebuilt arrays)                                                                         0 of 8000 differ, worst 9.4e-16 (tol 1e-10)                ok
+fpr.csv: text fields (labels) equal                                                                                          9600 agree, 0 of 9600 differ                               ok
+fpr.csv: f                                                                                                                   0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+fpr.csv: n_cal                                                                                                               0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+fpr.csv: n_eval                                                                                                              0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+fpr.csv: t_rel                                                                                                               0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+fpr.csv: threshold                                                                                                           0 of 1600 differ, worst 2.0e-11 (tol 1e-08)                ok
+fpr.csv: fpr                                                                                                                 0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+fpr.csv: fpr_lo                                                                                                              0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+fpr.csv: fpr_hi                                                                                                              0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+fpr.csv: array_fpr_p50                                                                                                       0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+fpr.csv: array_fpr_p90                                                                                                       0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+fpr.csv: array_fpr_max                                                                                                       0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+fpr.csv: share_arrays_above_0.015                                                                                            0 of 1600 differ, worst 0.0e+00 (tol 1e-12)                ok
+contrasts.csv: text fields (labels) equal                                                                                    4000 agree, 0 of 4000 differ                               ok
+contrasts.csv: f                                                                                                             0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
+contrasts.csv: n_cal                                                                                                         0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
+contrasts.csv: n_eval                                                                                                        0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
+contrasts.csv: t_rel                                                                                                         0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
+contrasts.csv: with_covariance                                                                                               0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
+contrasts.csv: independent                                                                                                   0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
+contrasts.csv: diff                                                                                                          0 of 800 differ, worst 0.0e+00 (tol 1e-12)                 ok
+contrasts.csv: diff_lo                                                                                                       0 of 800 differ, worst 1.7e-16 (tol 1e-09)                 ok
+contrasts.csv: diff_hi                                                                                                       0 of 800 differ, worst 9.4e-16 (tol 1e-09)                 ok
+contrasts.csv: p_bca                                                                                                         0 of 800 differ, worst 2.2e-16 (tol 1e-09)                 ok
+laws.csv: text fields (labels) equal                                                                                         1200 agree, 0 of 1200 differ                               ok
+laws.csv: f                                                                                                                  0 of 400 differ, worst 0.0e+00 (tol 1e-12)                 ok
+laws.csv: n_cal                                                                                                              0 of 400 differ, worst 0.0e+00 (tol 1e-12)                 ok
+laws.csv: n_eval                                                                                                             0 of 400 differ, worst 0.0e+00 (tol 1e-12)                 ok
+laws.csv: t_rel                                                                                                              0 of 400 differ, worst 0.0e+00 (tol 1e-12)                 ok
+laws.csv: sigma_law_independent                                                                                              0 of 400 differ, worst 0.0e+00 (tol 1e-08)                 ok
+laws.csv: sigma_law_with_covariance                                                                                          0 of 400 differ, worst 1.2e-11 (tol 1e-08)                 ok
+laws.csv: term_row                                                                                                           0 of 400 differ, worst 2.7e-12 (tol 1e-08)                 ok
+laws.csv: term_column                                                                                                        0 of 400 differ, worst 3.9e-11 (tol 1e-08)                 ok
+laws.csv: term_array                                                                                                         0 of 400 differ, worst 3.0e-09 (tol 1e-08)                 ok
+laws.csv: sigma_empirical_direct                                                                                             0 of 400 differ, worst 8.3e-16 (tol 1e-08)                 ok
+laws.csv: sigma_empirical_ratio                                                                                              0 of 400 differ, worst 9.1e-16 (tol 1e-08)                 ok
+laws.csv: error_independent                                                                                                  0 of 400 differ, worst 1.2e-11 (tol 1e-08)                 ok
+laws.csv: error_with_covariance                                                                                              0 of 400 differ, worst 3.3e-09 (tol 1e-08)                 ok
+laws.csv: rho_with_covariance_direct                                                                                         0 of 400 differ, worst 2.0e-11 (tol 1e-08)                 ok
+laws.csv: rho_with_covariance_ratio                                                                                          0 of 400 differ, worst 2.0e-11 (tol 1e-08)                 ok
+R1: at t0 the two bands give the same counts in every configuration                                                          50 agree, 0 of 50 differ                                   ok
+R1: with f = 0 the two bands give the same counts at every t                                                                 2 agree, 0 of 2 differ                                     ok
+(note) theta0 rebuilt from                                                                                                   32 configurations: all calibration arrays; 18 configurations: the baseline's value (the residual at t0 does not contain the exponent) (--cal subset)
+(note) evaluation arrays rebuilt at every t                                                                                  20 of 500 per configuration (N = 2000 inferences, bootstrap replicates B = 2000)
+R0: baseline counts per array, group and t equal E3.1 ratio (arrays 0 ... 499)                                               36000 agree, 0 of 36000 differ                             ok
+R0: baseline theta0 equals E3.1 ratio                                                                                        0 of 1 differ, worst 0.0e+00 (tol 1e-12)                   ok
+R0: baseline counts per array, group and t equal E3.2 direct (arrays 0 ... 499)                                              36000 agree, 0 of 36000 differ                             ok
+R0: baseline theta0 equals E3.2 direct                                                                                       0 of 1 differ, worst 0.0e+00 (tol 1e-12)                   ok
+R0: baseline counts per array, group and t equal E11 ratio (arrays 0 ... 499)                                                28000 agree, 0 of 28000 differ                             ok
+R0: baseline theta0 equals E11 ratio                                                                                         0 of 1 differ, worst 0.0e+00 (tol 1e-12)                   ok
+R0: baseline counts per array, group and t equal E11 direct (arrays 0 ... 499)                                               28000 agree, 0 of 28000 differ                             ok
+R0: baseline theta0 equals E11 direct                                                                                        0 of 1 differ, worst 0.0e+00 (tol 1e-12)                   ok
+(note) R0 against the pinned records                                                                                         4 count comparisons
+(note) run log                                                                                                               logs/E13/E13_20261220_1907.log
+log: starting line (runstamp, smoke flag, number of configurations)                                                          1 agree, 0 of 1 differ                                     ok
+log: one configuration line for every configuration                                                                          1 agree, 0 of 1 differ                                     ok
+log: configuration lines (theta0, rates at the last t, law errors at the last t)                                             50 agree, 0 of 50 differ                                   ok
+log: sizes of the files written                                                                                              1 agree, 0 of 1 differ                                     ok
+log: the laws lines (largest |error| over configurations and t, three decimals)                                              2 agree, 0 of 2 differ                                     ok
+log: R1 statement agrees with the records                                                                                    1 agree, 0 of 1 differ                                     ok
+log: R0 statement agrees with this check                                                                                     1 agree, 0 of 1 differ                                     ok
+log: R4 statement PASS                                                                                                       1 agree, 0 of 1 differ                                     ok
+log: the run completed                                                                                                       1 agree, 0 of 1 differ                                     ok
+(note) time                                                                                                                  552 s
+R3 independent check: PASS

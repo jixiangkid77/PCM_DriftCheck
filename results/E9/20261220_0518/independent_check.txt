@@ -1,20 +1,20 @@
 # E9 R3 independent check of results/E9/20261220_0518 (12 cells, smoke=False)
-# device models compared (0.0 s)
-# cell hermes1_m8_c1: law and records checked (9.6 s)
-# cell hermes1_m8_c2: law and records checked (9.1 s)
-# cell hermes1_m8_c3: law and records checked (8.7 s)
-# cell hermes1_m16_c1: law and records checked (19.7 s)
-# cell hermes1_m16_c2: law and records checked (10.1 s)
-# cell hermes1_m16_c3: law and records checked (9.9 s)
-# cell hermes1_m32_c1: law and records checked (11.6 s)
-# cell hermes1_m32_c2: law and records checked (11.3 s)
-# cell hermes1_m32_c3: law and records checked (12.3 s)
-# cell hermes2_m16_c1: law and records checked (10.1 s)
-# cell pcmlike_m16_c1: law and records checked (12.0 s)
-# cell hermes1_gmin0_m16_c1: law and records checked (11.1 s)
-# first arrays of the main cell and variant contrasts checked (7.7 s)
-# rebuilt hermes1_m16_c1: 500 calibration arrays (4.5 s), 2000 of 2000 evaluation arrays (227.0 s, 0.114 s per array)
-# rebuilt pcmlike_m16_c1: 500 calibration arrays (8.1 s), 500 of 500 evaluation arrays (105.0 s, 0.210 s per array)
+# device models compared (0.1 s)
+# cell hermes1_m8_c1: law and records checked (18.8 s)
+# cell hermes1_m8_c2: law and records checked (21.6 s)
+# cell hermes1_m8_c3: law and records checked (20.4 s)
+# cell hermes1_m16_c1: law and records checked (28.5 s)
+# cell hermes1_m16_c2: law and records checked (17.2 s)
+# cell hermes1_m16_c3: law and records checked (22.1 s)
+# cell hermes1_m32_c1: law and records checked (24.9 s)
+# cell hermes1_m32_c2: law and records checked (22.3 s)
+# cell hermes1_m32_c3: law and records checked (19.6 s)
+# cell hermes2_m16_c1: law and records checked (20.0 s)
+# cell pcmlike_m16_c1: law and records checked (19.8 s)
+# cell hermes1_gmin0_m16_c1: law and records checked (18.6 s)
+# first arrays of the main cell and variant contrasts checked (9.4 s)
+# rebuilt hermes1_m16_c1: 500 calibration arrays (6.1 s), 2000 of 2000 evaluation arrays (370.4 s, 0.185 s per array)
+# rebuilt pcmlike_m16_c1: 500 calibration arrays (10.4 s), 500 of 500 evaluation arrays (127.2 s, 0.254 s per array)
 #
 devices: sigma_p, mu_nu, sigma_nu, q, F vs devices.py          max dev 0.0e+00 (tol 1e-12, n=2791)          ok
 devices: programmed conductance vs devices.py                  max dev 0.0e+00 (tol 1e-12, n=44160)         ok
@@ -72,7 +72,7 @@ sigma.csv: rel_err (absolute)                                  max dev 1.6e-15 (
 sigma.csv: LAW flag                                            0 of 510 fail                                ok
 fpr.csv: band_off columns empty for read noise off             0 of 340 fail                                ok
 contrasts.csv: a, b, diff                                      max dev 0.0e+00 (tol 1e-12, n=6630)          ok
-contrasts.csv: BCa interval of the difference                  max dev 2.3e-12 (tol 1e-12, n=4420)          MISMATCH  [worst at hermes1_m16_c1 off-per_time|ratio fpr t=10000]
+contrasts.csv: BCa interval of the difference                  max dev 1.4e-14 (tol 1e-12, n=4420)          ok
 contrasts.csv: BCa interval from the stored replicates         max dev 8.7e-14 (tol 1e-12, n=4420)          ok
 csv: contrasts.csv rows not matched                            0 of 1 differ                                ok
 main_first_arrays.csv: n_eval                                  0 of 42 differ                               ok
@@ -82,7 +82,7 @@ main_first_arrays.csv: spread, system-level, frozen share      max dev 0.0e+00 (
 main_first_arrays.csv: frozen array part (1e-10)               max dev 0.0e+00 (tol 1e-10, n=42)            ok
 variant_contrasts.csv: n_eval                                  0 of 504 differ                              ok
 variant_contrasts.csv: a, b, diff                              max dev 0.0e+00 (tol 1e-12, n=1512)          ok
-variant_contrasts.csv: BCa interval of the difference          max dev 1.4e-12 (tol 1e-12, n=1008)          MISMATCH  [worst at hermes1_gmin0 ratio_off band alarm t=10]
+variant_contrasts.csv: BCa interval of the difference          max dev 4.9e-15 (tol 1e-12, n=1008)          ok
 csv: variant_contrasts.csv rows not matched                    0 of 1 differ                                ok
 csv: main_first_arrays.csv row count                           0 of 1 differ                                ok
 rebuild: theta0                                                0 of 12 differ                               ok
@@ -95,5 +95,5 @@ rebuild: ratio scales (read, off)                              max dev 0.0e+00 (
 rebuild: rates from the rebuilt counts vs fpr.csv              max dev 0.0e+00 (tol 1e-12, n=480)           ok
 R5 recount                                                     coverage at t0 (target exactly 0.010): 0 of 36 intervals above it (P(X >= 0) = 1.000), 0 below it (P = 1.000), 0.9 expected on each side
 R5: coverage at t0 vs run log                                  0 of 1 fail                                  ok
-# 488.0 s
-R3 independent check: FAIL
+# 777.7 s
+R3 independent check: PASS

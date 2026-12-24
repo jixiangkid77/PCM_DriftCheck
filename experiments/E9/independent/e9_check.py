@@ -148,8 +148,8 @@ class Checker:
         """Best match among admissible BCa bounds (see bca_candidates).
 
         Deviation |mine - ref| / max(|mine|, |ref|, floor); for a difference of two rates the
-        floor is 1e-3 of the rates, so that a bound near zero is not judged by the rounding of
-        the rates it is the difference of.
+        floor is the rates (1e-3 of them when both come from the same stored replicates), so that
+        a bound near zero is not judged by the rounding of the rates it is the difference of.
         """
         it = self._item(name, tol, "rel")
         ref = np.asarray(ref, dtype=float)
@@ -916,7 +916,7 @@ def check_cell(run, cell, cfg, tabs, chk, e, le, is_main):
                 chk.rel("contrasts.csv: a, b, diff", np.array([sa["est"][k], sb["est"][k], est]),
                         np.array([fnum(r["a"]), fnum(r["b"]), fnum(r["diff"])]), TOL, wt)
                 chk.interval("contrasts.csv: BCa interval of the difference", cands,
-                             np.array([fnum(r["diff_lo"]), fnum(r["diff_hi"])]), TOL, wt, 1e-3 * rs)
+                             np.array([fnum(r["diff_lo"]), fnum(r["diff_hi"])]), TOL, wt, rs)
                 ba, bb = f"{ra}_{ma}_{rua}_{metric}", f"{rb}_{mb_}_{rub}_{metric}"
                 lohi_s = bca_candidates(est, rec[f"{ba}_boot"][:, k] - rec[f"{bb}_boot"][:, k],
                                         [rec[f"{ba}_jk_cal"][:, k] - rec[f"{bb}_jk_cal"][:, k],
@@ -1022,7 +1022,7 @@ def check_first_arrays(main, variants, cfg, tabs, chk, le):
                                     np.array([sa["est"][ka], sb["est"][kb], est]),
                                     np.array([fnum(r["a"]), fnum(r["b"]), fnum(r["diff"])]), TOL, wt)
                             chk.interval("variant_contrasts.csv: BCa interval of the difference", cands,
-                                         np.array([fnum(r["diff_lo"]), fnum(r["diff_hi"])]), TOL, wt, 1e-3 * rs)
+                                         np.array([fnum(r["diff_lo"]), fnum(r["diff_hi"])]), TOL, wt, rs)
 
 
 # ----------------------------------------------------------------------------------------

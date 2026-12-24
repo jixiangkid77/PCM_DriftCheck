@@ -38,12 +38,13 @@ Plan: `experiments/E8.4/E8_4_config.py`; code: `experiments/E8.4/E8_4_transient_
 - Formal run `20261220_1833` (frozen at commit b15b330), 177 s. Outputs in `results/E8.4/20261220_1833/`, log `logs/E8.4/E8.4_20261220_1833.log`. The smoke run of the frozen code (`20261220_1833_smoke`) and its check passed.
 - R0: the calibration equal to E8.3 (8 values) and the healthy band counts equal to E3.1 (arrays 0 ... 499, three time points): PASS. R1 PASS. R4 PASS.
 - R3 (`e84_check.py`):
-  - With its default of 100 rebuilt trials per fault (`independent_check.txt`), every per-trial window count, cumulative count and first alarm reproduces, and so do the calibration, the weights, every row of `transient.csv` and R0. Three items differ:
+  - With its default of 100 rebuilt trials per fault (`independent_check_first.txt`), every per-trial window count, cumulative count and first alarm reproduces, and so do the calibration, the weights, every row of `transient.csv` and R0. Three items differ:
     - the check compares the excess trajectory of the 100 rebuilt trials with the trajectory of every trial (2000, or 500 for the column fault);
     - it reads the summary lines of the log with the last point of the smoke run's horizon (256, here 6000);
     - it reads the R0 verdict from the detail line before the verdict line.
   - With every trial rebuilt (`--n-trials 2000`, `independent_check_all_trials.txt`, 4 minutes) the trajectories agree too, and only the two log items differ.
   - Read with the last point taken from the line and the verdict line (`experiments/E8.4/independent/log_lines.py`, output in `log_lines.txt`): the 72 summary lines equal `transient.csv` to the printed digits, and R0 reads PASS.
+  - The check was corrected in these three points afterwards (it rebuilds every trial, takes the last point from the line and reads the verdict line) and repeated: PASS (`independent_check.txt`).
 - Ratio readout, abrupt fault. Values are the excess rate in the first 16 inferences / the excess rate in [1024, 4096) / the excess alarms over the 6000 inferences of the horizon:
   - `device_0.95`, t0: band 0.053 / 0.052 / 314; probe 0.230 / 0.229 / 1375; `cusum_probe` 0.171 / 0.180 / 1077; `ewma_g6` 0.090 / -0.002 / -12; `ewma_g10` 0.140 / -0.002 / 26; `ewma_p6` 0.071 / 0.035 / 214.
   - `device_0.95` at 10^2 t0 and later, and `device_0.3` at every t: an excess rate of at most 0.051 per inference for every rule; over the horizon at most 306 excess alarms (`cusum_probe`, `device_0.3`, t0), and at most 78 at 10^2 t0 and later.

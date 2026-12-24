@@ -116,8 +116,10 @@ E1.1 and E3.1 reproduce E1 and E3 value for value on their arrays and seeds
 and replace their 20-array numbers, and E2.1 repeats E2 on the E1.1 record; each protocol was committed before its
 formal run, and each run is checked by an independent script written from the
 protocol alone (`experiments/<id>/independent/`; its output is saved as
-`independent_check.txt` in the run directory). The results are summarised at
-the end of each protocol.
+`independent_check.txt` in the run directory). Where such a script was
+corrected after its first report, that report is kept as
+`independent_check_first.txt`, and the protocol says what was wrong. The
+results are summarised at the end of each protocol.
 
 E8 reproduces the E4 rows bit for bit (gates G1, G2) and the E3 encoding-a band
 rows (gate G4); its gate verdicts are in its log. E7 is a reserved number
