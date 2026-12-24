@@ -30,7 +30,7 @@ Plan: `experiments/E14.6/E14_6_config.py`; code: `experiments/E14.6/E14_6_row_re
 
 | arrays reported at a renewal at t0 / 10^2 / 10^4 t0 | `rows` | `weights` | `rows+weights` | `rows`, noise of 1 step, 10^4 t0 |
 |---|---|---|---|---|
-| no fault | 0.027 / 0.009 / 0.001 | - / 0.003 / 0.004 | 0.027 / 0.012 / 0.005 | 0.000 |
+| no fault | 0.027 / 0.009 / 0.001 | - / 0.003 / 0.004 | 0.027 / 0.011 / 0.005 | 0.000 |
 | word line open | 1.00 / 1.00 / 1.00 | - / 0.06 / 0.01 | 1.00 / 1.00 / 1.00 | 1.00 |
 | top input bit at 1; at 0 | 1.00; 1.00 at every age | - / 0.99 / 0.97; - / 0.00 / 0.00 | 1.00; 1.00 | 1.00; 0.99 |
 | input bit 6 at 1; at 0 | 1.00 / 1.00 / 1.00; 1.00 / 0.99 / 0.57 | - / 0.92 / 0.62; - / 0.00 / 0.01 | as `rows` | 1.00; 0.28 |

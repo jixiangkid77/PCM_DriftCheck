@@ -39,7 +39,7 @@ Plan: `experiments/E6.7/E6_7_config.py`; code: `experiments/E6.7/E6_7_stage_chec
 
   With the limit on one inference bit 7 inverted once is reported in 0.215, 0.433 and 0.509 of the windows (0.219, 0.438 and 0.516 with the float rule), and the healthy windows rise to 0.99, 0.92 and 0.84 %. The largest difference in the table is 0.7 points, for that fault.
 - **Self-test**: G4 PASS, every one of the 5088 groups is silent at 0.85 and reports at 1.15 times the limits.
-- **R** (`registers.csv`): 483 register bits, 966 stuck-at faults. 43 suppress a report, 184 cause a false one, 226 one or both; the self-test finds 223 of these, among them every fault that suppresses a report, and 506 faults in all. The three others, two bits of a running sum and one of z, cause false reports, which the recomputation of the first check turns down. Faults of the combinational logic are not simulated.
+- **R** (`registers.csv`): 483 register bits, 966 stuck-at faults. 43 suppress a report, 184 cause a false one, 226 one or both; the self-test finds 223 of these, among them every fault that suppresses a report, and 506 faults in all. The three others, two bits of a running sum and one of z, cause false reports, which the recomputation of the first check turns down. Faults of the combinational logic are not simulated. Harmful is judged with one strong fault in one array and the reports are cleared before every window of the self-test; E6.8 takes both up.
 - **F**: G1 PASS, 38 400 vectors without a mismatch (688 inferences past a limit).
 - **S**: G3 PASS at 10 ns (sky130, typical corner; power at 0.2 transitions per clock at every input, for comparison only):
 
