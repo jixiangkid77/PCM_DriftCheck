@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"data_line over 12 renewals, found by the end, weights minus last",0.6933224163027657,0.6048360104882778,0.7761679017160686,0.002,0.012
+P2,"data_line over 12 renewals, found by the end, first minus last",0.6918668122270742,0.6032999831783704,0.7738789001560062,0.002,0.012
+P3,"data_column over 12 renewals, found by the end, weights minus last",0.8308770014556041,0.7440318984736752,0.8989918491134697,0.002,0.012
+P4,"word_line over 12 renewals, found by the end, first minus last",0.1813136826783115,0.08052448557742241,0.2794531995187162,0.002,0.012
+P5,"arrays without a fault reported at one renewal, weights, minus 0.01",-0.00030763632292016545,-0.004258038656791065,0.004358914246358578,0.878,0.878
+P6,"arrays without a fault reported at renewal 13, last, -20 K minus no step",0.2267103347889374,0.14040311837406544,0.30923018108304245,0.002,0.012

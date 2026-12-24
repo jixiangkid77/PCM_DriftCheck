@@ -1,0 +1,15 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          32 values, 0 differ  ok
+B development tile 0, array 63: ten comparisons at every renewal                                           130 values, 0 differ  ok
+B development tile 69, array 63: ten comparisons at every renewal                                          130 values, 0 differ  ok
+C tile 0, chip 0: comparisons under every fault                                                           1690 values, 0 differ  ok
+C tile 0, chip 0: comparisons after a temperature step                                                     160 values, 0 differ  ok
+C tile 0, chip 0: windows in use reported                                                                13520 values, 0 differ  ok
+C tile 60, chip 7: comparisons under every fault                                                          1690 values, 0 differ  ok
+C tile 60, chip 7: comparisons after a temperature step                                                    160 values, 0 differ  ok
+C tile 60, chip 7: windows in use reported                                                               13520 values, 0 differ  ok
+D limits.csv                                                                                               520 values, 0 differ  ok
+D healthy.csv with its intervals                                                                            70 values, 0 differ  ok
+D growing.csv with its intervals                                                                          1620 values, 0 differ  ok
+D temperature.csv with its intervals                                                                       480 values, 0 differ  ok
+D primary.csv: estimates, intervals, p values                                                               30 values, 0 differ  ok
+R3 independent check: PASS (52 s)

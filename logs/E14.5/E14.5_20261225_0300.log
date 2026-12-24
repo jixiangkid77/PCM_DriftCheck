@@ -1,0 +1,125 @@
+[2026-12-25 03:00:11 JST] INFO E14.5 run 20261225_0300 starting (smoke=False, 13 cases, 14 renewals, 4 temperature steps, 8 chips)
+[2026-12-25 03:01:54 JST] INFO job dev_9 done (7 s); 10 of 131, 103 s since the start
+[2026-12-25 03:02:34 JST] INFO job dev_19 done (10 s); 20 of 131, 144 s since the start
+[2026-12-25 03:03:32 JST] INFO job dev_29 done (12 s); 30 of 131, 201 s since the start
+[2026-12-25 03:04:47 JST] INFO job dev_39 done (18 s); 40 of 131, 277 s since the start
+[2026-12-25 03:07:19 JST] INFO job dev_49 done (31 s); 50 of 131, 428 s since the start
+[2026-12-25 03:09:21 JST] INFO job dev_59 done (24 s); 60 of 131, 550 s since the start
+[2026-12-25 03:11:53 JST] INFO job dev_69 done (30 s); 70 of 131, 702 s since the start
+[2026-12-25 03:21:55 JST] INFO job tile_9 done (154 s); 80 of 131, 1305 s since the start
+[2026-12-25 03:33:26 JST] INFO job tile_19 done (173 s); 90 of 131, 1996 s since the start
+[2026-12-25 03:42:17 JST] INFO job tile_29 done (96 s); 100 of 131, 2526 s since the start
+[2026-12-25 03:50:44 JST] INFO job tile_39 done (90 s); 110 of 131, 3033 s since the start
+[2026-12-25 03:57:45 JST] INFO job tile_49 done (74 s); 120 of 131, 3455 s since the start
+[2026-12-25 04:07:43 JST] INFO job tile_59 done (176 s); 130 of 131, 4053 s since the start
+[2026-12-25 04:08:16 JST] INFO job tile_60 done (182 s); 131 of 131, 4085 s since the start
+[2026-12-25 04:09:13 JST] INFO R2: tile 0 computed again, every record equal: True
+[2026-12-25 04:09:13 JST] INFO no fault, last, one renewal: 0.016 (0.008 to 0.025)
+[2026-12-25 04:09:13 JST] INFO no fault, last, any renewal: 0.169 (0.099 to 0.258)
+[2026-12-25 04:09:13 JST] INFO no fault, first, one renewal: 0.035 (0.009 to 0.079)
+[2026-12-25 04:09:13 JST] INFO no fault, first, any renewal: 0.177 (0.081 to 0.299)
+[2026-12-25 04:09:13 JST] INFO no fault, weights, one renewal: 0.010 (0.006 to 0.014)
+[2026-12-25 04:09:13 JST] INFO no fault, weights, any renewal: 0.089 (0.052 to 0.129)
+[2026-12-25 04:09:13 JST] INFO no fault, first+weights, one renewal: 0.044 (0.018 to 0.089)
+[2026-12-25 04:09:13 JST] INFO no fault, first+weights, any renewal: 0.240 (0.150 to 0.349)
+[2026-12-25 04:09:13 JST] INFO no fault, in_use, one renewal: 0.020 (0.011 to 0.030)
+[2026-12-25 04:09:13 JST] INFO no fault, in_use, any renewal: 0.173 (0.109 to 0.239)
+[2026-12-25 04:09:13 JST] INFO data_line over 1 renewals, last: 0.999 (0.998 to 1.000), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO data_line over 1 renewals, first: 1.000 (0.999 to 1.000), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO data_line over 1 renewals, weights: 1.000 (1.000 to 1.000), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO data_line over 1 renewals, first+weights: 1.000 (1.000 to 1.000), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO data_line over 1 renewals, in_use: 0.818 (0.760 to 0.874), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO data_line over 4 renewals, last: 0.925 (0.892 to 0.961), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO data_line over 4 renewals, first: 1.000 (0.999 to 1.000), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO data_line over 4 renewals, weights: 1.000 (1.000 to 1.000), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO data_line over 4 renewals, first+weights: 1.000 (1.000 to 1.000), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO data_line over 4 renewals, in_use: 0.317 (0.250 to 0.380), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO data_line over 12 renewals, last: 0.306 (0.224 to 0.394), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO data_line over 12 renewals, first: 0.998 (0.997 to 0.999), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO data_line over 12 renewals, weights: 1.000 (0.999 to 1.000), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO data_line over 12 renewals, first+weights: 1.000 (0.999 to 1.000), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO data_line over 12 renewals, in_use: 0.229 (0.154 to 0.309), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO data_column over 1 renewals, last: 0.761 (0.685 to 0.825), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO data_column over 1 renewals, first: 0.784 (0.718 to 0.843), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO data_column over 1 renewals, weights: 1.000 (0.999 to 1.000), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO data_column over 1 renewals, first+weights: 1.000 (1.000 to 1.000), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO data_column over 1 renewals, in_use: 0.385 (0.289 to 0.482), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO data_column over 4 renewals, last: 0.375 (0.280 to 0.473), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO data_column over 4 renewals, first: 0.771 (0.703 to 0.835), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO data_column over 4 renewals, weights: 0.999 (0.997 to 1.000), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO data_column over 4 renewals, first+weights: 0.999 (0.997 to 1.000), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO data_column over 4 renewals, in_use: 0.266 (0.177 to 0.361), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO data_column over 12 renewals, last: 0.166 (0.097 to 0.252), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO data_column over 12 renewals, first: 0.679 (0.592 to 0.763), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO data_column over 12 renewals, weights: 0.997 (0.994 to 0.999), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO data_column over 12 renewals, first+weights: 0.997 (0.995 to 0.999), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO data_column over 12 renewals, in_use: 0.196 (0.127 to 0.275), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO word_line over 1 renewals, last: 0.700 (0.660 to 0.738), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO word_line over 1 renewals, first: 0.766 (0.706 to 0.825), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO word_line over 1 renewals, weights: 0.398 (0.327 to 0.469), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO word_line over 1 renewals, first+weights: 0.810 (0.753 to 0.865), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO word_line over 1 renewals, in_use: 0.194 (0.131 to 0.263), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO word_line over 4 renewals, last: 0.186 (0.130 to 0.243), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO word_line over 4 renewals, first: 0.637 (0.560 to 0.714), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO word_line over 4 renewals, weights: 0.301 (0.251 to 0.348), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO word_line over 4 renewals, first+weights: 0.697 (0.634 to 0.760), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO word_line over 4 renewals, in_use: 0.197 (0.134 to 0.267), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO word_line over 12 renewals, last: 0.172 (0.113 to 0.239), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO word_line over 12 renewals, first: 0.353 (0.263 to 0.466), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO word_line over 12 renewals, weights: 0.127 (0.085 to 0.180), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO word_line over 12 renewals, first+weights: 0.419 (0.331 to 0.521), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO word_line over 12 renewals, in_use: 0.205 (0.137 to 0.278), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO offset over 1 renewals, last: 1.000 (1.000 to 1.000), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO offset over 1 renewals, first: 1.000 (1.000 to 1.000), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO offset over 1 renewals, weights: 1.000 (1.000 to 1.000), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO offset over 1 renewals, first+weights: 1.000 (1.000 to 1.000), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO offset over 1 renewals, in_use: 0.896 (0.852 to 0.933), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO offset over 4 renewals, last: 1.000 (1.000 to 1.000), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO offset over 4 renewals, first: 1.000 (1.000 to 1.000), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO offset over 4 renewals, weights: 1.000 (1.000 to 1.000), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO offset over 4 renewals, first+weights: 1.000 (1.000 to 1.000), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO offset over 4 renewals, in_use: 0.887 (0.846 to 0.923), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO offset over 12 renewals, last: 1.000 (1.000 to 1.000), without a fault 0.169
+[2026-12-25 04:09:13 JST] INFO offset over 12 renewals, first: 1.000 (1.000 to 1.000), without a fault 0.177
+[2026-12-25 04:09:13 JST] INFO offset over 12 renewals, weights: 1.000 (1.000 to 1.000), without a fault 0.089
+[2026-12-25 04:09:13 JST] INFO offset over 12 renewals, first+weights: 1.000 (1.000 to 1.000), without a fault 0.240
+[2026-12-25 04:09:13 JST] INFO offset over 12 renewals, in_use: 0.831 (0.779 to 0.880), without a fault 0.173
+[2026-12-25 04:09:13 JST] INFO renewal 7, -20 K, last: 0.304 (0.219 to 0.389), without a step 0.007
+[2026-12-25 04:09:13 JST] INFO renewal 7, -20 K, first: 0.516 (0.406 to 0.618), without a step 0.047
+[2026-12-25 04:09:13 JST] INFO renewal 7, -20 K, weights: 0.414 (0.281 to 0.547), without a step 0.001
+[2026-12-25 04:09:13 JST] INFO renewal 7, -20 K, first+weights: 0.690 (0.591 to 0.784), without a step 0.048
+[2026-12-25 04:09:13 JST] INFO renewal 7, -10 K, last: 0.028 (0.008 to 0.049), without a step 0.007
+[2026-12-25 04:09:13 JST] INFO renewal 7, -10 K, first: 0.146 (0.062 to 0.257), without a step 0.047
+[2026-12-25 04:09:13 JST] INFO renewal 7, -10 K, weights: 0.101 (0.047 to 0.162), without a step 0.001
+[2026-12-25 04:09:13 JST] INFO renewal 7, -10 K, first+weights: 0.212 (0.130 to 0.322), without a step 0.048
+[2026-12-25 04:09:13 JST] INFO renewal 7, +10 K, last: 0.054 (0.022 to 0.090), without a step 0.007
+[2026-12-25 04:09:13 JST] INFO renewal 7, +10 K, first: 0.023 (0.006 to 0.044), without a step 0.047
+[2026-12-25 04:09:13 JST] INFO renewal 7, +10 K, weights: 0.000 (0.000 to 0.001), without a step 0.001
+[2026-12-25 04:09:13 JST] INFO renewal 7, +10 K, first+weights: 0.023 (0.006 to 0.044), without a step 0.048
+[2026-12-25 04:09:13 JST] INFO renewal 7, +20 K, last: 0.303 (0.233 to 0.391), without a step 0.007
+[2026-12-25 04:09:13 JST] INFO renewal 7, +20 K, first: 0.087 (0.051 to 0.127), without a step 0.047
+[2026-12-25 04:09:13 JST] INFO renewal 7, +20 K, weights: 0.000 (0.000 to 0.001), without a step 0.001
+[2026-12-25 04:09:13 JST] INFO renewal 7, +20 K, first+weights: 0.087 (0.051 to 0.127), without a step 0.048
+[2026-12-25 04:09:13 JST] INFO renewal 13, -20 K, last: 0.249 (0.160 to 0.332), without a step 0.022
+[2026-12-25 04:09:13 JST] INFO renewal 13, -20 K, first: 0.279 (0.178 to 0.391), without a step 0.045
+[2026-12-25 04:09:13 JST] INFO renewal 13, -20 K, weights: 0.247 (0.150 to 0.356), without a step 0.013
+[2026-12-25 04:09:13 JST] INFO renewal 13, -20 K, first+weights: 0.420 (0.312 to 0.533), without a step 0.058
+[2026-12-25 04:09:13 JST] INFO renewal 13, -10 K, last: 0.041 (0.015 to 0.071), without a step 0.022
+[2026-12-25 04:09:13 JST] INFO renewal 13, -10 K, first: 0.100 (0.029 to 0.211), without a step 0.045
+[2026-12-25 04:09:13 JST] INFO renewal 13, -10 K, weights: 0.056 (0.022 to 0.098), without a step 0.013
+[2026-12-25 04:09:13 JST] INFO renewal 13, -10 K, first+weights: 0.140 (0.063 to 0.248), without a step 0.058
+[2026-12-25 04:09:13 JST] INFO renewal 13, +10 K, last: 0.039 (0.018 to 0.063), without a step 0.022
+[2026-12-25 04:09:13 JST] INFO renewal 13, +10 K, first: 0.044 (0.002 to 0.131), without a step 0.045
+[2026-12-25 04:09:13 JST] INFO renewal 13, +10 K, weights: 0.000 (0.000 to 0.000), without a step 0.013
+[2026-12-25 04:09:13 JST] INFO renewal 13, +10 K, first+weights: 0.044 (0.002 to 0.131), without a step 0.058
+[2026-12-25 04:09:13 JST] INFO renewal 13, +20 K, last: 0.186 (0.103 to 0.275), without a step 0.022
+[2026-12-25 04:09:13 JST] INFO renewal 13, +20 K, first: 0.017 (0.001 to 0.046), without a step 0.045
+[2026-12-25 04:09:13 JST] INFO renewal 13, +20 K, weights: 0.000 (0.000 to 0.000), without a step 0.013
+[2026-12-25 04:09:13 JST] INFO renewal 13, +20 K, first+weights: 0.017 (0.001 to 0.046), without a step 0.058
+[2026-12-25 04:09:13 JST] INFO P1 data_line over 12 renewals, found by the end, weights minus last: +0.6933 (+0.6048 to +0.7762), p at most 0.0020, Holm 0.0120
+[2026-12-25 04:09:13 JST] INFO P2 data_line over 12 renewals, found by the end, first minus last: +0.6919 (+0.6033 to +0.7739), p at most 0.0020, Holm 0.0120
+[2026-12-25 04:09:13 JST] INFO P3 data_column over 12 renewals, found by the end, weights minus last: +0.8309 (+0.7440 to +0.8990), p at most 0.0020, Holm 0.0120
+[2026-12-25 04:09:13 JST] INFO P4 word_line over 12 renewals, found by the end, first minus last: +0.1813 (+0.0805 to +0.2795), p at most 0.0020, Holm 0.0120
+[2026-12-25 04:09:13 JST] INFO P5 arrays without a fault reported at one renewal, weights, minus 0.01: -0.0003 (-0.0043 to +0.0044), p at most 0.8780, Holm 0.8780
+[2026-12-25 04:09:13 JST] INFO P6 arrays without a fault reported at renewal 13, last, -20 K minus no step: +0.2267 (+0.1404 to +0.3092), p at most 0.0020, Holm 0.0120
+[2026-12-25 04:09:13 JST] INFO E14.5 run 20261225_0300 finished (4142 s)
