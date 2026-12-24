@@ -1,0 +1,12 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          33 values, 0 differ  ok
+B development tile 0, array 63: five values at every age                                                    15 values, 0 differ  ok
+B development tile 69, array 63: five values at every age                                                   15 values, 0 differ  ok
+C tile 0, chip 0, ideal: five values, 41 cases at 3 ages                                                   615 values, 0 differ  ok
+C tile 0, chip 0, noise_1: five values, 41 cases at 3 ages                                                 615 values, 0 differ  ok
+C tile 60, chip 7, ideal: five values, 41 cases at 3 ages                                                  615 values, 0 differ  ok
+C tile 60, chip 7, noise_1: five values, 41 cases at 3 ages                                                615 values, 0 differ  ok
+D limits.csv                                                                                                60 values, 0 differ  ok
+D healthy.csv with its intervals                                                                           280 values, 0 differ  ok
+D detection.csv with its intervals                                                                       11200 values, 0 differ  ok
+D primary.csv: estimates, intervals, p values                                                               30 values, 0 differ  ok
+R3 independent check: PASS (4 s)

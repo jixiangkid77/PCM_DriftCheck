@@ -24,3 +24,29 @@ Plan: `experiments/E14.6/E14_6_config.py`; code: `experiments/E14.6/E14_6_row_re
 - Trials on 18 of the development tiles (2 chips; limits from 16 arrays per tile), in which the statistic `row` got its present form (first with the rms difference of the array as the error) and the zero input its 16 reads: at 10^4 t0 `rows` reports an open word line and both faults of the top input bit in every array, `weights` the open line and none of the word lines; a single stuck device 0.6; an input bit 5 or lower stuck at 0 is not found by either.
 
 ## Record
+- Formal run `20261225_0726` (frozen at commit d247496), 468 s in one segment. Outputs in `results/E14.6/20261225_0726/`, log `logs/E14.6/E14.6_20261225_0726.log`. The smoke run of the code and its check passed.
+- R2 PASS. R3 (`e146_check.py`): every item agrees, PASS. R4 PASS.
+- **Primary claims** (10^4 t0, Holm over six; p at most): P1 +0.993 (0.985 to 0.998), P2 +0.995 (0.991 to 0.998), P3 +0.727 (0.656 to 0.786), P4 -0.175 (-0.227 to -0.125), P5 -0.90 points (-1.00 to -0.69), each p 0.012. P6 -0.001 (-0.003 to 0), p 0.06.
+
+| arrays reported at a renewal at t0 / 10^2 / 10^4 t0 | `rows` | `weights` | `rows+weights` | `rows`, noise of 1 step, 10^4 t0 |
+|---|---|---|---|---|
+| no fault | 0.027 / 0.009 / 0.001 | - / 0.003 / 0.004 | 0.027 / 0.012 / 0.005 | 0.000 |
+| word line open | 1.00 / 1.00 / 1.00 | - / 0.06 / 0.01 | 1.00 / 1.00 / 1.00 | 1.00 |
+| top input bit at 1; at 0 | 1.00; 1.00 at every age | - / 0.99 / 0.97; - / 0.00 / 0.00 | 1.00; 1.00 | 1.00; 0.99 |
+| input bit 6 at 1; at 0 | 1.00 / 1.00 / 1.00; 1.00 / 0.99 / 0.57 | - / 0.92 / 0.62; - / 0.00 / 0.01 | as `rows` | 1.00; 0.28 |
+| input bit 5 at 1; at 0 | 1.00 / 0.99 / 0.98; 0.75 / 0.16 / 0.00 | - / 0.30 / 0.03; - / 0.00 / 0.01 | as `rows` | 0.99; 0.00 |
+| one device stuck | 0.81 / 0.81 / 0.74 | - / 0.05 / 0.01 | as `rows` | 0.23 |
+| eight devices stuck | 1.00 / 1.00 / 1.00 | - / 0.54 / 0.17 | 1.00 | 0.64 |
+| data line open | 0.99 / 0.98 / 0.80 | - / 1.00 / 0.98 | 0.99 / 1.00 / 0.98 | 0.70 |
+| data column gives 0 | 1.00 / 0.99 / 0.97 | - / 1.00 / 0.99 | 1.00 / 1.00 / 0.99 | 0.89 |
+| two columns shorted | 0.99 / 0.98 / 0.86 | - / 0.99 / 0.90 | 0.99 / 0.99 / 0.93 | 0.70 |
+| bits 7 to 4 of a data converter | 1.00 at every age | 1.00 | 1.00 | 1.00 |
+| checksum line open | 0.45 / 0.08 / 0.00 | - / 1.00 / 0.81 | 0.45 / 1.00 / 0.81 | 0.00 |
+| offset of 2; 4 steps | 0.48 / 0.31 / 0.13; 1.00 / 1.00 / 0.91 | - / 0.03 / 0.01; - / 0.68 / 0.25 | as `rows` | 0.01; 0.80 |
+| gain error of 20 % | 0.11 / 0.00 / 0.00 | - / 0.06 / 0.01 | 0.11 / 0.06 / 0.01 | 0.00 |
+
+- **Reading**. One read of every row finds the faults that no checksum over the columns and no comparison of test inferences shows: an open word line and both faults of the top input bit in at least 0.999 of the arrays at every age, and three quarters of the single stuck devices. It needs no earlier renewal, so it also checks the array right after the programming. For lines and columns that fail the test inferences are the better comparison; the two together leave a gain error of a converter, an offset of 2 steps, the lower input bits stuck at 0 and a row that ends before the checksum columns.
+- **Arrays without a fault**. With 2.7 % (0.6 to 4.6) at t0 `rows` is above its nominal 1 % there when the tiles are weighted by their layer; the means per stage are 0 to 3.1 %. Later it is below.
+- **Noise of the conversions** of one step: the faults of a row are still found, single stuck devices in 0.23 of the arrays, since one read per row has the noise of one conversion in every difference. Repeated reads would lower it and were not tried.
+- **Cost**: 128 reads of the array and 16 of the zero input per renewal, the comparison with 128 x 136 stored weights, no storage of earlier results; the 256 test inferences are read at every renewal in any case.
+- Records (`records/*.npz`) are not in the history; they are attached to the releases of this repository.
