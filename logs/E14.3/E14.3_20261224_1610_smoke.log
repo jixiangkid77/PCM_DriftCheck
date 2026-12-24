@@ -1,0 +1,42 @@
+[2026-12-24 16:10:45 JST] INFO E14.3 run 20261224_1610_smoke starting (smoke=True, 4 rules, 9 faults, 2 ages)
+[2026-12-24 16:13:25 JST] INFO inputs ready: 18 blocks (160 s)
+[2026-12-24 16:13:29 JST] INFO block 37 done (0 s); 10 of 18, 164 s since the start
+[2026-12-24 16:13:32 JST] INFO block 69 done (0 s); 18 of 18, 167 s since the start
+[2026-12-24 16:13:33 JST] INFO R2: the first block computed again, every record equal: True
+[2026-12-24 16:13:33 JST] INFO none_const, t/t0 1, loss (73 cases): detected 0.550 (0.474 to 0.633), with the limits of t0 0.491
+[2026-12-24 16:13:33 JST] INFO none_const, t/t0 1, harmful (6 cases): detected 0.524 (0.000 to 1.000), with the limits of t0 0.479
+[2026-12-24 16:13:33 JST] INFO none_const, t/t0 1, equal (162 cases): detected 0.404 (0.336 to 0.457), with the limits of t0 0.355
+[2026-12-24 16:13:33 JST] INFO none_const, t/t0 10000, loss (73 cases): detected 0.420 (0.326 to 0.503), with the limits of t0 0.407
+[2026-12-24 16:13:33 JST] INFO none_const, t/t0 10000, harmful (6 cases): detected 0.342 (0.000 to 1.000), with the limits of t0 0.333
+[2026-12-24 16:13:33 JST] INFO none_const, t/t0 10000, equal (162 cases): detected 0.335 (0.276 to 0.380), with the limits of t0 0.323
+[2026-12-24 16:13:33 JST] INFO none_shrunk, t/t0 1, loss (73 cases): detected 0.525 (0.465 to 0.625), with the limits of t0 0.506
+[2026-12-24 16:13:33 JST] INFO none_shrunk, t/t0 1, harmful (6 cases): detected 0.456 (0.000 to 1.000), with the limits of t0 0.433
+[2026-12-24 16:13:33 JST] INFO none_shrunk, t/t0 1, equal (162 cases): detected 0.441 (0.381 to 0.485), with the limits of t0 0.413
+[2026-12-24 16:13:33 JST] INFO none_shrunk, t/t0 10000, loss (73 cases): detected 0.493 (0.387 to 0.619), with the limits of t0 0.473
+[2026-12-24 16:13:33 JST] INFO none_shrunk, t/t0 10000, harmful (6 cases): detected 0.330 (0.000 to 1.000), with the limits of t0 0.321
+[2026-12-24 16:13:33 JST] INFO none_shrunk, t/t0 10000, equal (162 cases): detected 0.497 (0.428 to 0.538), with the limits of t0 0.469
+[2026-12-24 16:13:33 JST] INFO p1_shrunk, t/t0 1, loss (73 cases): detected 0.762 (0.592 to 0.870), with the limits of t0 0.741
+[2026-12-24 16:13:33 JST] INFO p1_shrunk, t/t0 1, harmful (6 cases): detected 0.792 (0.000 to 1.000), with the limits of t0 0.758
+[2026-12-24 16:13:33 JST] INFO p1_shrunk, t/t0 1, equal (162 cases): detected 0.505 (0.441 to 0.547), with the limits of t0 0.478
+[2026-12-24 16:13:33 JST] INFO p1_shrunk, t/t0 10000, loss (73 cases): detected 0.787 (0.681 to 0.876), with the limits of t0 0.753
+[2026-12-24 16:13:33 JST] INFO p1_shrunk, t/t0 10000, harmful (6 cases): detected 0.725 (0.000 to 1.000), with the limits of t0 0.667
+[2026-12-24 16:13:33 JST] INFO p1_shrunk, t/t0 10000, equal (162 cases): detected 0.607 (0.541 to 0.652), with the limits of t0 0.558
+[2026-12-24 16:13:33 JST] INFO rows_shrunk, t/t0 1, loss (73 cases): detected 0.838 (0.737 to 0.925), with the limits of t0 0.837
+[2026-12-24 16:13:33 JST] INFO rows_shrunk, t/t0 1, harmful (6 cases): detected 0.858 (0.000 to 1.000), with the limits of t0 0.858
+[2026-12-24 16:13:33 JST] INFO rows_shrunk, t/t0 1, equal (162 cases): detected 0.646 (0.527 to 0.712), with the limits of t0 0.644
+[2026-12-24 16:13:33 JST] INFO rows_shrunk, t/t0 10000, loss (73 cases): detected 0.909 (0.846 to 0.954), with the limits of t0 0.882
+[2026-12-24 16:13:33 JST] INFO rows_shrunk, t/t0 10000, harmful (6 cases): detected 0.932 (0.000 to 1.000), with the limits of t0 0.917
+[2026-12-24 16:13:33 JST] INFO rows_shrunk, t/t0 10000, equal (162 cases): detected 0.789 (0.726 to 0.822), with the limits of t0 0.729
+[2026-12-24 16:13:33 JST] INFO none_const, t/t0 1: 17.7 false reports per image (0.62 % of the windows), 0.05 % of the products of the network
+[2026-12-24 16:13:33 JST] INFO none_const, t/t0 10000: 37.9 false reports per image (1.33 % of the windows), 0.11 % of the products of the network
+[2026-12-24 16:13:33 JST] INFO none_shrunk, t/t0 1: 34.7 false reports per image (1.22 % of the windows), 0.10 % of the products of the network
+[2026-12-24 16:13:33 JST] INFO none_shrunk, t/t0 10000: 22.0 false reports per image (0.77 % of the windows), 0.06 % of the products of the network
+[2026-12-24 16:13:33 JST] INFO p1_shrunk, t/t0 1: 31.7 false reports per image (1.11 % of the windows), 0.09 % of the products of the network
+[2026-12-24 16:13:33 JST] INFO p1_shrunk, t/t0 10000: 27.0 false reports per image (0.95 % of the windows), 0.08 % of the products of the network
+[2026-12-24 16:13:33 JST] INFO rows_shrunk, t/t0 1: 41.1 false reports per image (1.45 % of the windows), 0.12 % of the products of the network
+[2026-12-24 16:13:33 JST] INFO rows_shrunk, t/t0 10000: 13.9 false reports per image (0.49 % of the windows), 0.04 % of the products of the network
+[2026-12-24 16:13:33 JST] INFO P1 detection weighted by the loss, p1_shrunk - none_const, t/t0 = 10000: +0.3670 (+0.2505 to +0.4881), p 0.0050, Holm 0.0200
+[2026-12-24 16:13:33 JST] INFO P2 detection weighted by the loss, p1_shrunk - none_shrunk, t/t0 = 10000: +0.2943 (+0.1024 to +0.4412), p 0.0050, Holm 0.0200
+[2026-12-24 16:13:33 JST] INFO P3 detection weighted by the loss, rows_shrunk - p1_shrunk, t/t0 = 10000: +0.1220 (+0.0764 to +0.1836), p 0.0104, Holm 0.0200
+[2026-12-24 16:13:33 JST] INFO P4 detection weighted by the loss minus every case equally, p1_shrunk, t/t0 = 10000: +0.1804 (+0.0796 to +0.2526), p 0.0050, Holm 0.0200
+[2026-12-24 16:13:33 JST] INFO E14.3 run 20261224_1610_smoke finished (167 s)

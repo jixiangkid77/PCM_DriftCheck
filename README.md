@@ -43,8 +43,8 @@ marks pipeline checks. Running an experiment writes `results/<id>/<run>/` and
 directories of E1 to E8 (E6.1, E8.1 and E8.2 included) are produced locally and
 are not part of this repository; their logs are, so the gate verdicts stay
 visible. From E1.1 and E3.1 on, the tables and the configuration of each formal
-run are in `results/`, and its per-array records (`.npz`) are attached to the
-releases of this repository.
+run are in `results/`, and its per-array records (`.npz`) are in the release
+`run-records`.
 
 `src/pcm_drift` holds the drift model and the crossbar simulator, shared by all
 experiments so that every comparison runs on the same code. Each script loads
@@ -144,6 +144,23 @@ python experiments/E8/E8_published_baselines.py --e3 results/E3/20260830_0124 --
 python experiments/E8.1/E8_1_transient.py --e8 results/E8/20261220_0231
 python experiments/E8.2/E8_2_online_hw.py --e8 results/E8/20261220_0231
 ```
+
+The header of each later script (E1.1, E2.1, E3.1 and on) gives its commands,
+with `--smoke` for a short pipeline check where there is one. What a script
+reads from earlier runs is in the release `run-records`, whose text says where
+each archive unpacks: per-array records in `results/<id>/<run>/records/`, the
+network weights and the test set of E14 to E16 in `data/E14/`. A check reads the
+tables and records of its run:
+
+```bash
+python experiments/E9.3/independent/e93_check.py --run results/E9.3/20261224_0231
+```
+
+The checks of the runs on the trained network from E14.1 on, and of E6.5, E6.6,
+E12.1 and E12.2, also read the 8-bit input codes of the run
+(`results/<id>/<run>/partial/prep*.npz`), which are in the release too: codes
+computed again can differ by one step where an activation lies on a rounding
+limit, and the check then reports differences.
 
 E6, E6.1 and E8.2 additionally need Icarus Verilog, yosys and OpenSTA (E6.1:
 yosys and OpenSTA; E8.2: Icarus Verilog and yosys, called directly). With yosys 0.33 the E6 netlist

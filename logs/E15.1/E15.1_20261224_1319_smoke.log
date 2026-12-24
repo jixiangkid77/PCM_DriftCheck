@@ -1,0 +1,24 @@
+[2026-12-24 13:19:02 JST] INFO E15.1 run 20261224_1319_smoke starting (smoke=True, 12 rules, 13 faults, 2 ages)
+[2026-12-24 13:20:46 JST] INFO inputs ready: 18 development blocks, 18 blocks for the evaluation, 0 of them on tiles not used before (104 s)
+[2026-12-24 13:20:49 JST] INFO job cal_8 done (1 s); 10 of 18, 107 s since the start
+[2026-12-24 13:20:53 JST] INFO job cal_17 done (1 s); 18 of 18, 111 s since the start
+[2026-12-24 13:20:57 JST] INFO job ev_8 done (1 s); 10 of 18, 115 s since the start
+[2026-12-24 13:21:00 JST] INFO job ev_17 done (1 s); 18 of 18, 118 s since the start
+[2026-12-24 13:21:03 JST] INFO R2: block 0 computed again, every record equal: True
+[2026-12-24 13:21:03 JST] INFO none_array: windows reported 0.0133 (0.0064 to 0.0294), largest block 0.1375; nine faults, matched windows 0.437
+[2026-12-24 13:21:03 JST] INFO none_group: windows reported 0.0117 (0.0030 to 0.0505), largest block 0.2562; nine faults, matched windows 0.474
+[2026-12-24 13:21:03 JST] INFO none_shrunk: windows reported 0.0090 (0.0036 to 0.0298), largest block 0.1375; nine faults, matched windows 0.494
+[2026-12-24 13:21:03 JST] INFO p1_array: windows reported 0.0086 (0.0033 to 0.0190), largest block 0.0813; nine faults, matched windows 0.571
+[2026-12-24 13:21:03 JST] INFO p1_group: windows reported 0.0066 (0.0019 to 0.0176), largest block 0.0938; nine faults, matched windows 0.595
+[2026-12-24 13:21:03 JST] INFO p1_shrunk: windows reported 0.0078 (0.0026 to 0.0185), largest block 0.0938; nine faults, matched windows 0.595
+[2026-12-24 13:21:03 JST] INFO p4_array: windows reported 0.0098 (0.0038 to 0.0225), largest block 0.1062; nine faults, matched windows 0.611
+[2026-12-24 13:21:03 JST] INFO p4_group: windows reported 0.0059 (0.0015 to 0.0156), largest block 0.0813; nine faults, matched windows 0.600
+[2026-12-24 13:21:03 JST] INFO p4_shrunk: windows reported 0.0076 (0.0027 to 0.0179), largest block 0.0938; nine faults, matched windows 0.612
+[2026-12-24 13:21:03 JST] INFO rows_array: windows reported 0.0074 (0.0025 to 0.0182), largest block 0.0750; nine faults, matched windows 0.756
+[2026-12-24 13:21:03 JST] INFO rows_group: windows reported 0.0053 (0.0004 to 0.0208), largest block 0.1125; nine faults, matched windows 0.756
+[2026-12-24 13:21:03 JST] INFO rows_shrunk: windows reported 0.0070 (0.0016 to 0.0222), largest block 0.1125; nine faults, matched windows 0.774
+[2026-12-24 13:21:03 JST] INFO P1 windows of healthy groups reported with the limits of t0, p1_shrunk - 0.01, t/t0 = 10000: -0.0022 (-0.0074 to +0.0085), p 0.5818, Holm 0.5818
+[2026-12-24 13:21:03 JST] INFO P2 detection, mean of nine faults, p1_shrunk - p1_array (the spread), t/t0 = 10000: +0.0241 (+0.0032 to +0.0532), p 0.0292, Holm 0.0584
+[2026-12-24 13:21:03 JST] INFO P3 detection, mean of nine faults, p1_shrunk - none_shrunk (the probe), t/t0 = 10000: +0.1002 (+0.0663 to +0.1738), p 0.0050, Holm 0.0200
+[2026-12-24 13:21:03 JST] INFO P4 detection, mean of nine faults, rows_shrunk - p1_shrunk, t/t0 = 10000: +0.1793 (+0.1140 to +0.2126), p 0.0050, Holm 0.0200
+[2026-12-24 13:21:03 JST] INFO E15.1 run 20261224_1319_smoke finished (121 s)

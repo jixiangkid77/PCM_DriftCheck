@@ -1,0 +1,60 @@
+[2026-12-24 13:44:24 JST] INFO E14.2 run 20261224_1344_smoke starting (smoke=True, 34 faults, 2 ages, 1 network runs)
+[2026-12-24 13:46:32 JST] INFO inputs ready: 18 development blocks, 18 blocks (128 s)
+[2026-12-24 13:46:36 JST] INFO job dev_9 done (0 s); 10 of 37, 132 s since the start
+[2026-12-24 13:46:47 JST] INFO job block_1 done (5 s); 20 of 37, 143 s since the start
+[2026-12-24 13:47:48 JST] INFO job block_11 done (8 s); 30 of 37, 204 s since the start
+[2026-12-24 13:48:47 JST] INFO job net_0 done (135 s); 37 of 37, 263 s since the start
+[2026-12-24 13:48:49 JST] INFO R2: block 0 computed again, every record equal: True
+[2026-12-24 13:48:49 JST] INFO no fault, t/t0 1: windows reported 0.0078, arrays reported at a renewal 0.0278 (0.0000 to 0.1111)
+[2026-12-24 13:48:49 JST] INFO no fault, t/t0 10000: windows reported 0.0068, arrays reported at a renewal 0.0278 (0.0000 to 0.1043)
+[2026-12-24 13:48:49 JST] INFO data_line_open: windows in use 0.299 (rows 0.687), persistently 0.500, next renewal 1.000, either 1.000, windows after that renewal 0.013
+[2026-12-24 13:48:49 JST] INFO data_line_half: windows in use 0.121 (rows 0.302), persistently 0.194, next renewal 0.917, either 0.944, windows after that renewal 0.012
+[2026-12-24 13:48:49 JST] INFO data_pair_open: windows in use 0.081 (rows 0.348), persistently 0.194, next renewal 0.722, either 0.778, windows after that renewal 0.014
+[2026-12-24 13:48:49 JST] INFO data_dead: windows in use 0.081 (rows 0.348), persistently 0.194, next renewal 0.722, either 0.778, windows after that renewal 0.014
+[2026-12-24 13:48:49 JST] INFO data_short: windows in use 0.013 (rows 0.013), persistently 0.056, next renewal 0.639, either 0.667, windows after that renewal 0.010
+[2026-12-24 13:48:49 JST] INFO data_device_stuck: windows in use 0.013 (rows 0.011), persistently 0.056, next renewal 0.028, either 0.083, windows after that renewal 0.010
+[2026-12-24 13:48:49 JST] INFO data_group8_stuck: windows in use 0.019 (rows 0.105), persistently 0.083, next renewal 0.417, either 0.444, windows after that renewal 0.005
+[2026-12-24 13:48:49 JST] INFO adc_7_0: windows in use 0.965 (rows 0.974), persistently 1.000, next renewal 0.972, either 1.000, windows after that renewal 0.169
+[2026-12-24 13:48:49 JST] INFO adc_7_1: windows in use 0.972 (rows 0.990), persistently 1.000, next renewal 1.000, either 1.000, windows after that renewal 0.220
+[2026-12-24 13:48:49 JST] INFO adc_6_0: windows in use 0.904 (rows 0.967), persistently 0.972, next renewal 0.917, either 0.972, windows after that renewal 0.112
+[2026-12-24 13:48:49 JST] INFO adc_6_1: windows in use 0.881 (rows 0.975), persistently 1.000, next renewal 1.000, either 1.000, windows after that renewal 0.129
+[2026-12-24 13:48:49 JST] INFO adc_5_0: windows in use 0.639 (rows 0.916), persistently 0.750, next renewal 0.889, either 0.944, windows after that renewal 0.072
+[2026-12-24 13:48:49 JST] INFO adc_5_1: windows in use 0.469 (rows 0.870), persistently 0.611, next renewal 1.000, either 1.000, windows after that renewal 0.075
+[2026-12-24 13:48:49 JST] INFO adc_4_0: windows in use 0.154 (rows 0.574), persistently 0.333, next renewal 0.611, either 0.750, windows after that renewal 0.010
+[2026-12-24 13:48:49 JST] INFO adc_4_1: windows in use 0.080 (rows 0.431), persistently 0.194, next renewal 1.000, either 1.000, windows after that renewal 0.024
+[2026-12-24 13:48:49 JST] INFO offset_1: windows in use 0.011 (rows 0.010), persistently 0.056, next renewal 0.028, either 0.083, windows after that renewal 0.009
+[2026-12-24 13:48:49 JST] INFO offset_2: windows in use 0.011 (rows 0.013), persistently 0.056, next renewal 0.028, either 0.083, windows after that renewal 0.009
+[2026-12-24 13:48:49 JST] INFO offset_4: windows in use 0.010 (rows 0.023), persistently 0.028, next renewal 0.028, either 0.056, windows after that renewal 0.013
+[2026-12-24 13:48:49 JST] INFO offset_8: windows in use 0.058 (rows 0.183), persistently 0.111, next renewal 1.000, either 1.000, windows after that renewal 0.028
+[2026-12-24 13:48:49 JST] INFO gain_5: windows in use 0.013 (rows 0.013), persistently 0.056, next renewal 0.028, either 0.083, windows after that renewal 0.009
+[2026-12-24 13:48:49 JST] INFO gain_20: windows in use 0.014 (rows 0.017), persistently 0.083, next renewal 0.083, either 0.167, windows after that renewal 0.009
+[2026-12-24 13:48:49 JST] INFO checksum_line_open: windows in use 0.994 (rows 1.000), persistently 1.000, next renewal 1.000, either 1.000, windows after that renewal 0.029
+[2026-12-24 13:48:49 JST] INFO checksum_pair_open: windows in use 0.985 (rows 1.000), persistently 1.000, next renewal 1.000, either 1.000, windows after that renewal 0.056
+[2026-12-24 13:48:49 JST] INFO checksum_device_stuck: windows in use 0.733 (rows 0.896), persistently 0.944, next renewal 0.944, either 0.972, windows after that renewal 0.069
+[2026-12-24 13:48:49 JST] INFO ckadc_9_1: windows in use 0.893 (rows 0.893), persistently 1.000, next renewal 1.000, either 1.000, windows after that renewal 0.200
+[2026-12-24 13:48:49 JST] INFO ckadc_8_1: windows in use 0.893 (rows 0.893), persistently 1.000, next renewal 1.000, either 1.000, windows after that renewal 0.205
+[2026-12-24 13:48:49 JST] INFO ckadc_7_1: windows in use 0.893 (rows 0.893), persistently 1.000, next renewal 1.000, either 1.000, windows after that renewal 0.201
+[2026-12-24 13:48:49 JST] INFO ckadc_6_1: windows in use 0.905 (rows 0.917), persistently 1.000, next renewal 1.000, either 1.000, windows after that renewal 0.196
+[2026-12-24 13:48:49 JST] INFO word_line_open: windows in use 0.013 (rows 0.012), persistently 0.056, next renewal 0.500, either 0.556, windows after that renewal 0.011
+[2026-12-24 13:48:49 JST] INFO word_line_break: windows in use 0.018 (rows 0.043), persistently 0.083, next renewal 0.028, either 0.111, windows after that renewal 0.006
+[2026-12-24 13:48:49 JST] INFO dac_7_1: windows in use 0.049 (rows 0.134), persistently 0.111, next renewal 0.972, either 0.972, windows after that renewal 0.010
+[2026-12-24 13:48:49 JST] INFO dac_7_0: windows in use 0.013 (rows 0.011), persistently 0.056, next renewal 0.056, either 0.111, windows after that renewal 0.009
+[2026-12-24 13:48:49 JST] INFO two_lines_open: windows in use 0.766 (rows 0.991), persistently 0.917, next renewal 1.000, either 1.000, windows after that renewal 0.021
+[2026-12-24 13:48:49 JST] INFO line_and_adc_5_1: windows in use 0.727 (rows 0.938), persistently 0.806, next renewal 1.000, either 1.000, windows after that renewal 0.074
+[2026-12-24 13:48:49 JST] INFO network, one fault in every tile, none: accuracy 0.9500, loss +0.0000 (+0.0000 to +0.0000)
+[2026-12-24 13:48:49 JST] INFO network, one fault in every tile, data_line_half: accuracy 0.9500, loss +0.0000 (-0.0300 to +0.0300)
+[2026-12-24 13:48:49 JST] INFO network, one fault in every tile, data_dead: accuracy 0.9400, loss +0.0100 (-0.0300 to +0.0403)
+[2026-12-24 13:48:49 JST] INFO network, one fault in every tile, data_short: accuracy 0.9600, loss -0.0100 (-0.0302 to +0.0000)
+[2026-12-24 13:48:49 JST] INFO network, one fault in every tile, offset_2: accuracy 0.9500, loss +0.0000 (+0.0000 to +0.0000)
+[2026-12-24 13:48:49 JST] INFO network, one fault in every tile, offset_8: accuracy 0.9500, loss +0.0000 (+0.0000 to +0.0000)
+[2026-12-24 13:48:49 JST] INFO network, one fault in every tile, gain_20: accuracy 0.9600, loss -0.0100 (-0.0302 to +0.0000)
+[2026-12-24 13:48:49 JST] INFO network, one fault in every tile, word_line_open: accuracy 0.9400, loss +0.0100 (+0.0000 to +0.0400)
+[2026-12-24 13:48:49 JST] INFO network, one fault in every tile, dac_7_1: accuracy 0.7700, loss +0.1800 (+0.0998 to +0.2600)
+[2026-12-24 13:48:49 JST] INFO network, one fault in every tile, dac_7_0: accuracy 0.9200, loss +0.0300 (-0.0100 to +0.0700)
+[2026-12-24 13:48:49 JST] INFO P1 arrays without a fault reported at a renewal, minus 0.01, t/t0 = 10000: +0.0178 (-0.0100 to +0.0943), p 0.4728, Holm 0.9456
+[2026-12-24 13:48:49 JST] INFO P2 data_line_open: reported at the renewal minus persistently reported in use, t/t0 = 10000: +0.5000 (+0.3056 to +0.7245), p 0.0050, Holm 0.0300
+[2026-12-24 13:48:49 JST] INFO P3 data_line_open: windows reported after a renewal with the fault minus before it, t/t0 = 10000: -0.2859 (-0.4198 to -0.1886), p 0.0050, Holm 0.0300
+[2026-12-24 13:48:49 JST] INFO P4 word_line_open: windows reported in use, minus 0.01, t/t0 = 10000: +0.0025 (-0.0044 to +0.0310), p 0.5672, Holm 0.9456
+[2026-12-24 13:48:49 JST] INFO P5 word_line_open: reported at the renewal, minus arrays without a fault, t/t0 = 10000: +0.4722 (+0.3333 to +0.6111), p 0.0050, Holm 0.0300
+[2026-12-24 13:48:49 JST] INFO P6 adc_5_1: reported in use or at the renewal minus persistently in use, t/t0 = 10000: +0.3889 (+0.2058 to +0.5833), p 0.0050, Holm 0.0300
+[2026-12-24 13:48:49 JST] INFO E14.2 run 20261224_1344_smoke finished (265 s)
