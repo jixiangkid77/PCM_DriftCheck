@@ -1,0 +1,17 @@
+[2026-12-25 05:37:41 JST] INFO E12.4 run 20261225_0537_smoke starting (smoke=True, 1 chips x 200 images, 2 ages, 16 faults)
+[2026-12-25 05:38:14 JST] INFO job dev_9 done (0 s); 10 of 18, 34 s since the start
+[2026-12-25 05:38:15 JST] INFO job dev_17 done (0 s); 18 of 18, 35 s since the start
+[2026-12-25 05:38:18 JST] INFO job fault_9 done (1 s); 10 of 18, 38 s since the start
+[2026-12-25 05:38:21 JST] INFO job fault_17 done (1 s); 18 of 18, 41 s since the start
+[2026-12-25 05:39:11 JST] INFO job healthy_0_1_0 done (27 s); 4 of 4, 90 s since the start
+[2026-12-25 05:39:11 JST] INFO R2: the faults of tile 0 computed again, every record equal: True
+[2026-12-25 05:39:11 JST] INFO online_p1, t/t0 1: healthy groups per image reported 15.14, caught 1.642; declared after the second check short 0.0000 (0 events, at most 4.1457), stored 0.0265 (1 events, at most 4.1695), twice 0.0000 (0 events, at most 4.1457)
+[2026-12-25 05:39:11 JST] INFO tests_100, t/t0 1: healthy groups per image reported 0.00, caught 0.000; declared after the second check short 0.0000 (0 events, at most 4.1457), stored 0.0000 (0 events, at most 4.1457), twice 0.0000 (0 events, at most 4.1457)
+[2026-12-25 05:39:11 JST] INFO online_p1, t/t0 10000: healthy groups per image reported 22.29, caught 0.926; declared after the second check short 0.0000 (0 events, at most 4.1457), stored 0.0000 (0 events, at most 4.1457), twice 0.0000 (0 events, at most 4.1457)
+[2026-12-25 05:39:11 JST] INFO tests_100, t/t0 10000: healthy groups per image reported 74.89, caught 0.080; declared after the second check short 0.0000 (0 events, at most 4.1457), stored 0.0000 (0 events, at most 4.1457), twice 0.0000 (0 events, at most 4.1457)
+[2026-12-25 05:39:11 JST] INFO P1 data_line_open caught within 100 inferences, tests_100 minus online_p1, t/t0 = 10000: +0.7162 (+0.3208 to +0.9509), p at most 0.0100, Holm 0.0500
+[2026-12-25 05:39:11 JST] INFO P2 adc_6_1 caught within 100 inferences, tests_100 minus online_p1, t/t0 = 10000: -0.0029 (-0.1495 to +0.1640), p at most 0.8600, Holm 1.0000
+[2026-12-25 05:39:11 JST] INFO P3 adc_6_1 present for 50 inferences, online_p1 minus tests_100, t/t0 = 10000: +0.0912 (-0.0425 to +0.1900), p at most 0.1800, Holm 0.7200
+[2026-12-25 05:39:11 JST] INFO P4 adc_6_1 present for 100 inferences, online_p1 minus tests_100, t/t0 = 10000: +0.0284 (-0.0061 to +0.0778), p at most 0.2600, Holm 0.7800
+[2026-12-25 05:39:11 JST] INFO P5 data_dead declared by online_p1, second check stored minus short, t/t0 = 10000: +0.2096 (+0.0000 to +0.5125), p at most 0.5900, Holm 1.0000
+[2026-12-25 05:39:11 JST] INFO E12.4 run 20261225_0537_smoke finished (90 s)
