@@ -123,6 +123,7 @@ git history.
 | [E17.4](experiments/E17.4) | [`E17_4_online_width.py`](experiments/E17.4/E17_4_online_width.py) | exact equality, a constant tolerance and widths estimated in use against the band, on the arrays of E17.2; what each rule still reports of a fault that stays | `20261225_1518`: [tables](results/E17.4/20261225_1518), [log](logs/E17.4/E17.4_20261225_1518.log) |
 | [E17.5](experiments/E17.5) | [`E17_5_terms.py`](experiments/E17.5/E17_5_terms.py) | the terms of the variance law with a probe on modelled arrays of the 61 tiles, and the product that the law leaves out | `20261225_1629`: [tables](results/E17.5/20261225_1629), [log](logs/E17.5/E17.5_20261225_1629.log) |
 | [E17.6](experiments/E17.6) | [`E17_6_more_chips.py`](experiments/E17.6/E17_6_more_chips.py) | the rules of E17.2 on eight more chips, 976 arrays with those of E17.2, and with limits at half the share of the healthy windows | `20261225_1704`: [tables](results/E17.6/20261225_1704), [log](logs/E17.6/E17.6_20261225_1704.log) |
+| [E17.7](experiments/E17.7) | [`E17_7_tile_median.py`](experiments/E17.7/E17_7_tile_median.py) | the width of the band from the median over the groups of a tile, without a device model, against the variance law: healthy groups, faults present at a renewal, changed arrays and temperatures | `20261225_1816`: [tables](results/E17.7/20261225_1816), [log](logs/E17.7/E17.7_20261225_1816.log) |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator

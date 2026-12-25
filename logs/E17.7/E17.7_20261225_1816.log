@@ -1,0 +1,44 @@
+[2026-12-25 18:16:15 JST] INFO E17.7 run 20261225_1816 starting (smoke=False, 3 widths, 34 faults, 4 ages, 32 changed conditions)
+[2026-12-25 18:16:40 JST] INFO network: width law
+[2026-12-25 18:17:06 JST] INFO network: width median
+[2026-12-25 18:17:21 JST] INFO network: width measured
+[2026-12-25 18:17:25 JST] INFO changed conditions: 32 cases
+[2026-12-25 18:17:25 JST] INFO R0: law and measured against the tables of E17.6, E17.3 and E16.3, largest differences 0.0e+00, 0.0e+00, 0.0e+00
+[2026-12-25 18:17:25 JST] INFO law, all tiles, t/t0 1: healthy windows reported over the network 0.0100 (0.0073 to 0.0151)
+[2026-12-25 18:17:25 JST] INFO law, all tiles, t/t0 100: healthy windows reported over the network 0.0122 (0.0086 to 0.0182)
+[2026-12-25 18:17:25 JST] INFO law, all tiles, t/t0 10000: healthy windows reported over the network 0.0142 (0.0109 to 0.0196)
+[2026-12-25 18:17:25 JST] INFO law, all tiles, t/t0 1e+06: healthy windows reported over the network 0.0162 (0.0122 to 0.0219)
+[2026-12-25 18:17:25 JST] INFO median, all tiles, t/t0 1: healthy windows reported over the network 0.0100 (0.0073 to 0.0151)
+[2026-12-25 18:17:25 JST] INFO median, all tiles, t/t0 100: healthy windows reported over the network 0.0102 (0.0076 to 0.0148)
+[2026-12-25 18:17:25 JST] INFO median, all tiles, t/t0 10000: healthy windows reported over the network 0.0133 (0.0105 to 0.0175)
+[2026-12-25 18:17:25 JST] INFO median, all tiles, t/t0 1e+06: healthy windows reported over the network 0.0152 (0.0117 to 0.0205)
+[2026-12-25 18:17:25 JST] INFO measured, all tiles, t/t0 1: healthy windows reported over the network 0.0100 (0.0073 to 0.0151)
+[2026-12-25 18:17:25 JST] INFO measured, all tiles, t/t0 100: healthy windows reported over the network 0.0093 (0.0068 to 0.0135)
+[2026-12-25 18:17:25 JST] INFO measured, all tiles, t/t0 10000: healthy windows reported over the network 0.0089 (0.0067 to 0.0126)
+[2026-12-25 18:17:25 JST] INFO measured, all tiles, t/t0 1e+06: healthy windows reported over the network 0.0087 (0.0067 to 0.0121)
+[2026-12-25 18:17:25 JST] INFO law, fault after the renewal, t/t0 100: nine faults 0.6443 (0.6199 to 0.6687)
+[2026-12-25 18:17:25 JST] INFO law, fault before the renewal, t/t0 100: nine faults 0.5576 (0.5315 to 0.5848)
+[2026-12-25 18:17:25 JST] INFO law, fault after the renewal, t/t0 10000: nine faults 0.6435 (0.6225 to 0.6671)
+[2026-12-25 18:17:25 JST] INFO law, fault before the renewal, t/t0 10000: nine faults 0.5715 (0.5474 to 0.5978)
+[2026-12-25 18:17:25 JST] INFO law, fault after the renewal, t/t0 1e+06: nine faults 0.6178 (0.5963 to 0.6420)
+[2026-12-25 18:17:25 JST] INFO law, fault before the renewal, t/t0 1e+06: nine faults 0.5621 (0.5380 to 0.5883)
+[2026-12-25 18:17:25 JST] INFO median, fault after the renewal, t/t0 100: nine faults 0.6425 (0.6218 to 0.6670)
+[2026-12-25 18:17:25 JST] INFO median, fault before the renewal, t/t0 100: nine faults 0.5465 (0.5223 to 0.5728)
+[2026-12-25 18:17:25 JST] INFO median, fault after the renewal, t/t0 10000: nine faults 0.6421 (0.6218 to 0.6624)
+[2026-12-25 18:17:25 JST] INFO median, fault before the renewal, t/t0 10000: nine faults 0.5594 (0.5347 to 0.5841)
+[2026-12-25 18:17:25 JST] INFO median, fault after the renewal, t/t0 1e+06: nine faults 0.6174 (0.5974 to 0.6411)
+[2026-12-25 18:17:25 JST] INFO median, fault before the renewal, t/t0 1e+06: nine faults 0.5482 (0.5249 to 0.5754)
+[2026-12-25 18:17:25 JST] INFO measured, fault after the renewal, t/t0 100: nine faults 0.6500 (0.6270 to 0.6756)
+[2026-12-25 18:17:25 JST] INFO measured, fault before the renewal, t/t0 100: nine faults 0.2912 (0.2633 to 0.3218)
+[2026-12-25 18:17:25 JST] INFO measured, fault after the renewal, t/t0 10000: nine faults 0.6562 (0.6340 to 0.6785)
+[2026-12-25 18:17:25 JST] INFO measured, fault before the renewal, t/t0 10000: nine faults 0.2918 (0.2633 to 0.3200)
+[2026-12-25 18:17:25 JST] INFO measured, fault after the renewal, t/t0 1e+06: nine faults 0.6462 (0.6264 to 0.6695)
+[2026-12-25 18:17:25 JST] INFO measured, fault before the renewal, t/t0 1e+06: nine faults 0.2893 (0.2636 to 0.3163)
+[2026-12-25 18:17:25 JST] INFO P1 nine faults present before the renewal, median minus law, t/t0 = 10000: -0.0120 (-0.0187 to -0.0067), p at most 0.0020, Holm 0.0120
+[2026-12-25 18:17:25 JST] INFO P2 the same, median minus measured: +0.2676 (+0.2453 to +0.2898), p at most 0.0020, Holm 0.0120
+[2026-12-25 18:17:25 JST] INFO P3 windows of healthy groups reported over the network, median minus law, t/t0 = 1e+06: -0.0010 (-0.0030 to +0.0003), p at most 0.1700, Holm 0.1700
+[2026-12-25 18:17:25 JST] INFO P4 the same under hermes2, t/t0 = 10000: -0.0199 (-0.0258 to -0.0157), p at most 0.0020, Holm 0.0120
+[2026-12-25 18:17:25 JST] INFO P5 the same under cold_20_renewed, t/t0 = 10000: -0.0330 (-0.0409 to -0.0267), p at most 0.0020, Holm 0.0120
+[2026-12-25 18:17:25 JST] INFO P6 the same under shared, t/t0 = 10000: -0.0053 (-0.0070 to -0.0039), p at most 0.0020, Holm 0.0120
+[2026-12-25 18:17:25 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-25 18:17:25 JST] INFO E17.7 run 20261225_1816 finished (70 s)

@@ -1,0 +1,10 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          39 values, 0 differ  ok
+B rates.csv with its intervals                                                                             288 values, 0 differ  ok
+B detection.csv with its intervals                                                                        1836 values, 0 differ  ok
+B nine.csv with its intervals                                                                               54 values, 0 differ  ok
+B groups.csv                                                                                                60 values, 0 differ  ok
+C conditions.csv: every case, width and age                                                                288 values, 0 differ  ok
+C conditions.csv with its intervals                                                                       1728 values, 0 differ  ok
+D primary.csv: estimates and intervals                                                                      18 values, 0 differ  ok
+D primary.csv: p values                                                                                     12 values, 0 differ  ok
+R3 independent check: PASS (35 s)
