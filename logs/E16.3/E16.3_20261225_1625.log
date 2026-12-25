@@ -1,0 +1,87 @@
+[2026-12-25 16:25:43 JST] INFO E16.3 run 20261225_1625 starting (smoke=False, 32 cases, 3 widths, 3 ages)
+[2026-12-25 16:26:39 JST] INFO network and laws ready (56 s)
+[2026-12-25 16:27:30 JST] INFO job tile_8 done (13 s); 10 of 61, 107 s since the start
+[2026-12-25 16:28:27 JST] INFO job tile_18 done (20 s); 20 of 61, 164 s since the start
+[2026-12-25 16:30:00 JST] INFO job tile_29 done (22 s); 30 of 61, 257 s since the start
+[2026-12-25 16:31:16 JST] INFO job tile_39 done (11 s); 40 of 61, 333 s since the start
+[2026-12-25 16:32:15 JST] INFO job tile_49 done (14 s); 50 of 61, 392 s since the start
+[2026-12-25 16:33:12 JST] INFO job tile_59 done (10 s); 60 of 61, 449 s since the start
+[2026-12-25 16:33:17 JST] INFO job tile_60 done (10 s); 61 of 61, 454 s since the start
+[2026-12-25 16:34:06 JST] INFO job windows_60 done (21 s); 4 of 4, 503 s since the start
+[2026-12-25 16:34:12 JST] INFO R0: window values of 4 tiles under every case equal the records of E16.1 and E16.2: 0 of 2457600 differ
+[2026-12-25 16:34:32 JST] INFO R0: rates with the measured width equal those of E16.1 and E16.2: largest difference 0.00e+00
+[2026-12-25 16:34:32 JST] INFO E16.1 base, width measured: windows of healthy groups reported 0.0077 (0.0054 to 0.0102), nine faults 0.652
+[2026-12-25 16:34:32 JST] INFO E16.1 base, width law: windows of healthy groups reported 0.0130 (0.0095 to 0.0177), nine faults 0.664
+[2026-12-25 16:34:32 JST] INFO E16.1 hermes2, width measured: windows of healthy groups reported 0.0093 (0.0067 to 0.0124), nine faults 0.732
+[2026-12-25 16:34:32 JST] INFO E16.1 hermes2, width law: windows of healthy groups reported 0.0355 (0.0280 to 0.0451), nine faults 0.792
+[2026-12-25 16:34:32 JST] INFO E16.1 hermes2, width law_own: windows of healthy groups reported 0.0161 (0.0118 to 0.0212), nine faults 0.739
+[2026-12-25 16:34:32 JST] INFO E16.1 pcmlike, width measured: windows of healthy groups reported 0.0348 (0.0256 to 0.0451), nine faults 0.770
+[2026-12-25 16:34:32 JST] INFO E16.1 pcmlike, width law: windows of healthy groups reported 0.0628 (0.0517 to 0.0746), nine faults 0.841
+[2026-12-25 16:34:32 JST] INFO E16.1 pcmlike, width law_own: windows of healthy groups reported 0.0449 (0.0331 to 0.0571), nine faults 0.785
+[2026-12-25 16:34:32 JST] INFO E16.1 unconverged, width measured: windows of healthy groups reported 0.0075 (0.0059 to 0.0093), nine faults 0.600
+[2026-12-25 16:34:32 JST] INFO E16.1 unconverged, width law: windows of healthy groups reported 0.0055 (0.0038 to 0.0075), nine faults 0.543
+[2026-12-25 16:34:32 JST] INFO E16.1 shared, width measured: windows of healthy groups reported 0.0107 (0.0078 to 0.0138), nine faults 0.674
+[2026-12-25 16:34:32 JST] INFO E16.1 shared, width law: windows of healthy groups reported 0.0206 (0.0160 to 0.0262), nine faults 0.703
+[2026-12-25 16:34:32 JST] INFO E16.1 gain, width measured: windows of healthy groups reported 0.0077 (0.0055 to 0.0101), nine faults 0.652
+[2026-12-25 16:34:32 JST] INFO E16.1 gain, width law: windows of healthy groups reported 0.0128 (0.0096 to 0.0171), nine faults 0.663
+[2026-12-25 16:34:32 JST] INFO E16.1 compress, width measured: windows of healthy groups reported 0.0078 (0.0055 to 0.0102), nine faults 0.652
+[2026-12-25 16:34:32 JST] INFO E16.1 compress, width law: windows of healthy groups reported 0.0129 (0.0095 to 0.0175), nine faults 0.664
+[2026-12-25 16:34:32 JST] INFO E16.1 offset_05, width measured: windows of healthy groups reported 0.0730 (0.0622 to 0.0835), nine faults 0.649
+[2026-12-25 16:34:32 JST] INFO E16.1 offset_05, width law: windows of healthy groups reported 0.0805 (0.0687 to 0.0927), nine faults 0.668
+[2026-12-25 16:34:32 JST] INFO E16.1 offset_05_zero, width measured: windows of healthy groups reported 0.0092 (0.0067 to 0.0122), nine faults 0.651
+[2026-12-25 16:34:32 JST] INFO E16.1 offset_05_zero, width law: windows of healthy groups reported 0.0143 (0.0106 to 0.0190), nine faults 0.663
+[2026-12-25 16:34:32 JST] INFO E16.1 warm_5_rescaled, width measured: windows of healthy groups reported 0.0075 (0.0054 to 0.0098), nine faults 0.656
+[2026-12-25 16:34:32 JST] INFO E16.1 warm_5_rescaled, width law: windows of healthy groups reported 0.0126 (0.0092 to 0.0168), nine faults 0.668
+[2026-12-25 16:34:32 JST] INFO E16.1 warm_10_rescaled, width measured: windows of healthy groups reported 0.0100 (0.0076 to 0.0126), nine faults 0.660
+[2026-12-25 16:34:32 JST] INFO E16.1 warm_10_rescaled, width law: windows of healthy groups reported 0.0141 (0.0110 to 0.0178), nine faults 0.671
+[2026-12-25 16:34:32 JST] INFO E16.1 warm_20_rescaled, width measured: windows of healthy groups reported 0.0377 (0.0302 to 0.0458), nine faults 0.676
+[2026-12-25 16:34:32 JST] INFO E16.1 warm_20_rescaled, width law: windows of healthy groups reported 0.0412 (0.0330 to 0.0501), nine faults 0.688
+[2026-12-25 16:34:32 JST] INFO E16.1 cold_10_rescaled, width measured: windows of healthy groups reported 0.0342 (0.0265 to 0.0431), nine faults 0.679
+[2026-12-25 16:34:32 JST] INFO E16.1 cold_10_rescaled, width law: windows of healthy groups reported 0.0448 (0.0348 to 0.0572), nine faults 0.691
+[2026-12-25 16:34:32 JST] INFO E16.1 cold_20_rescaled, width measured: windows of healthy groups reported 0.1045 (0.0846 to 0.1272), nine faults 0.710
+[2026-12-25 16:34:32 JST] INFO E16.1 cold_20_rescaled, width law: windows of healthy groups reported 0.1200 (0.0979 to 0.1456), nine faults 0.723
+[2026-12-25 16:34:32 JST] INFO E16.1 warm_20_renewed, width measured: windows of healthy groups reported 0.0092 (0.0063 to 0.0129), nine faults 0.645
+[2026-12-25 16:34:32 JST] INFO E16.1 warm_20_renewed, width law: windows of healthy groups reported 0.0154 (0.0120 to 0.0189), nine faults 0.682
+[2026-12-25 16:34:32 JST] INFO E16.1 cold_20_renewed, width measured: windows of healthy groups reported 0.0072 (0.0053 to 0.0094), nine faults 0.613
+[2026-12-25 16:34:32 JST] INFO E16.1 cold_20_renewed, width law: windows of healthy groups reported 0.0478 (0.0385 to 0.0591), nine faults 0.703
+[2026-12-25 16:34:32 JST] INFO E16.1 together, width measured: windows of healthy groups reported 0.0143 (0.0118 to 0.0176), nine faults 0.663
+[2026-12-25 16:34:32 JST] INFO E16.1 together, width law: windows of healthy groups reported 0.0109 (0.0086 to 0.0137), nine faults 0.636
+[2026-12-25 16:34:32 JST] INFO E16.1 dim, width measured: windows of healthy groups reported 0.0050 (0.0036 to 0.0066), nine faults 0.642
+[2026-12-25 16:34:32 JST] INFO E16.1 dim, width law: windows of healthy groups reported 0.0077 (0.0059 to 0.0098), nine faults 0.653
+[2026-12-25 16:34:32 JST] INFO E16.1 bright, width measured: windows of healthy groups reported 0.0127 (0.0091 to 0.0167), nine faults 0.650
+[2026-12-25 16:34:32 JST] INFO E16.1 bright, width law: windows of healthy groups reported 0.0204 (0.0149 to 0.0274), nine faults 0.662
+[2026-12-25 16:34:32 JST] INFO E16.1 noisy, width measured: windows of healthy groups reported 0.0407 (0.0247 to 0.0582), nine faults 0.642
+[2026-12-25 16:34:32 JST] INFO E16.1 noisy, width law: windows of healthy groups reported 0.0495 (0.0321 to 0.0676), nine faults 0.652
+[2026-12-25 16:34:32 JST] INFO E16.1 repeat, width measured: windows of healthy groups reported 0.0324 (0.0231 to 0.0416), nine faults 0.631
+[2026-12-25 16:34:32 JST] INFO E16.1 repeat, width law: windows of healthy groups reported 0.0398 (0.0289 to 0.0518), nine faults 0.639
+[2026-12-25 16:34:32 JST] INFO E16.2 base, width measured: windows of healthy groups reported 0.0077 (0.0054 to 0.0102), nine faults 0.652
+[2026-12-25 16:34:32 JST] INFO E16.2 base, width law: windows of healthy groups reported 0.0130 (0.0095 to 0.0177), nine faults 0.664
+[2026-12-25 16:34:32 JST] INFO E16.2 noise_05, width measured: windows of healthy groups reported 0.0038 (0.0028 to 0.0049), nine faults 0.609
+[2026-12-25 16:34:32 JST] INFO E16.2 noise_05, width law: windows of healthy groups reported 0.0086 (0.0068 to 0.0107), nine faults 0.639
+[2026-12-25 16:34:32 JST] INFO E16.2 noise_1, width measured: windows of healthy groups reported 0.0017 (0.0010 to 0.0027), nine faults 0.523
+[2026-12-25 16:34:32 JST] INFO E16.2 noise_1, width law: windows of healthy groups reported 0.0077 (0.0054 to 0.0104), nine faults 0.591
+[2026-12-25 16:34:32 JST] INFO E16.2 noise_white, width measured: windows of healthy groups reported 0.0047 (0.0034 to 0.0062), nine faults 0.651
+[2026-12-25 16:34:32 JST] INFO E16.2 noise_white, width law: windows of healthy groups reported 0.0085 (0.0062 to 0.0113), nine faults 0.661
+[2026-12-25 16:34:32 JST] INFO E16.2 line_5, width measured: windows of healthy groups reported 0.0074 (0.0053 to 0.0098), nine faults 0.662
+[2026-12-25 16:34:32 JST] INFO E16.2 line_5, width law: windows of healthy groups reported 0.0110 (0.0083 to 0.0144), nine faults 0.668
+[2026-12-25 16:34:32 JST] INFO E16.2 line_10, width measured: windows of healthy groups reported 0.0078 (0.0054 to 0.0104), nine faults 0.670
+[2026-12-25 16:34:32 JST] INFO E16.2 line_10, width law: windows of healthy groups reported 0.0095 (0.0073 to 0.0121), nine faults 0.669
+[2026-12-25 16:34:32 JST] INFO E16.2 ck_8, width measured: windows of healthy groups reported 0.0061 (0.0043 to 0.0082), nine faults 0.636
+[2026-12-25 16:34:32 JST] INFO E16.2 ck_8, width law: windows of healthy groups reported 0.0115 (0.0085 to 0.0152), nine faults 0.654
+[2026-12-25 16:34:32 JST] INFO E16.2 ck_8_noise_05, width measured: windows of healthy groups reported 0.0035 (0.0026 to 0.0047), nine faults 0.597
+[2026-12-25 16:34:32 JST] INFO E16.2 ck_8_noise_05, width law: windows of healthy groups reported 0.0080 (0.0064 to 0.0100), nine faults 0.632
+[2026-12-25 16:34:32 JST] INFO E16.2 offset_noise, width measured: windows of healthy groups reported 0.0497 (0.0411 to 0.0577), nine faults 0.626
+[2026-12-25 16:34:32 JST] INFO E16.2 offset_noise, width law: windows of healthy groups reported 0.0645 (0.0542 to 0.0742), nine faults 0.659
+[2026-12-25 16:34:32 JST] INFO E16.2 offset_noise_16, width measured: windows of healthy groups reported 0.0063 (0.0043 to 0.0086), nine faults 0.615
+[2026-12-25 16:34:32 JST] INFO E16.2 offset_noise_16, width law: windows of healthy groups reported 0.0114 (0.0082 to 0.0155), nine faults 0.647
+[2026-12-25 16:34:32 JST] INFO E16.2 together, width measured: windows of healthy groups reported 0.0042 (0.0030 to 0.0058), nine faults 0.615
+[2026-12-25 16:34:32 JST] INFO E16.2 together, width law: windows of healthy groups reported 0.0080 (0.0060 to 0.0104), nine faults 0.642
+[2026-12-25 16:34:32 JST] INFO P1 windows of healthy groups reported over the network, width of the law, unconverged minus base, t/t0 = 10000: -0.0076 (-0.0104 to -0.0054), p at most 0.0020, Holm 0.0140
+[2026-12-25 16:34:32 JST] INFO P2 windows of healthy groups reported over the network, width of the law, shared minus base, t/t0 = 10000: +0.0076 (+0.0056 to +0.0097), p at most 0.0020, Holm 0.0140
+[2026-12-25 16:34:32 JST] INFO P3 windows of healthy groups reported over the network, width of the law, gain minus base, t/t0 = 10000: -0.0002 (-0.0008 to +0.0003), p at most 0.4640, Holm 0.4640
+[2026-12-25 16:34:32 JST] INFO P4 windows of healthy groups reported over the network, width of the law, line_10 minus base, t/t0 = 10000: -0.0036 (-0.0063 to -0.0018), p at most 0.0020, Holm 0.0140
+[2026-12-25 16:34:32 JST] INFO P5 windows of healthy groups reported over the network, width of the law, noise_1 minus base, t/t0 = 10000: -0.0054 (-0.0081 to -0.0030), p at most 0.0020, Holm 0.0140
+[2026-12-25 16:34:32 JST] INFO P6 windows of healthy groups reported over the network, width of the law, cold_20_renewed minus base, t/t0 = 10000: +0.0348 (+0.0282 to +0.0426), p at most 0.0020, Holm 0.0140
+[2026-12-25 16:34:32 JST] INFO P7 windows of healthy groups reported over the network, width of the law, offset_noise_16 minus base, t/t0 = 10000: -0.0016 (-0.0035 to +0.0004), p at most 0.1200, Holm 0.2400
+[2026-12-25 16:34:32 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-25 16:34:32 JST] INFO E16.3 run 20261225_1625 finished (529 s)

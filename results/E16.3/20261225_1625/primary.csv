@@ -1,0 +1,8 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"windows of healthy groups reported over the network, width of the law, unconverged minus base, t/t0 = 10000",-0.0075812326865621355,-0.010371290828487914,-0.005382653620984352,0.002,0.014
+P2,"windows of healthy groups reported over the network, width of the law, shared minus base, t/t0 = 10000",0.007592981915377703,0.005639361698332751,0.009660346586539756,0.002,0.014
+P3,"windows of healthy groups reported over the network, width of the law, gain minus base, t/t0 = 10000",-0.0001935520879055054,-0.000795450101977007,0.00033427383314088387,0.464,0.464
+P4,"windows of healthy groups reported over the network, width of the law, line_10 minus base, t/t0 = 10000",-0.0035645873040127812,-0.006294601081523837,-0.0017769219709441472,0.002,0.014
+P5,"windows of healthy groups reported over the network, width of the law, noise_1 minus base, t/t0 = 10000",-0.005379114433622618,-0.008066364108467916,-0.002959296162332041,0.002,0.014
+P6,"windows of healthy groups reported over the network, width of the law, cold_20_renewed minus base, t/t0 = 10000",0.03475060280953346,0.028227221257749444,0.042592124632259115,0.002,0.014
+P7,"windows of healthy groups reported over the network, width of the law, offset_noise_16 minus base, t/t0 = 10000",-0.0016248799003634774,-0.0035466817627280087,0.0004131693338784107,0.12,0.24

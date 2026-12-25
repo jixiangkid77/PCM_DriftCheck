@@ -1,0 +1,14 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          44 values, 0 differ  ok
+B tile 1, chip 3, 32 cases: mean squares at the last renewal                                               384 values, 0 differ  ok
+B tile 1, chip 3, 32 cases: mean squares at the renewal of t0                                              128 values, 0 differ  ok
+B tile 1, chip 3: widths of the law of hermes2                                                               3 values, 0 differ  ok
+B tile 1, chip 3: widths of the law of pcmlike                                                               3 values, 0 differ  ok
+B tile 60, chip 0, 32 cases: mean squares at the last renewal                                              768 values, 0 differ  ok
+B tile 60, chip 0, 32 cases: mean squares at the renewal of t0                                             256 values, 0 differ  ok
+B tile 60, chip 0: widths of the law of hermes2                                                              3 values, 0 differ  ok
+B tile 60, chip 0: widths of the law of pcmlike                                                              3 values, 0 differ  ok
+C rates.csv with its intervals                                                                            2970 values, 0 differ  ok
+C detection.csv with its intervals                                                                        8316 values, 0 differ  ok
+C primary.csv: estimates and intervals                                                                      21 values, 0 differ  ok
+C primary.csv: p values                                                                                     14 values, 0 differ  ok
+R3 independent check: PASS (15 s)
