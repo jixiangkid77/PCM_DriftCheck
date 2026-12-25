@@ -1,0 +1,36 @@
+[2026-12-25 14:42:49 JST] INFO E17.3 run 20261225_1442 starting (smoke=False, 3 rules, 34 faults, 3 ages, arrays of E17.2)
+[2026-12-25 14:43:46 JST] INFO network ready (58 s)
+[2026-12-25 14:45:06 JST] INFO job tile_9 done (20 s); 10 of 61, 138 s since the start
+[2026-12-25 14:46:17 JST] INFO job tile_19 done (18 s); 20 of 61, 208 s since the start
+[2026-12-25 14:47:10 JST] INFO job tile_29 done (10 s); 30 of 61, 262 s since the start
+[2026-12-25 14:47:57 JST] INFO job tile_39 done (9 s); 40 of 61, 309 s since the start
+[2026-12-25 14:48:36 JST] INFO job tile_49 done (7 s); 50 of 61, 348 s since the start
+[2026-12-25 14:49:17 JST] INFO job tile_59 done (8 s); 60 of 61, 389 s since the start
+[2026-12-25 14:49:20 JST] INFO job tile_60 done (7 s); 61 of 61, 391 s since the start
+[2026-12-25 14:51:37 JST] INFO R0: windows of the faults in common with E17.2, fault after the renewal: largest difference 0.00e+00
+[2026-12-25 14:51:41 JST] INFO R2: tile 0 computed again, every record equal: True
+[2026-12-25 14:51:41 JST] INFO zero_law, fault after the renewal, t/t0 100: nine faults 0.5073 (0.4773 to 0.5381)
+[2026-12-25 14:51:41 JST] INFO zero_law, fault before the renewal, t/t0 100: nine faults 0.5073 (0.4773 to 0.5381)
+[2026-12-25 14:51:41 JST] INFO zero_law, fault after the renewal, t/t0 10000: nine faults 0.4518 (0.4218 to 0.4873)
+[2026-12-25 14:51:41 JST] INFO zero_law, fault before the renewal, t/t0 10000: nine faults 0.4518 (0.4218 to 0.4873)
+[2026-12-25 14:51:41 JST] INFO zero_law, fault after the renewal, t/t0 1e+06: nine faults 0.4249 (0.3925 to 0.4578)
+[2026-12-25 14:51:41 JST] INFO zero_law, fault before the renewal, t/t0 1e+06: nine faults 0.4249 (0.3925 to 0.4578)
+[2026-12-25 14:51:41 JST] INFO probe_law, fault after the renewal, t/t0 100: nine faults 0.6443 (0.6181 to 0.6692)
+[2026-12-25 14:51:41 JST] INFO probe_law, fault before the renewal, t/t0 100: nine faults 0.5576 (0.5284 to 0.5850)
+[2026-12-25 14:51:41 JST] INFO probe_law, fault after the renewal, t/t0 10000: nine faults 0.6435 (0.6203 to 0.6653)
+[2026-12-25 14:51:41 JST] INFO probe_law, fault before the renewal, t/t0 10000: nine faults 0.5715 (0.5460 to 0.5954)
+[2026-12-25 14:51:41 JST] INFO probe_law, fault after the renewal, t/t0 1e+06: nine faults 0.6178 (0.5951 to 0.6413)
+[2026-12-25 14:51:41 JST] INFO probe_law, fault before the renewal, t/t0 1e+06: nine faults 0.5621 (0.5370 to 0.5876)
+[2026-12-25 14:51:41 JST] INFO probe_measured, fault after the renewal, t/t0 100: nine faults 0.6500 (0.6237 to 0.6752)
+[2026-12-25 14:51:41 JST] INFO probe_measured, fault before the renewal, t/t0 100: nine faults 0.2912 (0.2620 to 0.3199)
+[2026-12-25 14:51:41 JST] INFO probe_measured, fault after the renewal, t/t0 10000: nine faults 0.6562 (0.6329 to 0.6798)
+[2026-12-25 14:51:41 JST] INFO probe_measured, fault before the renewal, t/t0 10000: nine faults 0.2918 (0.2633 to 0.3183)
+[2026-12-25 14:51:41 JST] INFO probe_measured, fault after the renewal, t/t0 1e+06: nine faults 0.6462 (0.6260 to 0.6681)
+[2026-12-25 14:51:41 JST] INFO probe_measured, fault before the renewal, t/t0 1e+06: nine faults 0.2893 (0.2623 to 0.3147)
+[2026-12-25 14:51:41 JST] INFO P1 nine faults present before the renewal, probe_law minus probe_measured, t/t0 = 10000: +0.2797 (+0.2606 to +0.3016), p at most 0.0020, Holm 0.0100
+[2026-12-25 14:51:41 JST] INFO P2 bit 5 stuck at 1, the same: +0.2857 (+0.2327 to +0.3384), p at most 0.0020, Holm 0.0100
+[2026-12-25 14:51:41 JST] INFO P3 checksum device stuck, the same: +0.5637 (+0.5201 to +0.6051), p at most 0.0020, Holm 0.0100
+[2026-12-25 14:51:41 JST] INFO P4 data line open, probe_law, before minus after the renewal, t/t0 = 10000: -0.3663 (-0.4423 to -0.2981), p at most 0.0020, Holm 0.0100
+[2026-12-25 14:51:41 JST] INFO P5 nine faults, the same: -0.0721 (-0.0813 to -0.0637), p at most 0.0020, Holm 0.0100
+[2026-12-25 14:51:41 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-25 14:51:41 JST] INFO E17.3 run 20261225_1442 finished (533 s)

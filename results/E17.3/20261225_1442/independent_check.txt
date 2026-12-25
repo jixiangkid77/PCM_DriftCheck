@@ -1,0 +1,13 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          37 values, 0 differ  ok
+C tile 1, chip 8: windows of the group with a fault, every age, fault and centre                         48960 values, 0 differ  ok
+C tile 1, chip 8: mean squares of the test inferences with the fault                                       408 values, 0 differ  ok
+C tile 30, chip 9: windows of the group with a fault, every age, fault and centre                        48960 values, 0 differ  ok
+C tile 30, chip 9: mean squares of the test inferences with the fault                                      816 values, 0 differ  ok
+C tile 59, chip 15: windows of the group with a fault, every age, fault and centre                       48960 values, 0 differ  ok
+C tile 59, chip 15: mean squares of the test inferences with the fault                                     816 values, 0 differ  ok
+D detection.csv with its intervals                                                                        3672 values, 0 differ  ok
+D nine.csv with its intervals                                                                              108 values, 0 differ  ok
+D groups.csv                                                                                               108 values, 0 differ  ok
+D primary.csv: estimates and intervals                                                                      15 values, 0 differ  ok
+D primary.csv: p values                                                                                     10 values, 0 differ  ok
+R3 independent check: PASS (382 s)

@@ -116,6 +116,7 @@ git history.
 | [E17](experiments/E17) | [`E17_running_network.py`](experiments/E17/E17_running_network.py) | the check in the running network: tile inputs from the drifting chip, layer gains from a probe read, limits per stage of the network, test inferences right after the probe, and errors of a single inference | `20261224_2358`: [tables](results/E17/20261224_2358), [log](logs/E17/E17_20261224_2358.log) |
 | [E17.1](experiments/E17.1) | [`E17_1_window.py`](experiments/E17.1/E17_1_window.py) | the window of the decision with the check of E17: ten windows of 100 inferences, one of 1000, or both, at the same share of healthy groups reported | `20261225_0409`: [tables](results/E17.1/20261225_0409), [log](logs/E17.1/E17.1_20261225_0409.log) |
 | [E17.2](experiments/E17.2) | [`E17_2_band_width.py`](experiments/E17.2/E17_2_band_width.py) | centre and width of the tolerance band in the running network, on eight new chips: centre at zero or at a probe, width of t0, from the variance law or measured at the last renewal | `20261225_1413`: [tables](results/E17.2/20261225_1413), [log](logs/E17.2/E17.2_20261225_1413.log) |
+| [E17.3](experiments/E17.3) | [`E17_3_fault_before_renewal.py`](experiments/E17.3/E17_3_fault_before_renewal.py) | the 34 fault classes present before the last renewal of the band or after it, with the width from the variance law and with the width measured at the renewal; reports of the groups without a fault one by one | `20261225_1442`: [tables](results/E17.3/20261225_1442), [log](logs/E17.3/E17.3_20261225_1442.log) |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
@@ -164,7 +165,7 @@ The header of each later script (E1.1, E2.1, E3.1 and on) gives its commands,
 with `--smoke` for a short pipeline check where there is one. What a script
 reads from earlier runs is in the release `run-records`, whose text says where
 each archive unpacks: per-array records in `results/<id>/<run>/records/`, the
-network weights and the test set of E14 to E17 in `data/E14/`. A check reads the
+network weights and the test set of E14 to E17.3 in `data/E14/`. A check reads the
 tables and records of its run:
 
 ```bash
@@ -175,7 +176,7 @@ The checks of the runs on the trained network from E14.1 on, of E6.5 to E6.8 and
 of E12.1 to E12.6 also read the 8-bit input codes of a run
 (`results/<id>/<run>/partial/*.npz`), which are in the release too: their own,
 or those of E17 for the runs on its arrays (E6.7, E6.8, E12.3 to E12.6, E14.5,
-E14.6, E16.2). Codes computed again can differ by one step where an activation
+E14.6, E16.2) and of E17.2 for E17.3. Codes computed again can differ by one step where an activation
 lies on a rounding limit, and the check then reports differences.
 
 E6, E6.1, E6.3, E6.5 to E6.8 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
