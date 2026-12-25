@@ -18,3 +18,18 @@ Plan: `experiments/E16.4/E16_4_config.py`; code: `experiments/E16.4/E16_4_read_n
 
 ## Known before the run
 - E16.3: `noise_white` (half) 0.85 % of the healthy windows and 0.661 of the nine faults at 10^4 t0 with the width of the law, against 1.30 % and 0.664 without. The smoke run (four tiles, two chips): 1.3 % with `all`, 1.1 % with `state` at 10^4 t0.
+
+## Record
+- Formal run `20261225_1722` (frozen at commit a013cd7), 556 s in one segment. Outputs in `results/E16.4/20261225_1722/`, log `logs/E16.4/E16.4_20261225_1722.log`. The smoke run of the code and its check passed.
+- R0 PASS (0 of 1 085 440 window values differ beyond the rounding of E17's records). R2 PASS. R3 (`e164_check.py`): every item agrees, PASS. R4 PASS.
+- **Primary claims** (10^4 t0; Holm over two, p at most): P1 healthy windows -0.67 (-0.90 to -0.48), p 0.004 (points). P2 `nine` -0.006 (-0.011 to -0.002), p 0.006.
+
+| new in every input | windows of healthy groups reported over the network (%), width `law` (`measured`), t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 | `nine`, width `law`, t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|---|---|---|---|---|
+| `state` | 1.14 (1.14) | 1.02 (0.79) | 1.25 (0.71) | 1.52 (0.75) | 0.605 | 0.655 | 0.662 | 0.659 |
+| `half` | 0.49 (0.49) | 0.65 (0.41) | 0.81 (0.41) | 1.18 (0.55) | 0.598 | 0.650 | 0.656 | 0.655 |
+| `all` | 0.21 (0.21) | 0.33 (0.16) | 0.58 (0.27) | 0.85 (0.36) | 0.592 | 0.644 | 0.656 | 0.647 |
+
+- Noise that is new in every input averages out over a window, while a state of the noise shifts the residual of a group for the whole window. The rate therefore falls, most at t0, where read noise is a larger part of the spread. The detection of the nine faults changes by at most 0.013 at any age.
+- The limits come from arrays with the noise as a state. Set for noise in every input they would be tighter; that is not tested here.
+- The smoke run (four tiles, two chips) had the order of the two conditions reversed.

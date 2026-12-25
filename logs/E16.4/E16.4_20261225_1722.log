@@ -1,0 +1,38 @@
+[2026-12-25 17:22:26 JST] INFO E16.4 run 20261225_1722 starting (smoke=False, 3 conditions, 2 widths, 4 ages, 8 chips)
+[2026-12-25 17:23:56 JST] INFO job tile_9 done (13 s); 10 of 61, 91 s since the start
+[2026-12-25 17:25:12 JST] INFO job tile_19 done (19 s); 20 of 61, 167 s since the start
+[2026-12-25 17:26:39 JST] INFO job tile_29 done (15 s); 30 of 61, 253 s since the start
+[2026-12-25 17:28:14 JST] INFO job tile_39 done (20 s); 40 of 61, 348 s since the start
+[2026-12-25 17:29:53 JST] INFO job tile_49 done (18 s); 50 of 61, 447 s since the start
+[2026-12-25 17:31:25 JST] INFO job tile_59 done (20 s); 60 of 61, 540 s since the start
+[2026-12-25 17:31:34 JST] INFO job tile_60 done (9 s); 61 of 61, 548 s since the start
+[2026-12-25 17:31:35 JST] INFO R0: window values of healthy groups without new noise equal E17's within the rounding of those: 0 of 1085440 differ
+[2026-12-25 17:31:41 JST] INFO R2: first tile computed again, every record equal: True
+[2026-12-25 17:31:41 JST] INFO noise new in every input: state, width law, t/t0 1: healthy windows reported 0.0114 (0.0078 to 0.0154), nine faults 0.605
+[2026-12-25 17:31:41 JST] INFO noise new in every input: state, width law, t/t0 100: healthy windows reported 0.0102 (0.0079 to 0.0128), nine faults 0.655
+[2026-12-25 17:31:41 JST] INFO noise new in every input: state, width law, t/t0 10000: healthy windows reported 0.0125 (0.0099 to 0.0154), nine faults 0.662
+[2026-12-25 17:31:41 JST] INFO noise new in every input: state, width law, t/t0 1e+06: healthy windows reported 0.0152 (0.0121 to 0.0188), nine faults 0.659
+[2026-12-25 17:31:41 JST] INFO noise new in every input: state, width measured, t/t0 1: healthy windows reported 0.0114 (0.0078 to 0.0154), nine faults 0.605
+[2026-12-25 17:31:41 JST] INFO noise new in every input: state, width measured, t/t0 100: healthy windows reported 0.0079 (0.0058 to 0.0102), nine faults 0.646
+[2026-12-25 17:31:41 JST] INFO noise new in every input: state, width measured, t/t0 10000: healthy windows reported 0.0071 (0.0055 to 0.0089), nine faults 0.652
+[2026-12-25 17:31:41 JST] INFO noise new in every input: state, width measured, t/t0 1e+06: healthy windows reported 0.0075 (0.0059 to 0.0092), nine faults 0.651
+[2026-12-25 17:31:41 JST] INFO noise new in every input: half, width law, t/t0 1: healthy windows reported 0.0049 (0.0036 to 0.0062), nine faults 0.598
+[2026-12-25 17:31:41 JST] INFO noise new in every input: half, width law, t/t0 100: healthy windows reported 0.0065 (0.0050 to 0.0082), nine faults 0.650
+[2026-12-25 17:31:41 JST] INFO noise new in every input: half, width law, t/t0 10000: healthy windows reported 0.0081 (0.0062 to 0.0104), nine faults 0.656
+[2026-12-25 17:31:41 JST] INFO noise new in every input: half, width law, t/t0 1e+06: healthy windows reported 0.0118 (0.0093 to 0.0146), nine faults 0.655
+[2026-12-25 17:31:41 JST] INFO noise new in every input: half, width measured, t/t0 1: healthy windows reported 0.0049 (0.0036 to 0.0062), nine faults 0.598
+[2026-12-25 17:31:41 JST] INFO noise new in every input: half, width measured, t/t0 100: healthy windows reported 0.0041 (0.0030 to 0.0052), nine faults 0.639
+[2026-12-25 17:31:41 JST] INFO noise new in every input: half, width measured, t/t0 10000: healthy windows reported 0.0041 (0.0030 to 0.0054), nine faults 0.648
+[2026-12-25 17:31:41 JST] INFO noise new in every input: half, width measured, t/t0 1e+06: healthy windows reported 0.0055 (0.0042 to 0.0069), nine faults 0.649
+[2026-12-25 17:31:41 JST] INFO noise new in every input: all, width law, t/t0 1: healthy windows reported 0.0021 (0.0015 to 0.0026), nine faults 0.592
+[2026-12-25 17:31:41 JST] INFO noise new in every input: all, width law, t/t0 100: healthy windows reported 0.0033 (0.0022 to 0.0044), nine faults 0.644
+[2026-12-25 17:31:41 JST] INFO noise new in every input: all, width law, t/t0 10000: healthy windows reported 0.0058 (0.0044 to 0.0075), nine faults 0.656
+[2026-12-25 17:31:41 JST] INFO noise new in every input: all, width law, t/t0 1e+06: healthy windows reported 0.0085 (0.0067 to 0.0106), nine faults 0.647
+[2026-12-25 17:31:41 JST] INFO noise new in every input: all, width measured, t/t0 1: healthy windows reported 0.0021 (0.0015 to 0.0026), nine faults 0.592
+[2026-12-25 17:31:41 JST] INFO noise new in every input: all, width measured, t/t0 100: healthy windows reported 0.0016 (0.0011 to 0.0021), nine faults 0.632
+[2026-12-25 17:31:41 JST] INFO noise new in every input: all, width measured, t/t0 10000: healthy windows reported 0.0027 (0.0018 to 0.0037), nine faults 0.647
+[2026-12-25 17:31:41 JST] INFO noise new in every input: all, width measured, t/t0 1e+06: healthy windows reported 0.0036 (0.0026 to 0.0048), nine faults 0.640
+[2026-12-25 17:31:41 JST] INFO P1 windows of healthy groups reported over the network, width of the law, all minus state, t/t0 = 10000: -0.0067 (-0.0090 to -0.0048), p at most 0.0020, Holm 0.0040
+[2026-12-25 17:31:41 JST] INFO P2 nine faults, width of the law, all minus state, t/t0 = 10000: -0.0062 (-0.0106 to -0.0022), p at most 0.0060, Holm 0.0060
+[2026-12-25 17:31:41 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-25 17:31:41 JST] INFO E16.4 run 20261225_1722 finished (556 s)

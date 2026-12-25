@@ -1,0 +1,68 @@
+[2026-12-25 17:04:48 JST] INFO E17.6 run 20261225_1704 starting (smoke=False, 6 rules, 13 faults, 4 ages, chips 16 to 23)
+[2026-12-25 17:05:44 JST] INFO network and law ready (57 s)
+[2026-12-25 17:16:51 JST] INFO job chip_22 done (164 s); 8 of 8, 724 s since the start
+[2026-12-25 17:17:04 JST] INFO job tile_9 done (2 s); 10 of 61, 737 s since the start
+[2026-12-25 17:17:18 JST] INFO job tile_19 done (3 s); 20 of 61, 750 s since the start
+[2026-12-25 17:17:34 JST] INFO job tile_29 done (3 s); 30 of 61, 766 s since the start
+[2026-12-25 17:17:49 JST] INFO job tile_39 done (3 s); 40 of 61, 782 s since the start
+[2026-12-25 17:18:04 JST] INFO job tile_49 done (4 s); 50 of 61, 797 s since the start
+[2026-12-25 17:18:20 JST] INFO job tile_59 done (3 s); 60 of 61, 812 s since the start
+[2026-12-25 17:18:22 JST] INFO job tile_60 done (3 s); 61 of 61, 815 s since the start
+[2026-12-25 17:18:23 JST] INFO R0: tile 0 on chip 8 equals the record of E17.2: True
+[2026-12-25 17:18:25 JST] INFO R2: tile 0 computed again, every record equal: True
+[2026-12-25 17:19:55 JST] INFO tables: new chips
+[2026-12-25 17:22:24 JST] INFO tables: all chips
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, zero_t0, t/t0 1: healthy windows reported over the network 0.0089 (0.0070 to 0.0127)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, zero_t0, t/t0 1: healthy windows reported over the network 0.0048 (0.0035 to 0.0072)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, zero_t0, t/t0 100: healthy windows reported over the network 0.0090 (0.0052 to 0.0150)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, zero_t0, t/t0 100: healthy windows reported over the network 0.0046 (0.0025 to 0.0092)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, zero_t0, t/t0 10000: healthy windows reported over the network 0.0283 (0.0174 to 0.0440)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, zero_t0, t/t0 10000: healthy windows reported over the network 0.0175 (0.0103 to 0.0303)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, zero_t0, t/t0 1e+06: healthy windows reported over the network 0.0529 (0.0343 to 0.0772)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, zero_t0, t/t0 1e+06: healthy windows reported over the network 0.0351 (0.0218 to 0.0570)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, probe_law, t/t0 1: healthy windows reported over the network 0.0097 (0.0068 to 0.0149)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, probe_law, t/t0 1: healthy windows reported over the network 0.0051 (0.0032 to 0.0087)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, probe_law, t/t0 100: healthy windows reported over the network 0.0126 (0.0093 to 0.0186)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, probe_law, t/t0 100: healthy windows reported over the network 0.0067 (0.0047 to 0.0111)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, probe_law, t/t0 10000: healthy windows reported over the network 0.0140 (0.0103 to 0.0198)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, probe_law, t/t0 10000: healthy windows reported over the network 0.0076 (0.0052 to 0.0118)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, probe_law, t/t0 1e+06: healthy windows reported over the network 0.0161 (0.0121 to 0.0227)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, probe_law, t/t0 1e+06: healthy windows reported over the network 0.0092 (0.0064 to 0.0138)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, probe_measured, t/t0 1: healthy windows reported over the network 0.0097 (0.0068 to 0.0149)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, probe_measured, t/t0 1: healthy windows reported over the network 0.0051 (0.0032 to 0.0087)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, probe_measured, t/t0 100: healthy windows reported over the network 0.0100 (0.0072 to 0.0153)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, probe_measured, t/t0 100: healthy windows reported over the network 0.0051 (0.0036 to 0.0089)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, probe_measured, t/t0 10000: healthy windows reported over the network 0.0086 (0.0065 to 0.0129)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, probe_measured, t/t0 10000: healthy windows reported over the network 0.0043 (0.0031 to 0.0071)
+[2026-12-25 17:22:24 JST] INFO new chips, limits full, probe_measured, t/t0 1e+06: healthy windows reported over the network 0.0082 (0.0061 to 0.0119)
+[2026-12-25 17:22:24 JST] INFO new chips, limits half, probe_measured, t/t0 1e+06: healthy windows reported over the network 0.0042 (0.0029 to 0.0067)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, zero_t0, t/t0 1: healthy windows reported over the network 0.0094 (0.0074 to 0.0135)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, zero_t0, t/t0 1: healthy windows reported over the network 0.0048 (0.0037 to 0.0074)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, zero_t0, t/t0 100: healthy windows reported over the network 0.0093 (0.0056 to 0.0156)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, zero_t0, t/t0 100: healthy windows reported over the network 0.0051 (0.0030 to 0.0100)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, zero_t0, t/t0 10000: healthy windows reported over the network 0.0307 (0.0187 to 0.0482)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, zero_t0, t/t0 10000: healthy windows reported over the network 0.0196 (0.0114 to 0.0341)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, zero_t0, t/t0 1e+06: healthy windows reported over the network 0.0559 (0.0366 to 0.0830)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, zero_t0, t/t0 1e+06: healthy windows reported over the network 0.0389 (0.0241 to 0.0633)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, probe_law, t/t0 1: healthy windows reported over the network 0.0100 (0.0072 to 0.0154)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, probe_law, t/t0 1: healthy windows reported over the network 0.0051 (0.0034 to 0.0090)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, probe_law, t/t0 100: healthy windows reported over the network 0.0122 (0.0087 to 0.0190)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, probe_law, t/t0 100: healthy windows reported over the network 0.0067 (0.0044 to 0.0114)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, probe_law, t/t0 10000: healthy windows reported over the network 0.0142 (0.0108 to 0.0210)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, probe_law, t/t0 10000: healthy windows reported over the network 0.0078 (0.0055 to 0.0127)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, probe_law, t/t0 1e+06: healthy windows reported over the network 0.0162 (0.0121 to 0.0227)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, probe_law, t/t0 1e+06: healthy windows reported over the network 0.0093 (0.0068 to 0.0139)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, probe_measured, t/t0 1: healthy windows reported over the network 0.0100 (0.0072 to 0.0154)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, probe_measured, t/t0 1: healthy windows reported over the network 0.0051 (0.0034 to 0.0090)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, probe_measured, t/t0 100: healthy windows reported over the network 0.0093 (0.0066 to 0.0141)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, probe_measured, t/t0 100: healthy windows reported over the network 0.0048 (0.0033 to 0.0082)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, probe_measured, t/t0 10000: healthy windows reported over the network 0.0089 (0.0067 to 0.0134)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, probe_measured, t/t0 10000: healthy windows reported over the network 0.0045 (0.0033 to 0.0074)
+[2026-12-25 17:22:24 JST] INFO all chips, limits full, probe_measured, t/t0 1e+06: healthy windows reported over the network 0.0087 (0.0065 to 0.0124)
+[2026-12-25 17:22:24 JST] INFO all chips, limits half, probe_measured, t/t0 1e+06: healthy windows reported over the network 0.0047 (0.0034 to 0.0073)
+[2026-12-25 17:22:24 JST] INFO P1 windows of healthy groups reported over the network, chips 16 to 23, probe_law, limits at half the share, minus 0.01, t/t0 = 1e+06: -0.0008 (-0.0036 to +0.0038), p at most 0.8080, Holm 0.8080
+[2026-12-25 17:22:24 JST] INFO P2 the same with the limits of E17, zero_t0 minus probe_law, t/t0 = 1e+06: +0.0368 (+0.0183 to +0.0581), p at most 0.0020, Holm 0.0080
+[2026-12-25 17:22:24 JST] INFO P3 nine faults, probe_law, limits at half the share minus those of E17, t/t0 = 10000: -0.0372 (-0.0472 to -0.0319), p at most 0.0020, Holm 0.0080
+[2026-12-25 17:22:24 JST] INFO P4 measured spread over that of the law, probe, minus 1, t/t0 = 10000: +0.0155 (+0.0096 to +0.0223), p at most 0.0020, Holm 0.0080
+[2026-12-25 17:22:24 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-25 17:22:24 JST] INFO E17.6 run 20261225_1704 finished (1056 s)

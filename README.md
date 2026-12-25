@@ -115,12 +115,14 @@ git history.
 | [E16.1](experiments/E16.1) | [`E16_1_departures.py`](experiments/E16.1/E16_1_departures.py) | the departures of E16 with the check and the limits per stage of E17, and changed images in use: darker, brighter, noisy, one image all the time | `20261225_0206`: [tables](results/E16.1/20261225_0206), [log](logs/E16.1/E16.1_20261225_0206.log) |
 | [E16.2](experiments/E16.2) | [`E16_2_conversion.py`](experiments/E16.2/E16_2_conversion.py) | noise of every conversion, half of the read noise new in each inference, line resistance of the columns, an 8-bit checksum converter and moved offsets with one or 16 reads of the zero input, with the check and the limits of E17 | `20261225_0711`: [tables](results/E16.2/20261225_0711), [log](logs/E16.2/E16.2_20261225_0711.log) |
 | [E16.3](experiments/E16.3) | [`E16_3_computed_width.py`](experiments/E16.3/E16_3_computed_width.py) | the departures of E16.1 and E16.2 with the width of the band from the variance law in place of the one measured at every renewal, and with the law of the device in use | `20261225_1625`: [tables](results/E16.3/20261225_1625), [log](logs/E16.3/E16.3_20261225_1625.log) |
+| [E16.4](experiments/E16.4) | [`E16_4_read_noise.py`](experiments/E16.4/E16_4_read_noise.py) | none, half or all of the read noise new in every input, with the limits and the variance law unchanged | `20261225_1722`: [tables](results/E16.4/20261225_1722), [log](logs/E16.4/E16.4_20261225_1722.log) |
 | [E17](experiments/E17) | [`E17_running_network.py`](experiments/E17/E17_running_network.py) | the check in the running network: tile inputs from the drifting chip, layer gains from a probe read, limits per stage of the network, test inferences right after the probe, and errors of a single inference | `20261224_2358`: [tables](results/E17/20261224_2358), [log](logs/E17/E17_20261224_2358.log) |
 | [E17.1](experiments/E17.1) | [`E17_1_window.py`](experiments/E17.1/E17_1_window.py) | the window of the decision with the check of E17: ten windows of 100 inferences, one of 1000, or both, at the same share of healthy groups reported | `20261225_0409`: [tables](results/E17.1/20261225_0409), [log](logs/E17.1/E17.1_20261225_0409.log) |
 | [E17.2](experiments/E17.2) | [`E17_2_band_width.py`](experiments/E17.2/E17_2_band_width.py) | centre and width of the tolerance band in the running network, on eight new chips: centre at zero or at a probe, width of t0, from the variance law or measured at the last renewal | `20261225_1413`: [tables](results/E17.2/20261225_1413), [log](logs/E17.2/E17.2_20261225_1413.log) |
 | [E17.3](experiments/E17.3) | [`E17_3_fault_before_renewal.py`](experiments/E17.3/E17_3_fault_before_renewal.py) | the 34 fault classes present before the last renewal of the band or after it, with the width from the variance law and with the width measured at the renewal; reports of the groups without a fault one by one | `20261225_1442`: [tables](results/E17.3/20261225_1442), [log](logs/E17.3/E17.3_20261225_1442.log) |
 | [E17.4](experiments/E17.4) | [`E17_4_online_width.py`](experiments/E17.4/E17_4_online_width.py) | exact equality, a constant tolerance and widths estimated in use against the band, on the arrays of E17.2; what each rule still reports of a fault that stays | `20261225_1518`: [tables](results/E17.4/20261225_1518), [log](logs/E17.4/E17.4_20261225_1518.log) |
 | [E17.5](experiments/E17.5) | [`E17_5_terms.py`](experiments/E17.5/E17_5_terms.py) | the terms of the variance law with a probe on modelled arrays of the 61 tiles, and the product that the law leaves out | `20261225_1629`: [tables](results/E17.5/20261225_1629), [log](logs/E17.5/E17.5_20261225_1629.log) |
+| [E17.6](experiments/E17.6) | [`E17_6_more_chips.py`](experiments/E17.6/E17_6_more_chips.py) | the rules of E17.2 on eight more chips, 976 arrays with those of E17.2, and with limits at half the share of the healthy windows | `20261225_1704`: [tables](results/E17.6/20261225_1704), [log](logs/E17.6/E17.6_20261225_1704.log) |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
@@ -169,7 +171,7 @@ The header of each later script (E1.1, E2.1, E3.1 and on) gives its commands,
 with `--smoke` for a short pipeline check where there is one. What a script
 reads from earlier runs is in the release `run-records`, whose text says where
 each archive unpacks: per-array records in `results/<id>/<run>/records/`, the
-network weights and the test set of E14 to E17.5 in `data/E14/`. A check reads the
+network weights and the test set of E14 to E17.6 in `data/E14/`. A check reads the
 tables and records of its run:
 
 ```bash
@@ -180,8 +182,9 @@ The checks of the runs on the trained network from E14.1 on, of E6.5 to E6.8 and
 of E12.1 to E12.6 also read the 8-bit input codes of a run
 (`results/<id>/<run>/partial/*.npz`), which are in the release too: their own,
 or those of E17 for the runs on its arrays (E6.7, E6.8, E12.3 to E12.6, E14.5,
-E14.6, E16.2, E17.5), of E17.2 for E17.3 and E17.4, and of E17 and E16.1 for E16.3,
-which also reads the records of E16.1, E16.2 and E17.2. Codes computed again can differ by one step where an activation
+E14.6, E16.2, E16.4, E17.5), of E17.2 for E17.3 and E17.4, and of E17 and E16.1 for E16.3,
+which also reads the records of E16.1, E16.2 and E17.2. The check of E16.4 also reads the
+records of E17.2, that of E17.6 the records and codes of E17 and E17.2. Codes computed again can differ by one step where an activation
 lies on a rounding limit, and the check then reports differences.
 
 E6, E6.1, E6.3, E6.5 to E6.8 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:

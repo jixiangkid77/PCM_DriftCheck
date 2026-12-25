@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"windows of healthy groups reported over the network, chips 16 to 23, probe_law, limits at half the share, minus 0.01, t/t0 = 1e+06",-0.0008096225350458282,-0.003553285501382684,0.003831371743326707,0.808,0.808
+P2,"the same with the limits of E17, zero_t0 minus probe_law, t/t0 = 1e+06",0.03675434143780931,0.018337195351032832,0.05814514513695244,0.002,0.008
+P3,"nine faults, probe_law, limits at half the share minus those of E17, t/t0 = 10000",-0.03717008834708091,-0.04722871340426404,-0.031895708083559765,0.002,0.008
+P4,"measured spread over that of the law, probe, minus 1, t/t0 = 10000",0.015502589785137744,0.009618986216832867,0.022252847753422907,0.002,0.008

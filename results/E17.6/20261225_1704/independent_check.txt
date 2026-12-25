@@ -1,0 +1,23 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          37 values, 0 differ  ok
+B chip 20, t/t0 10000: predictions of the first images                                                     100 values, 0 differ  ok
+B chip 20, t/t0 10000: tile inputs of layer1                                                           2432000 values, 0 differ [287 changed by rounding, 1.2e-04] ok
+B chip 20, t/t0 10000: tile inputs of layer2                                                            640000 values, 0 differ [427 changed by rounding, 6.7e-04] ok
+B chip 20, t/t0 10000: tile inputs of layer3                                                           2422016 values, 0 differ [29037 changed by rounding, 1.2e-02] ok
+B chip 20, t/t0 10000: tile inputs of layer4                                                           3549696 values, 0 differ [185148 changed by rounding, 5.2e-02] ok
+C tile 15, chip 16: widths of the law                                                                       16 values, 0 differ  ok
+C tile 15, chip 16: healthy windows, both centres, every age                                              7680 values, 0 differ  ok
+C tile 15, chip 16: group with a fault, both centres, every age and fault                                24960 values, 0 differ  ok
+C tile 15, chip 16: mean squares of the test inferences                                                     32 values, 0 differ  ok
+C tile 58, chip 23: widths of the law                                                                       16 values, 0 differ  ok
+C tile 58, chip 23: healthy windows, both centres, every age                                             15360 values, 0 differ  ok
+C tile 58, chip 23: group with a fault, both centres, every age and fault                                24960 values, 0 differ  ok
+C tile 58, chip 23: mean squares of the test inferences                                                     64 values, 0 differ  ok
+D rates.csv with its intervals                                                                            1440 values, 0 differ  ok
+D detection.csv with its intervals                                                                        3744 values, 0 differ  ok
+D nine.csv with its intervals                                                                              288 values, 0 differ  ok
+D spread.csv with its intervals                                                                             48 values, 0 differ  ok
+D groups.csv                                                                                               240 values, 0 differ  ok
+D accuracy.csv                                                                                              24 values, 0 differ  ok
+D primary.csv: estimates and intervals                                                                      12 values, 0 differ  ok
+D primary.csv: p values                                                                                      8 values, 0 differ  ok
+R3 independent check: PASS (654 s)
