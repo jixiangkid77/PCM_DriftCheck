@@ -1,0 +1,7 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          31 values, 0 differ  ok
+B tile 1: the four terms at every age                                                                       16 values, 0 differ  ok
+B tile 30: the four terms at every age                                                                      16 values, 0 differ  ok
+B tile 60: the four terms at every age                                                                      16 values, 0 differ  ok
+C terms.csv: product over the law, change of the width                                                     488 values, 0 differ  ok
+C summary.csv with its intervals                                                                            32 values, 0 differ  ok
+R3 independent check: PASS (3 s)

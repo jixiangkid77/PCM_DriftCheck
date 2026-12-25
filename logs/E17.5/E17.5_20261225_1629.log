@@ -1,0 +1,11 @@
+[2026-12-25 16:29:24 JST] INFO E17.5 run 20261225_1629 starting (smoke=False, 61 tiles, 64 arrays)
+[2026-12-25 16:30:02 JST] INFO 20 of 61 tiles (38 s)
+[2026-12-25 16:30:20 JST] INFO 40 of 61 tiles (55 s)
+[2026-12-25 16:30:39 JST] INFO 60 of 61 tiles (74 s)
+[2026-12-25 16:30:40 JST] INFO R2 first tile computed again, every term equal: PASS
+[2026-12-25 16:30:40 JST] INFO t/t0 = 1: shares 0.896 applied, 0.095 read state, 0.008 rounding; the product changes the width by +0.0006 on average (-0.0004 to +0.0016), single tiles -0.0082 to +0.0227
+[2026-12-25 16:30:40 JST] INFO t/t0 = 100: shares 0.891 applied, 0.098 read state, 0.011 rounding; the product changes the width by +0.0004 on average (-0.0005 to +0.0014), single tiles -0.0088 to +0.0164
+[2026-12-25 16:30:40 JST] INFO t/t0 = 10000: shares 0.915 applied, 0.074 read state, 0.012 rounding; the product changes the width by +0.0007 on average (-0.0001 to +0.0015), single tiles -0.0068 to +0.0092
+[2026-12-25 16:30:40 JST] INFO t/t0 = 1e+06: shares 0.935 applied, 0.054 read state, 0.011 rounding; the product changes the width by +0.0002 on average (-0.0006 to +0.0010), single tiles -0.0104 to +0.0059
+[2026-12-25 16:30:40 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-25 16:30:40 JST] INFO E17.5 run 20261225_1629 finished (76 s)
