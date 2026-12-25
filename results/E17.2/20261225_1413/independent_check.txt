@@ -1,0 +1,28 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          33 values, 0 differ  ok
+B chip 8, t/t0 10000: predictions of the first images                                                      100 values, 0 differ  ok
+B chip 8, t/t0 10000: tile inputs of layer1 at the positions in these images                           4010496 values, 0 differ [47 changed by rounding, 1.2e-05] ok
+B chip 8, t/t0 10000: tile inputs of layer2 at the positions in these images                           1536000 values, 0 differ [467 changed by rounding, 3.0e-04] ok
+B chip 8, t/t0 10000: tile inputs of layer3 at the positions in these images                           3667072 values, 0 differ [57998 changed by rounding, 1.6e-02] ok
+B chip 8, t/t0 10000: tile inputs of layer4 at the positions in these images                           2921344 values, 0 differ [242956 changed by rounding, 8.3e-02] ok
+C tile 20, chip 15: widths of the law                                                                       16 values, 0 differ  ok
+C tile 20, chip 15: healthy windows, both centres, every age                                             15360 values, 0 differ  ok
+C tile 20, chip 15: group with a fault, both centres, every age and fault                                24960 values, 0 differ  ok
+C tile 20, chip 15: mean squares of the test inferences                                                     64 values, 0 differ  ok
+C tile 20, chip 1 of E17, arm design: widths of the law                                                     16 values, 0 differ  ok
+C tile 20, chip 1 of E17, arm chip: widths of the law                                                       16 values, 0 differ  ok
+C tile 20, chip 1 of E17, arm timed: widths of the law                                                      16 values, 0 differ  ok
+C tile 60, chip 8: widths of the law                                                                        16 values, 0 differ  ok
+C tile 60, chip 8: healthy windows, both centres, every age                                              15360 values, 0 differ  ok
+C tile 60, chip 8: group with a fault, both centres, every age and fault                                 24960 values, 0 differ  ok
+C tile 60, chip 8: mean squares of the test inferences                                                      64 values, 0 differ  ok
+C tile 60, chip 1 of E17, arm design: widths of the law                                                     16 values, 0 differ  ok
+C tile 60, chip 1 of E17, arm chip: widths of the law                                                       16 values, 0 differ  ok
+C tile 60, chip 1 of E17, arm timed: widths of the law                                                      16 values, 0 differ  ok
+D rates.csv with its intervals                                                                            1440 values, 0 differ  ok
+D detection.csv with its intervals                                                                        1872 values, 0 differ  ok
+D nine.csv with its intervals                                                                              144 values, 0 differ  ok
+D spread.csv with its intervals                                                                            288 values, 0 differ  ok
+D accuracy.csv                                                                                              12 values, 0 differ  ok
+D primary.csv: estimates and intervals                                                                      15 values, 0 differ  ok
+D primary.csv: p values                                                                                     10 values, 0 differ  ok
+R3 independent check: PASS (613 s)

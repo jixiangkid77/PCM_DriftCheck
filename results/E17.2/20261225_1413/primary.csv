@@ -1,0 +1,6 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"windows of healthy groups reported over the network, probe_law, minus 0.01, t/t0 = 10000",0.004468243743597567,0.0005569568863270835,0.011965979934504298,0.022,0.022
+P2,"the same, probe_law_in0 minus probe_law, t/t0 = 10000",0.015504207676982878,0.01192629203299748,0.020622401943754747,0.002,0.01
+P3,"measured spread over that of the law with the inputs of the last renewal, minus 1, t/t0 = 10000",0.016410801321805835,0.007918853848084124,0.024161560274999043,0.002,0.01
+P4,"nine faults at 1 % of the healthy windows of every stage, probe_law minus zero_law, t/t0 = 10000",0.19169749716965878,0.1622784932349596,0.2171904833357562,0.002,0.01
+P5,"the same, probe_measured minus probe_law, t/t0 = 10000",0.012669694120976849,0.0032252380884495394,0.020294614330937134,0.008,0.016

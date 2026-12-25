@@ -25,3 +25,33 @@ Plan: `experiments/E17.2/E17_2_config.py`; code: `experiments/E17.2/E17_2_band_w
 - Smoke run on two further chips and two ages: every check passed; at 10^4 t0 `probe_law` reported 1.5 % of the healthy windows, `probe_law_in0` 3.6 %.
 
 ## Record
+- Formal run `20261225_1413` (frozen at commit 438452d), 1709 s in one segment. Outputs in `results/E17.2/20261225_1413/`, log `logs/E17.2/E17.2_20261225_1413.log`. The smoke run of the code and its check passed.
+- R0 PASS (0 difference at every age). R2 PASS. R3 (`e172_check.py`): every item agrees, PASS (inputs of one new chip, two tiles on one new chip each with every age and fault, the law on chips of both runs, every table with its intervals). R4 PASS.
+- **Primary claims** (new chips, 10^4 t0; Holm over five, p at most): P1 `probe_law` minus 1 % +0.45 (+0.06 to +1.20), p 0.022 (points). P2 inputs of t0 instead of those of the last renewal +1.55 (+1.19 to +2.06), p 0.010 (points). P3 measured spread over that of the law, minus 1, +1.6 (+0.8 to +2.4), p 0.010 (%). P4 `nine`, matched, `probe_law` minus `zero_law` +0.192 (+0.162 to +0.217), p 0.010. P5 `probe_measured` minus `probe_law` +0.013 (+0.003 to +0.020), p 0.016.
+- New chips. The network classifies 0.924, 0.921, 0.897, 0.865 of the 500 images at the four ages (0.928 without devices).
+
+| windows of healthy groups reported over the network (%), new chips (chips of E17) | t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|---|
+| `zero_t0` | 0.98 (0.97) | 0.97 (0.62) | 3.30 (3.04) | 5.89 (5.89) |
+| `zero_law` | 0.98 (0.97) | 1.80 (1.62) | 3.44 (3.32) | 4.43 (4.42) |
+| `probe_t0` | 1.04 (1.14) | 0.43 (0.29) | 0.58 (0.38) | 0.80 (0.70) |
+| `probe_law_in0` | 1.04 (1.14) | 1.61 (1.40) | 3.00 (2.63) | 4.55 (4.35) |
+| `probe_law` | 1.04 (1.14) | 1.17 (1.02) | 1.45 (1.25) | 1.62 (1.52) |
+| `probe_measured` | 1.04 (1.14) | 0.86 (0.79) | 0.92 (0.71) | 0.93 (0.75) |
+
+| `nine`, limits of t0; matched | t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|---|
+| `zero_t0` | 0.513; 0.499 | 0.476; 0.501 | 0.483; 0.425 | 0.496; 0.386 |
+| `zero_law` | 0.513; 0.499 | 0.560; 0.507 | 0.566; 0.452 | 0.561; 0.425 |
+| `probe_t0` | 0.605; 0.603 | 0.560; 0.644 | 0.545; 0.638 | 0.538; 0.609 |
+| `probe_law_in0` | 0.605; 0.603 | 0.675; 0.646 | 0.707; 0.641 | 0.716; 0.611 |
+| `probe_law` | 0.605; 0.603 | 0.652; 0.644 | 0.661; 0.644 | 0.654; 0.618 |
+| `probe_measured` | 0.605; 0.603 | 0.643; 0.650 | 0.657; 0.656 | 0.652; 0.646 |
+
+- **Width**. With the centre at the probe the measured spread falls to 0.868, 0.843, 0.861 of its value at t0 (10^2, 10^4, 10^6 t0), the law to 0.850, 0.829, 0.840 with the inputs of the last renewal and to 0.813, 0.759, 0.746 with those of t0. The measurement is above the law by 2.2, 1.6, 2.2 %; with the inputs of t0 it would be 7 to 15 %. The inputs matter because the layers before a tile drift as well.
+- **Healthy groups**. The law keeps the rate between 1.04 and 1.62 %, somewhat above 1 % from 10^4 t0 on; by stage at 10^4 t0 1.31, 1.66, 1.62, 1.23 %. The measured width stays below 1 % after t0. Without a probe the rate rises to 4.4 % with the law and to 5.9 % with the width of t0.
+- **A constant width around the probe** reports 0.4 to 0.8 % after t0: the residual shrinks, and the width of t0 is then too wide. With the limits of t0 it finds 0.545 of `nine` at 10^4 t0 against 0.661 with the law.
+- **Detection** with the law and with the measured width is within 0.013 of each other at 10^4 t0 and 0.029 at 10^6 t0 at matched rates. The centre is what counts: +0.19 for `nine` against the centre at zero.
+- The values given for `zero_t0` under "Known before the run" are those of E17's `none_const`, whose width is one per array; here every rule has a width per group.
+- The rates on E17's own chips agree with those on the new ones within 0.4 points for the rules with a probe.
+- Records (`records/*.npz`) and the inputs of the tiles (`partial/*.npz`) are not in the history; they are attached to the releases of this repository.

@@ -13,7 +13,7 @@ holds the experiments that quantify the failure, derive the replacement rule
 
 ## Repository layout
 
-Every experiment has an id (E1, E1.1, ..., E17.1), and each top-level directory
+Every experiment has an id (E1, E1.1, ..., E17.3), and each top-level directory
 holds one folder per id, so everything about an experiment is found under the
 same folder name.
 
@@ -115,6 +115,7 @@ git history.
 | [E16.2](experiments/E16.2) | [`E16_2_conversion.py`](experiments/E16.2/E16_2_conversion.py) | noise of every conversion, half of the read noise new in each inference, line resistance of the columns, an 8-bit checksum converter and moved offsets with one or 16 reads of the zero input, with the check and the limits of E17 | `20261225_0711`: [tables](results/E16.2/20261225_0711), [log](logs/E16.2/E16.2_20261225_0711.log) |
 | [E17](experiments/E17) | [`E17_running_network.py`](experiments/E17/E17_running_network.py) | the check in the running network: tile inputs from the drifting chip, layer gains from a probe read, limits per stage of the network, test inferences right after the probe, and errors of a single inference | `20261224_2358`: [tables](results/E17/20261224_2358), [log](logs/E17/E17_20261224_2358.log) |
 | [E17.1](experiments/E17.1) | [`E17_1_window.py`](experiments/E17.1/E17_1_window.py) | the window of the decision with the check of E17: ten windows of 100 inferences, one of 1000, or both, at the same share of healthy groups reported | `20261225_0409`: [tables](results/E17.1/20261225_0409), [log](logs/E17.1/E17.1_20261225_0409.log) |
+| [E17.2](experiments/E17.2) | [`E17_2_band_width.py`](experiments/E17.2/E17_2_band_width.py) | centre and width of the tolerance band in the running network, on eight new chips: centre at zero or at a probe, width of t0, from the variance law or measured at the last renewal | `20261225_1413`: [tables](results/E17.2/20261225_1413), [log](logs/E17.2/E17.2_20261225_1413.log) |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
