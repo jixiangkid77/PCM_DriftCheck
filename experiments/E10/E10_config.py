@@ -25,7 +25,7 @@ MODEL_CASES = (
 
 # design measures on the main model: (name, m, c, k checksum columns averaged, digital checksum)
 DESIGNS = (
-    ("m16_c1", 16, 1, 1, False),                     # reference design (the paper's main configuration)
+    ("m16_c1", 16, 1, 1, False),                     # reference design
     ("m16_c2", 16, 2, 1, False),
     ("m16_c3", 16, 3, 1, False),
     ("m1_c1", 1, 1, 1, False),                       # m = 1: every column duplicated

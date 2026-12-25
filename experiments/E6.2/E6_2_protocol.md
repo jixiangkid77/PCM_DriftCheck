@@ -3,7 +3,7 @@
 Plan: `experiments/E6.2/E6_2_config.py`; code: `experiments/E6.2/E6_2_bittrue_scale.py`; independent check: `experiments/E6.2/independent/e62_check.py`. The digitized checker (RTL residual, PWL band evaluator, its helpers `alarm_of`, `pwl_eval_int`, `seg_u_of_L` and `LMAX` of `experiments/E6/E6_checker_flow.py`), the slice, bit widths and gate (`E6Config`), the physics (`E1Config`), the arrays (`E3_1_backtest_scale.build_array`, E3.1 branches 15/16 and 25/26) and the law (`model.r_moments`, `model.sigma_digitized`) are unchanged.
 
 ## Why
-- E6 designed the digitized checker on the 20 arrays of E3 and compared its bit-true false-alarm rate with the float band on the same arrays (figure 3(b) of the paper). Here the same design procedure and the comparison run at ensemble scale, with an independent calibration ensemble and intervals.
+- E6 designed the digitized checker on the 20 arrays of E3 and compared its bit-true false-alarm rate with the float band on the same arrays. Here the same design procedure and the comparison run at ensemble scale, with an independent calibration ensemble and intervals.
 
 ## Definitions
 - **Slice**: encoding b, sigma_nu = 0.02, m = 16, c = 1, ratio readout, E3's time grid t/t0 = 10^0 ... 10^8, N = 2000 inferences.
@@ -11,7 +11,7 @@ Plan: `experiments/E6.2/E6_2_config.py`; code: `experiments/E6.2/E6_2_bittrue_sc
 - **Bands**: float band theta0 rho(t), rho from `model.r_moments` (E3.1's); digitized band theta0_code(b) rho_dig(b, t) 2^f in units of 2^-f code (f = 3 fraction bits), rho_dig = sigma_digitized(sigma(L), q_b, m) / sigma_digitized(sigma(0), q_b, m) with sigma(L) interpolated linearly on 49 points of L in [0, ln 10^8] (E6's interpolant). At 8 bits the threshold comes from the 32-segment PWL evaluator with 8 interpolation bits whose coefficients are formed from theta0_code(8) exactly as E6 forms them (base and end of each segment rounded); at 6 and 10 bits from the rounded register value per t. Control: the analog law after the ADC, theta0_code(8) sigma(L)/sigma(0) 2^f.
 - **Alarm**: (RTL residual << f) > threshold, per group and inference (`alarm_of`); float: |s r| > theta0 rho(t).
 - **Rates** on the first 500 evaluation arrays of E3.1: the pooled false-alarm rate of each rule per t, 95 % percentile intervals from 2000 array bootstrap replicates (weights `SeedSequence([20260821, 62])`), and the paired difference bit-true minus float per array with its interval; the share of clipped codes (codes at either end of the range after clipping). The intervals are conditional on the calibration.
-- **Band representation error**: |f_hw - f_exact| / f_exact of the PWL at 8 bits on 481 points of L (figure 3(a)).
+- **Band representation error**: |f_hw - f_exact| / f_exact of the PWL at 8 bits on 481 points of L.
 
 ## What is done
 - Outputs: `fpr_bittrue.csv`, `band_error.csv`, `design.json` (theta0, FS, q, theta0_code, the PWL coefficients, whether they fit the register widths, how many differ from `rtl/E6/pwl_case.vh`), `records/counts.npz` (per array and t: float, bit-true and control counts, float counts per group, clipped codes, bootstrap weights).
@@ -35,5 +35,5 @@ Plan: `experiments/E6.2/E6_2_config.py`; code: `experiments/E6.2/E6_2_bittrue_sc
 - 8 bits, bit-true and float rates: t0 1.00 % and 1.10 % (difference -0.10 percentage points, interval -0.20 to -0.00); 10 t0 2.39 % and 1.07 %; 10^4 t0 2.62 % and 1.34 %; 10^8 t0 3.03 % and 1.89 %. The difference lies between +1.14 and +1.36 percentage points at every t >= 10 t0, every interval clear of 0.
 - Control (the analog law after the ADC at 8 bits): 1.00 % at t0, 0.02 to 0.10 % at t >= 10 t0, so the rounding term of rho_dig is needed; the excess of the digitized band at 8 bits is the change of shape noted in "Known before the freeze".
 - Band representation error of the PWL at 8 bits: largest 1.42 %. Clipped codes: at most 0.33 % at 8 bits (10^8 t0), 1e-7 at 10 t0.
-- Figure 3(b) of the paper (E6, 20 arrays, FS 29.98, largest difference 0.0042 at 8 and 10 bits) does not hold at ensemble scale at 8 bits for this slice; at 10 bits it does.
+- E6's result (20 arrays, FS 29.98, largest difference 0.0042 at 8 and 10 bits) does not hold at ensemble scale at 8 bits for this slice; at 10 bits it does.
 - Records (`records/counts.npz`) are not in the history; they are attached to the releases of this repository.

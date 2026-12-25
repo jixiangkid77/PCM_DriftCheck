@@ -3,7 +3,7 @@
 Plan: `experiments/E8.4/E8_4_config.py`; code: `experiments/E8.4/E8_4_transient_scale.py`; independent check: `experiments/E8.4/independent/e84_check.py`. Physics (`E1Config`), the arrays (`E3_1_backtest_scale.build_array`, E3.1 branches 15/16 and 25/26), the laws (`E3_2_ratio_robustness.build_laws`), the rule definitions and E8.3's helpers (`array_at`, `ewma_prev`, `ewma_from`, `ewma_stats`, `cusum_h`, `array_ratio`) and E4's fault model are unchanged.
 
 ## Why
-- E8.1 followed, on the 20 arrays of E3 and without intervals, the excess alarm rate of a faulty stream over the healthy stream of the same group after a fault appears (figure 7 of the paper): the band keeps its excess while the online estimators absorb the fault. Here the same trajectories run on E3.1's ensembles with intervals, with the probe and CUSUM rules of E8.3, both readouts, and a fault that the band detects at t0.
+- E8.1 followed, on the 20 arrays of E3 and without intervals, the excess alarm rate of a faulty stream over the healthy stream of the same group after a fault appears: the band keeps its excess while the online estimators absorb the fault. Here the same trajectories run on E3.1's ensembles with intervals, with the probe and CUSUM rules of E8.3, both readouts, and a fault that the band detects at t0.
 
 ## Definitions
 - **Configuration**: encoding b, sigma_nu = 0.02, m = 16, c = 1 (E8.1's slice), both readouts (ratio z = s r, direct z = r), t/t0 in {1, 10^2, 10^4}, N = 2000 inferences per time point; the horizon is three circular passes of the stream (6000 inferences), as in E8.1. Calibration arrays 0 ... 499 and evaluation arrays 0 ... 499 of E3.1.

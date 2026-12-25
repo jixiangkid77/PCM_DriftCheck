@@ -12,7 +12,7 @@ checksum column, on a readout shared by a group), abnormal drift of a device
 or a row, faults of the ratio reference cell, and bridges of adjacent bit
 lines or word lines. Every class is evaluated with the analog residual of E9
 and with the residual of a digitized datapath (an ADC on every logical
-column; band theta_z rho_dig(t) with the quantization term of Proposition 3).
+column; band theta_z rho_dig(t) with the quantization term).
 One fault instance per evaluation array; its positions are shared by every
 class.
 

@@ -1,5 +1,5 @@
 """E13 parameters: device deviations shared by the devices of a row, of a column or of the whole
-array, the covariance term they add to the residual variance (Proposition 1), and the band's
+array, the covariance term they add to the residual variance, and the band's
 false-alarm rate with the law that ignores the term and with the law that includes it.
 
 The provisional model (`E1Config`, encoding b, E3's arrays and laws) and the main measured model

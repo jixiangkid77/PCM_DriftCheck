@@ -2,7 +2,7 @@
 """E13: device deviations shared by a row, a column or the whole array; the covariance term of
 the residual variance and the band's false-alarm rate with and without it.
 
-Proposition 1 assumes that, given the stored values, the deviations of the devices are
+The variance law of E2 assumes that, given the stored values, the deviations of the devices are
 independent. Here a fraction f of the variance of the standard normal behind one deviation (the
 drift exponent or the programming deviation) is shared by the devices of a row, of a physical
 column or of the array, for the provisional model and for the main measured model. Shared

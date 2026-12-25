@@ -3,7 +3,7 @@
 Plan: `experiments/E1.1/E1_1_config.py`; code: `experiments/E1.1/E1_1_residual_scale.py`; independent check: `experiments/E1.1/independent/e11_check.py`. The collection and the row formulas are a copy of the phase A code of `E1_naive_checksum_failure.py` (R0 establishes that they give E1's numbers); `E1_config.py`, the library and the histogram, quantile and interval helpers of `E3_1_backtest_scale.py` are used unchanged.
 
 ## Why
-- E1 gives the fault-free residual mean and spread over time (Fig. 2) and the rate of a constant threshold calibrated at t0, and E2 validates the variance law against these residuals. Both rest on 20 arrays per configuration, too few for intervals over arrays.
+- E1 gives the fault-free residual mean and spread over time and the rate of a constant threshold calibrated at t0, and E2 validates the variance law against these residuals. Both rest on 20 arrays per configuration, too few for intervals over arrays.
 - This step reruns phase A on 500 arrays and adds intervals over arrays. Phase B of E1 (a light fault test) is not repeated; fault coverage is the subject of E5 and its extensions.
 
 ## Definitions
