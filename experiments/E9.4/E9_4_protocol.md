@@ -20,4 +20,30 @@ Plan: `experiments/E9.4/E9_4_config.py`; code: `experiments/E9.4/E9_4_encodings.
 - E1.1 (provisional parameters): only the bias mapping has an offset that grows with the age; E5.2: a time-aware threshold moves the edge by a factor of 5 to 200. A scan of the levels with 4000 groups: with (0.8, 0.2) most groups hold a flip already at t0, since programming and read noise are larger than in the provisional model; with (1.0, 0.05) a reference device is best near 0.4. Three other forms of the threshold were tried in smoke runs (geometric mean of both drifted levels, equal distance in standard deviations, half of the upper level); they flip more signs than the one above.
 
 ## Record
-- Pending.
+- Formal run `20261225_1540`, 127 s. Outputs in `results/E9.4/20261225_1540/`, log `logs/E9.4/E9.4_20261225_1540.log`. The smoke run of the code and its check passed.
+- R2 PASS. R3 (`e94_check.py`): every item agrees, PASS (25 arrays rebuilt, every table with its intervals). R4 PASS.
+
+| encoding, checksum scale c | mean, t0; 10^2; 10^4; 10^6 t0 | spread, the same ages |
+|---|---|---|
+| bias mapping, 1 | -0.005; -2.037; -3.385; -4.244 | 1.385; 1.162; 1.050; 0.975 |
+| bias mapping, 2 | -0.013; -3.805; -6.312; -7.944 | 1.991; 1.672; 1.549; 1.484 |
+| bias mapping, 3 | -0.014; -5.339; -8.794; -11.054 | 3.175; 2.640; 2.437; 2.345 |
+| differential pair, 1 | -0.002; -0.001; -0.002; -0.001 | 0.394; 0.311; 0.288; 0.282 |
+| differential pair, 2 | -0.007; -0.003; -0.005; -0.003 | 0.556; 0.475; 0.466; 0.474 |
+| differential pair, 3 | +0.007; +0.005; +0.002; +0.001 | 0.708; 0.619; 0.620; 0.645 |
+| sign-magnitude, 1 | +0.004; +0.004; +0.002; +0.002 | 0.348; 0.320; 0.358; 0.398 |
+| sign-magnitude, 2 | -0.008; -0.008; -0.003; -0.004 | 0.520; 0.476; 0.521; 0.566 |
+| sign-magnitude, 3 | -0.003; -0.007; -0.003; -0.004 | 0.663; 0.621; 0.672; 0.729 |
+
+- **Mean**: the bias mapping has an offset that grows with the age for every scale. At c = 1 the common part of the drift cancels, and the offset comes from the dependence of the mean exponent on the target; at 10^4 t0 it is 3.2 times the spread. The pair and sign-magnitude keep a zero mean at every scale and age (largest value of the pair 0.007 at c = 1 to 3).
+- **Spread**: at c = 1 the pair has 0.27 to 0.31 of the spread of the bias mapping. Every encoding has the smallest spread at c = 1.
+
+| sign devices, levels; threshold | groups that hold a flip, %, t0; 10^2; 10^4; 10^6 t0 |
+|---|---|
+| 0.8 and 0.2; reference device | 83.09; 76.35; 80.44; 92.00 |
+| 0.8 and 0.2; time_aware | 50.46; 25.64; 44.51; 79.69 |
+| 1.0 and 0.05; reference device | 1.44; 0.14; 0.21; 1.44 |
+| 1.0 and 0.05; time_aware | 0.00; 0.00; 0.00; 0.00 |
+
+- **Sign devices**: with the levels of E5.2 most groups hold a flip at every age. With the full range a reference device leaves 0.1 to 1.4 % of the groups with a flip; its own programming, drift and read noise hit every group of the array at once. The threshold that follows the age leaves none of the 8000 groups with a flip at any of the 13 ages. The edge of E5 and E5.2 thus belongs to the levels and the reference, not to the encoding.
+- Records (`records/arrays.npz`) are not in the history; they are attached to the releases of this repository.

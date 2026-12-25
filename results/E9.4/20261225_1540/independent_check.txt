@@ -1,0 +1,9 @@
+A hashed inputs of config.json equal the files or a version of them in the history                           5 values, 0 differ  ok
+C sums of the residual, rebuilt arrays                                                                    2925 values, 0 differ  ok
+C sums of its square                                                                                      2925 values, 0 differ  ok
+C flipped sign devices                                                                                    1300 values, 0 differ  ok
+C groups that hold one                                                                                    1300 values, 0 differ  ok
+D residual.csv with its intervals                                                                         1053 values, 0 differ  ok
+D sign.csv with its intervals                                                                              312 values, 0 differ  ok
+D edge.csv with its intervals                                                                               12 values, 0 differ  ok
+R3 independent check: PASS (13 s)

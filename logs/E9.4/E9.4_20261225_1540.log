@@ -1,0 +1,27 @@
+[2026-12-25 15:40:15 JST] INFO E9.4 run 20261225_1540 starting (smoke=False, 3 encodings, 1000 arrays, 13 ages)
+[2026-12-25 15:40:28 JST] INFO 100 of 1000 arrays, 13 s
+[2026-12-25 15:40:40 JST] INFO 200 of 1000 arrays, 25 s
+[2026-12-25 15:40:54 JST] INFO 300 of 1000 arrays, 38 s
+[2026-12-25 15:41:05 JST] INFO 400 of 1000 arrays, 50 s
+[2026-12-25 15:41:17 JST] INFO 500 of 1000 arrays, 61 s
+[2026-12-25 15:41:28 JST] INFO 600 of 1000 arrays, 73 s
+[2026-12-25 15:41:42 JST] INFO 700 of 1000 arrays, 87 s
+[2026-12-25 15:41:53 JST] INFO 800 of 1000 arrays, 98 s
+[2026-12-25 15:42:07 JST] INFO 900 of 1000 arrays, 112 s
+[2026-12-25 15:42:22 JST] INFO 1000 of 1000 arrays, 126 s
+[2026-12-25 15:42:22 JST] INFO R2: array 0 computed again, every record equal: True
+[2026-12-25 15:42:22 JST] INFO bias, c = 1, t/t0 = 10^0 to 10^6: mean -0.005 -1.110 -2.037 -2.768 -3.385 -3.864 -4.244, spread 1.385 1.250 1.162 1.100 1.050 1.013 0.975
+[2026-12-25 15:42:22 JST] INFO bias, c = 2, t/t0 = 10^0 to 10^6: mean -0.013 -2.067 -3.805 -5.207 -6.312 -7.239 -7.944, spread 1.991 1.826 1.672 1.613 1.549 1.521 1.484
+[2026-12-25 15:42:22 JST] INFO bias, c = 3, t/t0 = 10^0 to 10^6: mean -0.014 -2.889 -5.339 -7.260 -8.794 -10.103 -11.054, spread 3.175 2.916 2.640 2.553 2.437 2.398 2.345
+[2026-12-25 15:42:22 JST] INFO pair, c = 1, t/t0 = 10^0 to 10^6: mean -0.002 -0.001 -0.001 -0.002 -0.002 +0.000 -0.001, spread 0.394 0.343 0.311 0.296 0.288 0.284 0.282
+[2026-12-25 15:42:22 JST] INFO pair, c = 2, t/t0 = 10^0 to 10^6: mean -0.007 -0.006 -0.003 -0.007 -0.005 -0.003 -0.003, spread 0.556 0.504 0.475 0.465 0.466 0.469 0.474
+[2026-12-25 15:42:22 JST] INFO pair, c = 3, t/t0 = 10^0 to 10^6: mean +0.007 +0.001 +0.005 +0.001 +0.002 +0.005 +0.001, spread 0.708 0.648 0.619 0.616 0.620 0.631 0.645
+[2026-12-25 15:42:22 JST] INFO sign_magnitude, c = 1, t/t0 = 10^0 to 10^6: mean +0.004 +0.004 +0.004 +0.003 +0.002 +0.001 +0.002, spread 0.348 0.319 0.320 0.338 0.358 0.380 0.398
+[2026-12-25 15:42:22 JST] INFO sign_magnitude, c = 2, t/t0 = 10^0 to 10^6: mean -0.008 -0.005 -0.008 -0.004 -0.003 -0.006 -0.004, spread 0.520 0.478 0.476 0.495 0.521 0.547 0.566
+[2026-12-25 15:42:22 JST] INFO sign_magnitude, c = 3, t/t0 = 10^0 to 10^6: mean -0.003 -0.004 -0.007 +0.001 -0.003 -0.003 -0.004, spread 0.663 0.621 0.621 0.645 0.672 0.702 0.729
+[2026-12-25 15:42:22 JST] INFO sign, levels 0.8 and 0.2, reference_device: devices flipped 1.40e-02 9.74e-03 8.40e-03 7.25e-03 7.92e-03 8.27e-03 1.02e-02; groups with one 0.8309 0.7761 0.7635 0.7712 0.8044 0.8675 0.9200; 0.5 % of the groups at t/t0 = 1 (1 to 1)
+[2026-12-25 15:42:22 JST] INFO sign, levels 0.8 and 0.2, time_aware: devices flipped 3.21e-04 1.41e-04 1.37e-04 1.77e-04 2.76e-04 4.47e-04 7.35e-04; groups with one 0.5046 0.2665 0.2564 0.3190 0.4451 0.6277 0.7969; 0.5 % of the groups at t/t0 = 1 (1 to 1)
+[2026-12-25 15:42:22 JST] INFO sign, levels 1 and 0.05, reference_device: devices flipped 2.22e-05 3.22e-06 1.26e-06 4.60e-07 1.09e-06 3.56e-06 8.44e-06; groups with one 0.0144 0.0046 0.0014 0.0010 0.0021 0.0066 0.0144; 0.5 % of the groups at t/t0 = 1 (1 to 1)
+[2026-12-25 15:42:22 JST] INFO sign, levels 1 and 0.05, time_aware: devices flipped 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00; groups with one 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000; 0.5 % of the groups at t/t0 = inf (inf to inf)
+[2026-12-25 15:42:22 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-25 15:42:22 JST] INFO E9.4 run 20261225_1540 finished (127 s)

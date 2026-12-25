@@ -1,0 +1,107 @@
+{
+  "config": {
+    "seed_base": 20261290,
+    "model": "hermes1",
+    "g_min": 0.05,
+    "sigma_w": 0.5,
+    "R": 128,
+    "C": 128,
+    "m": 16,
+    "c_grid": [
+      1,
+      2,
+      3
+    ],
+    "sign_levels": [
+      [
+        0.8,
+        0.2,
+        0.5
+      ],
+      [
+        1.0,
+        0.05,
+        0.4
+      ]
+    ],
+    "n_arrays": 1000,
+    "n_inputs": 1000,
+    "half_decades": 12,
+    "contamination": 0.005,
+    "n_boot": 2000,
+    "level": 0.95
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E9.4",
+    "resume": null
+  },
+  "generated_jst": "2026-12-25 15:40:15 JST",
+  "runstamp": "20261225_1540",
+  "plan": {
+    "e9_4": {
+      "seed_base": 20261290,
+      "model": "hermes1",
+      "g_min": 0.05,
+      "sigma_w": 0.5,
+      "R": 128,
+      "C": 128,
+      "m": 16,
+      "c_grid": [
+        1,
+        2,
+        3
+      ],
+      "sign_levels": [
+        [
+          0.8,
+          0.2,
+          0.5
+        ],
+        [
+          1.0,
+          0.05,
+          0.4
+        ]
+      ],
+      "n_arrays": 1000,
+      "n_inputs": 1000,
+      "half_decades": 12,
+      "contamination": 0.005,
+      "n_boot": 2000,
+      "level": 0.95
+    },
+    "encodings": [
+      "bias",
+      "pair",
+      "sign_magnitude"
+    ],
+    "sign_rules": [
+      [
+        "reference_device",
+        0
+      ],
+      [
+        "time_aware",
+        0
+      ],
+      [
+        "reference_device",
+        1
+      ],
+      [
+        "time_aware",
+        1
+      ]
+    ],
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E9.4/E9_4_encodings.py": "7e471df79dc5a0e8651cff243bb71222de1b010b6f6af03308fbac958cf4fb5a",
+    "experiments/E9.4/E9_4_config.py": "16b27ccc9326216352c35e17990e360da46fa2e8a962302cf9fb878d7d664944",
+    "experiments/E9.4/E9_4_protocol.md": "d78034eb4135148743111a3e5ffb8bbe922cc27d04fc118d85a45550bb263df3",
+    "experiments/E9.4/independent/e94_check.py": "c8ef116e928f3d76e961f1721768fd0548dd7b91e7ba5105abc9ca7972c631eb",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936"
+  }
+}

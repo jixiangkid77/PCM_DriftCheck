@@ -81,24 +81,32 @@ def main():
     line("C flipped sign devices", len(pick) * 4 * len(T), int((np.stack([x[2] for x in mine]) != Z["flips"][pick]).sum()))
     line("C groups that hold one", len(pick) * 4 * len(T), int((np.stack([x[3] for x in mine]) != Z["held"][pick]).sum()))
     draw = np.random.default_rng(np.random.SeedSequence([e["seed_base"], 0, 1])).integers(0, n, (e["n_boot"], n))
+    W = np.zeros((e["n_boot"] + 1, n))                                                  # how often each array is drawn; first row: once each
+    W[0] = 1
+    for i, d in enumerate(draw):
+        np.add.at(W[i + 1], d, 1)
 
-    def ends(f):
-        v = np.sort([f(d) for d in draw])
-        return [f(np.arange(n)), v[math.ceil(0.025 * len(v)) - 1], v[math.ceil(0.975 * len(v)) - 1]]
+    def avg(x):
+        return W @ x / n
+
+    def ends(v):
+        u = np.sort(v[1:])
+        return [v[0], u[math.ceil(0.025 * len(u)) - 1], u[math.ceil(0.975 * len(u)) - 1]]
     N = e["n_inputs"] * e["C"] // e["m"]
-    mu = lambda k, c, i: lambda d: Z["total"][d, k, c, i].mean() / N  # noqa: E731
-    sd = lambda k, c, i: lambda d: math.sqrt(Z["square"][d, k, c, i].mean() / N - mu(k, c, i)(d) ** 2)  # noqa: E731
+    total, square, flips, held = (Z[x].astype(float) for x in ("total", "square", "flips", "held"))
     a, b = [], []
     for row in table(run / "residual.csv"):
         k, c, i = ("bias", "pair", "sign_magnitude").index(row["encoding"]), e["c_grid"].index(int(row["c"])), int(np.argmin(np.abs(T / float(row["t_rel"]) - 1)))
-        for name, f in (("mean", mu(k, c, i)), ("spread", sd(k, c, i)), ("mean_over_spread", lambda d, k=k, c=c, i=i: mu(k, c, i)(d) / sd(k, c, i)(d))):
-            a, b = a + ends(f), b + [float(row[name + x]) for x in ("", "_lo", "_hi")]
+        mu = avg(total[:, k, c, i]) / N
+        sd = np.sqrt(avg(square[:, k, c, i]) / N - mu * mu)
+        for name, v in (("mean", mu), ("spread", sd), ("mean_over_spread", mu / sd)):
+            a, b = a + ends(v), b + [float(row[name + x]) for x in ("", "_lo", "_hi")]
     a, b = np.array(a), np.array(b)
     line("D residual.csv with its intervals", a.size, int((np.abs(a - b) > 1e-8).sum()))
     a, b, rules = [], [], [(q[0], "{} {}".format(*e["sign_levels"][q[1]])) for q in cfg["plan"]["sign_rules"]]
     for row in table(run / "sign.csv"):
         k, i = rules.index((row["rule"], row["levels"])), int(np.argmin(np.abs(T / float(row["t_rel"]) - 1)))
-        a += ends(lambda d: Z["flips"][d, k, i].mean() / (e["R"] * (e["C"] + 8))) + ends(lambda d: Z["held"][d, k, i].mean() / 8)  # noqa: B023
+        a += ends(avg(flips[:, k, i]) / (e["R"] * (e["C"] + 8))) + ends(avg(held[:, k, i]) / 8)
         b += [float(row[x]) for x in ("devices_flipped", "devices_lo", "devices_hi", "groups_with_one", "groups_lo", "groups_hi")]
     a, b = np.array(a), np.array(b)
     line("D sign.csv with its intervals", a.size, int((np.abs(a - b) > 1e-10).sum()))
@@ -106,14 +114,14 @@ def main():
     for row in table(run / "edge.csv"):
         k, lv = rules.index((row["rule"], row["levels"])), float(row["groups_with_one"])
 
-        def cross(d):
-            y, top = Z["held"][d, k].mean(axis=0) / 8, 0.0  # noqa: B023
+        def cross(y):
+            top = 0.0
             for i, u in enumerate(y):
                 if u >= lv:  # noqa: B023
                     return 1.0 if i == 0 else 10 ** ((i - 1) / 2 + (lv - top) / (u - top) / 2)  # noqa: B023
                 top = max(top, u)
             return 1e99
-        a, b = a + ends(cross), b + [min(float(row[x]), 1e99) for x in ("t_rel", "lo", "hi")]
+        a, b = a + ends(np.array([cross(y) for y in avg(held[:, k]) / 8])), b + [min(float(row[x]), 1e99) for x in ("t_rel", "lo", "hi")]
     a, b = np.array(a), np.array(b)
     line("D edge.csv with its intervals", a.size, int((np.abs(a / b - 1) > 1e-6).sum()))
     print(f"R3 independent check: {'FAIL' if c17.BAD else 'PASS'} ({time.time() - t0:.0f} s)")
