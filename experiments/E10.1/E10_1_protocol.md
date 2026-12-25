@@ -20,3 +20,16 @@ Plan: `experiments/E10.1/E10_1_config.py`; code: `experiments/E10.1/E10_1_probe_
 - Trial on 4 arrays, hermes1 at 10^4 t0: d_min 2.29 without a probe; with one at half the age 2.26 (independent reads), 1.68 (random walk), 1.40 (identical).
 
 ## Record
+Formal run `20261225_0949` (150 rows). Independent check PASS: every row repeated with a largest relative difference of 1.4e-4; share of the variance that the probe removes 0.151, 0.141, 0.799, 0.891 on sampled devices against 0.149, 0.142, 0.798, 0.890.
+
+**d_min of a data device, in units of the conductance range, hermes1** (`bound.csv`)
+
+| t/t0 | none | probe at 0.5 t: independent, random walk, identical | probe at 0.9 t: independent, random walk, identical | every row known at 0.5 t, independent |
+|---|---|---|---|---|
+| 10^2 | 2.77 | 2.73, 2.10, 1.81 | 2.73, 1.52, 0.70 | 1.40 |
+| 10^4 | 2.30 | 2.27, 1.70, 1.41 | 2.27, 1.22, 0.49 | 1.18 |
+| 10^6 | 2.00 | 1.98, 1.44, 1.14 | 1.98, 1.03, 0.34 | 1.01 |
+
+- **Independent read states**: the probe lowers d_min by 0.2 to 1.7 % over the four models and all ages; the smallest value is 1.47 (hermes2 at 10^6 t0). The bound of E10 then holds for a rule with one probe as well.
+- **Correlated read states**: with read noise that accumulates as a random walk the probe is worth more the later it was read: 13 to 52 % lower over the table, 0.78 at the least (hermes2 at 10^6 t0, probe at 0.9 t). With identical read noise it falls to 0.24. For these settings the statement "no soft error within the range is found with 90 %" does not cover a rule with a probe.
+- The observer of the bound knows every row after the fault and subtracts it from the old probe; the rule of E17 sees sums over the rows and does not.

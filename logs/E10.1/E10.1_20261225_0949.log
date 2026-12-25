@@ -1,0 +1,44 @@
+[2026-12-25 09:49:02 JST] INFO E10.1 run 20261225_0949 starting (smoke=False)
+[2026-12-25 09:49:33 JST] INFO hermes1: 36 rows
+[2026-12-25 09:49:58 JST] INFO hermes2: 36 rows
+[2026-12-25 09:50:29 JST] INFO pcmlike: 42 rows
+[2026-12-25 09:50:56 JST] INFO hermes1_gmin0: 36 rows
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10, probe at 0.5 t, reads 0: d_min 3.12 without, 3.08 with the probe, 1.52 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10, probe at 0.5 t, reads F: d_min 3.12 without, 2.39 with the probe, 0.25 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10, probe at 0.5 t, reads 1: d_min 3.12 without, 2.10 with the probe, 0.14 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10, probe at 0.9 t, reads 0: d_min 3.12 without, 3.08 with the probe, 1.53 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10, probe at 0.9 t, reads F: d_min 3.12 without, 1.73 with the probe, 0.08 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10, probe at 0.9 t, reads 1: d_min 3.12 without, 0.84 with the probe, 0.02 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100, probe at 0.5 t, reads 0: d_min 2.77 without, 2.73 with the probe, 1.40 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100, probe at 0.5 t, reads F: d_min 2.77 without, 2.10 with the probe, 0.21 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100, probe at 0.5 t, reads 1: d_min 2.77 without, 1.81 with the probe, 0.12 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100, probe at 0.9 t, reads 0: d_min 2.77 without, 2.73 with the probe, 1.40 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100, probe at 0.9 t, reads F: d_min 2.77 without, 1.52 with the probe, 0.07 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100, probe at 0.9 t, reads 1: d_min 2.77 without, 0.70 with the probe, 0.02 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1000, probe at 0.5 t, reads 0: d_min 2.50 without, 2.47 with the probe, 1.28 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1000, probe at 0.5 t, reads F: d_min 2.50 without, 1.88 with the probe, 0.18 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1000, probe at 0.5 t, reads 1: d_min 2.50 without, 1.59 with the probe, 0.10 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1000, probe at 0.9 t, reads 0: d_min 2.50 without, 2.47 with the probe, 1.28 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1000, probe at 0.9 t, reads F: d_min 2.50 without, 1.35 with the probe, 0.06 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1000, probe at 0.9 t, reads 1: d_min 2.50 without, 0.59 with the probe, 0.01 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10000, probe at 0.5 t, reads 0: d_min 2.30 without, 2.27 with the probe, 1.18 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10000, probe at 0.5 t, reads F: d_min 2.30 without, 1.70 with the probe, 0.16 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10000, probe at 0.5 t, reads 1: d_min 2.30 without, 1.41 with the probe, 0.08 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10000, probe at 0.9 t, reads 0: d_min 2.30 without, 2.27 with the probe, 1.18 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10000, probe at 0.9 t, reads F: d_min 2.30 without, 1.22 with the probe, 0.05 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 10000, probe at 0.9 t, reads 1: d_min 2.30 without, 0.49 with the probe, 0.01 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100000, probe at 0.5 t, reads 0: d_min 2.14 without, 2.11 with the probe, 1.09 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100000, probe at 0.5 t, reads F: d_min 2.14 without, 1.56 with the probe, 0.14 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100000, probe at 0.5 t, reads 1: d_min 2.14 without, 1.26 with the probe, 0.07 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100000, probe at 0.9 t, reads 0: d_min 2.14 without, 2.11 with the probe, 1.09 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100000, probe at 0.9 t, reads F: d_min 2.14 without, 1.12 with the probe, 0.05 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 100000, probe at 0.9 t, reads 1: d_min 2.14 without, 0.41 with the probe, 0.01 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1e+06, probe at 0.5 t, reads 0: d_min 2.00 without, 1.98 with the probe, 1.01 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1e+06, probe at 0.5 t, reads F: d_min 2.00 without, 1.44 with the probe, 0.12 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1e+06, probe at 0.5 t, reads 1: d_min 2.00 without, 1.14 with the probe, 0.05 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1e+06, probe at 0.9 t, reads 0: d_min 2.00 without, 1.98 with the probe, 1.01 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1e+06, probe at 0.9 t, reads F: d_min 2.00 without, 1.03 with the probe, 0.04 with every row
+[2026-12-25 09:50:56 JST] INFO hermes1 t/t0 1e+06, probe at 0.9 t, reads 1: d_min 2.00 without, 0.34 with the probe, 0.01 with every row
+[2026-12-25 09:50:56 JST] INFO smallest d_min with the probe over the measured models: 0.24
+[2026-12-25 09:50:56 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-25 09:50:56 JST] INFO E10.1 run 20261225_0949 complete in 113.5 s

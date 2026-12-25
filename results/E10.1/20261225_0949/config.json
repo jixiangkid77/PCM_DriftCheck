@@ -1,0 +1,43 @@
+{
+  "config": {
+    "seed_base": 20261276,
+    "n_arrays": 50,
+    "age_ratio": [
+      0.5,
+      0.9
+    ],
+    "rho": [
+      "0",
+      "F",
+      "1"
+    ],
+    "alpha": 0.01,
+    "target": 0.9
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E10.1"
+  },
+  "generated_jst": "2026-12-25 09:49:02 JST",
+  "runstamp": "20261225_0949",
+  "input_sha256": {
+    "experiments/E10.1/E10_1_probe_bound.py": "861d2b245b44ee788501c5aa493565c28b7d694042b03e2ecf3451f49510eb39",
+    "experiments/E10.1/E10_1_config.py": "ba8a2e3dad16ea7ad63c030d2450b56bb77f38caf221cc522de03fa4d66f8764",
+    "experiments/E10.1/E10_1_protocol.md": "77ffc39e217300533e6159cd515371cd900e72dddc3bbdccd87e8170d88fdeb0",
+    "experiments/E10.1/independent/e101_check.py": "b82e07ad523572b88d5a20ba9b26e27de0dd887e0d37c9ec6cbc6dc05fd53274",
+    "experiments/E10/E10_detection_bound.py": "46db35555e0e195032b35cd46919f28e821e7490cff51cf00cd825ff6d9ede59",
+    "experiments/E10/E10_config.py": "1da24b083b92f6323fd8b9659481d1730d7626f8fc6fd359a7f2786a464162b2",
+    "src/pcm_drift/__init__.py": "ebf31db83a4293117786631e51a194a704d21008609cbe1472494e0c5942767a",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "3ab73b10a6b7fb577128c234a24558e41ecb3665862b8d6af3b2e1228307f315",
+    "src/pcm_drift/measured_model.py": "e4ba7874c28f683722ecce7b76b2721775090ec844d348153691dda485451f7e",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790",
+    "src/pcm_drift/provenance.py": "7c6fc7decc640b3186f171131f5cd260f5c3a8f45082965c143e0828ae58c664"
+  }
+}

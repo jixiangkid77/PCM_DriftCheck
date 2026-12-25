@@ -1,0 +1,4 @@
+A inputs: PASS - 18 hashed files as in the run
+B table: PASS - 150 rows, largest relative difference 1.4e-04
+C sampled devices: PASS - a group of 16 rows; t 100, reads 0: 0.151 sampled, 0.149 computed; t 10000, reads 0: 0.141 sampled, 0.142 computed; t 10000, reads F: 0.799 sampled, 0.798 computed; t 10000, reads 1: 0.891 sampled, 0.890 computed
+result: PASS
