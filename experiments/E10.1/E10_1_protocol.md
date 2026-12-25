@@ -10,7 +10,7 @@ Plan: `experiments/E10.1/E10_1_config.py`; code: `experiments/E10.1/E10_1_probe_
 - **What the probe tells about row i**: with the other rows known at t, P leaves p_i D_i(t1) plus a remainder of variance N_i = sum over k != i of p_k^2 (s_k^2(t1) - c_k^2 / s_k^2(t)), where s_k^2 is the variance of a row defect given the weights and c_k its covariance between t1 and t. The variance of D_i(t) falls by the share (p_i c_i)^2 / (p_i^2 s_i^2(t1) + N_i) / s_i^2(t).
 - **d_min**: as in E10 (one data device, Gaussian row law, known row, alpha = 1 %, 90 %), averaged over every row and group of the 50 arrays; without a probe, with the probe, and with every row known at t1.
 - **Age of the probe**: t1 = 0.5 t, the oldest between renewals at doublings of the age, and 0.9 t.
-- **Read noise** at t1 and t, as in E10: independent draws (`0`, the setting of E12 to E17, where every renewal and every use is a read state of its own), correlated as a random walk (`F`), identical (`1`).
+- **Read noise** at t1 and t, as in E10: independent draws (`0`, the setting of E15 to E17, where every renewal and every use is a read state of its own), correlated as a random walk (`F`), identical (`1`).
 - **Models**: the four measured cases of E10, every t of E10 after t0.
 
 ## Checks
