@@ -1,0 +1,122 @@
+[2026-12-25 08:33:03 JST] INFO E12.6 run 20261225_0833 starting (smoke=False, 8 policies, 3 levels of noise, 4 ages, 16 faults)
+[2026-12-25 08:33:45 JST] INFO job dev_9 done (2 s); 10 of 70, 42 s since the start
+[2026-12-25 08:33:55 JST] INFO job dev_19 done (3 s); 20 of 70, 52 s since the start
+[2026-12-25 08:34:08 JST] INFO job dev_28 done (3 s); 30 of 70, 65 s since the start
+[2026-12-25 08:34:21 JST] INFO job dev_38 done (3 s); 40 of 70, 79 s since the start
+[2026-12-25 08:34:35 JST] INFO job dev_49 done (3 s); 50 of 70, 92 s since the start
+[2026-12-25 08:34:48 JST] INFO job dev_59 done (3 s); 60 of 70, 105 s since the start
+[2026-12-25 08:35:01 JST] INFO job dev_69 done (3 s); 70 of 70, 118 s since the start
+[2026-12-25 08:35:01 JST] INFO R0: limits of the rules set without noise equal E17's: True
+[2026-12-25 08:42:28 JST] INFO job tile_9 done (110 s); 10 of 61, 566 s since the start
+[2026-12-25 08:54:27 JST] INFO job tile_19 done (214 s); 20 of 61, 1284 s since the start
+[2026-12-25 09:07:00 JST] INFO job tile_29 done (122 s); 30 of 61, 2037 s since the start
+[2026-12-25 09:17:17 JST] INFO job tile_39 done (162 s); 40 of 61, 2654 s since the start
+[2026-12-25 09:26:45 JST] INFO job tile_49 done (107 s); 50 of 61, 3222 s since the start
+[2026-12-25 09:35:17 JST] INFO job tile_59 done (104 s); 60 of 61, 3734 s since the start
+[2026-12-25 09:36:56 JST] INFO job tile_60 done (107 s); 61 of 61, 3833 s since the start
+[2026-12-25 09:36:57 JST] INFO R0: records without noise equal E12.5's for the policies in common: 1440960 values, 0 differ
+[2026-12-25 09:38:11 JST] INFO R2: tile 0 computed again, every record equal: True
+[2026-12-25 09:38:11 JST] INFO noise 0, online_p1, t/t0 1: 1.000 conversions, 4.7 products per group and inference, healthy groups per image reported 27.6, caught 0.49, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_1, t/t0 1: 1.000 conversions, 4.7 products per group and inference, healthy groups per image reported 32.8, caught 2.99, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_set, t/t0 1: 1.000 conversions, 4.7 products per group and inference, healthy groups per image reported 32.8, caught 2.99, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, rows_set, t/t0 1: 1.000 conversions, 132.5 products per group and inference, healthy groups per image reported 32.0, caught 1.04, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, dig_set, t/t0 1: 0.000 conversions, 132.7 products per group and inference, healthy groups per image reported 31.0, caught 1.95, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, tests_48, t/t0 1: 1.000 conversions, 1.8 products per group and inference, healthy groups per image reported 28.7, caught 0.10, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, spread_48, t/t0 1: 1.000 conversions, 2.9 products per group and inference, healthy groups per image reported 47.6, caught 0.12, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, spread_96, t/t0 1: 0.500 conversions, 2.3 products per group and inference, healthy groups per image reported 38.4, caught 0.13, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_p1, t/t0 100: 1.000 conversions, 4.7 products per group and inference, healthy groups per image reported 27.3, caught 0.73, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_1, t/t0 100: 1.000 conversions, 4.7 products per group and inference, healthy groups per image reported 32.6, caught 4.63, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_set, t/t0 100: 1.000 conversions, 4.7 products per group and inference, healthy groups per image reported 32.6, caught 4.63, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, rows_set, t/t0 100: 1.000 conversions, 132.6 products per group and inference, healthy groups per image reported 64.9, caught 0.88, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, dig_set, t/t0 100: 0.000 conversions, 135.0 products per group and inference, healthy groups per image reported 73.1, caught 1.88, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, tests_48, t/t0 100: 1.000 conversions, 3.6 products per group and inference, healthy groups per image reported 59.0, caught 0.03, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, spread_48, t/t0 100: 1.000 conversions, 2.5 products per group and inference, healthy groups per image reported 41.5, caught 0.02, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, spread_96, t/t0 100: 0.500 conversions, 2.0 products per group and inference, healthy groups per image reported 32.9, caught 0.01, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_p1, t/t0 10000: 1.000 conversions, 4.4 products per group and inference, healthy groups per image reported 22.7, caught 1.08, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_1, t/t0 10000: 1.000 conversions, 4.4 products per group and inference, healthy groups per image reported 28.4, caught 4.69, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_set, t/t0 10000: 1.000 conversions, 4.4 products per group and inference, healthy groups per image reported 28.4, caught 4.69, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, rows_set, t/t0 10000: 1.000 conversions, 131.9 products per group and inference, healthy groups per image reported 17.4, caught 0.68, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, dig_set, t/t0 10000: 0.000 conversions, 133.2 products per group and inference, healthy groups per image reported 39.8, caught 1.41, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, tests_48, t/t0 10000: 1.000 conversions, 6.4 products per group and inference, healthy groups per image reported 104.8, caught 0.08, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, spread_48, t/t0 10000: 1.000 conversions, 2.7 products per group and inference, healthy groups per image reported 43.7, caught 0.01, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, spread_96, t/t0 10000: 0.500 conversions, 2.6 products per group and inference, healthy groups per image reported 42.0, caught 0.05, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_p1, t/t0 1e+06: 1.000 conversions, 4.3 products per group and inference, healthy groups per image reported 21.6, caught 0.88, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_1, t/t0 1e+06: 1.000 conversions, 4.4 products per group and inference, healthy groups per image reported 26.2, caught 3.78, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, online_set, t/t0 1e+06: 1.000 conversions, 4.4 products per group and inference, healthy groups per image reported 26.2, caught 3.78, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, rows_set, t/t0 1e+06: 1.000 conversions, 132.1 products per group and inference, healthy groups per image reported 23.1, caught 0.39, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, dig_set, t/t0 1e+06: 0.000 conversions, 132.5 products per group and inference, healthy groups per image reported 27.2, caught 1.36, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, tests_48, t/t0 1e+06: 1.000 conversions, 8.6 products per group and inference, healthy groups per image reported 140.9, caught 0.47, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, spread_48, t/t0 1e+06: 1.000 conversions, 2.3 products per group and inference, healthy groups per image reported 38.1, caught 0.06, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0, spread_96, t/t0 1e+06: 0.500 conversions, 1.9 products per group and inference, healthy groups per image reported 31.2, caught 0.17, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_p1, t/t0 1: 1.000 conversions, 4.0 products per group and inference, healthy groups per image reported 15.6, caught 0.29, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_1, t/t0 1: 1.000 conversions, 4.0 products per group and inference, healthy groups per image reported 17.5, caught 1.52, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_set, t/t0 1: 1.000 conversions, 4.5 products per group and inference, healthy groups per image reported 30.4, caught 2.71, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, rows_set, t/t0 1: 1.000 conversions, 132.4 products per group and inference, healthy groups per image reported 31.0, caught 0.69, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, dig_set, t/t0 1: 0.000 conversions, 132.6 products per group and inference, healthy groups per image reported 28.9, caught 1.57, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, tests_48, t/t0 1: 1.000 conversions, 1.9 products per group and inference, healthy groups per image reported 31.5, caught 0.08, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, spread_48, t/t0 1: 1.000 conversions, 2.4 products per group and inference, healthy groups per image reported 39.2, caught 0.07, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, spread_96, t/t0 1: 0.500 conversions, 2.3 products per group and inference, healthy groups per image reported 37.5, caught 0.10, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_p1, t/t0 100: 1.000 conversions, 4.0 products per group and inference, healthy groups per image reported 15.7, caught 0.21, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_1, t/t0 100: 1.000 conversions, 4.0 products per group and inference, healthy groups per image reported 17.1, caught 1.20, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_set, t/t0 100: 1.000 conversions, 4.5 products per group and inference, healthy groups per image reported 27.7, caught 2.18, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, rows_set, t/t0 100: 1.000 conversions, 131.8 products per group and inference, healthy groups per image reported 31.6, caught 0.26, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, dig_set, t/t0 100: 0.000 conversions, 135.0 products per group and inference, healthy groups per image reported 70.7, caught 1.34, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, tests_48, t/t0 100: 1.000 conversions, 4.0 products per group and inference, healthy groups per image reported 65.3, caught 0.03, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, spread_48, t/t0 100: 1.000 conversions, 2.6 products per group and inference, healthy groups per image reported 41.8, caught 0.02, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, spread_96, t/t0 100: 0.500 conversions, 2.4 products per group and inference, healthy groups per image reported 39.6, caught 0.00, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_p1, t/t0 10000: 1.000 conversions, 3.7 products per group and inference, healthy groups per image reported 12.0, caught 0.28, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_1, t/t0 10000: 1.000 conversions, 3.7 products per group and inference, healthy groups per image reported 13.3, caught 1.14, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_set, t/t0 10000: 1.000 conversions, 4.2 products per group and inference, healthy groups per image reported 23.4, caught 3.15, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, rows_set, t/t0 10000: 1.000 conversions, 131.2 products per group and inference, healthy groups per image reported 4.6, caught 0.26, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, dig_set, t/t0 10000: 0.000 conversions, 133.2 products per group and inference, healthy groups per image reported 38.1, caught 1.14, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, tests_48, t/t0 10000: 1.000 conversions, 6.7 products per group and inference, healthy groups per image reported 109.5, caught 0.07, groups declared 1 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, spread_48, t/t0 10000: 1.000 conversions, 2.5 products per group and inference, healthy groups per image reported 41.4, caught 0.03, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, spread_96, t/t0 10000: 0.500 conversions, 2.0 products per group and inference, healthy groups per image reported 32.3, caught 0.05, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_p1, t/t0 1e+06: 1.000 conversions, 3.8 products per group and inference, healthy groups per image reported 12.5, caught 0.33, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_1, t/t0 1e+06: 1.000 conversions, 3.8 products per group and inference, healthy groups per image reported 13.9, caught 1.19, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, online_set, t/t0 1e+06: 1.000 conversions, 4.2 products per group and inference, healthy groups per image reported 23.3, caught 2.87, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, rows_set, t/t0 1e+06: 1.000 conversions, 131.1 products per group and inference, healthy groups per image reported 1.9, caught 0.01, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, dig_set, t/t0 1e+06: 0.000 conversions, 132.6 products per group and inference, healthy groups per image reported 28.7, caught 1.06, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, tests_48, t/t0 1e+06: 1.000 conversions, 11.2 products per group and inference, healthy groups per image reported 182.8, caught 0.44, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, spread_48, t/t0 1e+06: 1.000 conversions, 2.5 products per group and inference, healthy groups per image reported 40.3, caught 0.08, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 0.5, spread_96, t/t0 1e+06: 0.500 conversions, 2.1 products per group and inference, healthy groups per image reported 33.9, caught 0.14, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_p1, t/t0 1: 1.000 conversions, 3.4 products per group and inference, healthy groups per image reported 6.4, caught 0.09, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_1, t/t0 1: 1.000 conversions, 3.4 products per group and inference, healthy groups per image reported 6.8, caught 0.27, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_set, t/t0 1: 1.000 conversions, 4.4 products per group and inference, healthy groups per image reported 27.5, caught 1.38, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, rows_set, t/t0 1: 1.000 conversions, 132.3 products per group and inference, healthy groups per image reported 26.4, caught 0.21, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, dig_set, t/t0 1: 0.000 conversions, 132.4 products per group and inference, healthy groups per image reported 26.2, caught 0.91, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, tests_48, t/t0 1: 1.000 conversions, 2.8 products per group and inference, healthy groups per image reported 46.5, caught 0.04, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, spread_48, t/t0 1: 1.000 conversions, 2.1 products per group and inference, healthy groups per image reported 34.6, caught 0.05, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, spread_96, t/t0 1: 0.500 conversions, 1.8 products per group and inference, healthy groups per image reported 30.2, caught 0.06, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_p1, t/t0 100: 1.000 conversions, 3.4 products per group and inference, healthy groups per image reported 7.2, caught 0.03, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_1, t/t0 100: 1.000 conversions, 3.4 products per group and inference, healthy groups per image reported 7.4, caught 0.22, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_set, t/t0 100: 1.000 conversions, 4.3 products per group and inference, healthy groups per image reported 22.8, caught 0.92, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, rows_set, t/t0 100: 1.000 conversions, 131.6 products per group and inference, healthy groups per image reported 12.6, caught 0.12, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, dig_set, t/t0 100: 0.000 conversions, 134.4 products per group and inference, healthy groups per image reported 59.0, caught 0.66, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, tests_48, t/t0 100: 1.000 conversions, 6.1 products per group and inference, healthy groups per image reported 98.9, caught 0.05, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, spread_48, t/t0 100: 1.000 conversions, 2.2 products per group and inference, healthy groups per image reported 36.5, caught 0.02, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, spread_96, t/t0 100: 0.500 conversions, 1.9 products per group and inference, healthy groups per image reported 30.6, caught 0.00, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_p1, t/t0 10000: 1.000 conversions, 3.3 products per group and inference, healthy groups per image reported 5.0, caught 0.05, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_1, t/t0 10000: 1.000 conversions, 3.3 products per group and inference, healthy groups per image reported 5.1, caught 0.10, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_set, t/t0 10000: 1.000 conversions, 4.0 products per group and inference, healthy groups per image reported 18.9, caught 1.25, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, rows_set, t/t0 10000: 1.000 conversions, 131.2 products per group and inference, healthy groups per image reported 4.0, caught 0.11, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, dig_set, t/t0 10000: 0.000 conversions, 132.9 products per group and inference, healthy groups per image reported 33.8, caught 0.68, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, tests_48, t/t0 10000: 1.000 conversions, 12.1 products per group and inference, healthy groups per image reported 197.4, caught 0.19, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, spread_48, t/t0 10000: 1.000 conversions, 1.8 products per group and inference, healthy groups per image reported 29.8, caught 0.02, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, spread_96, t/t0 10000: 0.500 conversions, 1.8 products per group and inference, healthy groups per image reported 29.3, caught 0.04, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_p1, t/t0 1e+06: 1.000 conversions, 3.3 products per group and inference, healthy groups per image reported 5.0, caught 0.09, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_1, t/t0 1e+06: 1.000 conversions, 3.3 products per group and inference, healthy groups per image reported 5.1, caught 0.17, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, online_set, t/t0 1e+06: 1.000 conversions, 4.0 products per group and inference, healthy groups per image reported 18.4, caught 1.11, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, rows_set, t/t0 1e+06: 1.000 conversions, 131.1 products per group and inference, healthy groups per image reported 1.6, caught 0.03, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, dig_set, t/t0 1e+06: 0.000 conversions, 132.6 products per group and inference, healthy groups per image reported 27.9, caught 0.70, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, tests_48, t/t0 1e+06: 1.000 conversions, 23.5 products per group and inference, healthy groups per image reported 384.4, caught 0.36, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, spread_48, t/t0 1e+06: 1.000 conversions, 1.8 products per group and inference, healthy groups per image reported 30.0, caught 0.01, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO noise 1, spread_96, t/t0 1e+06: 0.500 conversions, 1.7 products per group and inference, healthy groups per image reported 27.1, caught 0.03, groups declared 0 of 3392
+[2026-12-25 09:38:11 JST] INFO P1 data_line_open caught within 100 inferences, spread_48 minus rows_set, noise 0, t/t0 = 10000: +0.4709 (+0.3767 to +0.5714), p at most 0.0020, Holm 0.0140
+[2026-12-25 09:38:11 JST] INFO P2 adc_6_1 caught within 100 inferences, spread_48 minus rows_set, noise 0, t/t0 = 10000: +0.0602 (-0.0164 to +0.1375), p at most 0.1340, Holm 0.1340
+[2026-12-25 09:38:11 JST] INFO P3 data_line_open caught within 100 inferences, spread_48 minus rows_set, noise 1, t/t0 = 10000: +0.6396 (+0.5812 to +0.7079), p at most 0.0020, Holm 0.0140
+[2026-12-25 09:38:11 JST] INFO P4 adc_6_1 caught within 100 inferences, spread_48 minus rows_set, noise 1, t/t0 = 10000: +0.1745 (+0.1014 to +0.2522), p at most 0.0020, Holm 0.0140
+[2026-12-25 09:38:11 JST] INFO P5 flip_7 present for 10 inferences, online_set minus spread_48, noise 0, t/t0 = 10000: +0.3856 (+0.3255 to +0.4449), p at most 0.0020, Holm 0.0140
+[2026-12-25 09:38:11 JST] INFO P6 flip_7 present for 10 inferences, online_set minus spread_48, noise 1, t/t0 = 10000: +0.3438 (+0.2727 to +0.4118), p at most 0.0020, Holm 0.0140
+[2026-12-25 09:38:11 JST] INFO P7 flip_6 present for 20 inferences, spread_48 minus online_set, noise 0, t/t0 = 10000: +0.2880 (+0.2020 to +0.3785), p at most 0.0020, Holm 0.0140
+[2026-12-25 09:38:11 JST] INFO E12.6 run 20261225_0833 finished (3908 s)

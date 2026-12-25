@@ -1,0 +1,8 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"data_line_open caught within 100 inferences, spread_48 minus rows_set, noise 0, t/t0 = 10000",0.4708879184861718,0.3767237938013561,0.5713537809528673,0.002,0.014
+P2,"adc_6_1 caught within 100 inferences, spread_48 minus rows_set, noise 0, t/t0 = 10000",0.06022561863173215,-0.01644717310545367,0.13752934872757658,0.134,0.134
+P3,"data_line_open caught within 100 inferences, spread_48 minus rows_set, noise 1, t/t0 = 10000",0.6395560407569141,0.5811735291889493,0.7079450271155889,0.002,0.014
+P4,"adc_6_1 caught within 100 inferences, spread_48 minus rows_set, noise 1, t/t0 = 10000",0.17449053857350794,0.10135082596480019,0.2522304252698704,0.002,0.014
+P5,"flip_7 present for 10 inferences, online_set minus spread_48, noise 0, t/t0 = 10000",0.3855986171761281,0.32546465722082546,0.4449202030376485,0.002,0.014
+P6,"flip_7 present for 10 inferences, online_set minus spread_48, noise 1, t/t0 = 10000",0.34375,0.27265305325651285,0.4118097344755671,0.002,0.014
+P7,"flip_6 present for 20 inferences, spread_48 minus online_set, noise 0, t/t0 = 10000",0.2880049126637555,0.20202781860026617,0.37850571235359526,0.002,0.014

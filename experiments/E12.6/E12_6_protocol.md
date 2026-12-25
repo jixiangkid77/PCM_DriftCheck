@@ -23,3 +23,39 @@ Plan: `experiments/E12.6/E12_6_config.py`; code: `experiments/E12.6/E12_6_schedu
 - E12.5's tables and E16.2's. Smoke runs on E17's smoke run (18 development tiles, 1 chip, 2000 inferences): at 10^4 t0 an open line is caught within 100 inferences by `spread_48` more often than by `rows_set` by 0.88 without noise and 0.99 at 1 step; bit 7 inverted for 10 inferences by `online_set` in every case and by `spread_48` in about half. A first version scaled E17's limits by 0.8 instead of setting them anew and had no `rows_set`.
 
 ## Record
+- Formal run `20261225_0833` (frozen at commit 81239b3), 3908 s in one segment. Outputs in `results/E12.6/20261225_0833/`, log `logs/E12.6/E12.6_20261225_0833.log`. The smoke run of the code and its check passed.
+- R0 PASS (limits equal E17's; 1 440 960 values equal E12.5's, 0 differ). R2 PASS. R3 (`e126_check.py`): every item agrees, PASS. R4 PASS.
+- **Primary claims** (10^4 t0, Holm over seven): P1 +0.471 (0.377 to 0.571), p 0.014. P2 +0.060 (-0.016 to +0.138), p 0.13. P3 +0.640 (0.581 to 0.708), p 0.014. P4 +0.174 (0.101 to 0.252), p 0.014. P5 +0.386 (0.326 to 0.445), p 0.014. P6 +0.344 (0.273 to 0.412), p 0.014. P7 +0.288 (0.202 to 0.379), p 0.014.
+- Faults that stay, caught within 100 inferences, and errors that end, caught:
+
+| 10^4 t0, noise 0 / 0.5 / 1 step | `online_set` | `rows_set` | `dig_set` | `tests_48` | `spread_48` | `spread_96` |
+|---|---|---|---|---|---|---|
+| data line open | 0.21 / 0.18 / 0.11 | 0.38 / 0.25 / 0.18 | 0.66 / 0.62 / 0.61 | 0.80 / 0.78 / 0.75 | 0.85 / 0.85 / 0.82 | 0.77 / 0.75 / 0.69 |
+| data column gives 0 | 0.05 / 0.03 / 0.01 | 0.09 / 0.03 / 0.02 | 0.39 / 0.38 / 0.35 | 0.71 / 0.70 / 0.66 | 0.92 / 0.88 / 0.83 | 0.82 / 0.81 / 0.71 |
+| bit 7 at 1 | 0.97 / 0.97 / 0.97 | 0.99 / 0.99 / 1.00 | 0.99 / 0.99 / 1.00 | 0.95 / 0.95 / 0.96 | 0.95 / 0.97 / 0.95 | 0.69 / 0.70 / 0.71 |
+| bit 6 at 1 | 0.74 / 0.74 / 0.66 | 0.89 / 0.84 / 0.77 | 0.99 / 0.99 / 0.99 | 0.95 / 0.95 / 0.96 | 0.95 / 0.95 / 0.94 | 0.82 / 0.83 / 0.81 |
+| bit 5 at 1 | 0.31 / 0.19 / 0.11 | 0.56 / 0.35 / 0.20 | 0.83 / 0.85 / 0.80 | 0.95 / 0.95 / 0.96 | 0.99 / 0.99 / 0.97 | 0.83 / 0.81 / 0.81 |
+| checksum line open | 0.81 / 0.79 / 0.74 | 0.83 / 0.81 / 0.74 | 0.01 / 0.03 / 0.01 | 0.01 / 0.01 / 0.03 | 0.01 / 0.01 / 0.00 | 0.00 / 0.00 / 0.00 |
+| bit 7 inverted for 1 | 0.52 / 0.45 / 0.22 | 0.99 / 0.98 / 0.60 | 1.00 / 1.00 / 1.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 |
+| bit 7, 5 inferences | 0.76 / 0.73 / 0.63 | 1.00 / 1.00 / 0.98 | 1.00 / 1.00 / 1.00 | 0.11 / 0.11 / 0.11 | 0.26 / 0.26 / 0.26 | 0.10 / 0.10 / 0.10 |
+| bit 7, 10 | 0.97 / 0.96 / 0.92 | 1.00 / 1.00 / 1.00 | 1.00 / 1.00 / 1.00 | 0.18 / 0.18 / 0.18 | 0.58 / 0.58 / 0.58 | 0.27 / 0.27 / 0.27 |
+| bit 7, 20 | 1.00 / 1.00 / 1.00 | 1.00 / 1.00 / 1.00 | 1.00 / 1.00 / 1.00 | 0.40 / 0.40 / 0.40 | 1.00 / 1.00 / 1.00 | 0.59 / 0.59 / 0.59 |
+| bit 6, 10 | 0.22 / 0.15 / 0.05 | 0.82 / 0.43 / 0.11 | 0.99 / 0.99 / 0.99 | 0.18 / 0.18 / 0.18 | 0.58 / 0.58 / 0.58 | 0.27 / 0.27 / 0.27 |
+| bit 6, 20 | 0.71 / 0.65 / 0.41 | 0.99 / 0.97 / 0.75 | 1.00 / 1.00 / 1.00 | 0.40 / 0.40 / 0.40 | 1.00 / 1.00 / 1.00 | 0.59 / 0.59 / 0.59 |
+| bit 5, 20 | 0.04 / 0.01 / 0.00 | 0.35 / 0.01 / 0.01 | 0.76 / 0.75 / 0.73 | 0.39 / 0.39 / 0.39 | 1.00 / 1.00 / 1.00 | 0.59 / 0.59 / 0.59 |
+
+- Without a fault:
+
+| healthy groups per image reported at t0 / 10^2 / 10^4 / 10^6 t0 | `online_set` | `rows_set` | `dig_set` | `tests_48` | `spread_48` | `spread_96` |
+|---|---|---|---|---|---|---|
+| noise 0 | 33 / 33 / 28 / 26 | 32 / 65 / 17 / 23 | 31 / 73 / 40 / 27 | 29 / 59 / 105 / 141 | 48 / 41 / 44 / 38 | 38 / 33 / 42 / 31 |
+| noise 1 | 28 / 23 / 19 / 18 | 26 / 13 / 4 / 2 | 26 / 59 / 34 / 28 | 46 / 99 / 197 / 384 | 35 / 36 / 30 / 30 | 30 / 31 / 29 / 27 |
+| products per group and inference, noise 0, 10^4 t0 | 4.4 | 131.9 | 133.2 | 6.4 | 2.7 | 2.6 |
+| conversions per group and inference | 1 | 1 | 0 | 1 | 1 | 0.5 |
+
+- **Faults that stay**. With as many conversions and about as many healthy groups reported, the spread test reads find an open line, a dead column and bits 6 to 4 of a converter within 100 inferences more often than the best rule for the column at every age up to 10^6 t0 and every level of noise; the exceptions are bit 6 at 0, behind by at most 0.02 without noise and level with it, and bit 6 at 1 at 10^6 t0 without noise (0.93 against 0.96; at 1 step 0.92 against 0.77). For bit 7 both are at 0.91 or more, the column ahead by up to 0.09. At half the conversions (`spread_96`) the tests are still far ahead for the line, the column and the lower bits. Noise lowers the detection of the rules and hardly that of the tests, whose signal is a full code of the probe or the reference.
+- **Errors that end**. Spread over the interval, a test sees any inverted bit within 16 inferences. The advantage of the column is left for bit 7 inverted for fewer than 16 inferences, and there it does not depend on noise when the limits are set for it (10 inferences: 0.92 against 0.58 at 1 step). For bit 6 `online_set` is behind at 10 and 20 inferences; `rows_set` is ahead at 10 without noise and behind with 1 step.
+- **Rules for the column**. `rows_set` finds more than `online_set`, at 128 digital products per inference and group, as many as the checksum formed in digital, which finds more than either and needs no column. So the rule with one probe is the only one for which the column saves work.
+- **Limits**. The rate of healthy groups reported by `tests_48`, with its one limit for all ages, grows from 29 to 141 per image from t0 to 10^6 t0 (384 at 1 step); with a limit per age it stays at 38 to 48. One healthy group of 3392 failed both second checks, in one of the 12 settings, under `tests_48`.
+- Tests stop the inferences for their reads; the stored inferences and the row reads of the renewal are not part of this comparison.
+- Records (`records/*.npz`) are not in the history; they are attached to the releases of this repository.

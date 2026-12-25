@@ -1,0 +1,12 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          40 values, 0 differ  ok
+B development tile 0, chip 1: window statistics of the rules, changes of the probe                          57 values, 0 differ  ok
+B development tile 69, chip 7: window statistics of the rules, changes of the probe                         57 values, 0 differ  ok
+B limits.csv                                                                                               204 values, 0 differ  ok
+C counts without a fault: every policy, noise and age for two arrays                                      4608 values, 0 differ  ok
+C faults that stay: every policy, noise and age for two arrays                                            3072 values, 0 differ  ok
+C errors that end: every policy, noise and age for two arrays                                            64512 values, 0 differ  ok
+D cost.csv with its intervals                                                                             1056 values, 0 differ  ok
+D found.csv with its intervals                                                                            9216 values, 0 differ  ok
+D bursts.csv with its intervals                                                                          12096 values, 0 differ  ok
+D primary.csv: estimates, intervals, p values                                                               35 values, 0 differ  ok
+R3 independent check: PASS (91 s)
