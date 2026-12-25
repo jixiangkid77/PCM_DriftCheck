@@ -1,0 +1,53 @@
+[2026-12-25 17:31:42 JST] INFO E12.7 run 20261225_1731 starting (smoke=False, 4 policies, 4 ages, 16 faults; 1000 images per chip without a fault)
+[2026-12-25 17:32:16 JST] INFO network ready (33 s)
+[2026-12-25 17:33:57 JST] INFO job tile_9 done (13 s); 10 of 61, 134 s since the start
+[2026-12-25 17:35:22 JST] INFO job tile_19 done (20 s); 20 of 61, 219 s since the start
+[2026-12-25 17:37:11 JST] INFO job tile_29 done (20 s); 30 of 61, 329 s since the start
+[2026-12-25 17:38:43 JST] INFO job tile_39 done (18 s); 40 of 61, 420 s since the start
+[2026-12-25 17:40:13 JST] INFO job tile_49 done (18 s); 50 of 61, 511 s since the start
+[2026-12-25 17:41:35 JST] INFO job tile_59 done (15 s); 60 of 61, 592 s since the start
+[2026-12-25 17:41:46 JST] INFO job tile_60 done (13 s); 61 of 61, 604 s since the start
+[2026-12-25 17:46:26 JST] INFO job images_2_0_1 done (55 s); 10 of 96, 884 s since the start
+[2026-12-25 17:50:18 JST] INFO job images_4_0_3 done (47 s); 20 of 96, 1116 s since the start
+[2026-12-25 17:54:32 JST] INFO job images_7_0_1 done (52 s); 30 of 96, 1370 s since the start
+[2026-12-25 17:58:18 JST] INFO job images_1_1_3 done (43 s); 40 of 96, 1596 s since the start
+[2026-12-25 18:02:46 JST] INFO job images_4_1_1 done (62 s); 50 of 96, 1863 s since the start
+[2026-12-25 18:07:02 JST] INFO job images_6_1_3 done (44 s); 60 of 96, 2120 s since the start
+[2026-12-25 18:10:46 JST] INFO job images_1_2_1 done (43 s); 70 of 96, 2343 s since the start
+[2026-12-25 18:14:50 JST] INFO job images_3_2_3 done (55 s); 80 of 96, 2587 s since the start
+[2026-12-25 18:20:02 JST] INFO job images_6_2_1 done (52 s); 90 of 96, 2899 s since the start
+[2026-12-25 18:22:20 JST] INFO job images_7_2_3 done (44 s); 96 of 96, 3038 s since the start
+[2026-12-25 18:22:20 JST] INFO R0: records of measured and tests equal those of online_set and spread_48 of E12.6 without noise: 0 of 795648 differ
+[2026-12-25 18:22:20 JST] INFO R0: counts of online_p1 on whole images equal E12.4's: 724 of 187392 differ
+[2026-12-25 18:22:27 JST] INFO R2: first tile computed again, every record equal: True
+[2026-12-25 18:22:28 JST] INFO measured, t/t0 1: healthy groups reported per image 32.8, per group and 100 inferences 0.0115, caught per image 2.99, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO band, t/t0 1: healthy groups reported per image 32.8, per group and 100 inferences 0.0115, caught per image 2.99, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO half, t/t0 1: healthy groups reported per image 17.7, per group and 100 inferences 0.0062, caught per image 1.94, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO tests, t/t0 1: healthy groups reported per image 47.6, per group and 100 inferences 0.0167, caught per image 0.12, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO measured, t/t0 100: healthy groups reported per image 32.6, per group and 100 inferences 0.0114, caught per image 4.63, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO band, t/t0 100: healthy groups reported per image 40.9, per group and 100 inferences 0.0144, caught per image 4.88, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO half, t/t0 100: healthy groups reported per image 22.6, per group and 100 inferences 0.0079, caught per image 3.43, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO tests, t/t0 100: healthy groups reported per image 41.5, per group and 100 inferences 0.0146, caught per image 0.02, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO measured, t/t0 10000: healthy groups reported per image 28.4, per group and 100 inferences 0.0100, caught per image 4.69, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO band, t/t0 10000: healthy groups reported per image 51.1, per group and 100 inferences 0.0180, caught per image 7.61, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO half, t/t0 10000: healthy groups reported per image 27.9, per group and 100 inferences 0.0098, caught per image 5.52, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO tests, t/t0 10000: healthy groups reported per image 43.7, per group and 100 inferences 0.0154, caught per image 0.01, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO measured, t/t0 1e+06: healthy groups reported per image 26.2, per group and 100 inferences 0.0092, caught per image 3.78, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO band, t/t0 1e+06: healthy groups reported per image 63.3, per group and 100 inferences 0.0222, caught per image 8.20, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO half, t/t0 1e+06: healthy groups reported per image 38.5, per group and 100 inferences 0.0135, caught per image 6.35, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO tests, t/t0 1e+06: healthy groups reported per image 38.1, per group and 100 inferences 0.0134, caught per image 0.06, declared 0 of 3392
+[2026-12-25 18:22:28 JST] INFO whole images, online_p1, t/t0 1: reported per image 26.7, caught 0.58, declared 0 events in 0 of 3392 groups
+[2026-12-25 18:22:28 JST] INFO whole images, band, t/t0 1: reported per image 32.7, caught 3.50, declared 0 events in 0 of 3392 groups
+[2026-12-25 18:22:28 JST] INFO whole images, half, t/t0 1: reported per image 17.2, caught 2.31, declared 0 events in 0 of 3392 groups
+[2026-12-25 18:22:28 JST] INFO whole images, online_p1, t/t0 100: reported per image 23.8, caught 0.60, declared 3 events in 1 of 3392 groups
+[2026-12-25 18:22:28 JST] INFO whole images, band, t/t0 100: reported per image 37.1, caught 4.74, declared 0 events in 0 of 3392 groups
+[2026-12-25 18:22:28 JST] INFO whole images, half, t/t0 100: reported per image 19.8, caught 3.32, declared 0 events in 0 of 3392 groups
+[2026-12-25 18:22:28 JST] INFO whole images, online_p1, t/t0 10000: reported per image 22.8, caught 0.84, declared 2 events in 2 of 3392 groups
+[2026-12-25 18:22:28 JST] INFO whole images, band, t/t0 10000: reported per image 48.9, caught 6.99, declared 5 events in 1 of 3392 groups
+[2026-12-25 18:22:28 JST] INFO whole images, half, t/t0 10000: reported per image 28.7, caught 5.06, declared 0 events in 0 of 3392 groups
+[2026-12-25 18:22:28 JST] INFO P1 data_line_open caught within 1000 inferences, band minus measured, t/t0 = 10000: -0.0207 (-0.0626 to +0.0156), p at most 0.3100, Holm 0.3100
+[2026-12-25 18:22:28 JST] INFO P2 adc_6_1 caught within 100 inferences, band minus tests, t/t0 = 10000: -0.1508 (-0.2318 to -0.0716), p at most 0.0020, Holm 0.0080
+[2026-12-25 18:22:28 JST] INFO P3 flip_7 present for 10 inferences, band minus tests, t/t0 = 10000: +0.4002 (+0.3554 to +0.4462), p at most 0.0020, Holm 0.0080
+[2026-12-25 18:22:28 JST] INFO P4 flip_7 present for 1 inferences, half minus band, t/t0 = 10000: -0.0932 (-0.1332 to -0.0608), p at most 0.0020, Holm 0.0080
+[2026-12-25 18:22:28 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-25 18:22:28 JST] INFO E12.7 run 20261225_1731 finished (3045 s)

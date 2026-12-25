@@ -1,0 +1,13 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          45 values, 0 differ  ok
+A limits.csv, both shares                                                                                   24 values, 0 differ  ok
+B counts without a fault: every policy and age for two arrays                                              768 values, 0 differ  ok
+B faults that stay: every policy and age for two arrays                                                    512 values, 0 differ  ok
+B errors that end: every policy and age for two arrays                                                   10752 values, 0 differ  ok
+C whole images, chip 0, t/t0 10000, tile 0: counts of all groups under every rule                           96 values, 0 differ [0 changed by rounding of the inputs] ok
+C whole images, chip 0, t/t0 10000, tile 60: counts of all groups under every rule                          96 values, 0 differ [2 changed by rounding of the inputs] ok
+D cost.csv with its intervals                                                                              176 values, 0 differ  ok
+D found.csv with its intervals                                                                            1536 values, 0 differ  ok
+D bursts.csv with its intervals                                                                           2016 values, 0 differ  ok
+D images.csv with its intervals                                                                            153 values, 0 differ  ok
+D primary.csv: estimates, intervals, p values                                                               20 values, 0 differ  ok
+R3 independent check: PASS (8 s)

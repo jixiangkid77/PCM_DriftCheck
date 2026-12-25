@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"data_line_open caught within 1000 inferences, band minus measured, t/t0 = 10000",-0.020742358078602585,-0.062607323776993,0.01558107067879634,0.31,0.31
+P2,"adc_6_1 caught within 100 inferences, band minus tests, t/t0 = 10000",-0.15083697234352256,-0.23181157483605885,-0.0716013653740326,0.002,0.008
+P3,"flip_7 present for 10 inferences, band minus tests, t/t0 = 10000",0.4001546579330423,0.3553687316346489,0.4461748699939079,0.002,0.008
+P4,"flip_7 present for 1 inferences, half minus band, t/t0 = 10000",-0.09320414847161573,-0.1332056703232909,-0.06075015986922181,0.002,0.008
