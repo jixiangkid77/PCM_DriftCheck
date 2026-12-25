@@ -20,7 +20,7 @@ Plan: `experiments/E9.4/E9_4_config.py`; code: `experiments/E9.4/E9_4_encodings.
 - E1.1 (provisional parameters): only the bias mapping has an offset that grows with the age; E5.2: a time-aware threshold moves the edge by a factor of 5 to 200. A scan of the levels with 4000 groups: with (0.8, 0.2) most groups hold a flip already at t0, since programming and read noise are larger than in the provisional model; with (1.0, 0.05) a reference device is best near 0.4. Three other forms of the threshold were tried in smoke runs (geometric mean of both drifted levels, equal distance in standard deviations, half of the upper level); they flip more signs than the one above.
 
 ## Record
-- Formal run `20261225_1540`, 127 s. Outputs in `results/E9.4/20261225_1540/`, log `logs/E9.4/E9.4_20261225_1540.log`. The smoke run of the code and its check passed.
+- Formal run `20261225_1540` (frozen at commit 07fa25a), 127 s. Outputs in `results/E9.4/20261225_1540/`, log `logs/E9.4/E9.4_20261225_1540.log`. The smoke run of the code and its check passed.
 - R2 PASS. R3 (`e94_check.py`): every item agrees, PASS (25 arrays rebuilt, every table with its intervals). R4 PASS.
 
 | encoding, checksum scale c | mean, t0; 10^2; 10^4; 10^6 t0 | spread, the same ages |
@@ -35,8 +35,8 @@ Plan: `experiments/E9.4/E9_4_config.py`; code: `experiments/E9.4/E9_4_encodings.
 | sign-magnitude, 2 | -0.008; -0.008; -0.003; -0.004 | 0.520; 0.476; 0.521; 0.566 |
 | sign-magnitude, 3 | -0.003; -0.007; -0.003; -0.004 | 0.663; 0.621; 0.672; 0.729 |
 
-- **Mean**: the bias mapping has an offset that grows with the age for every scale. At c = 1 the common part of the drift cancels, and the offset comes from the dependence of the mean exponent on the target; at 10^4 t0 it is 3.2 times the spread. The pair and sign-magnitude keep a zero mean at every scale and age (largest value of the pair 0.007 at c = 1 to 3).
-- **Spread**: at c = 1 the pair has 0.27 to 0.31 of the spread of the bias mapping. Every encoding has the smallest spread at c = 1.
+- **Mean**: the bias mapping has an offset that grows with the age for every scale. At c = 1 the common part of the drift cancels, and the offset comes from the dependence of the mean exponent on the target; at 10^4 t0 it is 3.2 times the spread. The pair and sign-magnitude keep a zero mean at every scale and age (at most 0.009 for the pair at c = 1 to 3).
+- **Spread**: at c = 1 the pair has 0.27 to 0.29 of the spread of the bias mapping. Every encoding has the smallest spread at c = 1.
 
 | sign devices, levels; threshold | groups that hold a flip, %, t0; 10^2; 10^4; 10^6 t0 |
 |---|---|
