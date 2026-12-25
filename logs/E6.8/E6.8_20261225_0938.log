@@ -1,0 +1,12 @@
+[2026-12-25 09:38:16 JST] INFO E6.8 run 20261225_0938 starting (smoke=False, 6 windows, 2 self-tests)
+[2026-12-25 09:40:24 JST] INFO self-test at 0.85 and 1.15 of the limits: passed by 5088 of 5088 sound groups
+[2026-12-25 09:40:24 JST] INFO self-test at 0.95 and 1.05 of the limits: passed by 5088 of 5088 sound groups
+[2026-12-25 09:54:27 JST] INFO layer1: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-25 09:54:27 JST] INFO layer1: 362 of 966 faults change a report (82 suppress one, 296 add one); not found by the self-test at 1.15: 10 (5 suppress), at 1.05: 0 (0 suppress)
+[2026-12-25 09:54:27 JST] INFO layer2: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-25 09:54:27 JST] INFO layer2: 343 of 966 faults change a report (86 suppress one, 278 add one); not found by the self-test at 1.15: 1 (1 suppress), at 1.05: 0 (0 suppress)
+[2026-12-25 09:54:27 JST] INFO layer3: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-25 09:54:27 JST] INFO layer3: 426 of 966 faults change a report (101 suppress one, 350 add one); not found by the self-test at 1.15: 18 (4 suppress), at 1.05: 9 (2 suppress)
+[2026-12-25 09:54:27 JST] INFO layer4: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-25 09:54:27 JST] INFO layer4: 471 of 966 faults change a report (156 suppress one, 363 add one); not found by the self-test at 1.15: 21 (13 suppress), at 1.05: 9 (9 suppress)
+[2026-12-25 09:54:27 JST] INFO E6.8 run 20261225_0938 finished (972 s)

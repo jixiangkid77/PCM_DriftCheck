@@ -20,3 +20,20 @@ Plan: `experiments/E6.8/E6_8_config.py`; code: `experiments/E6.8/E6_8_register_f
 - E6.7's register table. In a smoke run on E17's smoke run every sound group passed both self-tests; of 263 harmful faults in the first and 333 in the second stage 1 and 8 were not found at 0.85 and 1.15, 0 and 3 at 0.95 and 1.05; in the last two stages 9 and 8 against 0 and 2.
 
 ## Record
+Formal run `20261225_0938` (972 s). Independent check PASS: sound checkers of three tiles, the vectors and all 966 register faults of the array of the fourth stage, both tables. R0: without a register fault both self-tests pass and the reports equal the integer model in every stage. R4 PASS.
+
+- **Sound checkers**: 5088 of 5088 groups pass the self-test at 0.85 and 1.15 of the limits, and as many at 0.95 and 1.05 (`sound.csv`).
+- **Register faults** (`registers.csv`, 966 per stage):
+
+| stage | harmful | suppress a report | add one | not found at 0.85/1.15 (of these suppressing) | not found at 0.95/1.05 |
+|---|---|---|---|---|---|
+| 1 | 362 | 82 | 296 | 10 (5) | 0 |
+| 2 | 343 | 86 | 278 | 1 (1) | 0 |
+| 3 | 426 | 101 | 350 | 18 (4) | 9 (2) |
+| 4 | 471 | 156 | 363 | 21 (13) | 9 (9) |
+| all | 1602 | 425 | 1287 | 50 (23) | 18 (11) |
+
+- With six windows of graded strength judged one by one, 1602 of 3864 faults are harmful, against 226 of 966 in E6.7 with one strong fault in one array.
+- The self-test at 0.95 and 1.05 finds 98.9 % of the harmful faults, the one at 0.85 and 1.15 96.9 %; the narrower one costs nothing in sound groups and is the one to use.
+- The 18 that remain are bits of the sum of squares and of its limit, of the limit on one inference, of a coefficient and of the pipeline (`missed.csv`). Each changes the reports of a single one of the six windows: 16 with bit 5 of a converter at 1, one with bit 7 inverted once, one without a fault.
+- `first` stuck at 0, not found in E6.7, is found in every stage once the reports are left to the next window to clear.

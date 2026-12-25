@@ -1,0 +1,7 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          36 values, 0 differ  ok
+B sound checkers of three tiles: groups that pass each self-test                                            36 values, 0 differ  ok
+C layer4: vectors of the array                                                                           18241 values, 0 differ  ok
+C layer4: every register fault simulated again                                                             967 values, 0 differ  ok
+D registers.csv                                                                                           1232 values, 0 differ  ok
+D missed.csv                                                                                                18 values, 0 differ  ok
+R3 independent check: PASS (257 s)
