@@ -1,0 +1,14 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          37 values, 0 differ  ok
+C tile 2, chip 8: exact equality and size of the residual, sound groups, every age                          32 values, 0 differ  ok
+C tile 2, chip 8: exact equality, group with a fault, every age and fault                                   52 values, 0 differ  ok
+C tile 27, chip 9: exact equality and size of the residual, sound groups, every age                         64 values, 0 differ  ok
+C tile 27, chip 9: exact equality, group with a fault, every age and fault                                  52 values, 0 differ  ok
+C tile 60, chip 15: exact equality and size of the residual, sound groups, every age                        64 values, 0 differ  ok
+C tile 60, chip 15: exact equality, group with a fault, every age and fault                                 52 values, 0 differ  ok
+D rates.csv with its intervals                                                                             360 values, 0 differ  ok
+D transient.csv                                                                                          26880 values, 0 differ  ok
+D phases.csv with its intervals                                                                           4032 values, 0 differ  ok
+D exact.csv with its intervals                                                                              48 values, 0 differ  ok
+D primary.csv: estimates and intervals                                                                      15 values, 0 differ  ok
+D primary.csv: p values                                                                                     10 values, 0 differ  ok
+R3 independent check: PASS (341 s)

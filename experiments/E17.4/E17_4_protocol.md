@@ -33,4 +33,21 @@ Plan: `experiments/E17.4/E17_4_config.py`; code: `experiments/E17.4/E17_4_online
 - The smoke run on the two chips of the smoke run of E17.2, 10^4 t0: `nine` 0.65 with `band` early and late; `online_group` 0.64 early, 0.40 late; `online_tile` 0.66 and 0.64; exact equality reports 64 % of the inferences of sound groups.
 
 ## Record
-- Pending.
+- Formal run `20261225_1518` (frozen at commit ba49699), 274 s in one segment. Outputs in `results/E17.4/20261225_1518/`, log `logs/E17.4/E17.4_20261225_1518.log`. The smoke run of the code and its check passed.
+- R0 PASS (0 difference). R2 PASS. R3 (`e174_check.py`): every item agrees, PASS (three tiles on one chip each with every age and fault, every table with its intervals). R4 PASS.
+- **Primary claims** (10^4 t0; Holm over five): P1 `nine`, late, `band` minus `online_group` +0.355 (+0.335 to +0.378), p at most 0.010. P2 the same in the first 500 inferences +0.005 (-0.006 to +0.017), p 0.35. P3 `online_group`, late minus first -0.356 (-0.372 to -0.338), p at most 0.010. P4 `nine`, late, `band` minus `online_tile` +0.042 (+0.035 to +0.049), p at most 0.010. P5 healthy windows, `band` minus `online_group` +0.37 percentage points (+0.03 to +0.89), p 0.076.
+
+| rule | healthy windows reported, %, t0; 10^2; 10^4; 10^6 t0 | `nine`, matched, 10^4 t0, first 500 inferences; from 4000 on |
+|---|---|---|
+| `constant` | 0.98; 0.97; 3.30; 5.89 | 0.43; 0.43 |
+| `band` | 1.04; 1.17; 1.45; 1.62 | 0.65; 0.64 |
+| `online_zero` | 0.76; 0.98; 1.46; 2.00 | 0.52; 0.05 |
+| `online_group` | 0.79; 0.99; 1.08; 1.19 | 0.64; 0.29 |
+| `online_group_64` | 0.66; 0.83; 0.92; 1.04 | 0.35; 0.25 |
+| `online_tile` | 0.83; 1.04; 1.30; 1.51 | 0.65; 0.60 |
+
+- **Exact equality** reports 67.7, 63.0, 64.0 and 65.5 % of the inferences of the sound groups at t0, 10^2, 10^4 and 10^6 t0, and 80.2, 77.5, 77.0 and 77.1 % of those of the group with one of the nine faults: the residual of a sound group is about one step of the data converters (mean magnitude 1.08, 0.91, 0.95, 1.01 steps).
+- **Constant tolerance**: 0.98 % of the healthy windows at t0, 5.89 % at 10^6 t0.
+- **Online width per group**: about 1 % of the healthy windows at every age, without a law. A fault that stays widens it: after 4000 inferences `online_group` reports less than half of what it reported at first, `online_zero` a tenth. A shorter time constant loses most of the fault within the first windows.
+- **One online factor per tile** loses little (0.65 to 0.60 at 10^4 t0; a stuck checksum device 0.69 to 0.56), since the group with the fault is one of eight. It stays below the band late and needs a mean of the squares of every group in use.
+- Records (`records/*.npz`) are not in the history; they are attached to the releases of this repository.
