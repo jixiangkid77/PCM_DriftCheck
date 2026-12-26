@@ -4,7 +4,8 @@ Network, devices, converters, faults and the law are those of the checks of E17,
 
   A  hashed inputs of the run
   B  every own tile on every chip: converter steps, mean squares at the renewals, factor of the law, window sums of the healthy groups and
-     of the group with a fault, codes of the data columns against those of the network; two chips with faults that E14.7 did not run on
+     of the group with a fault, codes of the data columns against those of the network. A sum at the edge between two codes can fall to
+     either side, here and in the run; every value that differs has to come from such a sum; two chips with faults that E14.7 did not run on
      further images: change of the lead of the right class and classes
   C  which case ran on which images, cases.csv: losses, harmful faults and reports on both kinds of array
   D  tiles.csv, faults.csv, coverage.csv, rest.csv and before.csv with their intervals, limits set again in every replicate; coverage and
@@ -16,14 +17,18 @@ Network, devices, converters, faults and the law are those of the checks of E17,
 
 from __future__ import annotations
 
-import argparse
-import json
-import math
-import sys
-import time
-from pathlib import Path
+import os
 
-import numpy as np
+os.environ["OPENBLAS_CORETYPE"] = "Haswell"                       # one code path of the matrix library on every processor, that of the run
+
+import argparse  # noqa: E402
+import json  # noqa: E402
+import math  # noqa: E402
+import sys  # noqa: E402
+import time  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+import numpy as np  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[3]
 sys.path[:0] = [str(REPO / "src"), *[str(REPO / "experiments" / x / "independent") for x in ("E17", "E17.2", "E14.7")]]
@@ -34,8 +39,9 @@ from e172_check import Law, shrink  # noqa: E402
 from pcm_drift.provenance import same_version  # noqa: E402
 
 CENTRE = ("none", "p1")
-LAW_TOL = 1e-4                    # two integrations of the law, as in the check of E17.2
-ROUND, EDGE = 1e-5, 1e-3          # 32 bits of the records; share of the windows in which a sum at the edge between two codes may fall to the other side
+LAW_TOL = 2e-4                    # two integrations of the law, here over the stored values themselves, there over a table (check of E17.2: 1e-4 on two tiles)
+ROUND, EDGE = 1e-5, 1e-5          # 32 bits of the records; a sum is at the edge between two codes if it is less than this from it, in steps
+WINDOW = 1e-5                     # a share with one window of 351360 on the other side of its limit, tiles weighted
 MOST, CASE_TOL = {"third": 3, "rest": 8}, 2.5      # part B: cases with the largest change of the lead, per class of fault and in all; scatter as in the check of E14.7
 
 
@@ -51,19 +57,51 @@ class OwnTile(c17.Tile):
             x[:, :cb] = v
         self.q, self.p = float(R.q[n][r0 // 128][c0]), R.p[n][r0:r0 + 128]
 
+    def codes_of(self, y):
+        return adc(y[:, :self.C], self.q, 8), adc(y[:, self.C:], self.q / 4, 10)
+
+    def squares(self, Xt, probe, test):
+        """Mean squares of the test inferences around both centres, from the codes of the probe read and of the test inferences."""
+        c, s = self.parts(*probe)
+        P = {"P": (c - s)[0]}
+        c, s = self.parts(*test)
+        return [(self.z(o, Xt, c, s, P, slice(None)) ** 2).mean(axis=0) for o in CENTRE], P
+
+    def from_edge(self, y):
+        """Distance of every sum from the next edge between two codes, in steps."""
+        d = np.concatenate([y[:, :self.C] / self.q, y[:, self.C:] / (self.q / 4)], axis=1)
+        return np.abs(d - np.floor(d) - 0.5)
+
+    def one_code(self, j, g, old):
+        """Whether one sum of group g at an edge, in the probe read or the test inferences of renewal j, taken to the other code gives the mean
+        squares of the run."""
+        Xt, y = self.sums[j]
+        for k in (0, 1):
+            cols = [*range(g * M, g * M + M), self.C + g]
+            for r, n in np.argwhere(self.from_edge(y[k])[:, cols] < EDGE):
+                v, step = [x.copy() for x in y], self.q if n < M else self.q / 4
+                x = v[k][r, cols[n]] / step
+                v[k][r, cols[n]] = step * (np.floor(x) + (0.25 if x - np.floor(x) >= 0.5 else 0.75))
+                if (np.abs(np.array(self.squares(Xt, *[self.codes_of(z) for z in v])[0])[:, g] / old - 1) < ROUND).all():
+                    return True
+        return False
+
     def windows(self, U, b, i, noise, rng, t, corr, faults, fp):
         """Mean squares at the renewals of t0 and of half the age; at the age t the window sums over the spread of t0, and the codes."""
-        ms = []
+        ms, self.sums = [], []
         for j, (now, k) in enumerate(((1.0, 0), (t, i))):
             e1, new, use = [rng[j].standard_normal((2,) + self.gp.shape) for _ in range(3)]
             e1[:, :, :self.C], use[:, :, :self.C] = noise[j]
             old, Xt = max(now / 2, 1.0), U[f"store_{k}_{b}"][-256:] / 255.0
-            c, s = self.parts(*self.codes(self.p[None], self.state(old, e1)))
-            P = {"P": (c - s)[0]}
-            c, s = self.parts(*self.codes(Xt, self.state(old, corr * e1 + math.sqrt(1 - corr ** 2) * new)))
-            ms.append([(self.z(o, Xt, c, s, P, slice(None)) ** 2).mean(axis=0) for o in CENTRE])
+            y = [x @ (S[0] - S[1]) for x, S in ((self.p[None], self.state(old, e1)), (Xt, self.state(old, corr * e1 + math.sqrt(1 - corr ** 2) * new)))]
+            m, P = self.squares(Xt, *[self.codes_of(v) for v in y])
+            ms.append(m)
+            self.sums.append((Xt, y))
         X, S = U[f"use_{i}_{b}"] / 255.0, self.state(t, use)
-        cd, ck = self.codes(X, S)
+        y = X @ (S[0] - S[1])
+        cd, ck = self.codes_of(y)
+        e = self.from_edge(y).reshape(-1, 100, self.C + self.K).min(axis=1)
+        self.edge = np.minimum(e[:, :self.C].reshape(len(e), self.K, M).min(axis=2), e[:, self.C:]) < EDGE              # window x group
         c, s = self.parts(cd, ck)
         first, g = [shrink(m) for m in ms[0]], fp["g"]
         healthy = [c17.three(self.z(o, X, c, s, P, slice(None)) / w)[..., :2] for o, w in zip(CENTRE, first)]
@@ -74,16 +112,31 @@ class OwnTile(c17.Tile):
         return np.array(ms).swapaxes(0, 1), np.array(healthy), np.moveaxis(np.array(faulty), 0, 2), X, cd, ck
 
 
-def own_tiles(P, D, p17, p2, net, R, chips, tiles, bu, own):
+def unrounded(net, R, images):
+    """Probe inputs in steps of 8 bits before they are rounded, from the calibration images."""
+    total, out = {}, {}
+
+    def look(n, x):
+        total[n] = total.get(n, 0.0) + np.abs(net.cols(n, R.dac(n, x))[0]).sum(axis=0, dtype=np.float64)
+    for i in range(0, len(images), 50):
+        net.run(net.x(images[i:i + 50]), net.plain(look))
+    for n, v in total.items():
+        v = [x / x.max() for x in np.split(v, range(128, len(v), 128))]
+        out[n] = 255 * np.concatenate([x * min(1.0, float((0.9 * 128 * R.q[n][k] / np.maximum(np.abs(x @ net.V[n][128 * k:128 * k + 128] * (1 - GMIN)), 1e-12)).min())) for k, x in enumerate(v)])
+    return out
+
+
+def own_tiles(P, D, p17, p2, net, R, chips, tiles, bu, own, raw):
     e17, e2, seed, t = p17["e17"], p2["e17_2"], p17["e17"]["seed_base"], P["e14_7"]["t"]
     i, i17, des = e2["t"].index(t), e17["t"].index(t), np.load(D["E17"] / "partial" / "design.npz")
     U, n = {c: np.load(D["E17.2"] / "partial" / f"chip_{c}.npz") for c in chips}, {k: [0, 0, 0.0] for k in ("steps", "groups", "mean squares", "law", "healthy", "faulty")}
-    codes = np.zeros(4, int)
+    codes, other, edges = np.zeros(4, int), 0, {k: [0, 0] for k in ("mean squares", "healthy", "faulty")}
 
     def count(k, mine, old, tol):
         mine, old = np.asarray(mine, float), np.asarray(old, float)
         d = np.abs(mine - old) / np.maximum(np.abs(old), 1e-3)
         n[k] = [n[k][0] + d.size, n[k][1] + int((d > tol).sum()), max(n[k][2], float(d.max()))]
+        return d > tol
     for ln in dict.fromkeys(bu[b][0] for b in tiles):
         li, V, laws = list(net.spec).index(ln), net.V[ln], {}
         mine = [b for b in tiles if bu[b][0] == ln]
@@ -97,21 +150,39 @@ def own_tiles(P, D, p17, p2, net, R, chips, tiles, bu, own):
                 _, r0, c0, cb = bu[b]
                 cut, old = (slice(r0, r0 + 128), slice(c0, c0 + cb)), {k: own[c][f"{k}_{b}"] for k in ("healthy", "faulty", "ms", "rho", "group", "codes", "step")}
                 A, fp = OwnTile(net, R, bu[b], des[f"use{b}"] / 255.0, (seed, 1, 1, b, c), [x[cut] for x in dev]), c17.site(seed, b, c, len(V[cut]), cb // M)
+                look = lambda: A.windows(U[c], b, i, [[x[(slice(None), *cut)] for x in r] for r in reads], [ss(seed, 2, 1, b, c, k) for k in (0, i17)], t, P["e14_8"]["corr"], P["column"], fp)  # noqa: E731,B023
+                far = lambda m: (np.abs(m[1] / old["ms"][1] - 1) > ROUND).mean()  # noqa: E731,B023
+                ms, healthy, faulty, X, cd, ck = look()
+                # a probe input at the edge between two of its 8-bit codes (the mean inputs move by up to 2e-5 of their size with the number of images
+                # in a batch): the code with which the mean squares around the probe are those of the run
+                for r in np.nonzero(np.abs(raw[ln][cut[0]] - np.floor(raw[ln][cut[0]]) - 0.5) < 2e-3)[0]:
+                    if far(ms) > 0.25:
+                        p, A.p = A.p, A.p.copy()
+                        A.p[r] = (2 * np.floor(raw[ln][cut[0]][r]) + 1 - round(255 * A.p[r])) / 255
+                        if far(look()[0]) > 0.25:
+                            A.p = p
+                        else:
+                            other += c == chips[0]
+                        ms, healthy, faulty, X, cd, ck = look()
                 if b not in laws:
                     laws[b] = Law(V[cut], A, e2["t"], e2["law_draws"], (e2["seed_base"], 5, b))
-                ms, healthy, faulty, X, cd, ck = A.windows(U[c], b, i, [[x[(slice(None), *cut)] for x in r] for r in reads], [ss(seed, 2, 1, b, c, k) for k in (0, i17)], t, P["e14_8"]["corr"], P["column"], fp)
                 X0, X1 = [U[c][f"store_{k}_{b}"] / 255.0 for k in (0, i)]
                 count("steps", [A.q, A.other], old["step"], 1e-6)
                 count("groups", fp["g"], old["group"], 0)
-                count("mean squares", ms, old["ms"], ROUND)
+                off = count("mean squares", ms, old["ms"], ROUND)
+                for j, k in np.argwhere(off.any(axis=0)):
+                    edges["mean squares"][not A.one_code(j, k, old["ms"][:, j, k])] += int(off[:, j, k].sum())
                 count("law", [math.sqrt(laws[b].var(X1, i, o) / laws[b].var(X0, 0, o)) for o in (0, 1)], old["rho"], LAW_TOL)
-                count("healthy", healthy, old["healthy"], ROUND)
-                count("faulty", faulty, old["faulty"], ROUND)
+                w = np.stack([shrink(ms[:, 0]) / shrink(old["ms"][:, 0])] * 2, axis=-1) ** [1, 2]                 # over the spread of the run
+                for k, here, near in (("healthy", healthy * w[:, None], A.edge[..., None]), ("faulty", faulty * w[:, None, fp["g"]][:, None], A.edge[:, fp["g"], None, None])):
+                    off = count(k, here, old[k], ROUND)
+                    edges[k] = [edges[k][0] + int((off & near).sum()), edges[k][1] + int((off & ~near).sum())]
                 there = adc(X.astype(np.float32) @ G[cut], R.q[ln][r0 // 128][c0:c0 + cb], 8)
                 codes += [int((there != cd).sum()), cd.size, int(old["codes"][1] != cd.size) + int(old["codes"][3] != ck.size), int(((ck == -512) | (ck == 511)).sum()) - int(old["codes"][2])]
     for k, name in (("steps", "converter steps"), ("groups", "groups with the fault"), ("mean squares", "mean squares at both renewals"), ("law", "factor of the law"), ("healthy", "window sums of the healthy groups"), ("faulty", "window sums of the group with a fault")):
-        few = k in ("mean squares", "healthy", "faulty") and n[k][1] <= EDGE * n[k][0] and n[k][2] < 0.05
-        line(f"B own tiles, {len(tiles)} on {len(chips)} chips: {name}", n[k][0], 0 if few else n[k][1], f"[largest difference {n[k][2]:.1e}{f', {n[k][1]} at an edge' if few and n[k][1] else ''}]")
+        few = k in edges and n[k][1] <= 2e-3 * n[k][0] and n[k][2] < (0.2 if k == "faulty" else 0.05)        # a stuck bit turns one step into up to 2^b steps
+        line(f"B own tiles, {len(tiles)} on {len(chips)} chips: {name}", n[k][0], edges[k][1] if few else n[k][1], f"[largest difference {n[k][2]:.1e}{f', {edges[k][0]} from a sum at an edge' if few and n[k][1] else ''}]")
+    line("B probe inputs of the own tiles", sum(len(raw[x]) for x in dict.fromkeys(bu[b][0] for b in tiles)), 0, f"[{other} at the edge between two codes, taken as in the run]")
     line("B own tiles: codes of the data columns against those of this network", codes[1], int(codes[0]) if codes[0] > 1e-5 * codes[1] else 0, f"[{codes[0]} at an edge]")
     line("B own tiles: number of codes, and of checksum codes at the end of the range", 2 * len(tiles) * len(chips), int(codes[2] + abs(codes[3])))
 
@@ -191,7 +262,7 @@ def main():
     twice = [(layer[z["cases"][z["whole"][0], 0]], z["whole"][1]) for z, _ in both if len(z["cases"])]
     line("B whole pass with one fault of every batch: the same classes", len(twice), sum(x != 1 for _, x in twice), f"[{len({x for x, _ in twice})} layers]")
     R = c17.Ranges(net, order[:500], e17["n_store"])
-    own_tiles(P, D, p17, p2, net, R, chips, tiles, bu, own_)
+    own_tiles(P, D, p17, p2, net, R, chips, tiles, bu, own_, unrounded(net, R, order[:e17["n_store"]]))
     network(P, p17, net, R, images, Z, bu, su)
     # C: images right without the fault minus right with it, case x image; seen: the images on which a case ran
     X, seen, at = np.zeros((len(K), n)), np.zeros((len(K), n), bool), {k: i for i, k in enumerate(K)}
@@ -277,7 +348,7 @@ def main():
     tw = np.array([J["tiles"][x] / layer.count(x) for x in layer])
     old = [x for x in table(D["E14.7"] / "coverage.csv") if x["weight"] in ("equal", "healthy") and (x["limits"] == "t0" or not P["smoke"])]
     every = lambda x, Q: np.average([Q["other", x["rule"], x["limits"], int(x["inferences"]) // 100, b][..., 0].mean() for b in range(len(bu))], weights=None if x["scale"] == "cases" else tw)  # noqa: E731
-    close("C all faults alike and the healthy groups on the other arrays, all tiles: those of E14.7", [every(x, S if x["weight"] == "equal" else healthy) for x in old], [float(x["value"]) for x in old], 1e-6)
+    close("C all faults alike and the healthy groups on the other arrays, all tiles: those of E14.7", [every(x, S if x["weight"] == "equal" else healthy) for x in old], [float(x["value"]) for x in old], WINDOW)
     nan, place = np.full(B + 1, math.nan), {f: i for i, f in enumerate(P["column"])}
     S = {k: np.array([S[*k, b][c - chips[0], place[f]] if f in place else nan for b, c, f in K]) for k in {x[:4] for x in S}}
     lost, some = X.sum(axis=1), seen.sum(axis=1)

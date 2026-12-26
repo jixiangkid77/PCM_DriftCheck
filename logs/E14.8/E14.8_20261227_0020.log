@@ -1,0 +1,117 @@
+[2026-12-27 00:20:23 JST] INFO E14.8 run 20261227_0020 starting (smoke=False, 9 faults of a column on 8 chips, 3 of a row on 4, up to 2000 further images)
+[2026-12-27 00:21:23 JST] INFO network and law ready (60 s)
+[2026-12-27 00:22:59 JST] INFO job own_15 done (23 s); 8 of 8, 156 s since the start
+[2026-12-27 00:24:18 JST] INFO reports ready (235 s)
+[2026-12-27 00:54:55 JST] INFO job third_9_1 done (515 s); 10 of 80, 2072 s since the start
+[2026-12-27 01:19:56 JST] INFO job third_11_2 done (258 s); 20 of 80, 3574 s since the start
+[2026-12-27 01:47:06 JST] INFO job third_14_3 done (198 s); 30 of 80, 5203 s since the start
+[2026-12-27 02:05:36 JST] INFO job third_15_4 done (205 s); 40 of 80, 6313 s since the start
+[2026-12-27 02:18:53 JST] INFO E14.8 run 20261227_0020 resumed
+[2026-12-27 02:19:49 JST] INFO network and law ready (56 s)
+[2026-12-27 02:19:49 JST] INFO job own_15 done (0 s); 8 of 8, 56 s since the start
+[2026-12-27 02:21:12 JST] INFO reports ready (139 s)
+[2026-12-27 02:21:13 JST] INFO job third_9_1 done (0 s); 10 of 80, 139 s since the start
+[2026-12-27 02:21:13 JST] INFO job third_11_2 done (0 s); 20 of 80, 140 s since the start
+[2026-12-27 02:21:13 JST] INFO job third_13_3 done (0 s); 30 of 80, 140 s since the start
+[2026-12-27 02:21:13 JST] INFO job third_15_4 done (0 s); 40 of 80, 140 s since the start
+[2026-12-27 02:28:17 JST] INFO job third_10_6 done (212 s); 50 of 80, 564 s since the start
+[2026-12-27 02:48:06 JST] INFO job third_12_7 done (229 s); 60 of 80, 1753 s since the start
+[2026-12-27 03:05:40 JST] INFO job third_13_8 done (197 s); 70 of 80, 2807 s since the start
+[2026-12-27 03:23:21 JST] INFO job third_15_9 done (147 s); 80 of 80, 3868 s since the start
+[2026-12-27 03:23:21 JST] INFO cases on the first 500 further images: 4600; on all: 53 for their loss, 1619 because the band mostly misses them
+[2026-12-27 03:32:31 JST] INFO job rest_9_11 done (108 s); 10 of 240, 4418 s since the start
+[2026-12-27 03:40:10 JST] INFO job rest_11_12 done (80 s); 20 of 240, 4877 s since the start
+[2026-12-27 03:48:06 JST] INFO job rest_13_13 done (86 s); 30 of 240, 5353 s since the start
+[2026-12-27 03:55:29 JST] INFO job rest_8_15 done (68 s); 40 of 240, 5796 s since the start
+[2026-12-27 04:03:31 JST] INFO job rest_10_16 done (97 s); 50 of 240, 6278 s since the start
+[2026-12-27 04:11:58 JST] INFO job rest_11_17 done (114 s); 60 of 240, 6785 s since the start
+[2026-12-27 04:17:41 JST] INFO E14.8 run 20261227_0020 resumed
+[2026-12-27 04:18:41 JST] INFO network and law ready (60 s)
+[2026-12-27 04:18:41 JST] INFO job own_15 done (0 s); 8 of 8, 60 s since the start
+[2026-12-27 04:20:08 JST] INFO reports ready (147 s)
+[2026-12-27 04:20:08 JST] INFO job third_9_1 done (0 s); 10 of 80, 147 s since the start
+[2026-12-27 04:20:08 JST] INFO job third_11_2 done (0 s); 20 of 80, 147 s since the start
+[2026-12-27 04:20:08 JST] INFO job third_13_3 done (0 s); 30 of 80, 147 s since the start
+[2026-12-27 04:20:09 JST] INFO job third_15_4 done (0 s); 40 of 80, 148 s since the start
+[2026-12-27 04:20:09 JST] INFO job third_9_6 done (0 s); 50 of 80, 148 s since the start
+[2026-12-27 04:20:09 JST] INFO job third_11_7 done (0 s); 60 of 80, 148 s since the start
+[2026-12-27 04:20:09 JST] INFO job third_13_8 done (0 s); 70 of 80, 148 s since the start
+[2026-12-27 04:20:09 JST] INFO job third_15_9 done (0 s); 80 of 80, 148 s since the start
+[2026-12-27 04:20:09 JST] INFO cases on the first 500 further images: 4600; on all: 53 for their loss, 1619 because the band mostly misses them
+[2026-12-27 04:20:10 JST] INFO job rest_9_11 done (0 s); 10 of 240, 148 s since the start
+[2026-12-27 04:20:10 JST] INFO job rest_11_12 done (0 s); 20 of 240, 149 s since the start
+[2026-12-27 04:20:10 JST] INFO job rest_13_13 done (0 s); 30 of 240, 149 s since the start
+[2026-12-27 04:20:10 JST] INFO job rest_15_14 done (0 s); 40 of 240, 149 s since the start
+[2026-12-27 04:20:10 JST] INFO job rest_9_16 done (0 s); 50 of 240, 149 s since the start
+[2026-12-27 04:20:10 JST] INFO job rest_11_17 done (0 s); 60 of 240, 149 s since the start
+[2026-12-27 04:24:01 JST] INFO job rest_13_18 done (118 s); 70 of 240, 380 s since the start
+[2026-12-27 04:32:50 JST] INFO job rest_15_19 done (115 s); 80 of 240, 909 s since the start
+[2026-12-27 04:42:19 JST] INFO job rest_9_21 done (118 s); 90 of 240, 1478 s since the start
+[2026-12-27 04:50:45 JST] INFO job rest_11_22 done (103 s); 100 of 240, 1984 s since the start
+[2026-12-27 04:59:58 JST] INFO job rest_13_23 done (118 s); 110 of 240, 2537 s since the start
+[2026-12-27 05:07:57 JST] INFO job rest_15_24 done (114 s); 120 of 240, 3016 s since the start
+[2026-12-27 05:16:01 JST] INFO job rest_10_26 done (62 s); 130 of 240, 3500 s since the start
+[2026-12-27 05:24:02 JST] INFO job rest_11_27 done (73 s); 140 of 240, 3981 s since the start
+[2026-12-27 05:32:22 JST] INFO job rest_13_28 done (118 s); 150 of 240, 4481 s since the start
+[2026-12-27 05:42:00 JST] INFO job rest_15_29 done (117 s); 160 of 240, 5058 s since the start
+[2026-12-27 05:51:03 JST] INFO job rest_10_31 done (85 s); 170 of 240, 5602 s since the start
+[2026-12-27 05:59:31 JST] INFO job rest_11_32 done (114 s); 180 of 240, 6110 s since the start
+[2026-12-27 06:09:13 JST] INFO job rest_13_33 done (119 s); 190 of 240, 6691 s since the start
+[2026-12-27 06:16:29 JST] INFO E14.8 run 20261227_0020 resumed
+[2026-12-27 06:17:26 JST] INFO network and law ready (58 s)
+[2026-12-27 06:17:26 JST] INFO job own_15 done (0 s); 8 of 8, 58 s since the start
+[2026-12-27 06:18:45 JST] INFO reports ready (136 s)
+[2026-12-27 06:18:45 JST] INFO job third_9_1 done (0 s); 10 of 80, 136 s since the start
+[2026-12-27 06:18:45 JST] INFO job third_11_2 done (0 s); 20 of 80, 137 s since the start
+[2026-12-27 06:18:45 JST] INFO job third_13_3 done (0 s); 30 of 80, 137 s since the start
+[2026-12-27 06:18:45 JST] INFO job third_15_4 done (0 s); 40 of 80, 137 s since the start
+[2026-12-27 06:18:45 JST] INFO job third_9_6 done (0 s); 50 of 80, 137 s since the start
+[2026-12-27 06:18:46 JST] INFO job third_11_7 done (0 s); 60 of 80, 137 s since the start
+[2026-12-27 06:18:46 JST] INFO job third_13_8 done (0 s); 70 of 80, 137 s since the start
+[2026-12-27 06:18:46 JST] INFO job third_15_9 done (0 s); 80 of 80, 137 s since the start
+[2026-12-27 06:18:46 JST] INFO cases on the first 500 further images: 4600; on all: 53 for their loss, 1619 because the band mostly misses them
+[2026-12-27 06:18:46 JST] INFO job rest_9_11 done (0 s); 10 of 240, 138 s since the start
+[2026-12-27 06:18:46 JST] INFO job rest_11_12 done (0 s); 20 of 240, 138 s since the start
+[2026-12-27 06:18:46 JST] INFO job rest_13_13 done (0 s); 30 of 240, 138 s since the start
+[2026-12-27 06:18:46 JST] INFO job rest_15_14 done (0 s); 40 of 240, 138 s since the start
+[2026-12-27 06:18:47 JST] INFO job rest_9_16 done (0 s); 50 of 240, 138 s since the start
+[2026-12-27 06:18:47 JST] INFO job rest_11_17 done (0 s); 60 of 240, 138 s since the start
+[2026-12-27 06:18:47 JST] INFO job rest_13_18 done (0 s); 70 of 240, 138 s since the start
+[2026-12-27 06:18:47 JST] INFO job rest_15_19 done (0 s); 80 of 240, 138 s since the start
+[2026-12-27 06:18:47 JST] INFO job rest_9_21 done (0 s); 90 of 240, 139 s since the start
+[2026-12-27 06:18:47 JST] INFO job rest_11_22 done (0 s); 100 of 240, 139 s since the start
+[2026-12-27 06:18:47 JST] INFO job rest_13_23 done (0 s); 110 of 240, 139 s since the start
+[2026-12-27 06:18:47 JST] INFO job rest_15_24 done (0 s); 120 of 240, 139 s since the start
+[2026-12-27 06:18:47 JST] INFO job rest_9_26 done (0 s); 130 of 240, 139 s since the start
+[2026-12-27 06:18:48 JST] INFO job rest_11_27 done (0 s); 140 of 240, 139 s since the start
+[2026-12-27 06:18:48 JST] INFO job rest_13_28 done (0 s); 150 of 240, 139 s since the start
+[2026-12-27 06:18:48 JST] INFO job rest_15_29 done (0 s); 160 of 240, 139 s since the start
+[2026-12-27 06:18:48 JST] INFO job rest_9_31 done (0 s); 170 of 240, 139 s since the start
+[2026-12-27 06:18:48 JST] INFO job rest_11_32 done (0 s); 180 of 240, 139 s since the start
+[2026-12-27 06:18:48 JST] INFO job rest_13_33 done (0 s); 190 of 240, 140 s since the start
+[2026-12-27 06:20:30 JST] INFO job rest_8_35 done (102 s); 200 of 240, 242 s since the start
+[2026-12-27 06:29:14 JST] INFO job rest_10_36 done (90 s); 210 of 240, 765 s since the start
+[2026-12-27 06:37:20 JST] INFO job rest_11_37 done (109 s); 220 of 240, 1251 s since the start
+[2026-12-27 06:46:16 JST] INFO job rest_13_38 done (119 s); 230 of 240, 1787 s since the start
+[2026-12-27 06:54:08 JST] INFO job rest_15_39 done (72 s); 240 of 240, 2259 s since the start
+[2026-12-27 06:54:29 JST] INFO R0: classes and leads without a fault as in E14.7: 320 of 320 batches
+[2026-12-27 06:54:29 JST] INFO R0: codes of the data columns on the own tiles that differ from those in the network: 322 of 434176000; checksum codes at the end of the range: 0 of 27136000
+[2026-12-27 06:54:29 JST] INFO R0: all faults alike on the other arrays against coverage.csv of E14.7, largest difference 5.2e-10
+[2026-12-27 06:54:29 JST] INFO R1: whole pass with one fault equal to the pass resumed at its layer: 320 of 320 batches
+[2026-12-27 06:54:33 JST] INFO R2: three own tiles computed again, every record equal: True
+[2026-12-27 06:54:33 JST] INFO own, constant: 1649 faults with a report in less than half of the runs, 1339 of them on all images, harmful 6, largest loss 2.65 points, mean -0.019 (-0.058 to 0.022)
+[2026-12-27 06:54:33 JST] INFO own, law: 812 faults with a report in less than half of the runs, 812 of them on all images, harmful 0, largest loss 0.65 points, mean -0.017 (-0.057 to 0.023)
+[2026-12-27 06:54:33 JST] INFO own, median: 833 faults with a report in less than half of the runs, 820 of them on all images, harmful 1, largest loss 1.50 points, mean -0.016 (-0.059 to 0.025)
+[2026-12-27 06:54:33 JST] INFO other, constant: 1874 faults with a report in less than half of the runs, 1451 of them on all images, harmful 12, largest loss 6.80 points, mean -0.010 (-0.054 to 0.033)
+[2026-12-27 06:54:33 JST] INFO other, law: 1077 faults with a report in less than half of the runs, 1077 of them on all images, harmful 2, largest loss 1.50 points, mean -0.018 (-0.058 to 0.023)
+[2026-12-27 06:54:33 JST] INFO other, median: 1078 faults with a report in less than half of the runs, 1062 of them on all images, harmful 2, largest loss 1.50 points, mean -0.018 (-0.059 to 0.023)
+[2026-12-27 06:54:33 JST] INFO before, constant: 1874 faults with a report in less than half of the runs, 1451 of them on all images, harmful 12, largest loss 6.80 points, mean -0.010 (-0.054 to 0.033)
+[2026-12-27 06:54:33 JST] INFO before, law: 1463 faults with a report in less than half of the runs, 1463 of them on all images, harmful 4, largest loss 2.65 points, mean -0.009 (-0.050 to 0.030)
+[2026-12-27 06:54:33 JST] INFO before, median: 1588 faults with a report in less than half of the runs, 1532 of them on all images, harmful 5, largest loss 2.85 points, mean -0.011 (-0.055 to 0.031)
+[2026-12-27 06:54:33 JST] INFO harmful faults: 100 of a column, 0 of a row
+[2026-12-27 06:54:33 JST] INFO P1 harmful faults on the own tile, windows of 100 at 1 % of the healthy windows, law minus constant: +0.1728 (+0.0615 to +0.2608), p at most 0.0020, Holm 0.0080
+[2026-12-27 06:54:33 JST] INFO P2 the same, median minus law: -0.0004 (-0.0151 to +0.0132), p at most 0.8020, Holm 0.8020
+[2026-12-27 06:54:33 JST] INFO P3 harmful faults on the own tile, runs of 1000 at 5 % of the healthy runs, law minus constant: +0.1188 (+0.0211 to +0.2185), p at most 0.0100, Holm 0.0200
+[2026-12-27 06:54:33 JST] INFO P4 law, limits of t0, windows of 100, harmful faults on the own tile minus those on the other arrays: +0.0356 (+0.0145 to +0.0599), p at most 0.0020, Holm 0.0080
+[2026-12-27 06:54:33 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-27 06:54:33 JST] INFO E14.8 run 20261227_0020 finished (2284 s)

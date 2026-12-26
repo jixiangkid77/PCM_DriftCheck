@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"harmful faults on the own tile, windows of 100 at 1 % of the healthy windows, law minus constant",0.17275000000000018,0.06154629607524829,0.26076093192248856,0.002,0.008
+P2,"the same, median minus law",-0.0003750000000000142,-0.015125525009545776,0.013235686750428414,0.802,0.802
+P3,"harmful faults on the own tile, runs of 1000 at 5 % of the healthy runs, law minus constant",0.11875000000000002,0.02112490733876943,0.21846226689976686,0.01,0.02
+P4,"law, limits of t0, windows of 100, harmful faults on the own tile minus those on the other arrays",0.035624999999999685,0.014488804717130072,0.059881890527950406,0.002,0.008
