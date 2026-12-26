@@ -25,3 +25,30 @@ Plan: `experiments/E12.8/E12_8_config.py`; code: `experiments/E12.8/E12_8_median
 - Smoke run (two tiles per stage), 10^4 t0: `costly` caught within 100 inferences in 0.66 with `constant`, 0.89 with `sums`, 0.58 and 0.89 at equal shares, 0.96 with `tests`; median for bit 6 at 1 112, 35, 240, 39 and 32 inferences; one or two verifications up to the catch in nearly every case.
 
 ## Record
+- Formal run `20261227_0122` (frozen at commit c307a17), in one piece. Outputs in `results/E12.8/20261227_0122/`, log `logs/E12.8/E12.8_20261227_0122.log`. The smoke run of the code and its check passed.
+- R0: 0 of 67200 times and numbers of reports of `band`, `half` and `tests` differ from E12.7. R2 PASS. R3 (`e128_check.py`, `independent_check.txt`): twelve arrays rebuilt with every fault, age and policy, the factors, every table with its intervals, PASS. R4 PASS.
+- **Primary claims** (10^4 t0, Holm over four, p at most): P1 `costly` within 100 inferences, `sums_equal` minus `constant_equal` +0.282 (+0.235 to +0.326), p 0.008. P2 data line open within 1000 inferences, the same +0.520 (+0.427 to +0.614), p 0.008. P3 `costly` within 100 inferences, `sums` minus `tests` -0.074 (-0.115 to -0.036), p 0.008. P4 verifications without a fault per group and 1000 inferences, `sums` minus `constant` -0.105 (-0.194 to -0.023), p 0.010.
+
+| 10^4 t0 | `constant` | `sums` | `constant_equal` | `sums_equal` | `band` | `tests` |
+|---|---|---|---|---|---|---|
+| median inferences, bit 7 at 0 | 21 (19 to 24) | 14 (12 to 15) | 27 (23 to 30) | 14 (12 to 15) | 2 (1 to 5) | 24 (21 to 28) |
+| median inferences, bit 6 at 1 | 131 (100 to 214) | 51 (43 to 61) | 331 (170 to 703) | 55 (45 to 70) | 51 (42 to 59) | 34 (29 to 36) |
+| median inferences, bit 5 at 1 | >7000 | 219 (133 to 403) | >7000 | 255 (153 to 541) | 219 (133 to 403) | 27 (24 to 34) |
+| median inferences, data line open | >7000 | 240 (176 to 284) | >7000 | 261 (182 to 370) | 240 (176 to 284) | 44 (37 to 52) |
+| median inferences, checksum line open | 32 (25 to 39) | 20 (15 to 27) | 40 (29 to 58) | 20 (16 to 26) | 10 (5 to 13) | >7000 |
+| 90 % quantile, bit 7 at 0 | 49 | 24 | 63 | 25 | 16 | 41 |
+| 90 % quantile, bit 6 at 1 | 6679 | 227 | >7000 | 345 | 227 | 80 |
+| 90 % quantile, data line open | >7000 | >7000 | >7000 | >7000 | >7000 | 194 |
+| `costly`, within 100 | 0.68 | 0.89 | 0.58 | 0.87 | 0.89 | 0.96 |
+| data line open, within 1000 | 0.25 | 0.76 | 0.21 | 0.73 | 0.76 | 0.99 |
+| verifications up to the catch, mean: bit 7; bit 6; data line | 1.02; 1.10; 1.09 | 1.02; 1.10; 1.17 | 1.01; 1.11; 1.03 | 1.02; 1.12; 1.12 | 1.00; 1.10; 1.17 | 1.14; 1.31; 2.10 |
+| without a fault, per group and 1000 inferences | 0.240 | 0.135 | 0.059 | 0.094 | 0.188 | 0.115 |
+| test reads per 1000 inferences | 0 | 0 | 0 | 0 | 0 | 62.5 |
+
+- **On aged devices the constant tolerance pays more and finds less.** With the limits of t0 at 10^4 t0, `constant` causes 0.240 verifications without a fault per group and 1000 inferences (0.158 to 0.330) and `sums` 0.135 (0.101 to 0.170), and it catches 0.68 of the `costly` faults within 100 inferences against 0.89. At 10^6 t0 the numbers are 0.478 against 0.159, and 0.70 against 0.85. At t0 and 10^2 t0 `constant` causes fewer verifications (0.075 and 0.076 against 0.112 and 0.119) and catches fewer faults (0.75 and 0.71 against 0.80 and 0.87).
+- At equal shares the two rules were set to 0.10 reports per group and 1000 inferences on the chips of E17.2; on the chips used here it is 0.094 with `sums_equal` and 0.059 with `constant_equal`. A part of the differences P1 and P2 comes from this. With the limits of t0 it is `constant` that reports more without a fault, and the differences stay (0.206 for `costly`, 0.508 for the open data line, from the table).
+- **Typical times.** `sums` finds bit 7 at 0 after 14 inferences, less than one image, bit 6 at 1 after 51 (2.6 images) and the open data line after 240 (11 images). The third limit of `band` brings bit 7 to 2 inferences and the open checksum line from 20 to 10, for 0.188 instead of 0.135 verifications without a fault. The medians of bit 6 and of the open data line stay.
+- **One verification is enough.** The median is one for these faults, and the mean over the faults caught 1.0 to 1.2. A fault of a data column that is not caught within 7000 inferences causes at most one on average with `sums`; an open checksum line that is not caught (5 % of the arrays with `sums`) keeps reporting, 70 times on average.
+- **Test reads** catch the faults of a data column more often within 100 inferences than `band`, bit 7 excepted (0.98 and 0.95 against 0.99 for both polarities), and miss those of the checksum column: the open checksum line is found in 0.007 of the arrays. They cost 62.5 reads per 1000 inferences besides their verifications.
+- Faults that change the column little (a dead or half open data line, a group of eight devices, bit 4 at 1, an offset of 8 steps) have medians of thousands of inferences or none within 7000 with every rule on the residual.
+- The figures hold for four chips with the inputs of E17 and one fault that is new after the renewal. `records/*.npz` (time and count of every fault) is not in the history; it is attached to the releases of this repository.

@@ -1,0 +1,21 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          47 values, 0 differ  ok
+A plan: tiles, ages, horizons, quantiles, replicates                                                         8 values, 0 differ  ok
+A plan: policies, faults and the costly pair                                                                 3 values, 0 differ  ok
+A limits per stage: constant, sums, half                                                                    36 values, 0 differ  ok
+A limits.csv: factors for equal shares, every stage and age                                                 33 values, 0 differ  ok
+B reports without a fault: every policy and age for 12 arrays                                             2352 values, 0 differ  ok
+B time of the first report: every policy and age for 12 arrays                                            5376 values, 0 differ  ok
+B time of the catch: every policy and age for 12 arrays                                                   5376 values, 0 differ  ok
+B verifications until the catch: every policy and age for 12 arrays                                       5376 values, 0 differ  ok
+C reports without a fault: 61 tiles equal E12.7                                                          27136 values, 0 differ  ok
+C time of the catch: 61 tiles equal E12.7                                                                46848 values, 0 differ  ok
+C first report, catch and number of verifications of every fault fit together                           109312 values, 0 differ  ok
+D found.csv and cost.csv: one row for every fault or part, policy and age                                  616 values, 0 differ  ok
+D found.csv: shares caught, with intervals                                                                4284 values, 0 differ  ok
+D found.csv: quantiles of the times, with intervals                                                       8568 values, 0 differ  ok
+D found.csv: arrays, quantiles and largest number of verifications                                        1904 values, 0 differ  ok
+D found.csv: mean verifications, caught and not caught, with intervals                                    2856 values, 0 differ  ok
+D cost.csv, every part, with intervals                                                                     560 values, 0 differ  ok
+E primary.csv: the four claims                                                                               4 values, 0 differ  ok
+E primary.csv: estimates, intervals, p values                                                               20 values, 0 differ  ok
+R3 independent check: PASS (46 s)

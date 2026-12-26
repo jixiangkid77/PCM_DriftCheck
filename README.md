@@ -101,6 +101,7 @@ git history.
 | [E12.5](experiments/E12.5) | [`E12_5_intervals.py`](experiments/E12.5/E12_5_intervals.py) | test reads every 12 to 500 inferences against the checksum column, at equal numbers of conversions and otherwise; faults that stay and errors that last 1 to 200 inferences; a checksum formed in digital | `20261225_0742`: [tables](results/E12.5/20261225_0742), [log](logs/E12.5/E12.5_20261225_0742.log) |
 | [E12.6](experiments/E12.6) | [`E12_6_schedule.py`](experiments/E12.6/E12_6_schedule.py) | the comparison of E12.5 with the best rule for the checksum column, test reads spread over their interval, noise in every conversion, limits set for noise and age, up to 10^6 t0 | `20261225_0833`: [tables](results/E12.6/20261225_0833), [log](logs/E12.6/E12.6_20261225_0833.log) |
 | [E12.7](experiments/E12.7) | [`E12_7_law_width.py`](experiments/E12.7/E12_7_law_width.py) | time and verifications until a fault is found, for the band with the width from the variance law, at the full and at half the share, against the test reads; whole images without a fault | `20261225_1731`: [tables](results/E12.7/20261225_1731), [log](logs/E12.7/E12.7_20261225_1731.log) |
+| [E12.8](experiments/E12.8) | [`E12_8_median_time.py`](experiments/E12.8/E12_8_median_time.py) | median time and number of verifications until a fault is found, beside the verifications without a fault, for a constant tolerance, the band and test reads, with the limits of t0 and at equal shares | `20261227_0122`: [tables](results/E12.8/20261227_0122), [log](logs/E12.8/E12.8_20261227_0122.log) |
 | [E13](experiments/E13) | [`E13_correlated_deviations.py`](experiments/E13/E13_correlated_deviations.py) | device deviations shared by a row, a column or the whole array (programming deviation or drift exponent, shared fraction 0.1 to 0.5): the covariance term that the variance law of E2 leaves out, against simulated arrays, and the band's false-alarm rate with the law that ignores the term and with the law that includes it, on the provisional and the measured model | `20261220_1907`: [tables](results/E13/20261220_1907), [log](logs/E13/E13_20261220_1907.log) |
 | [E13.1](experiments/E13.1) | [`E13_1_probe_correlated.py`](experiments/E13.1/E13_1_probe_correlated.py) | the probe-corrected rules under E13's shared deviations when the shared fraction is not known: scale over the age from the law for independent devices, or measured on 256 test inputs; false-alarm rate and window power | `20261224_0303`: [tables](results/E13.1/20261224_0303), [log](logs/E13.1/E13.1_20261224_0303.log) |
 | [E14](experiments/E14) | [`E14_workload.py`](experiments/E14/E14_workload.py) | the band on 70 blocks of a ResNet-18 trained on CIFAR-10 (conventionally, and retrained with forward noise and per-layer clipping), with the network's own activations as inputs; E11's rho(t) against rho(t) from the block's own weights; faults of one group per block and faults in every tile, against the accuracy cost of the device noise | `20261221_0007`: [tables](results/E14/20261221_0007), [log](logs/E14/E14_20261221_0007.log) |
@@ -182,13 +183,13 @@ python experiments/E3.3/independent/e33_check.py --run results/E3.3/20261224_032
 ```
 
 The checks of the runs on the trained network from E14.1 on, of E6.5 to E6.8 and
-of E12.1 to E12.7 also read the 8-bit input codes of a run
+of E12.1 to E12.8 also read the 8-bit input codes of a run
 (`results/<id>/<run>/partial/*.npz`), which are in the release too: their own,
-or those of E17 for the runs on its arrays (E6.7, E6.8, E12.3 to E12.7, E14.5,
+or those of E17 for the runs on its arrays (E6.7, E6.8, E12.3 to E12.8, E14.5,
 E14.6, E16.2, E16.4, E17.5), of E17.2 for E17.3 and E17.4, and of E17 and E16.1 for E16.3,
 which also reads the records of E16.1, E16.2 and E17.2. The check of E16.4 also reads the
 records of E17.2, that of E17.6 the records and codes of E17 and E17.2, that of E12.7 the
-inputs that E12.4 kept, that of E17.7 only the records of the runs that it names, and that of E14.7 its own
+inputs that E12.4 kept, that of E12.8 the records of E17, E17.2 and E12.7, that of E17.7 only the records of the runs that it names, and that of E14.7 its own
 `partial/`, the records of E17, E17.2 and E17.3 and the tables of E17.7. Codes
 computed again can differ where an activation lies on a rounding limit, and the check then
 reports differences.

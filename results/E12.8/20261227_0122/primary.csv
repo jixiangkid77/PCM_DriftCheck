@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"bit 7 at 0 and bit 6 at 1 caught within 100 inferences at 1 % of the healthy windows, sums minus constant, t/t0 = 10000",0.2822052401746725,0.23503722528063803,0.3256873578254418,0.002,0.008
+P2,"data line open caught within 1000 inferences at 1 % of the healthy windows, sums minus constant, t/t0 = 10000",0.520014556040757,0.4273264463029856,0.6143627418789948,0.002,0.008
+P3,"bit 7 at 0 and bit 6 at 1 caught within 100 inferences, limits of t0, sums minus tests, t/t0 = 10000",-0.07414483260553129,-0.11461148829238359,-0.03642405329173539,0.002,0.008
+P4,"verifications without a fault per group and 1000 inferences, limits of t0, sums minus constant, t/t0 = 10000",-0.10453865497391132,-0.19352747000982642,-0.023164404963043683,0.01,0.01
