@@ -30,3 +30,31 @@ Plan: `experiments/E14.7/E14_7_config.py`; code: `experiments/E14.7/E14_7_accura
 - E17.3 and E17.2, 10^4 t0, `matched`, mean over the nine faults: 0.644 with `law` and 0.425 with `constant` (scale `network`), 0.571 and 0.369 (scale `cases`).
 
 ## Record
+- Formal run `20261226_1658` (frozen at commit 31ce207), in three segments (two of about 7100 s and one of 2715 s; the second and third with `--resume`). Outputs in `results/E14.7/20261226_1658/`, log `logs/E14.7/E14.7_20261226_1658.log`. The smoke run of the code and its check passed.
+- R0: without a fault 5 of the 4000 classes differ from E17.2; the means over the nine faults equal the earlier tables (0.4255, 0.6435, 0.6421). R1 PASS (400 of 400 batches, all 18 layers). R2 PASS. R3 (`e147_check.py`): every table with its intervals agrees, and so do the classes and the leads with a fault (300 cases on three chips); PASS after one item of the check was changed. Its first report (`independent_check_first.txt`) had one item beyond the limit: the scatter of the lead without a fault on 50 further images of chip 8, 0.047 against 1.6 times 0.020 between two orders of summation. On 50 images the second number is uncertain (0.040 and 0.061 on the other chips). The check now takes 200 images per chip and set and compares with the same 1.6 times the scatter over all of them: 0.046 to 0.061 against 0.043. A ratio of about 1.4 is expected, since two orders in one program share the rounding of the inputs and of the normalization, which two programs do not. A new item tests the slope of the leads against each other (-0.0003, standard error 0.0003). Every other item agreed from the start. R4 PASS.
+- **Primary claims** (10^4 t0, every case counts once; Holm over four, p at most): P1 harmful faults in windows of 100 at 1 % of the healthy windows, `law` minus `constant` +0.202 (+0.088 to +0.295), p 0.008. P2 `median` minus `law` +0.004 (-0.011 to +0.021), p 0.52: no difference found. P3 the same as P1 in runs of 1000 at 5 % of the healthy runs +0.132 (+0.064 to +0.221), p 0.008. P4 `law`, limits of t0, harmful faults minus the others +0.358 (+0.322 to +0.387), p 0.008.
+
+| one fault, 10^4 t0 | cases | mean loss (points) | harmful | largest loss (points) | reported by `law`, 100 inferences | 1000 inferences |
+|---|---|---|---|---|---|---|
+| bit 7 at 0 | 488 | 0.45 (0.19 to 0.73) | 66 | 17.35 | 0.97 | 0.99 |
+| bit 6 at 1 | 488 | 0.15 (0.00 to 0.31) | 20 | 11.95 | 0.84 | 0.94 |
+| bit 5 at 1 | 488 | 0.03 (-0.06 to 0.11) | 3 | 2.80 | 0.43 | 0.70 |
+| data line open | 488 | 0.01 (-0.07 to 0.09) | 2 | 2.65 | 0.39 | 0.63 |
+| bit 7 at 1 | 488 | 0.02 (-0.06 to 0.11) | 2 | 1.85 | 0.94 | 0.98 |
+| bit 6 at 0; bit 5 at 0 | 976 | -0.02; -0.02 | 0 | 0.65; 0.20 | 0.92; 0.63 | 0.98; 0.82 |
+| bit 4 at 0; bit 4 at 1 | 976 | -0.01; -0.01 | 0 | 0.35; 0.60 | 0.16; 0.08 | 0.43; 0.28 |
+| word line open; input bit 7 at 1; at 0 | 732 | 0.00; 0.04; -0.01 | 0 | 0.30; 0.60; 0.00 | | |
+
+| reported, `constant`; `law`; `median` | healthy groups | harmful faults (93) | other faults (4299) |
+|---|---|---|---|
+| 100 inferences, limits of t0 | 0.031; 0.014; 0.013 | 0.847; 0.946; 0.939 | 0.445; 0.587; 0.584 |
+| 100 inferences, equal healthy share | 0.010; 0.010; 0.010 | 0.735; 0.937; 0.941 | 0.361; 0.563; 0.569 |
+| 1000 inferences, limits of t0 | 0.091; 0.082; 0.077 | 0.892; 0.984; 0.984 | 0.563; 0.745; 0.741 |
+| 1000 inferences, equal healthy share | 0.050; 0.050; 0.050 | 0.843; 0.974; 0.988 | 0.492; 0.702; 0.711 |
+
+- **Few faults cost accuracy.** 524 of the 5124 cases reached the second look, and 93 of the 4392 faults of a column were found to lose more than one point: 61 in the first stage (5.3 % of its cases), 17, 14 and 1 in the others. Counted by the tiles of the network it is 0.3 % of the faults. 66 are bit 7 at 0 and 20 bit 6 at 1. No fault of a row was found to be harmful. The number is a lower one: of the cases with 2, 3 and 4 images lost in use 1.4, 6.0 and 15.9 % are harmful, and the 3914 faults of a column with fewer were not run on the further images.
+- **The band reports nearly all of the 93.** With the limits of t0 `law` reports them in 0.946 (0.904 to 0.979) of the windows of 100 and in 0.984 (0.948 to 0.999) of the runs of 1000, at healthy shares of 0.014 and 0.082 per group; 89 of the 93 in every run. Bit 7 at 0 is reported in 0.998 of the windows, bit 6 at 1 in 0.877, the other seven in 0.42 to 1.00. Part of this is the mix, since the high bits are easy to see: other faults of the same classes are reported in 0.906 of the windows, all others in 0.587. The thresholds 0.5 and 2 points give 0.931 and 0.947.
+- **What it mostly misses costs little on average.** 1077 of the 4392 faults have a report in fewer than half of their runs. Their mean loss is -0.02 points (-0.10 to +0.05) on the images in use. 57 of them were also run on the further images, and one loses more than one point there (1.05). At equal shares of healthy runs it is 1264 faults, with two harmful ones, the larger with 2.45 points. `constant` leaves 1874 faults with 11 harmful ones, the largest with 6.8 points (limits of t0).
+- The width from the median reports the same share of harmful faults as the law.
+- The figures hold for a fault that is new after the renewal and for the group with the fault. The reports come from arrays with the weights and inputs of the tile, but with devices and a converter step of their own.
+- `partial/*.npz` (classes and leads of every case) is not in the history; it is attached to the releases of this repository.

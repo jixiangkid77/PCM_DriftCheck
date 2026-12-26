@@ -30,9 +30,9 @@ import e17_check as c17  # noqa: E402
 from e17_check import GMIN, M, adc, draws, line, set_bit, ss, table  # noqa: E402
 from pcm_drift.provenance import same_version  # noqa: E402
 
-IMAGES, PLAIN = 40, 200           # part B: images with a fault and without one, at least
+IMAGES, PLAIN = 40, 200           # part B: images with a fault and without one, at least, per chip and set of images
 PER_CELL, PER_CHIP = 2, 12        # cases per chip, class and stage; cases per chip on further images
-PLAIN_TOL, CASE_TOL = 1.6, 2.5    # scatter of the lead against the record over that between two orders of summation
+PLAIN_TOL, CASE_TOL = 1.6, 2.5    # scatter of the lead against the record over that between two orders of summation; the first without a fault, over all chips and images
 
 
 def close(what, a, b, tol):
@@ -107,13 +107,14 @@ def part_b(P, p17, net, images, Z, bu, su):
     such steps do to the scores is measured by two orders of summation in this network. The lead is the score of the right class minus the
     best of the others, its change by a fault that with the fault minus that without."""
     e, F, e17, seed = P["e14_7"], P["column"] + P["row"], p17["e17"], p17["e17"]["seed_base"]
-    R, seen, first, nb, by = c17.Ranges(net, images["calibration"], e17["n_store"]), set(), e["first_chip"], e["batch"], {f: [] for f in F}
+    R, seen, first, nb, by, free = c17.Ranges(net, images["calibration"], e17["n_store"]), set(), e["first_chip"], e["batch"], {f: [] for f in F}, []
+    pairs = []
     for c in dict.fromkeys((first, first + e["row_chips"] - 1, first + e["chips"] - 1)):
         chip = Chip(net, R, (seed, 9, 1, c), e["t"], 1 + 2 * e17["t"].index(e["t"]))
         for kind, name in (("use", "in use"), ("further", "further")):
             z, cases = Z[kind, c], Z[kind, c][0]["cases"]
             order = np.argsort([-int((q["pred"] != q["ref"]).sum()) for q in z], kind="stable")
-            some, more = order[:math.ceil(IMAGES / nb)], order[:math.ceil((PLAIN if kind == "use" else IMAGES) / nb)]          # batches with most changed classes
+            some, more = order[:math.ceil(IMAGES / nb)], order[:math.ceil(PLAIN / nb)]          # batches with most changed classes
             get = lambda k, i: np.concatenate([z[j][k] for j in i], axis=-1)  # noqa: E731,B023
             pick = lambda i: net.x(np.concatenate([images[kind][j * nb:(j + 1) * nb] for j in i]))  # noqa: E731,B023
             x, y, ref, pred = pick(some), get("label", some), get("ref", some), get("pred", some)
@@ -123,7 +124,8 @@ def part_b(P, p17, net, images, Z, bu, su):
                 q = pick(more[j:j + len(some)])
                 plain = [np.concatenate([v, chip.run(q, order=o)[0]]) for v, o in zip(plain, (None, 1))]
             own, rec = rms(lead(plain[0], get("label", more)) - lead(plain[1], get("label", more))), rms(lead(plain[0], get("label", more)) - get("ref_lead", more))
-            line(f"B chip {c}, images {name}: lead without a fault", len(plain[0]), int(rec > PLAIN_TOL * own), f"[scatter {rec:.3f}, between two orders {own:.3f}]")
+            free.append((c, name, len(plain[0]), rec, own))
+            pairs.append((lead(plain[0], get("label", more)), get("ref_lead", more).astype(float)))
             # the cases that move the lead most, per class and stage or, on further images, of all
             moved, cell, rows = get("pred_lead", some).astype(float) - L[2], {}, []
             for i in np.argsort(-rms(moved, axis=1), kind="stable"):
@@ -152,6 +154,13 @@ def part_b(P, p17, net, images, Z, bu, su):
                     bad += 1
                     print(f"    tile {t} ({bu[t][0]}), {f}: change of the lead {rms(d):.3f}, here {rms(d0):.3f}, scatter {rms(d - d0):.3f}")
             line(f"B chip {c}, images {name}: change of the lead by a fault, case by case", len(rows), bad)
+    # the two orders share the rounding of the inputs and of the normalization, two programs do not: about 1.4 times the scatter is expected
+    both = math.sqrt(sum(n * o ** 2 for *_, n, _, o in free) / sum(n for *_, n, _, _ in free))
+    for c, name, n, rec, own in free:
+        line(f"B chip {c}, images {name}: lead without a fault", n, int(rec > PLAIN_TOL * both), f"[scatter {rec:.3f}, between two orders {own:.3f}, over all {both:.3f}]")
+    mine, old = [np.concatenate(v) for v in zip(*pairs)]
+    slope, err = ((old - mine) * mine).sum() / (mine ** 2).sum(), rms(old - mine) / math.sqrt((mine ** 2).sum())
+    line("B lead without a fault: record over that here, minus 1", len(mine), int(abs(slope) > 4 * err), f"[{slope:+.5f}, standard error {err:.5f}]")
     for f, v in by.items():
         # recorded change along the change here, over the same between the two orders. Tolerance: four standard errors, errors of one image
         # taken together, and rounding that both orders share, which lowers the ratio, taken as large as that in which they differ

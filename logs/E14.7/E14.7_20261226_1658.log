@@ -1,0 +1,115 @@
+[2026-12-26 16:58:23 JST] INFO E14.7 run 20261226_1658 starting (smoke=False, 9 faults of a column on 8 chips, 3 of a row on 4, 500 images)
+[2026-12-26 16:58:52 JST] INFO network ready (28 s)
+[2026-12-26 17:18:10 JST] INFO job use_9_1 done (288 s); 10 of 80, 1187 s since the start
+[2026-12-26 17:41:46 JST] INFO job use_11_2 done (337 s); 20 of 80, 2603 s since the start
+[2026-12-26 18:01:53 JST] INFO job use_13_3 done (260 s); 30 of 80, 3810 s since the start
+[2026-12-26 18:18:18 JST] INFO job use_15_4 done (146 s); 40 of 80, 4794 s since the start
+[2026-12-26 18:37:38 JST] INFO job use_9_6 done (264 s); 50 of 80, 5954 s since the start
+[2026-12-26 18:55:06 JST] INFO job use_11_7 done (206 s); 60 of 80, 7003 s since the start
+[2026-12-26 18:57:04 JST] INFO E14.7 run 20261226_1658 resumed
+[2026-12-26 18:57:34 JST] INFO network ready (30 s)
+[2026-12-26 18:57:34 JST] INFO job use_9_1 done (0 s); 10 of 80, 30 s since the start
+[2026-12-26 18:57:34 JST] INFO job use_11_2 done (0 s); 20 of 80, 30 s since the start
+[2026-12-26 18:57:34 JST] INFO job use_13_3 done (0 s); 30 of 80, 30 s since the start
+[2026-12-26 18:57:34 JST] INFO job use_15_4 done (0 s); 40 of 80, 30 s since the start
+[2026-12-26 18:57:34 JST] INFO job use_9_6 done (0 s); 50 of 80, 30 s since the start
+[2026-12-26 18:57:34 JST] INFO job use_11_7 done (0 s); 60 of 80, 30 s since the start
+[2026-12-26 19:16:26 JST] INFO job use_13_8 done (140 s); 70 of 80, 1161 s since the start
+[2026-12-26 19:32:51 JST] INFO job use_15_9 done (196 s); 80 of 80, 2146 s since the start
+[2026-12-26 19:32:51 JST] INFO cases with a loss of 0.004 or more of the images in use: 524 of 5124
+[2026-12-26 19:36:01 JST] INFO job further_8_1 done (60 s); 10 of 320, 2336 s since the start
+[2026-12-26 19:40:37 JST] INFO job further_12_2 done (21 s); 20 of 320, 2613 s since the start
+[2026-12-26 19:44:09 JST] INFO job further_13_3 done (31 s); 30 of 320, 2825 s since the start
+[2026-12-26 19:48:08 JST] INFO job further_15_4 done (49 s); 40 of 320, 3064 s since the start
+[2026-12-26 19:51:41 JST] INFO job further_9_6 done (31 s); 50 of 320, 3276 s since the start
+[2026-12-26 19:56:01 JST] INFO job further_10_7 done (68 s); 60 of 320, 3536 s since the start
+[2026-12-26 20:00:18 JST] INFO job further_13_8 done (35 s); 70 of 320, 3793 s since the start
+[2026-12-26 20:03:43 JST] INFO job further_15_9 done (44 s); 80 of 320, 3998 s since the start
+[2026-12-26 20:06:57 JST] INFO job further_9_11 done (19 s); 90 of 320, 4193 s since the start
+[2026-12-26 20:10:15 JST] INFO job further_10_12 done (72 s); 100 of 320, 4390 s since the start
+[2026-12-26 20:14:05 JST] INFO job further_13_13 done (28 s); 110 of 320, 4621 s since the start
+[2026-12-26 20:17:47 JST] INFO job further_15_14 done (59 s); 120 of 320, 4842 s since the start
+[2026-12-26 20:22:08 JST] INFO job further_9_16 done (35 s); 130 of 320, 5104 s since the start
+[2026-12-26 20:26:46 JST] INFO job further_12_17 done (25 s); 140 of 320, 5382 s since the start
+[2026-12-26 20:30:52 JST] INFO job further_13_18 done (31 s); 150 of 320, 5627 s since the start
+[2026-12-26 20:35:23 JST] INFO job further_15_19 done (57 s); 160 of 320, 5899 s since the start
+[2026-12-26 20:38:57 JST] INFO job further_8_21 done (57 s); 170 of 320, 6113 s since the start
+[2026-12-26 20:43:59 JST] INFO job further_12_22 done (16 s); 180 of 320, 6415 s since the start
+[2026-12-26 20:47:18 JST] INFO job further_13_23 done (27 s); 190 of 320, 6614 s since the start
+[2026-12-26 20:51:34 JST] INFO job further_15_24 done (42 s); 200 of 320, 6869 s since the start
+[2026-12-26 20:55:18 JST] INFO job further_9_26 done (34 s); 210 of 320, 7094 s since the start
+[2026-12-26 20:55:45 JST] INFO E14.7 run 20261226_1658 resumed
+[2026-12-26 20:56:19 JST] INFO network ready (34 s)
+[2026-12-26 20:56:19 JST] INFO job use_9_1 done (0 s); 10 of 80, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job use_11_2 done (0 s); 20 of 80, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job use_13_3 done (0 s); 30 of 80, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job use_15_4 done (0 s); 40 of 80, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job use_9_6 done (0 s); 50 of 80, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job use_11_7 done (0 s); 60 of 80, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job use_13_8 done (0 s); 70 of 80, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job use_15_9 done (0 s); 80 of 80, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO cases with a loss of 0.004 or more of the images in use: 524 of 5124
+[2026-12-26 20:56:19 JST] INFO job further_9_1 done (0 s); 10 of 320, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job further_11_2 done (0 s); 20 of 320, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job further_13_3 done (0 s); 30 of 320, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job further_15_4 done (0 s); 40 of 320, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job further_9_6 done (0 s); 50 of 320, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job further_11_7 done (0 s); 60 of 320, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job further_14_8 done (0 s); 70 of 320, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job further_15_9 done (0 s); 80 of 320, 34 s since the start
+[2026-12-26 20:56:19 JST] INFO job further_9_11 done (0 s); 90 of 320, 35 s since the start
+[2026-12-26 20:56:19 JST] INFO job further_11_12 done (0 s); 100 of 320, 35 s since the start
+[2026-12-26 20:56:19 JST] INFO job further_13_13 done (0 s); 110 of 320, 35 s since the start
+[2026-12-26 20:56:20 JST] INFO job further_15_14 done (0 s); 120 of 320, 35 s since the start
+[2026-12-26 20:56:20 JST] INFO job further_9_16 done (0 s); 130 of 320, 35 s since the start
+[2026-12-26 20:56:20 JST] INFO job further_11_17 done (0 s); 140 of 320, 35 s since the start
+[2026-12-26 20:56:20 JST] INFO job further_13_18 done (0 s); 150 of 320, 35 s since the start
+[2026-12-26 20:56:20 JST] INFO job further_15_19 done (0 s); 160 of 320, 35 s since the start
+[2026-12-26 20:56:20 JST] INFO job further_9_21 done (0 s); 170 of 320, 35 s since the start
+[2026-12-26 20:56:20 JST] INFO job further_11_22 done (0 s); 180 of 320, 35 s since the start
+[2026-12-26 20:56:20 JST] INFO job further_13_23 done (0 s); 190 of 320, 35 s since the start
+[2026-12-26 20:56:20 JST] INFO job further_15_24 done (0 s); 200 of 320, 35 s since the start
+[2026-12-26 20:56:20 JST] INFO job further_9_26 done (0 s); 210 of 320, 35 s since the start
+[2026-12-26 21:00:47 JST] INFO job further_12_27 done (24 s); 220 of 320, 302 s since the start
+[2026-12-26 21:04:12 JST] INFO job further_13_28 done (31 s); 230 of 320, 507 s since the start
+[2026-12-26 21:07:49 JST] INFO job further_15_29 done (40 s); 240 of 320, 724 s since the start
+[2026-12-26 21:11:21 JST] INFO job further_8_31 done (53 s); 250 of 320, 936 s since the start
+[2026-12-26 21:15:21 JST] INFO job further_12_32 done (16 s); 260 of 320, 1176 s since the start
+[2026-12-26 21:18:56 JST] INFO job further_13_33 done (20 s); 270 of 320, 1391 s since the start
+[2026-12-26 21:22:30 JST] INFO job further_15_34 done (43 s); 280 of 320, 1605 s since the start
+[2026-12-26 21:25:31 JST] INFO job further_9_36 done (31 s); 290 of 320, 1786 s since the start
+[2026-12-26 21:30:11 JST] INFO job further_12_37 done (18 s); 300 of 320, 2066 s since the start
+[2026-12-26 21:33:22 JST] INFO job further_13_38 done (24 s); 310 of 320, 2257 s since the start
+[2026-12-26 21:36:29 JST] INFO job further_15_39 done (43 s); 320 of 320, 2444 s since the start
+[2026-12-26 21:37:06 JST] INFO R0: images whose class without a fault differs from E17.2: 1, 0, 0, 0, 1, 1, 0, 2 of 500 per chip
+[2026-12-26 21:37:06 JST] INFO R0: nine faults at 1 % of the healthy windows against the tables of E17.2, E17.3 and E17.7: constant 0.425459 and 0.425459, law 0.643531 and 0.643531, median 0.642055 and 0.642055
+[2026-12-26 21:37:06 JST] INFO R1: whole pass with one fault equal to the pass resumed at its layer: 400 of 400 batches, 18 of 18 layers
+[2026-12-26 21:41:00 JST] INFO R2: first batch computed again, every record equal: True
+[2026-12-26 21:41:00 JST] INFO constant, limits t0, 100 inferences: healthy groups reported over the network 0.0330 (0.0183 to 0.0538)
+[2026-12-26 21:41:00 JST] INFO constant, limits matched, 100 inferences: healthy groups reported over the network 0.0100 (0.0100 to 0.0100)
+[2026-12-26 21:41:00 JST] INFO constant, limits t0, 1000 inferences: healthy groups reported over the network 0.0952 (0.0628 to 0.1372)
+[2026-12-26 21:41:00 JST] INFO constant, limits matched, 1000 inferences: healthy groups reported over the network 0.0499 (0.0496 to 0.0499)
+[2026-12-26 21:41:00 JST] INFO law, limits t0, 100 inferences: healthy groups reported over the network 0.0145 (0.0103 to 0.0219)
+[2026-12-26 21:41:00 JST] INFO law, limits matched, 100 inferences: healthy groups reported over the network 0.0100 (0.0100 to 0.0100)
+[2026-12-26 21:41:00 JST] INFO law, limits t0, 1000 inferences: healthy groups reported over the network 0.0815 (0.0636 to 0.1082)
+[2026-12-26 21:41:00 JST] INFO law, limits matched, 1000 inferences: healthy groups reported over the network 0.0499 (0.0497 to 0.0499)
+[2026-12-26 21:41:00 JST] INFO median, limits t0, 100 inferences: healthy groups reported over the network 0.0134 (0.0103 to 0.0187)
+[2026-12-26 21:41:00 JST] INFO median, limits matched, 100 inferences: healthy groups reported over the network 0.0100 (0.0100 to 0.0100)
+[2026-12-26 21:41:00 JST] INFO median, limits t0, 1000 inferences: healthy groups reported over the network 0.0766 (0.0620 to 0.0995)
+[2026-12-26 21:41:00 JST] INFO median, limits matched, 1000 inferences: healthy groups reported over the network 0.0499 (0.0496 to 0.0499)
+[2026-12-26 21:41:00 JST] INFO faults of a column, layer1: 1152 cases, mean loss 0.170 points (0.003 to 0.332), harmful 61
+[2026-12-26 21:41:00 JST] INFO faults of a row, layer1: 192 cases, mean loss 0.026 points (-0.109 to 0.147), harmful 0
+[2026-12-26 21:41:00 JST] INFO faults of a column, layer2: 504 cases, mean loss 0.078 points (-0.074 to 0.236), harmful 17
+[2026-12-26 21:41:00 JST] INFO faults of a row, layer2: 84 cases, mean loss 0.000 points (-0.145 to 0.136), harmful 0
+[2026-12-26 21:41:00 JST] INFO faults of a column, layer3: 1296 cases, mean loss 0.030 points (-0.053 to 0.114), harmful 14
+[2026-12-26 21:41:00 JST] INFO faults of a row, layer3: 216 cases, mean loss -0.011 points (-0.098 to 0.068), harmful 0
+[2026-12-26 21:41:00 JST] INFO faults of a column, layer4: 1440 cases, mean loss 0.013 points (-0.022 to 0.056), harmful 1
+[2026-12-26 21:41:00 JST] INFO faults of a row, layer4: 240 cases, mean loss 0.020 points (-0.028 to 0.080), harmful 0
+[2026-12-26 21:41:00 JST] INFO faults of a column, all: 4392 cases, mean loss 0.067 points (-0.022 to 0.148), harmful 93
+[2026-12-26 21:41:00 JST] INFO faults of a row, all: 732 cases, mean loss 0.010 points (-0.072 to 0.086), harmful 0
+[2026-12-26 21:41:00 JST] INFO P1 harmful faults, windows of 100 at 1 % of the healthy windows, law minus constant: +0.2016 (+0.0883 to +0.2953), p at most 0.0020, Holm 0.0080
+[2026-12-26 21:41:00 JST] INFO P2 the same, median minus law: +0.0039 (-0.0107 to +0.0214), p at most 0.5220, Holm 0.5220
+[2026-12-26 21:41:00 JST] INFO P3 harmful faults, runs of 1000 at 5 % of the healthy runs, law minus constant: +0.1317 (+0.0638 to +0.2206), p at most 0.0020, Holm 0.0080
+[2026-12-26 21:41:00 JST] INFO P4 law, limits of t0, windows of 100, harmful faults minus the others: +0.3581 (+0.3223 to +0.3874), p at most 0.0020, Holm 0.0080
+[2026-12-26 21:41:00 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-26 21:41:00 JST] INFO E14.7 run 20261226_1658 finished (2715 s)

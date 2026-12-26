@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"harmful faults, windows of 100 at 1 % of the healthy windows, law minus constant",0.20161290270506704,0.08825653630697554,0.2952732960526392,0.002,0.008
+P2,"the same, median minus law",0.003897848308727303,-0.010675161743774286,0.021354948207686887,0.522,0.522
+P3,"harmful faults, runs of 1000 at 5 % of the healthy runs, law minus constant",0.13172043010752688,0.06375748005319154,0.22061021419437338,0.002,0.008
+P4,"law, limits of t0, windows of 100, harmful faults minus the others",0.3581343004583152,0.3222745418205684,0.3874484900357153,0.002,0.008

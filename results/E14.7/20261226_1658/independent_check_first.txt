@@ -1,0 +1,59 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          39 values, 0 differ  ok
+B labels in partial/ are those of the images                                                             20000 values, 0 differ  ok
+B whole pass with one fault of every batch: the same classes                                               400 values, 0 differ [18 layers] ok
+B chip 8, images in use: lead without a fault                                                              200 values, 0 differ [scatter 0.056, between two orders 0.040] ok
+B chip 8, images in use: classes without a fault and with one, 96 cases                                   5000 values, 0 differ [36 differ among 437 at an edge, two scores within 0.59] ok
+B chip 8, images in use: change of the lead by a fault, case by case                                        96 values, 0 differ  ok
+B chip 8, images further: lead without a fault                                                              50 values, 1 differ [scatter 0.047, between two orders 0.020] MISMATCH
+B chip 8, images further: classes without a fault and with one, 12 cases                                   650 values, 0 differ [3 differ among 38 at an edge, two scores within 0.51] ok
+B chip 8, images further: change of the lead by a fault, case by case                                       12 values, 0 differ  ok
+B chip 11, images in use: lead without a fault                                                             200 values, 0 differ [scatter 0.061, between two orders 0.043] ok
+B chip 11, images in use: classes without a fault and with one, 96 cases                                  5000 values, 0 differ [10 differ among 414 at an edge, two scores within 0.65] ok
+B chip 11, images in use: change of the lead by a fault, case by case                                       96 values, 0 differ  ok
+B chip 11, images further: lead without a fault                                                             50 values, 0 differ [scatter 0.063, between two orders 0.061] ok
+B chip 11, images further: classes without a fault and with one, 12 cases                                  650 values, 0 differ [2 differ among 62 at an edge, two scores within 0.65] ok
+B chip 11, images further: change of the lead by a fault, case by case                                      12 values, 0 differ  ok
+B chip 15, images in use: lead without a fault                                                             200 values, 0 differ [scatter 0.059, between two orders 0.048] ok
+B chip 15, images in use: classes without a fault and with one, 72 cases                                  3800 values, 0 differ [25 differ among 375 at an edge, two scores within 0.63] ok
+B chip 15, images in use: change of the lead by a fault, case by case                                       72 values, 0 differ  ok
+B chip 15, images further: lead without a fault                                                             50 values, 0 differ [scatter 0.062, between two orders 0.040] ok
+B chip 15, images further: classes without a fault and with one, 12 cases                                  650 values, 0 differ [2 differ among 61 at an edge, two scores within 0.63] ok
+B chip 15, images further: change of the lead by a fault, case by case                                      12 values, 0 differ  ok
+B data_line_open: size of the change of the lead over that here                                           1250 values, 0 differ [0.989, 1 within 0.042; correlation 0.979] ok
+B adc_7_0: size of the change of the lead over that here                                                  2550 values, 0 differ [0.999, 1 within 0.015; correlation 0.999] ok
+B adc_7_1: size of the change of the lead over that here                                                  1200 values, 0 differ [0.994, 1 within 0.040; correlation 0.983] ok
+B adc_6_0: size of the change of the lead over that here                                                  1200 values, 0 differ [0.949, 1 within 0.064; correlation 0.961] ok
+B adc_6_1: size of the change of the lead over that here                                                  1600 values, 0 differ [0.998, 1 within 0.019; correlation 0.997] ok
+B adc_5_0: size of the change of the lead over that here                                                  1200 values, 0 differ [0.951, 1 within 0.075; correlation 0.943] ok
+B adc_5_1: size of the change of the lead over that here                                                  1200 values, 0 differ [0.987, 1 within 0.032; correlation 0.986] ok
+B adc_4_0: size of the change of the lead over that here                                                  1200 values, 0 differ [0.958, 1 within 0.138; correlation 0.910] ok
+B adc_4_1: size of the change of the lead over that here                                                  1200 values, 0 differ [0.954, 1 within 0.090; correlation 0.941] ok
+B word_line_open: size of the change of the lead over that here                                            800 values, 0 differ [0.921, 1 within 0.170; correlation 0.851] ok
+B dac_7_1: size of the change of the lead over that here                                                   800 values, 0 differ [0.983, 1 within 0.053; correlation 0.979] ok
+B dac_7_0: size of the change of the lead over that here                                                   800 values, 0 differ [0.806, 1 within 0.327; correlation 0.719] ok
+B every class of fault in every stage                                                                       48 values, 0 differ  ok
+C the same cases in every batch                                                                            400 values, 0 differ  ok
+C cases.csv: every case once, as in partial/                                                              5124 values, 0 differ  ok
+C cases run on further images are those that lose the first share                                          524 values, 0 differ  ok
+C cases.csv: site of every fault                                                                         15372 values, 0 differ  ok
+C cases.csv: layers                                                                                       5124 values, 0 differ  ok
+C cases.csv: losses and harmful faults                                                                   20496 values, 0 differ  ok
+C mean over the nine faults, constant, matched: that of E17.2                                                1 values, 0 differ  ok
+C mean over the nine faults, law, matched: that of E17.3                                                     1 values, 0 differ  ok
+C mean over the nine faults, median, matched: that of E17.7                                                  1 values, 0 differ  ok
+C cases.csv: reports of the three rules with the limits of t0                                            30744 values, 0 differ  ok
+D accuracy.csv: every row once                                                                               8 values, 0 differ  ok
+D accuracy.csv                                                                                              32 values, 0 differ  ok
+D classes without a fault: those of E17.2 in all but a few images                                         4000 values, 0 differ [5 other] ok
+D faults.csv: every row once                                                                                24 values, 0 differ  ok
+D faults.csv with its intervals                                                                            360 values, 0 differ  ok
+D stages.csv: every row once                                                                                20 values, 0 differ  ok
+D stages.csv with its intervals                                                                            160 values, 0 differ  ok
+D coverage.csv: every row once                                                                             192 values, 0 differ  ok
+D coverage.csv with its intervals                                                                          768 values, 0 differ  ok
+D rest.csv: every row once                                                                                  12 values, 0 differ  ok
+D rest.csv with its intervals                                                                              144 values, 0 differ  ok
+E primary.csv: every row once                                                                                4 values, 0 differ  ok
+E primary.csv: estimates and intervals                                                                      12 values, 0 differ  ok
+E primary.csv: p values                                                                                      8 values, 0 differ  ok
+R3 independent check: FAIL (1180 s)
