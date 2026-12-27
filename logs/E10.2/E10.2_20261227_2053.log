@@ -1,0 +1,48 @@
+[2026-12-27 20:53:09 JST] INFO E10.2 run 20261227_2053 starting (smoke=False, 4 device models, 11 codes, 50 arrays)
+[2026-12-27 20:59:50 JST] INFO hermes1 done, 401 s
+[2026-12-27 21:02:54 JST] INFO hermes2 done, 586 s
+[2026-12-27 21:06:15 JST] INFO pcmlike done, 786 s
+[2026-12-27 21:09:18 JST] INFO hermes1_gmin0 done, 969 s
+[2026-12-27 21:09:18 JST] INFO P1: one exact check value per 16 weights, offset of 1: bound of the mean detection of any code minus the plain sum, largest over models and ages: +0.0319 (hermes1_gmin0 1000000.0 exact 1.0), holds: True
+[2026-12-27 21:09:18 JST] INFO P2: mean detection of a tested code minus its bound, largest over codes, models, ages and check values: -0.0001 (both_32 pcmlike 10000000.0 exact 1.0), holds: True
+[2026-12-27 21:09:18 JST] INFO P3: mean detection of a tested code minus that of the plain sum with the same check values, largest: +0.0579 (sign_128 hermes1_gmin0 1000000.0 devices 1.0), holds: True
+[2026-12-27 21:09:18 JST] INFO reported: mean detection of a tested code minus the hull at the use of the plain sum, largest: -0.0004 (sign_128 hermes2 1000000.0 devices 1.0)
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1, one check value per 16 weights, devices, scale 1, use any 0.263: hull of the mean detection of an offset of 1 0.169, plain sum 0.080, every device from 2.65
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1, one check value per 16 weights, devices, scale 1, use plain 0.165: hull of the mean detection of an offset of 1 0.110, plain sum 0.080, every device from 3.35
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1, one check value per 16 weights, devices, scale 3, use any 0.763: hull of the mean detection of an offset of 1 0.472, plain sum 0.266, every device from 1.56
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1, one check value per 16 weights, devices, scale 3, use plain 0.462: hull of the mean detection of an offset of 1 0.290, plain sum 0.266, every device from 2.00
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1, one check value per 16 weights, exact, scale 1, use any 1.000: hull of the mean detection of an offset of 1 0.614, plain sum 0.609, every device from 1.36
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 10, one check value per 16 weights, devices, scale 1, use any 0.308: hull of the mean detection of an offset of 1 0.236, plain sum 0.113, every device from 2.23
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 10, one check value per 16 weights, devices, scale 1, use plain 0.186: hull of the mean detection of an offset of 1 0.146, plain sum 0.113, every device from 2.87
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 10, one check value per 16 weights, devices, scale 3, use any 0.800: hull of the mean detection of an offset of 1 0.596, plain sum 0.347, every device from 1.38
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 10, one check value per 16 weights, devices, scale 3, use plain 0.481: hull of the mean detection of an offset of 1 0.363, plain sum 0.347, every device from 1.78
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 10, one check value per 16 weights, exact, scale 1, use any 1.000: hull of the mean detection of an offset of 1 0.720, plain sum 0.711, every device from 1.24
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 100, one check value per 16 weights, devices, scale 1, use any 0.353: hull of the mean detection of an offset of 1 0.310, plain sum 0.152, every device from 1.94
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 100, one check value per 16 weights, devices, scale 1, use plain 0.206: hull of the mean detection of an offset of 1 0.185, plain sum 0.152, every device from 2.53
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 100, one check value per 16 weights, devices, scale 3, use any 0.831: hull of the mean detection of an offset of 1 0.699, plain sum 0.422, every device from 1.26
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 100, one check value per 16 weights, devices, scale 3, use plain 0.499: hull of the mean detection of an offset of 1 0.434, plain sum 0.422, every device from 1.63
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 100, one check value per 16 weights, exact, scale 1, use any 1.000: hull of the mean detection of an offset of 1 0.797, plain sum 0.782, every device from 1.15
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1000, one check value per 16 weights, devices, scale 1, use any 0.396: hull of the mean detection of an offset of 1 0.386, plain sum 0.194, every device from 1.73
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1000, one check value per 16 weights, devices, scale 1, use plain 0.226: hull of the mean detection of an offset of 1 0.224, plain sum 0.194, every device from 2.29
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1000, one check value per 16 weights, devices, scale 3, use any 0.855: hull of the mean detection of an offset of 1 0.774, plain sum 0.487, every device from 1.18
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1000, one check value per 16 weights, devices, scale 3, use plain 0.517: hull of the mean detection of an offset of 1 0.500, plain sum 0.487, every device from 1.52
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1000, one check value per 16 weights, exact, scale 1, use any 1.000: hull of the mean detection of an offset of 1 0.849, plain sum 0.830, every device from 1.09
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 10000, one check value per 16 weights, devices, scale 1, use any 0.438: hull of the mean detection of an offset of 1 0.462, plain sum 0.237, every device from 1.58
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 10000, one check value per 16 weights, devices, scale 1, use plain 0.246: hull of the mean detection of an offset of 1 0.263, plain sum 0.237, every device from 2.11
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 10000, one check value per 16 weights, devices, scale 3, use any 0.875: hull of the mean detection of an offset of 1 0.827, plain sum 0.542, every device from 1.12
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 10000, one check value per 16 weights, devices, scale 3, use plain 0.534: hull of the mean detection of an offset of 1 0.561, plain sum 0.542, every device from 1.43
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 10000, one check value per 16 weights, exact, scale 1, use any 1.000: hull of the mean detection of an offset of 1 0.884, plain sum 0.861, every device from 1.05
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 100000, one check value per 16 weights, devices, scale 1, use any 0.477: hull of the mean detection of an offset of 1 0.536, plain sum 0.280, every device from 1.47
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 100000, one check value per 16 weights, devices, scale 1, use plain 0.265: hull of the mean detection of an offset of 1 0.302, plain sum 0.280, every device from 1.97
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 100000, one check value per 16 weights, devices, scale 3, use any 0.891: hull of the mean detection of an offset of 1 0.865, plain sum 0.588, every device from 1.07
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 100000, one check value per 16 weights, devices, scale 3, use plain 0.551: hull of the mean detection of an offset of 1 0.615, plain sum 0.588, every device from 1.37
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 100000, one check value per 16 weights, exact, scale 1, use any 1.000: hull of the mean detection of an offset of 1 0.908, plain sum 0.882, every device from 1.01
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1e+06, one check value per 16 weights, devices, scale 1, use any 0.514: hull of the mean detection of an offset of 1 0.607, plain sum 0.322, every device from 1.38
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1e+06, one check value per 16 weights, devices, scale 1, use plain 0.284: hull of the mean detection of an offset of 1 0.340, plain sum 0.322, every device from 1.85
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1e+06, one check value per 16 weights, devices, scale 3, use any 0.905: hull of the mean detection of an offset of 1 0.893, plain sum 0.627, every device from 1.04
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1e+06, one check value per 16 weights, devices, scale 3, use plain 0.567: hull of the mean detection of an offset of 1 0.663, plain sum 0.627, every device from 1.31
+[2026-12-27 21:09:18 JST] INFO hermes1, t/t0 1e+06, one check value per 16 weights, exact, scale 1, use any 1.000: hull of the mean detection of an offset of 1 0.926, plain sum 0.897, every device from 0.99
+[2026-12-27 21:09:18 JST] INFO R0: smallest deviation of the plain sum against E10, largest relative difference 2.2e-16: PASS
+[2026-12-27 21:09:18 JST] INFO R1: 200 random codes: identity within 3.1e-14, budget used at most 1.000000 of the check values, single weight at most 1.000000: PASS
+[2026-12-27 21:09:18 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-27 21:09:18 JST] INFO E10.2 run 20261227_2053 finished (969 s)

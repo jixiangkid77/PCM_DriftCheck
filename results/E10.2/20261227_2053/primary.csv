@@ -1,0 +1,5 @@
+claim,quantity,value,at,holds
+P1,"one exact check value per 16 weights, offset of 1: bound of the mean detection of any code minus the plain sum, largest over models and ages",0.03192881000388548,hermes1_gmin0 1000000.0 exact 1.0,True
+P2,"mean detection of a tested code minus its bound, largest over codes, models, ages and check values",-0.00010508534641318068,both_32 pcmlike 10000000.0 exact 1.0,True
+P3,"mean detection of a tested code minus that of the plain sum with the same check values, largest",0.05794847550077875,sign_128 hermes1_gmin0 1000000.0 devices 1.0,True
+reported,"mean detection of a tested code minus the hull at the use of the plain sum, largest",-0.00041524432819251,sign_128 hermes2 1000000.0 devices 1.0,

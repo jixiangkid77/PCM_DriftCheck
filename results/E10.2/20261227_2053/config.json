@@ -1,0 +1,185 @@
+{
+  "config": {
+    "seed_base": 20261340,
+    "n_arrays": 50,
+    "alpha": 0.01,
+    "target": 0.9,
+    "redundancy": [
+      0.03125,
+      0.0625,
+      0.125,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "offsets": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "code_offset": 1.0,
+    "sampled_codes": [
+      "sum_16",
+      "subset_4",
+      "linear_16",
+      "two_32",
+      "sign_128"
+    ],
+    "sampled_kind": [
+      "devices",
+      3.0
+    ],
+    "n_sampled": 4000,
+    "n_random_codes": 200,
+    "n_gain": 1200,
+    "n_weight": 400
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E10.2",
+    "resume": null
+  },
+  "generated_jst": "2026-12-27 20:53:09 JST",
+  "runstamp": "20261227_2053",
+  "plan": {
+    "e10_2": {
+      "seed_base": 20261340,
+      "n_arrays": 50,
+      "alpha": 0.01,
+      "target": 0.9,
+      "redundancy": [
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "offsets": [
+        0.25,
+        0.5,
+        1.0
+      ],
+      "code_offset": 1.0,
+      "sampled_codes": [
+        "sum_16",
+        "subset_4",
+        "linear_16",
+        "two_32",
+        "sign_128"
+      ],
+      "sampled_kind": [
+        "devices",
+        3.0
+      ],
+      "n_sampled": 4000,
+      "n_random_codes": 200,
+      "n_gain": 1200,
+      "n_weight": 400
+    },
+    "codes": [
+      [
+        "sum_16",
+        "column",
+        16,
+        1,
+        "one"
+      ],
+      [
+        "subset_8",
+        "column",
+        16,
+        1,
+        "first_8"
+      ],
+      [
+        "subset_4",
+        "column",
+        16,
+        1,
+        "first_4"
+      ],
+      [
+        "subset_2",
+        "column",
+        16,
+        1,
+        "first_2"
+      ],
+      [
+        "subset_1",
+        "column",
+        16,
+        1,
+        "first_1"
+      ],
+      [
+        "linear_16",
+        "column",
+        16,
+        1,
+        "linear"
+      ],
+      [
+        "two_32",
+        "column",
+        32,
+        2,
+        "one_and_linear"
+      ],
+      [
+        "sign_128",
+        "column",
+        128,
+        8,
+        "walsh"
+      ],
+      [
+        "random_128",
+        "column",
+        128,
+        8,
+        "normal"
+      ],
+      [
+        "row_16",
+        "row",
+        16,
+        1,
+        "one"
+      ],
+      [
+        "both_32",
+        "both",
+        32,
+        1,
+        "one"
+      ]
+    ],
+    "kinds": [
+      [
+        "devices",
+        1.0
+      ],
+      [
+        "devices",
+        3.0
+      ],
+      [
+        "exact",
+        1.0
+      ]
+    ],
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E10.2/E10_2_linear_codes.py": "9b2978bae1329d0b622f73caa7c40bb7dbb883aba0003ecbf3e6d9b81be27f09",
+    "experiments/E10.2/E10_2_config.py": "7baeda181ac2f041ef31a6594c3bae46583e6e327de445a4f62d01257fbf9f13",
+    "experiments/E10.2/E10_2_protocol.md": "816f5194d1ee4ca9439629ae60104bcdbb58714092401af47f7ea22409b1fd16",
+    "experiments/E10.2/independent/e102_check.py": "603854cb59dd2c376c7fd9b2d2a0454a817c67bf24d5df909471cbc5f3cba567",
+    "experiments/E10/E10_detection_bound.py": "46db35555e0e195032b35cd46919f28e821e7490cff51cf00cd825ff6d9ede59",
+    "experiments/E10/E10_config.py": "57934ba474881d461837f1f8f265e619bc6b3039b4a01d5b9630b8c335736256",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936"
+  }
+}

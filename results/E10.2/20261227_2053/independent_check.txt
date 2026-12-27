@@ -1,0 +1,48 @@
+A hashed inputs of config.json equal the files or a version of them in the history                                          7 values, 0 differ  PASS
+A plan: seed, arrays, draws, random codes                                                                                   4 values, 0 differ  PASS
+A plan: level, redundancies, offsets, sampled codes, points of the hull; codes and check values                            11 values, 0 differ  PASS
+A bound.csv: one row of every combination of the protocol                                                                 870 values, 0 differ  PASS
+A stuck.csv: one row of every combination of the protocol                                                                 145 values, 0 differ  PASS
+A codes.csv: one row of every combination of the protocol                                                                 477 values, 0 differ  PASS
+A sampled.csv: one row of every combination of the protocol                                                                10 values, 0 differ  PASS
+B codes.csv: used                                                                                                         477 values, largest difference 5.6e-07 (allowed 1.0e-05) PASS
+B codes.csv: mean_detection                                                                                               477 values, largest difference 1.0e-06 (allowed 1.0e-05) PASS
+B codes.csv: standard_error                                                                                               477 values, largest difference 2.1e-06 (allowed 1.0e-05) PASS
+B codes.csv: weakest_line                                                                                                 477 values, largest difference 1.1e-06 (allowed 1.0e-05) PASS
+B codes.csv: strongest_line                                                                                               477 values, largest difference 1.0e-06 (allowed 1.0e-05) PASS
+B codes.csv: weakest_weight                                                                                               477 values, largest difference 6.7e-07 (allowed 1.0e-05) PASS
+B codes.csv: mean_detection_0.25                                                                                          477 values, largest difference 8.3e-07 (allowed 1.0e-05) PASS
+B codes.csv: mean_detection_0.5                                                                                           477 values, largest difference 1.1e-06 (allowed 1.0e-05) PASS
+B codes.csv: dmin_mean                                                                                                    477 values, largest difference 4.4e-07 (allowed 1.0e-05) PASS
+B stuck.csv: high device stuck low, mean offset                                                                           145 values, largest difference 1.5e-09 (allowed 1.0e-05) PASS
+B stuck.csv: high device stuck low                                                                                        145 values, largest difference 2.0e-06 (allowed 1.0e-05) PASS
+B stuck.csv: high device stuck high, mean offset                                                                          145 values, largest difference 9.9e-10 (allowed 1.0e-05) PASS
+B stuck.csv: high device stuck high                                                                                       145 values, largest difference 2.3e-06 (allowed 1.0e-05) PASS
+B stuck.csv: low device stuck low, mean offset                                                                            145 values, largest difference 5.1e-06 (allowed 1.0e-05) PASS
+B stuck.csv: low device stuck low                                                                                         145 values, largest difference 4.2e-07 (allowed 1.0e-05) PASS
+B stuck.csv: low device stuck high, mean offset                                                                           145 values, largest difference 5.1e-08 (allowed 1.0e-05) PASS
+B stuck.csv: low device stuck high                                                                                        145 values, largest difference 1.8e-06 (allowed 1.0e-05) PASS
+B bound.csv: pair_variance                                                                                                870 values, largest difference 3.4e-07 (allowed 1.0e-05) PASS
+B bound.csv: used                                                                                                         870 values, largest difference 2.4e-06 (allowed 1.0e-05) PASS
+B bound.csv: dmin_every                                                                                                   870 values, largest difference 1.4e-06 (allowed 1.0e-05) PASS
+B bound.csv: dmin_mean                                                                                                    870 values, largest difference 1.4e-06 (allowed 1.0e-05) PASS
+B bound.csv: mean_detection_0.25                                                                                          870 values, largest difference 2.7e-06 (allowed 1.0e-05) PASS
+B bound.csv: mean_detection_0.5                                                                                           870 values, largest difference 2.6e-06 (allowed 1.0e-05) PASS
+B bound.csv: mean_detection_1                                                                                             870 values, largest difference 2.6e-06 (allowed 1.0e-05) PASS
+B codes.csv: flag of an offset that is never reached                                                                      477 values, 0 differ  PASS
+B R0: offset for 90 % of the plain sum on the 50 arrays of E10, rebuilt here, against E10                                  29 values, largest difference 3.5e-07 (allowed 1.0e-06) PASS
+B R0: the same offset in codes.csv against E10                                                                             29 values, largest difference 2.8e-16 (allowed 1.0e-06) PASS
+B primary.csv: three claims and a value that is reported                                                                    4 values, 0 differ  PASS
+B primary.csv: largest difference of every row                                                                              4 values, largest difference 1.8e-08 (allowed 1.0e-05) PASS
+B primary.csv: where, and what holds                                                                                        8 values, 0 differ  PASS
+  sampled false alarms: standard error of a difference 8.4e-05 to 9.7e-05, from the counts alone it would be 1.2e-05 or more
+C sampled.csv: false alarms, in standard errors of a difference                                                            10 values, largest difference 1.6e+00 (allowed 4.5e+00) PASS
+  sampled detection of an offset of 1: standard error of a difference 2.8e-05 to 2.2e-04, from the counts alone it would be 4.0e-05 or more
+C sampled.csv: detection of an offset of 1, in standard errors of a difference                                             10 values, largest difference 2.3e+00 (allowed 4.5e+00) PASS
+C sampled.csv: normal value of the detection                                                                               10 values, largest difference 1.6e-07 (allowed 1.0e-05) PASS
+C sampled.csv: share of the weights, number of draws, alarms are whole numbers                                             40 values, 0 differ  PASS
+D random codes: what the check values share out is q less the trace; x_j from two factors; x from y                         3 values, largest difference 4.3e-12 (allowed 1.0e-08) PASS
+D random codes: never more than q, 1 for a weight, and what the plain sums over separate groups reach                       2 values, largest difference 2.1e-14 (allowed 1.0e-08) PASS
+  optimised codes: 23 of 27 find more than the plain sum, by up to 0.089; closest to the bound -0.0016 (detection 0.9979, bound 0.9995, standard error 2.8e-05)
+D optimised codes, one, two and four check values per 32 weights: mean detection above the bound, less three errors        27 values, largest difference 0.0e+00 (allowed 1.0e-09) PASS
+R3 independent check: PASS (299 s)
