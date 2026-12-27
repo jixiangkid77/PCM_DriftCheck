@@ -1,0 +1,9 @@
+start: 4485270508895e596dbfbc00132c3fc479da57cd15822b8de0a6cba707f6345f
+vit: seed 20261361, 5 epochs, batch 128, AdamW, learning rate 0.0001 (classifier 0.001), cosine schedule, warm-up 200 steps, weight decay 0.05, label smoothing 0.1, gradient norm at most 1, random crop with padding 4 and horizontal flip
+epoch 1: train loss 2.1958, test accuracy 0.7956
+epoch 2: train loss 1.3342, test accuracy 0.8341
+epoch 3: train loss 1.1623, test accuracy 0.8512
+epoch 4: train loss 1.0501, test accuracy 0.8626
+epoch 5: train loss 0.9959, test accuracy 0.8664
+largest max|W| / std over the matrices: 39.7355
+test accuracy (10000 images): 0.8664

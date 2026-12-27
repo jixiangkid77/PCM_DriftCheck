@@ -1,0 +1,26 @@
+start: weights_vit.npz 77d9d7518585efd3a83b42990e7021e5af9af566192241201dcbb41bf5c49dca, test accuracy 0.8664
+with converters at the inputs: test accuracy 0.7050
+after the first clipping at 2.5 standard deviations: test accuracy 0.5082
+vit_hwa: seed 20261362, 20 epochs, batch 128, AdamW, learning rate 0.0002 (classifier 0.0002), cosine schedule, warm-up 200 steps, weight decay 0.05, label smoothing 0.1, gradient norm at most 1, random crop with padding 4 and horizontal flip; forward noise 0.09 x max|W| per matrix, clipping at 2.5 standard deviations after every update
+epoch 1: train loss 2.2881, test accuracy 0.7374, with weight noise 0.6418 (2000 images, three draws)
+epoch 2: train loss 1.7511, test accuracy 0.7666, with weight noise 0.6927 (2000 images, three draws)
+epoch 3: train loss 1.6186, test accuracy 0.7850, with weight noise 0.7190 (2000 images, three draws)
+epoch 4: train loss 1.5214, test accuracy 0.7928, with weight noise 0.7363 (2000 images, three draws)
+epoch 5: train loss 1.4463, test accuracy 0.8015, with weight noise 0.7473 (2000 images, three draws)
+epoch 6: train loss 1.3829, test accuracy 0.8103, with weight noise 0.7575 (2000 images, three draws)
+epoch 7: train loss 1.3274, test accuracy 0.8177, with weight noise 0.7672 (2000 images, three draws)
+epoch 8: train loss 1.2783, test accuracy 0.8133, with weight noise 0.7738 (2000 images, three draws)
+epoch 9: train loss 1.2313, test accuracy 0.8257, with weight noise 0.7880 (2000 images, three draws)
+epoch 10: train loss 1.1837, test accuracy 0.8295, with weight noise 0.7867 (2000 images, three draws)
+epoch 11: train loss 1.1467, test accuracy 0.8331, with weight noise 0.7857 (2000 images, three draws)
+epoch 12: train loss 1.1138, test accuracy 0.8377, with weight noise 0.7948 (2000 images, three draws)
+epoch 13: train loss 1.0823, test accuracy 0.8417, with weight noise 0.8002 (2000 images, three draws)
+epoch 14: train loss 1.0587, test accuracy 0.8468, with weight noise 0.8045 (2000 images, three draws)
+epoch 15: train loss 1.0412, test accuracy 0.8480, with weight noise 0.8085 (2000 images, three draws)
+epoch 16: train loss 1.0210, test accuracy 0.8488, with weight noise 0.8068 (2000 images, three draws)
+epoch 17: train loss 1.0079, test accuracy 0.8500, with weight noise 0.8085 (2000 images, three draws)
+epoch 18: train loss 0.9996, test accuracy 0.8521, with weight noise 0.8090 (2000 images, three draws)
+epoch 19: train loss 0.9958, test accuracy 0.8524, with weight noise 0.8100 (2000 images, three draws)
+epoch 20: train loss 0.9940, test accuracy 0.8528, with weight noise 0.8082 (2000 images, three draws)
+largest max|W| / std over the matrices: 2.5000
+test accuracy (10000 images): 0.8528
