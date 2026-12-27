@@ -1,0 +1,19 @@
+[2026-12-27 20:53:14 JST] INFO E9.5 run 20261227_2053 starting (smoke=False, 4 device models, 500 arrays, 12 bit widths)
+[2026-12-27 20:53:34 JST] INFO R0: limits of t0 of E9 from the calibration arrays, largest relative difference 0.0e+00: PASS
+[2026-12-27 20:53:55 JST] INFO calibration done, 41 s; range of the outputs 36.6 36.6 36.5 38.7
+[2026-12-27 20:57:10 JST] INFO hermes1 done, 236 s
+[2026-12-27 21:00:20 JST] INFO hermes2 done, 426 s
+[2026-12-27 21:03:53 JST] INFO pcmlike done, 639 s
+[2026-12-27 21:07:06 JST] INFO hermes1_gmin0 done, 832 s
+[2026-12-27 21:07:06 JST] INFO P1: smallest lower end of the false-alarm rate at 6, 8 and 10 bits over models, readouts, treatments and ages: +0.2525 (pcmlike direct per_time 10000000.0 6 bits), holds: True
+[2026-12-27 21:07:06 JST] INFO P2a: largest difference between the measured rate and the mean of min(|r| / q, 1) at 6, 8 and 10 bits: +0.0019 (hermes1_gmin0 direct per_time 1000000.0 6 bits), holds: True
+[2026-12-27 21:07:06 JST] INFO P2b: largest difference between the measured rate and the law of a normal residual at 6, 8 and 10 bits, direct readout: -0.0047 (pcmlike direct per_time 10000.0 8 bits), holds: True
+[2026-12-27 21:07:06 JST] INFO reported: the same, ratio readout: -0.0213 (hermes1 ratio per_inference 1000000.0 6 bits)
+[2026-12-27 21:07:06 JST] INFO P3a: largest bit width with at most 1 % false alarms (upper end) over models, readouts, treatments and ages: +4.0000 (pcmlike direct per_time 1000000.0 4 bits), holds: True
+[2026-12-27 21:07:06 JST] INFO P3b: largest excess detection of an open checksum column by exact equality at these widths: +0.0008 (hermes1_gmin0 ratio 10.0 3 bits), holds: True
+[2026-12-27 21:07:06 JST] INFO P3c: smallest lower end of the excess detection of the limit with the same false alarms minus that of equality at these widths, open checksum column: +0.0000 (hermes1 ratio 100000.0 1 bits), holds: True
+[2026-12-27 21:07:06 JST] INFO P4: open checksum column, windows of 100 at 1 % false reports at every age: sum of squares minus count of unequal codes at 8 and 10 bits, smallest lower end, hermes1: +0.0762 (hermes1 ratio 1000000.0 10 bits), holds: True
+[2026-12-27 21:07:06 JST] INFO R0: false alarms of the band of E9 on the same arrays, 58 rates, largest difference 3.5e-18: PASS
+[2026-12-27 21:07:06 JST] INFO R1: a limit with the same false alarms, largest difference of the rates 1.9e-05: PASS
+[2026-12-27 21:07:06 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-27 21:07:06 JST] INFO E9.5 run 20261227_2053 finished (832 s)

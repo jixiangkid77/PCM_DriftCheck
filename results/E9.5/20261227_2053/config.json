@@ -1,0 +1,148 @@
+{
+  "config": {
+    "e9_run": "results/E9/20261220_0518",
+    "m": 16,
+    "c": 1,
+    "bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bits_main": [
+      6,
+      8,
+      10
+    ],
+    "n_cal": 500,
+    "n_eval": 500,
+    "budget": 0.01,
+    "window": 100,
+    "bins": 6000,
+    "bin_top": 12.0,
+    "seed_base": 20261350,
+    "n_boot": 2000,
+    "level": 0.95,
+    "workers": 2
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E9.5",
+    "resume": null
+  },
+  "generated_jst": "2026-12-27 20:53:14 JST",
+  "runstamp": "20261227_2053",
+  "plan": {
+    "e9_5": {
+      "e9_run": "results/E9/20261220_0518",
+      "m": 16,
+      "c": 1,
+      "bits": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "bits_main": [
+        6,
+        8,
+        10
+      ],
+      "n_cal": 500,
+      "n_eval": 500,
+      "budget": 0.01,
+      "window": 100,
+      "bins": 6000,
+      "bin_top": 12.0,
+      "seed_base": 20261350,
+      "n_boot": 2000,
+      "level": 0.95,
+      "workers": 2
+    },
+    "models": [
+      [
+        "hermes1",
+        "hermes1",
+        0.05
+      ],
+      [
+        "hermes2",
+        "hermes2",
+        0.05
+      ],
+      [
+        "pcmlike",
+        "pcmlike",
+        0.05
+      ],
+      [
+        "hermes1_gmin0",
+        "hermes1",
+        0.0
+      ]
+    ],
+    "readouts": [
+      "direct",
+      "ratio"
+    ],
+    "treatments": [
+      "per_time",
+      "per_inference",
+      "converted"
+    ],
+    "faults": [
+      [
+        "data_column_open",
+        "data",
+        null
+      ],
+      [
+        "checksum_column_open",
+        "checksum",
+        null
+      ],
+      [
+        "data_offset_1",
+        "data",
+        1.0
+      ],
+      [
+        "checksum_offset_0.3",
+        "checksum",
+        0.3
+      ],
+      [
+        "checksum_offset_1",
+        "checksum",
+        1.0
+      ]
+    ],
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E9.5/E9_5_exact_equality.py": "07f810b477dbd7d199530b93fcf94e4006ab5d590921a946acd0da6be1807d6a",
+    "experiments/E9.5/E9_5_config.py": "7686c7bcf0ce602776161104ec0b2f34c3f42eddc062cef7d9acb506c46deae8",
+    "experiments/E9.5/E9_5_protocol.md": "3a294e1a14775e8906eaebc1aeab2ce2c3cdfca0753053134a141a8c0912e40f",
+    "experiments/E9.5/independent/e95_check.py": "def26325d49e3f42ab55bbb634fb410e91c8f8c8bb99ef81e348ecc0acf620b8",
+    "experiments/E9/E9_measured_statistics.py": "62cf6f7dc047f3b3d4d5305005aa6b283d769d9c107669e0a530e98b563d0bc0",
+    "experiments/E9/E9_config.py": "e2c57350b6831734d10549d33a999fa0ece497261fb31278935b94b00e2bfd5c",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936"
+  }
+}

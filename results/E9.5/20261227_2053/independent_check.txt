@@ -1,0 +1,127 @@
+A hashed inputs of config.json equal the files or a version of them in the history                                    7 values, 0 differ, largest difference 0 PASS
+A plan: seed, arrays, replicates                                                                                      4 values, 0 differ, largest difference 0 PASS
+A plan: run of E9, group, bits, budget, windows, histogram; models, readouts, treatments, faults                     14 values, 0 differ, largest difference 0 PASS
+A records: names and shapes                                                                                          56 values, 0 differ, largest difference 0 PASS
+A steps.csv: one row of every combination of the protocol                                                            48 values, 0 differ, largest difference 0 PASS
+A rates.csv: one row of every combination of the protocol                                                          2184 values, 0 differ, largest difference 0 PASS
+A law.csv: one row of every combination of the protocol                                                            1392 values, 0 differ, largest difference 0 PASS
+A detection.csv: one row of every combination of the protocol                                                      3480 values, 0 differ, largest difference 0 PASS
+A windows.csv: one row of every combination of the protocol                                                        1566 values, 0 differ, largest difference 0 PASS
+A window_pairs.csv: one row of every combination of the protocol                                                   3480 values, 0 differ, largest difference 0 PASS
+A primary.csv: one row of every combination of the protocol                                                           8 values, 0 differ, largest difference 0 PASS
+  calibration of hermes1: 4 s
+  calibration of hermes2: 8 s
+  calibration of pcmlike: 12 s
+  calibration of hermes1_gmin0: 16 s
+B steps.csv, every calibration array: range                                                                          48 values, largest difference 0.0e+00 (allowed 1.0e-10) PASS
+B steps.csv, every calibration array: step                                                                           48 values, largest difference 0.0e+00 (allowed 1.0e-10) PASS
+B steps.csv, every calibration array: step_over_spread_t0                                                            48 values, largest difference 0.0e+00 (allowed 1.0e-10) PASS
+B steps.csv, every calibration array: step_over_output                                                               48 values, largest difference 3.6e-15 (allowed 1.0e-10) PASS
+B steps.csv, every calibration array: count_limit less count_share                                                   48 values, largest difference 1.3e-16 (allowed 1.0e-10) PASS
+B steps.csv, every calibration array: square_limit                                                                   48 values, largest difference 6.2e-16 (allowed 1.0e-10) PASS
+B steps.csv: the limit of the count is a whole number, the share lies between 0 and 1                                96 values, 0 differ, largest difference 0 PASS
+B R0: limit of t0 from the calibration arrays against theta0 of E9                                                    4 values, largest difference 1.4e-15 (allowed 1.0e-10) PASS
+B hermes1: limits with the same false alarms, from the histogram                                                    168 values, largest difference 2.2e-16 (allowed 1.0e-10) PASS
+B hermes1, 500 arrays: alarms of exact equality (alarms)                                                         252000 values, 0 differ, largest difference 0 PASS
+B hermes1, 500 arrays: devices without errors (ideal)                                                             12000 values, 0 differ, largest difference 0 PASS
+B hermes1, 500 arrays: alarms of group 0, healthy and with faults (found)                                        504000 values, 0 differ, largest difference 0 PASS
+B hermes1, 500 arrays: windows by their count (wcount)                                                          8484000 values, 0 differ, largest difference 0 PASS
+B hermes1, 500 arrays: the same with faults (wfound)                                                           42420000 values, 0 differ, largest difference 0 PASS
+B hermes1, 500 arrays: group 0 above the limit with the same false alarms (sharp)                                504000 values, 0 differ, largest difference 0 PASS
+B hermes1, 500 arrays: every group above it (sharp_all)                                                           84000 values, 0 differ, largest difference 0 PASS
+B hermes1, 500 arrays: above the band of E9 (band)                                                                14000 values, 0 differ, largest difference 0 PASS
+B hermes1, 500 arrays: sums of the residual (soft)                                                                  500 values, largest difference 1.4e-14 (allowed 1.0e-11) PASS
+B hermes1, 500 arrays: sums of the residual (magnitude)                                                             500 values, largest difference 4.4e-16 (allowed 1.0e-11) PASS
+B hermes1, 500 arrays: sums of the residual (wsquare)                                                               500 values, largest difference 6.0e-08 (allowed 1.2e-07) PASS
+B hermes1, 500 arrays: sums of the residual (wsquare_f)                                                             500 values, largest difference 6.0e-08 (allowed 1.2e-07) PASS
+B hermes1: histogram of |r| (hist)                                                                               168028 values, 0 differ, largest difference 0 PASS
+B hermes1 R0: above the band, those of E9                                                                          7000 values, 0 differ, largest difference 0 PASS
+B hermes1 R0: false alarms of the band, table of E9                                                                  14 values, largest difference 2.2e-16 (allowed 1.0e-10) PASS
+  arrays of hermes1: 123 s
+B hermes2: limits with the same false alarms, from the histogram                                                    168 values, largest difference 2.1e-16 (allowed 1.0e-10) PASS
+B hermes2, 500 arrays: alarms of exact equality (alarms)                                                         252000 values, 0 differ, largest difference 0 PASS
+B hermes2, 500 arrays: devices without errors (ideal)                                                             12000 values, 0 differ, largest difference 0 PASS
+B hermes2, 500 arrays: alarms of group 0, healthy and with faults (found)                                        504000 values, 0 differ, largest difference 0 PASS
+B hermes2, 500 arrays: windows by their count (wcount)                                                          8484000 values, 0 differ, largest difference 0 PASS
+B hermes2, 500 arrays: the same with faults (wfound)                                                           42420000 values, 0 differ, largest difference 0 PASS
+B hermes2, 500 arrays: group 0 above the limit with the same false alarms (sharp)                                504000 values, 0 differ, largest difference 0 PASS
+B hermes2, 500 arrays: every group above it (sharp_all)                                                           84000 values, 0 differ, largest difference 0 PASS
+B hermes2, 500 arrays: above the band of E9 (band)                                                                14000 values, 0 differ, largest difference 0 PASS
+B hermes2, 500 arrays: sums of the residual (soft)                                                                  500 values, largest difference 1.4e-14 (allowed 1.0e-11) PASS
+B hermes2, 500 arrays: sums of the residual (magnitude)                                                             500 values, largest difference 4.4e-16 (allowed 1.0e-11) PASS
+B hermes2, 500 arrays: sums of the residual (wsquare)                                                               500 values, largest difference 6.0e-08 (allowed 1.2e-07) PASS
+B hermes2, 500 arrays: sums of the residual (wsquare_f)                                                             500 values, largest difference 6.0e-08 (allowed 1.2e-07) PASS
+B hermes2: histogram of |r| (hist)                                                                               168028 values, 0 differ, largest difference 0 PASS
+B hermes2 R0: above the band, those of E9                                                                          7000 values, 0 differ, largest difference 0 PASS
+B hermes2 R0: false alarms of the band, table of E9                                                                  14 values, largest difference 1.7e-16 (allowed 1.0e-10) PASS
+  arrays of hermes2: 232 s
+B pcmlike: limits with the same false alarms, from the histogram                                                    192 values, largest difference 2.2e-16 (allowed 1.0e-10) PASS
+B pcmlike, 500 arrays: alarms of exact equality (alarms)                                                         288000 values, 0 differ, largest difference 0 PASS
+B pcmlike, 500 arrays: devices without errors (ideal)                                                             12000 values, 0 differ, largest difference 0 PASS
+B pcmlike, 500 arrays: alarms of group 0, healthy and with faults (found)                                        576000 values, 0 differ, largest difference 0 PASS
+B pcmlike, 500 arrays: windows by their count (wcount)                                                          9696000 values, 0 differ, largest difference 0 PASS
+B pcmlike, 500 arrays: the same with faults (wfound)                                                           48480000 values, 0 differ, largest difference 0 PASS
+B pcmlike, 500 arrays: group 0 above the limit with the same false alarms (sharp)                                576000 values, 0 differ, largest difference 0 PASS
+B pcmlike, 500 arrays: every group above it (sharp_all)                                                           96000 values, 0 differ, largest difference 0 PASS
+B pcmlike, 500 arrays: above the band of E9 (band)                                                                16000 values, 0 differ, largest difference 0 PASS
+B pcmlike, 500 arrays: sums of the residual (soft)                                                                  500 values, largest difference 1.8e-14 (allowed 1.0e-11) PASS
+B pcmlike, 500 arrays: sums of the residual (magnitude)                                                             500 values, largest difference 4.4e-16 (allowed 1.0e-11) PASS
+B pcmlike, 500 arrays: sums of the residual (wsquare)                                                               500 values, largest difference 6.0e-08 (allowed 1.2e-07) PASS
+B pcmlike, 500 arrays: sums of the residual (wsquare_f)                                                             500 values, largest difference 6.0e-08 (allowed 1.2e-07) PASS
+B pcmlike: histogram of |r| (hist)                                                                               192032 values, 0 differ, largest difference 0 PASS
+B pcmlike R0: above the band, those of E9                                                                          8000 values, 0 differ, largest difference 0 PASS
+B pcmlike R0: false alarms of the band, table of E9                                                                  16 values, largest difference 1.5e-16 (allowed 1.0e-10) PASS
+  arrays of pcmlike: 351 s
+B hermes1_gmin0: limits with the same false alarms, from the histogram                                              168 values, largest difference 2.2e-16 (allowed 1.0e-10) PASS
+B hermes1_gmin0, 500 arrays: alarms of exact equality (alarms)                                                   252000 values, 0 differ, largest difference 0 PASS
+B hermes1_gmin0, 500 arrays: devices without errors (ideal)                                                       12000 values, 0 differ, largest difference 0 PASS
+B hermes1_gmin0, 500 arrays: alarms of group 0, healthy and with faults (found)                                  504000 values, 0 differ, largest difference 0 PASS
+B hermes1_gmin0, 500 arrays: windows by their count (wcount)                                                    8484000 values, 0 differ, largest difference 0 PASS
+B hermes1_gmin0, 500 arrays: the same with faults (wfound)                                                     42420000 values, 0 differ, largest difference 0 PASS
+B hermes1_gmin0, 500 arrays: group 0 above the limit with the same false alarms (sharp)                          504000 values, 0 differ, largest difference 0 PASS
+B hermes1_gmin0, 500 arrays: every group above it (sharp_all)                                                     84000 values, 0 differ, largest difference 0 PASS
+B hermes1_gmin0, 500 arrays: above the band of E9 (band)                                                          14000 values, 0 differ, largest difference 0 PASS
+B hermes1_gmin0, 500 arrays: sums of the residual (soft)                                                            500 values, largest difference 1.4e-14 (allowed 1.0e-11) PASS
+B hermes1_gmin0, 500 arrays: sums of the residual (magnitude)                                                       500 values, largest difference 5.3e-16 (allowed 1.0e-11) PASS
+B hermes1_gmin0, 500 arrays: sums of the residual (wsquare)                                                         500 values, largest difference 6.0e-08 (allowed 1.2e-07) PASS
+B hermes1_gmin0, 500 arrays: sums of the residual (wsquare_f)                                                       500 values, largest difference 6.0e-08 (allowed 1.2e-07) PASS
+B hermes1_gmin0: histogram of |r| (hist)                                                                         168028 values, 0 differ, largest difference 0 PASS
+B hermes1_gmin0 R0: above the band, those of E9                                                                    7000 values, 0 differ, largest difference 0 PASS
+B hermes1_gmin0 R0: false alarms of the band, table of E9                                                            14 values, largest difference 1.8e-16 (allowed 1.0e-10) PASS
+  arrays of hermes1_gmin0: 459 s
+C rates.csv: false_alarms                                                                                          2184 values, largest difference 2.1e-15 (allowed 1.0e-10) PASS
+C rates.csv: lo                                                                                                    2184 values, largest difference 1.2e-15 (allowed 1.0e-10) PASS
+C rates.csv: hi                                                                                                    2184 values, largest difference 1.0e-15 (allowed 1.0e-10) PASS
+C law.csv: step_over_spread                                                                                        1392 values, largest difference 0.0e+00 (allowed 1.0e-09) PASS
+C law.csv: measured                                                                                                1392 values, largest difference 1.5e-15 (allowed 1.0e-09) PASS
+C law.csv: law_normal                                                                                              1392 values, largest difference 2.5e-15 (allowed 1.0e-09) PASS
+C law.csv: law_residuals                                                                                           1392 values, largest difference 2.1e-15 (allowed 1.0e-09) PASS
+C law.csv: first_order                                                                                             1392 values, largest difference 0.0e+00 (allowed 1.0e-09) PASS
+C law.csv: bits_for_budget                                                                                         1392 values, largest difference 7.5e-15 (allowed 1.0e-09) PASS
+C detection.csv: false_alarms                                                                                      3480 values, largest difference 1.1e-15 (allowed 1.0e-10) PASS
+C detection.csv: limit_same_rate                                                                                   3480 values, largest difference 2.2e-16 (allowed 1.0e-10) PASS
+C detection.csv: false_alarms_limit                                                                                3480 values, largest difference 0.0e+00 (allowed 1.0e-10) PASS
+C detection.csv: detection                                                                                         3480 values, largest difference 1.8e-15 (allowed 1.0e-10) PASS
+C detection.csv: detection_limit                                                                                   3480 values, largest difference 1.5e-15 (allowed 1.0e-10) PASS
+C detection.csv: excess                                                                                            3480 values, largest difference 1.0e-12 (allowed 1.0e-10) PASS
+C detection.csv: excess_limit                                                                                      3480 values, largest difference 1.2e-12 (allowed 1.0e-10) PASS
+C detection.csv: limit_minus_equality                                                                              3480 values, largest difference 1.9e-12 (allowed 1.0e-10) PASS
+C detection.csv: lo                                                                                                3480 values, largest difference 1.7e-12 (allowed 1.0e-10) PASS
+C detection.csv: hi                                                                                                3480 values, largest difference 1.5e-12 (allowed 1.0e-10) PASS
+C windows.csv: false_reports                                                                                       1566 values, largest difference 6.6e-15 (allowed 1.0e-10) PASS
+C windows.csv: lo                                                                                                  1566 values, largest difference 2.4e-15 (allowed 1.0e-10) PASS
+C windows.csv: hi                                                                                                  1566 values, largest difference 2.7e-15 (allowed 1.0e-10) PASS
+C windows.csv: data_column_open                                                                                    1566 values, largest difference 1.0e-15 (allowed 1.0e-10) PASS
+C windows.csv: checksum_column_open                                                                                1566 values, largest difference 2.2e-15 (allowed 1.0e-10) PASS
+C windows.csv: data_offset_1                                                                                       1566 values, largest difference 8.2e-16 (allowed 1.0e-10) PASS
+C windows.csv: checksum_offset_0.3                                                                                 1566 values, largest difference 1.5e-15 (allowed 1.0e-10) PASS
+C windows.csv: checksum_offset_1                                                                                   1566 values, largest difference 1.7e-15 (allowed 1.0e-10) PASS
+C window_pairs.csv: sum_of_squares                                                                                 3480 values, largest difference 1.0e-15 (allowed 1.0e-10) PASS
+C window_pairs.csv: count                                                                                          3480 values, largest difference 9.7e-15 (allowed 1.0e-10) PASS
+C window_pairs.csv: difference                                                                                     3480 values, largest difference 5.3e-14 (allowed 1.0e-10) PASS
+C window_pairs.csv: lo                                                                                             3480 values, largest difference 3.1e-14 (allowed 1.0e-10) PASS
+C window_pairs.csv: hi                                                                                             3480 values, largest difference 1.6e-14 (allowed 1.0e-10) PASS
+C R1: a limit with the same false alarms reports the same share at 6, 8 and 10 bits                                 174 values, largest difference 1.9e-05 (allowed 2.0e-04) PASS
+C primary.csv: values                                                                                                 8 values, largest difference 3.2e-13 (allowed 1.0e-10) PASS
+C primary.csv: where, and what holds                                                                                 16 values, 0 differ, largest difference 0 PASS
+R3 independent check: PASS (462 s)

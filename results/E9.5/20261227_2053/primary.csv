@@ -1,0 +1,9 @@
+claim,quantity,value,at,holds
+P1,"smallest lower end of the false-alarm rate at 6, 8 and 10 bits over models, readouts, treatments and ages",0.25250925,pcmlike direct per_time 10000000.0 6 bits,True
+P2a,"largest difference between the measured rate and the mean of min(|r| / q, 1) at 6, 8 and 10 bits",0.0019108891887020807,hermes1_gmin0 direct per_time 1000000.0 6 bits,True
+P2b,"largest difference between the measured rate and the law of a normal residual at 6, 8 and 10 bits, direct readout",-0.0047136877439666325,pcmlike direct per_time 10000.0 8 bits,True
+reported,"the same, ratio readout",-0.021250205035130754,hermes1 ratio per_inference 1000000.0 6 bits,
+P3a,"largest bit width with at most 1 % false alarms (upper end) over models, readouts, treatments and ages",4,pcmlike direct per_time 1000000.0 4 bits,True
+P3b,largest excess detection of an open checksum column by exact equality at these widths,0.0007750000000000005,hermes1_gmin0 ratio 10.0 3 bits,True
+P3c,"smallest lower end of the excess detection of the limit with the same false alarms minus that of equality at these widths, open checksum column",3.3e-05,hermes1 ratio 100000.0 1 bits,True
+P4,"open checksum column, windows of 100 at 1 % false reports at every age: sum of squares minus count of unequal codes at 8 and 10 bits, smallest lower end, hermes1",0.07622815852857459,hermes1 ratio 1000000.0 10 bits,True

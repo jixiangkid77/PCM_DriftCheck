@@ -34,3 +34,44 @@ Plan: `experiments/E9.5/E9_5_config.py`; code: `experiments/E9.5/E9_5_exact_equa
 - First forms of the claims, changed before the freeze: P2 on `law_normal` for both readouts; P3 on `bits_for_budget`, which lies outside the range of the law; P4 on single inferences, where at 8 and 10 bits a limit with the same false alarms (87 and 97 %) and exact equality find the same.
 
 ## Record
+- Formal run `20261227_2053` (frozen at commit f96fc8c), 832 s in one segment. Outputs in `results/E9.5/20261227_2053/`, log `logs/E9.5/E9.5_20261227_2053.log`. The smoke run of the code and its check passed.
+- R0 PASS (limits of t0 of every model; 58 false-alarm rates of E9's band equal). R1 PASS. R4 PASS. R3 (`e95_check.py`): PASS (462 s, `independent_check.txt`). It rebuilds all calibration and evaluation arrays of the four models from the device formulas; no count differs. Every column of the tables follows from the records.
+- **Primary claims**: all hold. P1: at 6, 8 and 10 bits the lowest lower end is 25.3 % (pcmlike, 10^7 t0, 6 bits). P2a: the measured rate lies within 0.0019 of the mean of min(|r| / q, 1). P2b: within 0.0047 of the law of a normal residual with the direct readout; with the ratio readout the law lies up to 0.021 above it. P3a: 1 % is kept at 4 bits at most (pcmlike, direct readout, last two ages), in the other conditions at 3 or 2 bits. P3b: there exact equality finds at most 0.08 % more open checksum columns than false alarms. P3c: the limit with the same false alarms finds more in every case; the smallest lower end is 0.00003, at 1 bit, where the limit is the largest residual of all arrays. P4: at 8 and 10 bits the mean of r^2 finds more than the count of unequal codes, smallest lower end 0.076.
+
+| false alarms (%), hermes1 | 2 bits | 3 bits | 4 bits | 5 bits | 6 bits | 8 bits | 10 bits | 12 bits |
+|---|---|---|---|---|---|---|---|---|
+| t0 | 0.0 | 0.5 | 10.9 | 26.3 | 48.9 | 85.1 | 96.2 | 99.1 |
+| 10^4 t0, direct | 0.0 | 0.0 | 3.3 | 18.6 | 37.2 | 79.2 | 94.7 | 98.7 |
+| 10^6 t0, direct | 0.0 | 0.0 | 1.7 | 17.7 | 36.8 | 79.2 | 94.7 | 98.7 |
+| 10^4 t0, ratio | 0.0 | 1.8 | 14.8 | 32.1 | 55.5 | 87.3 | 96.8 | 99.2 |
+| 10^6 t0, ratio | 0.1 | 4.1 | 20.2 | 40.4 | 63.6 | 90.1 | 97.5 | 99.4 |
+| 10^6 t0, ratio, `per_inference` | 0.1 | 4.0 | 20.2 | 40.3 | 63.4 | 90.1 | 97.5 | 99.4 |
+| 10^6 t0, ratio, `converted` | 0.0 | 7.9 | 31.4 | 55.7 | 68.3 | 90.2 | 97.5 | 99.4 |
+| devices without errors, converted outputs | 0.0 | 0.2 | 4.2 | 6.0 | 6.1 | 6.2 | 6.1 | 6.1 |
+
+- **Why**: the residual of a sound group has a spread of 0.65 steps at 6 bits and 10 steps at 10 bits (hermes1, t0). If the output lies anywhere between two boundaries with equal probability, a residual r changes the code with the probability min(|r| / q, 1), and the measured rates follow this law from 6 bits on to 0.002 for every model, readout and age (`per_time` and `per_inference`). A finer step brings more of the residuals over a boundary. By the law of a normal residual, 1 % would need a step of 80 times its spread. That is 0.40 to 1.35 times the whole range of the outputs, a resolution of about one bit, and at such steps the law no longer holds.
+- **Coarse steps** do not help either. At 2 to 4 bits the step is 3 to 11 times the spread of the checksum output (hermes1), a normal output of this spread keeps the code 0 in 84 % of the inferences at 4 bits and 99 % at 3 bits, and the rate falls below the law. It is at most 0.1 % at 2 bits, below 1 % at 3 bits with the direct readout, and up to 7.9 % at 3 bits with the ratio readout (below 1 % in 40 of 87 conditions). The check is then blind: where it keeps 1 %, it reports an open checksum column in at most 0.6 % of the inferences, a limit on |r| with the same false alarms in up to 33 % (pcmlike, t0, 3 bits, where exact equality finds 0.1 %). The one fault that it sees in part is a full deviation of a checksum device at 4 bits, which only pcmlike with the direct readout keeps within 1 %, at the last two ages: excess detection 11 against 50 % and 10 against 47 %.
+- **Rounding alone**: with devices without errors, exact equality of converted outputs fails in 4 to 6 % of the inferences from 4 bits on.
+- **Fine steps**: from 8 bits on exact equality finds as much as a limit on |r| with the same false alarms (checksum faults, within 0.005). Its fault is not the statistic but the operating point: the false alarms are set by the drift and the step, at 70 to 98 %, and cannot be chosen. At 6 bits the limit finds 0.01 to 0.14 more, at 5 bits 0.02 to 0.33.
+- **Windows of 100**: a limit on the number of unequal codes, set for every age, does not rescue the check. From 7 bits on more than 1 % of the sound windows have 100 unequal codes of 100 at t0, so the limit reports a share of these. At 4 to 6 bits the count finds a part of the open checksum columns: for hermes1 0.06, 0.17 and 0.08 on average over ages and readouts, the mean of r^2 0.22. The mean of r^2 finds more in every model, readout and age and for an open checksum column and a checksum offset of 1 (lower end above 0), at 4 to 6 bits too, where the smoke runs had not shown it.
+
+| windows of 100, hermes1, 1 % false reports at every age: found (%), open checksum column / checksum offset 1 | t0 | 10^4 t0, direct | 10^6 t0, direct | 10^4 t0, ratio | 10^6 t0, ratio |
+|---|---|---|---|---|---|
+| mean of r^2 | 24.1 / 18.3 | 26.2 / 45.6 | 17.2 / 43.9 | 21.6 / 36.0 | 11.7 / 28.5 |
+| count, 4 bits | 6.0 / 9.3 | 1.7 / 8.8 | 0.7 / 8.2 | 11.7 / 12.7 | 9.5 / 8.0 |
+| count, 5 bits | 21.3 / 10.1 | 16.2 / 15.7 | 7.4 / 6.4 | 16.7 / 9.6 | 7.5 / 3.4 |
+| count, 6 bits | 7.1 / 4.0 | 14.8 / 7.8 | 11.0 / 5.5 | 4.5 / 3.1 | 2.5 / 2.3 |
+| count, 8 bits | 1.5 / 1.7 | 1.8 / 2.0 | 1.7 / 2.0 | 1.6 / 1.9 | 1.4 / 1.9 |
+| count, 10 bits | 1.5 / 1.7 | 1.5 / 1.9 | 1.4 / 1.9 | 1.5 / 1.9 | 1.4 / 1.9 |
+
+- With the limit of t0 the count at 6 bits leaves its false reports as the squares do without the law: from 1.2 % at t0 to 0.2 % (direct) and 4.4 % (ratio) at 10^6 t0. At 8 and 10 bits they stay at 0.8 to 1.3 %, but there the count finds almost nothing.
+
+| windows of 100, hermes1, limit of t0: false reports (%) | t0 | 10^4 t0, direct | 10^6 t0, direct | 10^4 t0, ratio | 10^6 t0, ratio |
+|---|---|---|---|---|---|
+| mean of r^2 | 1.17 | 0.06 | 0.05 | 5.03 | 13.73 |
+| mean of r^2, limit times the law | 1.17 | 0.99 | 1.25 | 1.48 | 1.95 |
+| count, 6 bits | 1.15 | 0.24 | 0.21 | 2.43 | 4.40 |
+| count, 8 bits | 1.08 | 0.79 | 0.77 | 1.17 | 1.33 |
+| count, 10 bits | 1.05 | 0.85 | 0.85 | 1.13 | 1.32 |
+
+- The open data column and the full deviation of one data device are found by none of these rules (at most 2.3 % of the windows at 1 % false reports, hermes1).
