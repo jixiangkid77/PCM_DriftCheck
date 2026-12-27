@@ -1,0 +1,8 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"healthy windows reported with a constant width, t/t0 = 1e+06 minus t0, resnet minus resnet_signs",0.04622182377049179,0.031360703765368855,0.064970703125,0.002,0.014
+P2,"the same, vit_magnitudes minus vit",0.0015811011904761892,0.0004742722284226191,0.0031673758370535706,0.004,0.014
+P3,"the same, resnet_on_vit_magnitudes minus vit_magnitudes",0.062301295069769703,0.0367485833744999,0.09483273889569918,0.002,0.014
+P4,"healthy windows reported with the width of t0 around the probe, resnet, t/t0 = 1e+06 minus t0",-0.0027888063524590173,-0.004409019595286887,0.00016137295081967244,0.06,0.06
+P5,"open data line found by law, t/t0 = 10000, resnet minus resnet_signs",0.35261270491803276,0.3091175717213115,0.4086686731557376,0.002,0.014
+P6,"the same, vit_magnitudes minus vit",0.7349330357142858,0.6797293526785715,0.7802887834821428,0.002,0.014
+P7,"the same, vit_positive minus vit",0.3459635416666667,0.30380673363095245,0.39580078125,0.002,0.014

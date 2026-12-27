@@ -133,6 +133,7 @@ git history.
 | [E17.7](experiments/E17.7) | [`E17_7_tile_median.py`](experiments/E17.7/E17_7_tile_median.py) | the width of the band from the median over the groups of a tile, without a device model, against the variance law: healthy groups, faults present at a renewal, changed arrays and temperatures | `20261225_1816`: [tables](results/E17.7/20261225_1816), [log](logs/E17.7/E17.7_20261225_1816.log) |
 | [E17.8](experiments/E17.8) | [`E17_8_shared_converter.py`](experiments/E17.8/E17_8_shared_converter.py) | a converter shared by many columns fails, so that the fault reaches every group of a tile: the width of the band from the variance law, from the median over the groups with and without a cap, and from other chips, and the comparison of the median with the law at a renewal | `20261227_1406`: [tables](results/E17.8/20261227_1406), [log](logs/E17.8/E17.8_20261227_1406.log) |
 | [E18](experiments/E18) | [`E18_second_network.py`](experiments/E18/E18_second_network.py) | the check in a second network, a vision transformer on CIFAR-100 whose inputs have both signs: false reports and detection of the band, of a constant width and of three factors for the probe at four ages, and the limits of the ResNet-18 on its windows | `20261228_0318`: [tables](results/E18/20261228_0318), [log](logs/E18/E18_20261228_0318.log) |
+| [E18.2](experiments/E18.2) | [`E18_2_input_signs.py`](experiments/E18.2/E18_2_input_signs.py) | the inputs of the ResNet-18 with random signs, those of the transformer without their signs or with the positive ones only, and inputs and stored values of the two networks exchanged: which way a constant width fails, and when an open data line is found | `20261228_0516`: [tables](results/E18.2/20261228_0516), [log](logs/E18.2/E18.2_20261228_0516.log) |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
@@ -200,7 +201,8 @@ inputs that E12.4 kept, that of E12.8 the records of E17, E17.2 and E12.7, that 
 `partial/`, the records of E17, E17.2 and E17.3 and the tables of E17.7, that of E17.8 its own
 `records/`, the records of E16.1 to E16.3, E17.2, E17.3 and E17.6, the codes of E17 and E17.2 and the tables of E17.7, and that of E14.8 its own
 `partial/` and `records/`, `partial/` of E14.7, E17 and E17.2 and the records of E17, E17.2 and E17.3. The check of E18 reads its own `records/` and `partial/`. The input codes in `partial/`
-(2.5 GB) are not in the release; the script writes them again within minutes. Codes
+(2.5 GB) are not in the release; the script writes them again within minutes. That of E18.2 reads
+these codes, those of E17.2 and its own `records/`. Codes
 computed again can differ where an activation lies on a rounding limit, and the check then
 reports differences.
 

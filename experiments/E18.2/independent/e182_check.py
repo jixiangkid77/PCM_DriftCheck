@@ -33,7 +33,7 @@ import numpy as np  # noqa: E402
 REPO = Path(__file__).resolve().parents[3]
 sys.path[:0] = [str(REPO / "src")] + [str(REPO / "experiments" / x / "independent") for x in ("E17", "E17.2", "E18")]
 from e17_check import GMIN, M, Net as ResNet, adc, draws, drift_exponent, read_state, s_prog, set_bit, site, ss, table  # noqa: E402
-from e18_check import FAULTS, GRID, LAW, LIMIT, LOG, NINE, at_edge, equal, moments, own, three  # noqa: E402
+from e18_check import FAULTS, GRID, LIMIT, LOG, NINE, at_edge, equal, moments, own, three  # noqa: E402
 from pcm_drift.provenance import same_version  # noqa: E402
 
 # ---- the protocol ----
@@ -56,6 +56,7 @@ CLAIMS = {"P1": ("rise", "constant", "resnet", "resnet_signs"), "P2": ("rise", "
           "P3": ("rise", "constant", "resnet_on_vit_magnitudes", "vit_magnitudes"), "P4": ("rise", "probe_t0", "resnet", None),
           "P5": ("open", "law", "resnet", "resnet_signs"), "P6": ("open", "law", "vit_magnitudes", "vit"), "P7": ("open", "law", "vit_positive", "vit")}
 EXACT, SINGLE = 1e-9, 1e-6                                                                           # what may differ: 64 and 32 bits
+LAW = 2e-4                                                                                           # two integrations of the law, as in the check of E14.8; inputs of one sign add up its errors
 MOVED = 0.1, 0.05                                                                                    # most that a code at an edge can change, relative and absolute
 
 

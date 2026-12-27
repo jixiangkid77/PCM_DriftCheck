@@ -1,0 +1,443 @@
+[2026-12-28 05:16:48 JST] INFO E18.2 run 20261228_0516 starting (smoke=False, 8 arms, 4 ages, 8 chips)
+[2026-12-28 05:17:18 JST] INFO stored values and law ready: 61 and 84 tiles (30 s)
+[2026-12-28 05:18:27 JST] INFO job resnet_9 done (14 s); 10 of 145, 98 s since the start
+[2026-12-28 05:20:32 JST] INFO job resnet_19 done (30 s); 20 of 145, 224 s since the start
+[2026-12-28 05:22:58 JST] INFO job resnet_29 done (29 s); 30 of 145, 370 s since the start
+[2026-12-28 05:25:16 JST] INFO job resnet_39 done (29 s); 40 of 145, 508 s since the start
+[2026-12-28 05:27:46 JST] INFO job resnet_49 done (31 s); 50 of 145, 657 s since the start
+[2026-12-28 05:30:00 JST] INFO job resnet_59 done (18 s); 60 of 145, 792 s since the start
+[2026-12-28 05:30:46 JST] INFO job vit_8 done (9 s); 70 of 145, 838 s since the start
+[2026-12-28 05:31:32 JST] INFO job vit_18 done (9 s); 80 of 145, 884 s since the start
+[2026-12-28 05:32:19 JST] INFO job vit_28 done (10 s); 90 of 145, 931 s since the start
+[2026-12-28 05:33:06 JST] INFO job vit_37 done (10 s); 100 of 145, 978 s since the start
+[2026-12-28 05:33:51 JST] INFO job vit_48 done (9 s); 110 of 145, 1023 s since the start
+[2026-12-28 05:34:38 JST] INFO job vit_58 done (10 s); 120 of 145, 1070 s since the start
+[2026-12-28 05:35:27 JST] INFO job vit_68 done (10 s); 130 of 145, 1119 s since the start
+[2026-12-28 05:36:14 JST] INFO job vit_78 done (9 s); 140 of 145, 1166 s since the start
+[2026-12-28 05:36:39 JST] INFO job vit_83 done (9 s); 145 of 145, 1191 s since the start
+[2026-12-28 05:40:46 JST] INFO R2: one tile computed again, every record equal: True
+[2026-12-28 05:40:46 JST] INFO arm resnet, t_rel 1, residual_steps 1.564, over_t0 1, share_of_the_mean 0.2337, lo 0.2103, hi 0.2581, left_with_the_probe 0.7987, mean_steps 0.7703, code_steps 16.95, width_of_the_law_steps 1.323
+[2026-12-28 05:40:46 JST] INFO arm resnet, t_rel 100, residual_steps 1.325, over_t0 0.8475, share_of_the_mean 0.2752, lo 0.2498, hi 0.2999, left_with_the_probe 0.7524, mean_steps 0.7075, code_steps 14.54, width_of_the_law_steps 1.12
+[2026-12-28 05:40:46 JST] INFO arm resnet, t_rel 1e+04, residual_steps 1.375, over_t0 0.8791, share_of_the_mean 0.3164, lo 0.2875, hi 0.3438, left_with_the_probe 0.6574, mean_steps 0.8126, code_steps 12.77, width_of_the_law_steps 1.084
+[2026-12-28 05:40:46 JST] INFO arm resnet, t_rel 1e+06, residual_steps 1.462, over_t0 0.935, share_of_the_mean 0.3459, lo 0.3158, hi 0.3746, left_with_the_probe 0.5959, mean_steps 0.915, code_steps 11.19, width_of_the_law_steps 1.094
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, t_rel 1, residual_steps 2.225, over_t0 1, share_of_the_mean 0.0001228, lo 0.0001173, hi 0.0001282, left_with_the_probe 0.9946, mean_steps 0.02474, code_steps 16.51, width_of_the_law_steps 2.185
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, t_rel 100, residual_steps 1.789, over_t0 0.8042, share_of_the_mean 0.0001228, lo 0.0001164, hi 0.0001292, left_with_the_probe 0.9951, mean_steps 0.01982, code_steps 14.25, width_of_the_law_steps 1.792
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, t_rel 1e+04, residual_steps 1.689, over_t0 0.7592, share_of_the_mean 0.0001228, lo 0.0001169, hi 0.0001288, left_with_the_probe 0.9941, mean_steps 0.01859, code_steps 12.63, width_of_the_law_steps 1.686
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, t_rel 1e+06, residual_steps 1.67, over_t0 0.7508, share_of_the_mean 0.0001271, lo 0.000121, hi 0.0001339, left_with_the_probe 0.993, mean_steps 0.01893, code_steps 11.17, width_of_the_law_steps 1.662
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, t_rel 1, residual_steps 2.366, over_t0 1, share_of_the_mean 0.2336, lo 0.2068, hi 0.2601, left_with_the_probe 0.7808, mean_steps 1.249, code_steps 17.55, width_of_the_law_steps 1.979
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, t_rel 100, residual_steps 1.907, over_t0 0.8059, share_of_the_mean 0.2326, lo 0.2081, hi 0.2581, left_with_the_probe 0.7936, mean_steps 1.001, code_steps 15.18, width_of_the_law_steps 1.643
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, t_rel 1e+04, residual_steps 1.814, over_t0 0.7666, share_of_the_mean 0.2276, lo 0.2019, hi 0.2529, left_with_the_probe 0.7721, mean_steps 0.963, code_steps 13.46, width_of_the_law_steps 1.538
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, t_rel 1e+06, residual_steps 1.783, over_t0 0.7536, share_of_the_mean 0.2274, lo 0.2024, hi 0.2551, left_with_the_probe 0.7729, mean_steps 0.9319, code_steps 11.91, width_of_the_law_steps 1.508
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, t_rel 1, residual_steps 2.309, over_t0 1, share_of_the_mean 0.5451, lo 0.5194, hi 0.5681, left_with_the_probe 0.5248, mean_steps 1.781, code_steps 27.12, width_of_the_law_steps 1.516
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, t_rel 100, residual_steps 1.95, over_t0 0.8446, share_of_the_mean 0.6088, lo 0.5817, hi 0.6345, left_with_the_probe 0.4609, mean_steps 1.589, code_steps 22.35, width_of_the_law_steps 1.222
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, t_rel 1e+04, residual_steps 1.994, over_t0 0.8635, share_of_the_mean 0.6809, lo 0.6513, hi 0.7089, left_with_the_probe 0.3429, mean_steps 1.714, code_steps 18.93, width_of_the_law_steps 1.08
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, t_rel 1e+06, residual_steps 2.134, over_t0 0.9241, share_of_the_mean 0.7288, lo 0.6982, hi 0.7573, left_with_the_probe 0.2694, mean_steps 1.898, code_steps 16.29, width_of_the_law_steps 1.01
+[2026-12-28 05:40:46 JST] INFO arm vit, t_rel 1, residual_steps 2.812, over_t0 1, share_of_the_mean 0.06583, lo 0.05593, hi 0.07713, left_with_the_probe 0.9462, mean_steps 0.7429, code_steps 21.57, width_of_the_law_steps 2.662
+[2026-12-28 05:40:46 JST] INFO arm vit, t_rel 100, residual_steps 2.156, over_t0 0.7666, share_of_the_mean 0.08442, lo 0.07312, hi 0.09743, left_with_the_probe 0.9361, mean_steps 0.6544, code_steps 17.78, width_of_the_law_steps 2.085
+[2026-12-28 05:40:46 JST] INFO arm vit, t_rel 1e+04, residual_steps 1.935, over_t0 0.6879, share_of_the_mean 0.111, lo 0.09725, hi 0.1272, left_with_the_probe 0.926, mean_steps 0.6783, code_steps 15.04, width_of_the_law_steps 1.857
+[2026-12-28 05:40:46 JST] INFO arm vit, t_rel 1e+06, residual_steps 1.854, over_t0 0.6591, share_of_the_mean 0.1605, lo 0.143, hi 0.1793, left_with_the_probe 0.9054, mean_steps 0.7868, code_steps 12.85, width_of_the_law_steps 1.754
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, t_rel 1, residual_steps 3.473, over_t0 1, share_of_the_mean 0.5376, lo 0.526, hi 0.5487, left_with_the_probe 0.5135, mean_steps 2.7, code_steps 22.57, width_of_the_law_steps 2.251
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, t_rel 100, residual_steps 2.651, over_t0 0.7634, share_of_the_mean 0.5386, lo 0.5257, hi 0.5503, left_with_the_probe 0.5388, mean_steps 2.066, code_steps 18.59, width_of_the_law_steps 1.796
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, t_rel 1e+04, residual_steps 2.355, over_t0 0.678, share_of_the_mean 0.5433, lo 0.5307, hi 0.5558, left_with_the_probe 0.5231, mean_steps 1.839, code_steps 15.83, width_of_the_law_steps 1.582
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, t_rel 1e+06, residual_steps 2.221, over_t0 0.6396, share_of_the_mean 0.5467, lo 0.532, hi 0.5602, left_with_the_probe 0.5081, mean_steps 1.738, code_steps 13.7, width_of_the_law_steps 1.467
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, t_rel 1, residual_steps 3.004, over_t0 1, share_of_the_mean 0.2711, lo 0.2617, hi 0.2812, left_with_the_probe 0.7568, mean_steps 1.667, code_steps 21.18, width_of_the_law_steps 2.491
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, t_rel 100, residual_steps 2.288, over_t0 0.7616, share_of_the_mean 0.2762, lo 0.2659, hi 0.2879, left_with_the_probe 0.7615, mean_steps 1.291, code_steps 17.38, width_of_the_law_steps 1.96
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, t_rel 1e+04, residual_steps 2.027, over_t0 0.6748, share_of_the_mean 0.2855, lo 0.2751, hi 0.2988, left_with_the_probe 0.7542, mean_steps 1.158, code_steps 14.69, width_of_the_law_steps 1.734
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, t_rel 1e+06, residual_steps 1.904, over_t0 0.6338, share_of_the_mean 0.3012, lo 0.2897, hi 0.3138, left_with_the_probe 0.7502, mean_steps 1.11, code_steps 12.58, width_of_the_law_steps 1.621
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, t_rel 1, residual_steps 2.528, over_t0 1, share_of_the_mean 0.294, lo 0.2543, hi 0.331, left_with_the_probe 0.7189, mean_steps 1.459, code_steps 17.85, width_of_the_law_steps 2.032
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, t_rel 100, residual_steps 1.969, over_t0 0.7791, share_of_the_mean 0.2864, lo 0.25, hi 0.3219, left_with_the_probe 0.741, mean_steps 1.118, code_steps 15.08, width_of_the_law_steps 1.652
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, t_rel 1e+04, residual_steps 1.787, over_t0 0.7067, share_of_the_mean 0.2793, lo 0.244, hi 0.3123, left_with_the_probe 0.744, mean_steps 0.9975, code_steps 13.14, width_of_the_law_steps 1.501
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, t_rel 1e+06, residual_steps 1.699, over_t0 0.6721, share_of_the_mean 0.2731, lo 0.2392, hi 0.3045, left_with_the_probe 0.7451, mean_steps 0.9288, code_steps 11.44, width_of_the_law_steps 1.427
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 1, windows_reported 0.007473, lo 0.007198, hi 0.007742
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 100, windows_reported 0.006096, lo 0.004303, hi 0.008674
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 1e+04, windows_reported 0.02421, lo 0.01616, hi 0.0346
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 1e+06, windows_reported 0.04638, lo 0.03108, hi 0.06563
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 1, windows_reported 0.007572, lo 0.00729, hi 0.008078
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 100, windows_reported 0.003272, lo 0.002036, hi 0.004493
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 1e+04, windows_reported 0.003029, lo 0.001998, hi 0.00497
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 1e+06, windows_reported 0.004784, lo 0.003282, hi 0.007948
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 1, windows_reported 0.007473, lo 0.007198, hi 0.007742
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 100, windows_reported 0.01744, lo 0.01447, hi 0.02058
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 1e+04, windows_reported 0.0349, lo 0.0294, hi 0.04164
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 1e+06, windows_reported 0.04462, lo 0.03773, hi 0.05355
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 1, windows_reported 0.007572, lo 0.00729, hi 0.008078
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 100, windows_reported 0.01049, lo 0.008696, hi 0.01273
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 1e+04, windows_reported 0.01285, lo 0.0113, hi 0.01579
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 1e+06, windows_reported 0.01569, lo 0.01405, hi 0.01867
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 1, windows_reported 0.009468, lo 0.009369, hi 0.009561
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 100, windows_reported 0.00105, lo 0.0007876, hi 0.001271
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 1e+04, windows_reported 0.001226, lo 0.000826, hi 0.001665
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 1e+06, windows_reported 0.002152, lo 0.001345, hi 0.002802
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 1, windows_reported 0.009468, lo 0.009353, hi 0.009564
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 100, windows_reported 0.001044, lo 0.0007716, hi 0.001255
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 1e+04, windows_reported 0.001303, lo 0.0008132, hi 0.001777
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 1e+06, windows_reported 0.002267, lo 0.001376, hi 0.002994
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 1, windows_reported 0.009468, lo 0.009369, hi 0.009561
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 100, windows_reported 0.008667, lo 0.007969, hi 0.00958
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 1e+04, windows_reported 0.01216, lo 0.01043, hi 0.01427
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 1e+06, windows_reported 0.01496, lo 0.01303, hi 0.01725
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 1, windows_reported 0.009468, lo 0.009353, hi 0.009564
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 100, windows_reported 0.008613, lo 0.007937, hi 0.009551
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 1e+04, windows_reported 0.01205, lo 0.01032, hi 0.01426
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 1e+06, windows_reported 0.01491, lo 0.01303, hi 0.01713
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 1, windows_reported 0.007576, lo 0.007287, hi 0.007845
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 100, windows_reported 0.001524, lo 0.00105, hi 0.002273
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 1e+04, windows_reported 0.002145, lo 0.001428, hi 0.003247
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 1e+06, windows_reported 0.003186, lo 0.002142, hi 0.004353
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 1, windows_reported 0.007963, lo 0.007671, hi 0.00836
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 100, windows_reported 0.002139, lo 0.001329, hi 0.003737
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 1e+04, windows_reported 0.001751, lo 0.001069, hi 0.00284
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 1e+06, windows_reported 0.002043, lo 0.001245, hi 0.003651
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 1, windows_reported 0.007576, lo 0.007287, hi 0.007845
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 100, windows_reported 0.01103, lo 0.008853, hi 0.01367
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 1e+04, windows_reported 0.01641, lo 0.01349, hi 0.0206
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 1e+06, windows_reported 0.02148, lo 0.01763, hi 0.0261
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 1, windows_reported 0.007963, lo 0.007671, hi 0.00836
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 100, windows_reported 0.009548, lo 0.007687, hi 0.01191
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 1e+04, windows_reported 0.01088, lo 0.00918, hi 0.01325
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 1e+06, windows_reported 0.01227, lo 0.01058, hi 0.01543
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 1, windows_reported 0.006122, lo 0.005923, hi 0.006423
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 100, windows_reported 0.01084, lo 0.005081, hi 0.01858
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 1e+04, windows_reported 0.03713, lo 0.02108, hi 0.05728
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 1e+06, windows_reported 0.06439, lo 0.03875, hi 0.09694
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 1, windows_reported 0.006, lo 0.005859, hi 0.006253
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 100, windows_reported 0.002222, lo 0.001101, hi 0.003807
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 1e+04, windows_reported 0.001079, lo 0.0001536, hi 0.002286
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 1e+06, windows_reported 0.001527, lo 0.0001121, hi 0.003164
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 1, windows_reported 0.006122, lo 0.005923, hi 0.006423
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 100, windows_reported 0.02432, lo 0.01848, hi 0.03241
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 1e+04, windows_reported 0.04862, lo 0.03978, hi 0.05955
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 1e+06, windows_reported 0.06271, lo 0.05276, hi 0.07584
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 1, windows_reported 0.006, lo 0.005859, hi 0.006253
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 100, windows_reported 0.00975, lo 0.00705, hi 0.01369
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 1e+04, windows_reported 0.009183, lo 0.006531, hi 0.01313
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 1e+06, windows_reported 0.009705, lo 0.007082, hi 0.01419
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 1, windows_reported 0.007152, lo 0.006948, hi 0.007371
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 100, windows_reported 0.001079, lo 0.000902, hi 0.001246
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 1e+04, windows_reported 0.000958, lo 0.0006417, hi 0.001318
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 1e+06, windows_reported 0.001537, lo 0.001044, hi 0.002053
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 1, windows_reported 0.007254, lo 0.007085, hi 0.007454
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 100, windows_reported 0.0009115, lo 0.0007301, hi 0.001053
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 1e+04, windows_reported 0.0005511, lo 0.0003185, hi 0.0008954
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 1e+06, windows_reported 0.0006813, lo 0.0003673, hi 0.001221
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 1, windows_reported 0.007152, lo 0.006948, hi 0.007371
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 100, windows_reported 0.008054, lo 0.0073, hi 0.008789
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 1e+04, windows_reported 0.01168, lo 0.01066, hi 0.01289
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 1e+06, windows_reported 0.01798, lo 0.01626, hi 0.02043
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 1, windows_reported 0.007254, lo 0.007085, hi 0.007454
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 100, windows_reported 0.006682, lo 0.006276, hi 0.007231
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 1e+04, windows_reported 0.009103, lo 0.008321, hi 0.01027
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 1e+06, windows_reported 0.01283, lo 0.01118, hi 0.0156
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 1, windows_reported 0.006064, lo 0.005934, hi 0.00625
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 100, windows_reported 0.000558, lo 0.0003859, hi 0.0008743
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 1e+04, windows_reported 0.001179, lo 0.0006347, hi 0.002009
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 1e+06, windows_reported 0.00203, lo 0.001118, hi 0.003453
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 1, windows_reported 0.00625, lo 0.006096, hi 0.006403
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 100, windows_reported 0.001314, lo 0.000809, hi 0.001976
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 1e+04, windows_reported 0.000365, lo 0.0001279, hi 0.000658
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 1e+06, windows_reported 0.0003418, lo 8.603e-05, hi 0.0006349
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 1, windows_reported 0.006064, lo 0.005934, hi 0.00625
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 100, windows_reported 0.008631, lo 0.007075, hi 0.01081
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 1e+04, windows_reported 0.02079, lo 0.01743, hi 0.02505
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 1e+06, windows_reported 0.03085, lo 0.02649, hi 0.03605
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 1, windows_reported 0.00625, lo 0.006096, hi 0.006403
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 100, windows_reported 0.008047, lo 0.006264, hi 0.01022
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 1e+04, windows_reported 0.007257, lo 0.00591, hi 0.008791
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 1e+06, windows_reported 0.007417, lo 0.005896, hi 0.009396
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 1, windows_reported 0.006582, lo 0.006417, hi 0.006738
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 100, windows_reported 0.0006185, lo 0.0004627, hi 0.0007395
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 1e+04, windows_reported 0.000472, lo 0.0003046, hi 0.0007208
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 1e+06, windows_reported 0.0006743, lo 0.0003603, hi 0.001123
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 1, windows_reported 0.006855, lo 0.006724, hi 0.007006
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 100, windows_reported 0.0009277, lo 0.0007231, hi 0.001111
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 1e+04, windows_reported 0.0003976, lo 0.0002348, hi 0.000665
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 1e+06, windows_reported 0.0004581, lo 0.0001928, hi 0.0009349
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 1, windows_reported 0.006582, lo 0.006417, hi 0.006738
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 100, windows_reported 0.007187, lo 0.00628, hi 0.008217
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 1e+04, windows_reported 0.01225, lo 0.01069, hi 0.01424
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 1e+06, windows_reported 0.01638, lo 0.01428, hi 0.01905
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 1, windows_reported 0.006855, lo 0.006724, hi 0.007006
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 100, windows_reported 0.00698, lo 0.006191, hi 0.00792
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 1e+04, windows_reported 0.007522, lo 0.006592, hi 0.008764
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 1e+06, windows_reported 0.008682, lo 0.007412, hi 0.01085
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 1, windows_reported 0.006224, lo 0.006099, hi 0.006627
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 100, windows_reported 0.001542, lo 0.001044, hi 0.001976
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 1e+04, windows_reported 0.001672, lo 0.001225, hi 0.00223
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 1e+06, windows_reported 0.001576, lo 0.001093, hi 0.00217
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 1, windows_reported 0.006659, lo 0.006389, hi 0.007171
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 100, windows_reported 0.002234, lo 0.001686, hi 0.002914
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 1e+04, windows_reported 0.001344, lo 0.0009323, hi 0.001646
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 1e+06, windows_reported 0.001142, lo 0.0007324, hi 0.001521
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 1, windows_reported 0.006224, lo 0.006099, hi 0.006627
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 100, windows_reported 0.007966, lo 0.00665, hi 0.01002
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 1e+04, windows_reported 0.01373, lo 0.01134, hi 0.01701
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 1e+06, windows_reported 0.01796, lo 0.01499, hi 0.02211
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 1, windows_reported 0.006659, lo 0.006389, hi 0.007171
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 100, windows_reported 0.007531, lo 0.006087, hi 0.009229
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 1e+04, windows_reported 0.00768, lo 0.00682, hi 0.009415
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 1e+06, windows_reported 0.008357, lo 0.00724, hi 0.0101
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 1, fault data_line_open, found 0.3377, lo 0.3, hi 0.3851
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 1, fault nine, found 0.4355, lo 0.4201, hi 0.4549
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 100, fault data_line_open, found 0.1669, lo 0.1437, hi 0.1998
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 100, fault nine, found 0.4099, lo 0.3932, hi 0.429
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 1e+04, fault data_line_open, found 0.1109, lo 0.09212, hi 0.1324
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 1e+04, fault nine, found 0.4204, lo 0.3995, hi 0.4415
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 1e+06, fault data_line_open, found 0.09503, lo 0.07627, hi 0.1183
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule constant, t_rel 1e+06, fault nine, found 0.4346, lo 0.4107, hi 0.4607
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 1, fault data_line_open, found 0.541, lo 0.4906, hi 0.6109
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 1, fault nine, found 0.5108, lo 0.4893, hi 0.5412
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 100, fault data_line_open, found 0.3546, lo 0.3098, hi 0.4226
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 100, fault nine, found 0.4783, lo 0.4554, hi 0.507
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 1e+04, fault data_line_open, found 0.2306, lo 0.1896, hi 0.2809
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 1e+04, fault nine, found 0.4649, lo 0.4434, hi 0.4922
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 1e+06, fault data_line_open, found 0.1487, lo 0.1169, hi 0.191
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule probe_t0, t_rel 1e+06, fault nine, found 0.4616, lo 0.4393, hi 0.4887
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 1, fault data_line_open, found 0.3377, lo 0.3, hi 0.3851
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 1, fault nine, found 0.4355, lo 0.4201, hi 0.4549
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 100, fault data_line_open, found 0.2716, lo 0.2428, hi 0.3131
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 100, fault nine, found 0.484, lo 0.4664, hi 0.5063
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 1e+04, fault data_line_open, found 0.1746, lo 0.1545, hi 0.2036
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 1e+04, fault nine, found 0.4767, lo 0.4578, hi 0.4995
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 1e+06, fault data_line_open, found 0.117, lo 0.1008, hi 0.1378
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law_zero, t_rel 1e+06, fault nine, found 0.463, lo 0.4426, hi 0.4871
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 1, fault data_line_open, found 0.541, lo 0.4906, hi 0.6109
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 1, fault nine, found 0.5108, lo 0.4893, hi 0.5412
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 100, fault data_line_open, found 0.478, lo 0.4281, hi 0.5516
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 100, fault nine, found 0.557, lo 0.5344, hi 0.5887
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 1e+04, fault data_line_open, found 0.3671, lo 0.324, hi 0.4233
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 1e+04, fault nine, found 0.5568, lo 0.5365, hi 0.5879
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 1e+06, fault data_line_open, found 0.2478, lo 0.2127, hi 0.2988
+[2026-12-28 05:40:46 JST] INFO arm resnet, rule law, t_rel 1e+06, fault nine, found 0.5456, lo 0.5247, hi 0.5764
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 1, fault data_line_open, found 0.01883, lo 0.01621, hi 0.02172
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 1, fault nine, found 0.6989, lo 0.6903, hi 0.709
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 100, fault data_line_open, found 0.002049, lo 0.001511, hi 0.002638
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 100, fault nine, found 0.689, lo 0.6798, hi 0.6995
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 1e+04, fault data_line_open, found 0.001204, lo 0.0006916, hi 0.001871
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 1e+04, fault nine, found 0.6866, lo 0.6775, hi 0.697
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 1e+06, fault data_line_open, found 0.00228, lo 0.001153, hi 0.003407
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule constant, t_rel 1e+06, fault nine, found 0.6862, lo 0.6771, hi 0.6968
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 1, fault data_line_open, found 0.01885, lo 0.0165, hi 0.02157
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 1, fault nine, found 0.6988, lo 0.6906, hi 0.709
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 100, fault data_line_open, found 0.002126, lo 0.001537, hi 0.002844
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 100, fault nine, found 0.6889, lo 0.6801, hi 0.6994
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 1e+04, fault data_line_open, found 0.001358, lo 0.0007428, hi 0.001998
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 1e+04, fault nine, found 0.6866, lo 0.6777, hi 0.6971
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 1e+06, fault data_line_open, found 0.002433, lo 0.001153, hi 0.003843
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule probe_t0, t_rel 1e+06, fault nine, found 0.6861, lo 0.6773, hi 0.6967
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 1, fault data_line_open, found 0.01883, lo 0.01621, hi 0.02172
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 1, fault nine, found 0.6989, lo 0.6903, hi 0.709
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 100, fault data_line_open, found 0.01555, lo 0.01291, hi 0.01901
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 100, fault nine, found 0.7523, lo 0.7441, hi 0.7616
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 1e+04, fault data_line_open, found 0.01432, lo 0.01155, hi 0.01765
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 1e+04, fault nine, found 0.7683, lo 0.7594, hi 0.7774
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 1e+06, fault data_line_open, found 0.01537, lo 0.0126, hi 0.01867
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law_zero, t_rel 1e+06, fault nine, found 0.7723, lo 0.7626, hi 0.7823
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 1, fault data_line_open, found 0.01885, lo 0.0165, hi 0.02157
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 1, fault nine, found 0.6988, lo 0.6906, hi 0.709
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 100, fault data_line_open, found 0.01562, lo 0.01319, hi 0.01885
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 100, fault nine, found 0.7523, lo 0.7444, hi 0.7616
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 1e+04, fault data_line_open, found 0.0145, lo 0.01171, hi 0.0179
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 1e+04, fault nine, found 0.7686, lo 0.7603, hi 0.7777
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 1e+06, fault data_line_open, found 0.01542, lo 0.0125, hi 0.01885
+[2026-12-28 05:40:46 JST] INFO arm resnet_signs, rule law, t_rel 1e+06, fault nine, found 0.7726, lo 0.7634, hi 0.7824
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 1, fault data_line_open, found 0.01668, lo 0.01219, hi 0.02103
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 1, fault nine, found 0.2952, lo 0.2806, hi 0.3122
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 100, fault data_line_open, found 0.002818, lo 0.001639, hi 0.004766
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 100, fault nine, found 0.267, lo 0.2514, hi 0.2851
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 1e+04, fault data_line_open, found 0.002228, lo 0.0007678, hi 0.004022
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 1e+04, fault nine, found 0.2669, lo 0.2507, hi 0.2854
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 1e+06, fault data_line_open, found 0.00397, lo 0.001767, hi 0.006456
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule constant, t_rel 1e+06, fault nine, found 0.2682, lo 0.2514, hi 0.2871
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 1, fault data_line_open, found 0.02001, lo 0.01506, hi 0.02848
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 1, fault nine, found 0.3493, lo 0.331, hi 0.3752
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 100, fault data_line_open, found 0.006148, lo 0.002792, hi 0.01122
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 100, fault nine, found 0.3255, lo 0.3081, hi 0.3507
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 1e+04, fault data_line_open, found 0.0021, lo 0.00105, hi 0.003407
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 1e+04, fault nine, found 0.3228, lo 0.3051, hi 0.3487
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 1e+06, fault data_line_open, found 0.001665, lo 0.0006916, hi 0.003357
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule probe_t0, t_rel 1e+06, fault nine, found 0.3232, lo 0.304, hi 0.3502
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 1, fault data_line_open, found 0.01668, lo 0.01219, hi 0.02103
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 1, fault nine, found 0.2952, lo 0.2806, hi 0.3122
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 100, fault data_line_open, found 0.0189, lo 0.01337, hi 0.02415
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 100, fault nine, found 0.3618, lo 0.3444, hi 0.3812
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 1e+04, fault data_line_open, found 0.01785, lo 0.01211, hi 0.02574
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 1e+04, fault nine, found 0.3876, lo 0.3685, hi 0.4088
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 1e+06, fault data_line_open, found 0.02246, lo 0.01583, hi 0.03071
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law_zero, t_rel 1e+06, fault nine, found 0.4, lo 0.3806, hi 0.4222
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 1, fault data_line_open, found 0.02001, lo 0.01506, hi 0.02848
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 1, fault nine, found 0.3493, lo 0.331, hi 0.3752
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 100, fault data_line_open, found 0.02113, lo 0.01468, hi 0.02948
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 100, fault nine, found 0.4058, lo 0.3879, hi 0.4338
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 1e+04, fault data_line_open, found 0.01611, lo 0.01229, hi 0.02152
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 1e+04, fault nine, found 0.4307, lo 0.4109, hi 0.4598
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 1e+06, fault data_line_open, found 0.0144, lo 0.01078, hi 0.01967
+[2026-12-28 05:40:46 JST] INFO arm resnet_row_signs, rule law, t_rel 1e+06, fault nine, found 0.4415, lo 0.4209, hi 0.4714
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 1, fault data_line_open, found 0.6248, lo 0.5771, hi 0.6708
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 1, fault nine, found 0.2878, lo 0.2747, hi 0.3028
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 100, fault data_line_open, found 0.3965, lo 0.3478, hi 0.447
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 100, fault nine, found 0.2702, lo 0.2548, hi 0.2872
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 1e+04, fault data_line_open, found 0.2359, lo 0.1948, hi 0.281
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 1e+04, fault nine, found 0.2732, lo 0.2522, hi 0.2975
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 1e+06, fault data_line_open, found 0.1932, lo 0.1573, hi 0.2312
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule constant, t_rel 1e+06, fault nine, found 0.2911, lo 0.2666, hi 0.3216
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 1, fault data_line_open, found 0.8253, lo 0.7715, hi 0.8721
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 1, fault nine, found 0.3656, lo 0.3519, hi 0.3818
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 100, fault data_line_open, found 0.6361, lo 0.5755, hi 0.6958
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 100, fault nine, found 0.3405, lo 0.3262, hi 0.3558
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 1e+04, fault data_line_open, found 0.4306, lo 0.3668, hi 0.4875
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 1e+04, fault nine, found 0.3096, lo 0.2955, hi 0.3248
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 1e+06, fault data_line_open, found 0.2837, lo 0.2393, hi 0.3308
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule probe_t0, t_rel 1e+06, fault nine, found 0.2937, lo 0.2805, hi 0.3085
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 1, fault data_line_open, found 0.6248, lo 0.5771, hi 0.6708
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 1, fault nine, found 0.2878, lo 0.2747, hi 0.3028
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 100, fault data_line_open, found 0.5328, lo 0.4886, hi 0.5849
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 100, fault nine, found 0.3396, lo 0.3262, hi 0.3546
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 1e+04, fault data_line_open, found 0.3637, lo 0.3221, hi 0.4069
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 1e+04, fault nine, found 0.3346, lo 0.3213, hi 0.3498
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 1e+06, fault data_line_open, found 0.243, lo 0.2052, hi 0.2844
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law_zero, t_rel 1e+06, fault nine, found 0.3269, lo 0.3093, hi 0.347
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 1, fault data_line_open, found 0.8253, lo 0.7715, hi 0.8721
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 1, fault nine, found 0.3656, lo 0.3519, hi 0.3818
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 100, fault data_line_open, found 0.7834, lo 0.7341, hi 0.8282
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 100, fault nine, found 0.4147, lo 0.3985, hi 0.4338
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 1e+04, fault data_line_open, found 0.69, lo 0.6364, hi 0.7421
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 1e+04, fault nine, found 0.4297, lo 0.4142, hi 0.4486
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 1e+06, fault data_line_open, found 0.5981, lo 0.5418, hi 0.6551
+[2026-12-28 05:40:46 JST] INFO arm resnet_on_vit_magnitudes, rule law, t_rel 1e+06, fault nine, found 0.4399, lo 0.4216, hi 0.4621
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 1, fault data_line_open, found 0.01337, lo 0.009486, hi 0.02363
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 1, fault nine, found 0.2358, lo 0.2181, hi 0.2544
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 100, fault data_line_open, found 0.001135, lo 0.0007068, hi 0.002939
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 100, fault nine, found 0.2056, lo 0.1889, hi 0.223
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 1e+04, fault data_line_open, found 0.000558, lo 0.000279, hi 0.001284
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 1e+04, fault nine, found 0.1997, lo 0.183, hi 0.2182
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 1e+06, fault data_line_open, found 0.001209, lo 0.000465, hi 0.002381
+[2026-12-28 05:40:46 JST] INFO arm vit, rule constant, t_rel 1e+06, fault nine, found 0.1975, lo 0.1803, hi 0.2164
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 1, fault data_line_open, found 0.01542, lo 0.01183, hi 0.02351
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 1, fault nine, found 0.2477, lo 0.231, hi 0.2658
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 100, fault data_line_open, found 0.002121, lo 0.001042, hi 0.006213
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 100, fault nine, found 0.2182, lo 0.2025, hi 0.236
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 1e+04, fault data_line_open, found 0.0005208, lo 0.0002232, hi 0.00121
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 1e+04, fault nine, found 0.2123, lo 0.1964, hi 0.2312
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 1e+06, fault data_line_open, found 0.0005208, lo 0.0001483, hi 0.001563
+[2026-12-28 05:40:46 JST] INFO arm vit, rule probe_t0, t_rel 1e+06, fault nine, found 0.2105, lo 0.193, hi 0.2305
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 1, fault data_line_open, found 0.01337, lo 0.009486, hi 0.02363
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 1, fault nine, found 0.2358, lo 0.2181, hi 0.2544
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 100, fault data_line_open, found 0.01481, lo 0.01006, hi 0.02638
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 100, fault nine, found 0.3119, lo 0.294, hi 0.3312
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 1e+04, fault data_line_open, found 0.01763, lo 0.01285, hi 0.02699
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 1e+04, fault nine, found 0.3541, lo 0.3357, hi 0.3736
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 1e+06, fault data_line_open, found 0.02193, lo 0.01618, hi 0.03094
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law_zero, t_rel 1e+06, fault nine, found 0.374, lo 0.3563, hi 0.3947
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 1, fault data_line_open, found 0.01542, lo 0.01183, hi 0.02351
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 1, fault nine, found 0.2477, lo 0.231, hi 0.2658
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 100, fault data_line_open, found 0.01812, lo 0.01215, hi 0.02897
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 100, fault nine, found 0.3228, lo 0.3051, hi 0.3427
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 1e+04, fault data_line_open, found 0.01739, lo 0.01263, hi 0.02686
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 1e+04, fault nine, found 0.3662, lo 0.3501, hi 0.3847
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 1e+06, fault data_line_open, found 0.01836, lo 0.01317, hi 0.02745
+[2026-12-28 05:40:46 JST] INFO arm vit, rule law, t_rel 1e+06, fault nine, found 0.3872, lo 0.3704, hi 0.4071
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 1, fault data_line_open, found 0.6072, lo 0.5568, hi 0.653
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 1, fault nine, found 0.2142, lo 0.2032, hi 0.2267
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 100, fault data_line_open, found 0.3867, lo 0.3459, hi 0.4297
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 100, fault nine, found 0.1682, lo 0.1584, hi 0.1795
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 1e+04, fault data_line_open, found 0.189, lo 0.1576, hi 0.2281
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 1e+04, fault nine, found 0.1436, lo 0.1337, hi 0.1555
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 1e+06, fault data_line_open, found 0.09241, lo 0.07211, hi 0.1163
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule constant, t_rel 1e+06, fault nine, found 0.1324, lo 0.1222, hi 0.1443
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 1, fault data_line_open, found 0.8689, lo 0.824, hi 0.9044
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 1, fault nine, found 0.31, lo 0.2966, hi 0.3243
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 100, fault data_line_open, found 0.6797, lo 0.6229, hi 0.7367
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 100, fault nine, found 0.2659, lo 0.2519, hi 0.2806
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 1e+04, fault data_line_open, found 0.4083, lo 0.3512, hi 0.4703
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 1e+04, fault nine, found 0.2324, lo 0.2186, hi 0.2489
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 1e+06, fault data_line_open, found 0.2093, lo 0.1653, hi 0.2606
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule probe_t0, t_rel 1e+06, fault nine, found 0.2065, lo 0.1927, hi 0.2226
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 1, fault data_line_open, found 0.6072, lo 0.5568, hi 0.653
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 1, fault nine, found 0.2142, lo 0.2032, hi 0.2267
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 100, fault data_line_open, found 0.6027, lo 0.5594, hi 0.6446
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 100, fault nine, found 0.2714, lo 0.2607, hi 0.2842
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 1e+04, fault data_line_open, found 0.4812, lo 0.4399, hi 0.5219
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 1e+04, fault nine, found 0.3014, lo 0.2888, hi 0.3152
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 1e+06, fault data_line_open, found 0.3716, lo 0.3327, hi 0.4135
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law_zero, t_rel 1e+06, fault nine, found 0.3117, lo 0.298, hi 0.3277
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 1, fault data_line_open, found 0.8689, lo 0.824, hi 0.9044
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 1, fault nine, found 0.31, lo 0.2966, hi 0.3243
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 100, fault data_line_open, found 0.8365, lo 0.7886, hi 0.8758
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 100, fault nine, found 0.3654, lo 0.3513, hi 0.3802
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 1e+04, fault data_line_open, found 0.7523, lo 0.6938, hi 0.8035
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 1e+04, fault nine, found 0.395, lo 0.3793, hi 0.4115
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 1e+06, fault data_line_open, found 0.6534, lo 0.5946, hi 0.7077
+[2026-12-28 05:40:46 JST] INFO arm vit_magnitudes, rule law, t_rel 1e+06, fault nine, found 0.4077, lo 0.3908, hi 0.4247
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 1, fault data_line_open, found 0.3503, lo 0.32, hi 0.3867
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 1, fault nine, found 0.2332, lo 0.2187, hi 0.25
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 100, fault data_line_open, found 0.1533, lo 0.1308, hi 0.181
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 100, fault nine, found 0.1827, lo 0.1695, hi 0.1975
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 1e+04, fault data_line_open, found 0.05087, lo 0.03832, hi 0.06678
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 1e+04, fault nine, found 0.1665, lo 0.1533, hi 0.1817
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 1e+06, fault data_line_open, found 0.02907, lo 0.01925, hi 0.04038
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule constant, t_rel 1e+06, fault nine, found 0.1616, lo 0.1486, hi 0.1762
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 1, fault data_line_open, found 0.5183, lo 0.4875, hi 0.5647
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 1, fault nine, found 0.3003, lo 0.2835, hi 0.3227
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 100, fault data_line_open, found 0.2803, lo 0.2468, hi 0.3275
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 100, fault nine, found 0.2473, lo 0.2301, hi 0.2675
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 1e+04, fault data_line_open, found 0.1003, lo 0.07495, hi 0.1403
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 1e+04, fault nine, found 0.2207, lo 0.2043, hi 0.2418
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 1e+06, fault data_line_open, found 0.04213, lo 0.02777, hi 0.06464
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule probe_t0, t_rel 1e+06, fault nine, found 0.2106, lo 0.1944, hi 0.231
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 1, fault data_line_open, found 0.3503, lo 0.32, hi 0.3867
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 1, fault nine, found 0.2332, lo 0.2187, hi 0.25
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 100, fault data_line_open, found 0.3357, lo 0.3087, hi 0.3682
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 100, fault nine, found 0.3022, lo 0.2868, hi 0.3189
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 1e+04, fault data_line_open, found 0.2481, lo 0.221, hi 0.2824
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 1e+04, fault nine, found 0.3354, lo 0.3207, hi 0.3526
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 1e+06, fault data_line_open, found 0.1819, lo 0.1589, hi 0.21
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law_zero, t_rel 1e+06, fault nine, found 0.3508, lo 0.3366, hi 0.3673
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 1, fault data_line_open, found 0.5183, lo 0.4875, hi 0.5647
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 1, fault nine, found 0.3003, lo 0.2835, hi 0.3227
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 100, fault data_line_open, found 0.4693, lo 0.4346, hi 0.5153
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 100, fault nine, found 0.3639, lo 0.3456, hi 0.3859
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 1e+04, fault data_line_open, found 0.3634, lo 0.319, hi 0.4153
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 1e+04, fault nine, found 0.3926, lo 0.3743, hi 0.4161
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 1e+06, fault data_line_open, found 0.2733, lo 0.2393, hi 0.3158
+[2026-12-28 05:40:46 JST] INFO arm vit_positive, rule law, t_rel 1e+06, fault nine, found 0.4056, lo 0.3882, hi 0.4282
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 1, fault data_line_open, found 0.2393, lo 0.2014, hi 0.285
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 1, fault nine, found 0.2472, lo 0.2304, hi 0.273
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 100, fault data_line_open, found 0.09708, lo 0.07659, hi 0.1261
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 100, fault nine, found 0.2064, lo 0.191, hi 0.2291
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 1e+04, fault data_line_open, found 0.0407, lo 0.03089, hi 0.05406
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 1e+04, fault nine, found 0.1982, lo 0.1838, hi 0.22
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 1e+06, fault data_line_open, found 0.02392, lo 0.01575, hi 0.03404
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule constant, t_rel 1e+06, fault nine, found 0.1946, lo 0.18, hi 0.2171
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 1, fault data_line_open, found 0.3297, lo 0.2827, hi 0.3952
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 1, fault nine, found 0.2875, lo 0.2702, hi 0.3151
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 100, fault data_line_open, found 0.1886, lo 0.1525, hi 0.2331
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 100, fault nine, found 0.2514, lo 0.2353, hi 0.2739
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 1e+04, fault data_line_open, found 0.07989, lo 0.06015, hi 0.11
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 1e+04, fault nine, found 0.2342, lo 0.2189, hi 0.2563
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 1e+06, fault data_line_open, found 0.03718, lo 0.02881, hi 0.05039
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule probe_t0, t_rel 1e+06, fault nine, found 0.2264, lo 0.2103, hi 0.2492
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 1, fault data_line_open, found 0.2393, lo 0.2014, hi 0.285
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 1, fault nine, found 0.2472, lo 0.2304, hi 0.273
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 100, fault data_line_open, found 0.2277, lo 0.1938, hi 0.2735
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 100, fault nine, found 0.311, lo 0.2938, hi 0.339
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 1e+04, fault data_line_open, found 0.1589, lo 0.1342, hi 0.193
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 1e+04, fault nine, found 0.3403, lo 0.3224, hi 0.3683
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 1e+06, fault data_line_open, found 0.1175, lo 0.09897, hi 0.1462
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law_zero, t_rel 1e+06, fault nine, found 0.3528, lo 0.3353, hi 0.3814
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 1, fault data_line_open, found 0.3297, lo 0.2827, hi 0.3952
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 1, fault nine, found 0.2875, lo 0.2702, hi 0.3151
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 100, fault data_line_open, found 0.3076, lo 0.2635, hi 0.3686
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 100, fault nine, found 0.3434, lo 0.3229, hi 0.3742
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 1e+04, fault data_line_open, found 0.2157, lo 0.1761, hi 0.2686
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 1e+04, fault nine, found 0.3664, lo 0.3443, hi 0.3971
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 1e+06, fault data_line_open, found 0.1603, lo 0.129, hi 0.2035
+[2026-12-28 05:40:46 JST] INFO arm vit_on_resnet_inputs, rule law, t_rel 1e+06, fault nine, found 0.3793, lo 0.3565, hi 0.4098
+[2026-12-28 05:40:46 JST] INFO id P1, claim healthy windows reported with a constant width, t/t0 = 1e+06 minus t0, resnet minus resnet_signs, estimate 0.04622, lo 0.03136, hi 0.06497, p_at_most 0.002, p_holm 0.014
+[2026-12-28 05:40:46 JST] INFO id P2, claim the same, vit_magnitudes minus vit, estimate 0.001581, lo 0.0004743, hi 0.003167, p_at_most 0.004, p_holm 0.014
+[2026-12-28 05:40:46 JST] INFO id P3, claim the same, resnet_on_vit_magnitudes minus vit_magnitudes, estimate 0.0623, lo 0.03675, hi 0.09483, p_at_most 0.002, p_holm 0.014
+[2026-12-28 05:40:46 JST] INFO id P4, claim healthy windows reported with the width of t0 around the probe, resnet, t/t0 = 1e+06 minus t0, estimate -0.002789, lo -0.004409, hi 0.0001614, p_at_most 0.06, p_holm 0.06
+[2026-12-28 05:40:46 JST] INFO id P5, claim open data line found by law, t/t0 = 10000, resnet minus resnet_signs, estimate 0.3526, lo 0.3091, hi 0.4087, p_at_most 0.002, p_holm 0.014
+[2026-12-28 05:40:46 JST] INFO id P6, claim the same, vit_magnitudes minus vit, estimate 0.7349, lo 0.6797, hi 0.7803, p_at_most 0.002, p_holm 0.014
+[2026-12-28 05:40:46 JST] INFO id P7, claim the same, vit_positive minus vit, estimate 0.346, lo 0.3038, hi 0.3958, p_at_most 0.002, p_holm 0.014
+[2026-12-28 05:40:50 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-28 05:40:50 JST] INFO E18.2 run 20261228_0516 finished (1442 s)

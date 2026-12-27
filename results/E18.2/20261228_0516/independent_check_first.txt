@@ -1,0 +1,87 @@
+A hashed inputs of config.json equal the files or a version of them in the history                                      57 values, 0 differ PASS
+A hashes of the tiles of the ResNet-18 and of every file with input codes are there                                     17 values, 0 differ PASS
+A plan: seed, ages, chips, correlation, share, law, replicates; arms, rules, faults, source runs; array of E15          26 values, 0 differ PASS
+A input codes of every tile, chip and age: 768 stored and 8000 in use, range of the codes                             9280 values, 0 differ PASS
+A records: one of every tile, shapes, finite values, group with the fault                                              145 values, 0 differ PASS
+  32 s
+B resnet, 61 tiles, 244 arrays: converter step                                                                         244 values, 0 differ PASS
+B resnet, 61 tiles, 244 arrays: width of t0, both centres                                                             3392 values, 0 differ PASS
+B resnet, 61 tiles, 244 arrays: mean square of the residual, both centres                                             1952 values, 0 differ PASS
+B resnet, 61 tiles, 244 arrays: squared mean per group, both centres                                                  1952 values, 0 differ PASS
+B resnet, 61 tiles, 244 arrays: mean square of the data codes                                                          976 values, 0 differ PASS
+B resnet, 61 tiles, 244 arrays: healthy windows, both centres                                                      2170880 values, 0 differ PASS
+B resnet, 61 tiles, 244 arrays: group with a fault, every fault, both centres                                      4060160 values, 0 differ PASS
+B resnet, 61 tiles, 244 arrays: change by every fault over the width of the law                                      25376 values, 0 differ PASS
+B resnet: width of the law over that of t0, both centres                                                              1952 values, 10 differ FAIL
+B resnet_signs, 61 tiles, 244 arrays: converter step                                                                   244 values, 0 differ PASS
+B resnet_signs, 61 tiles, 244 arrays: width of t0, both centres                                                       3392 values, 0 differ PASS
+B resnet_signs, 61 tiles, 244 arrays: mean square of the residual, both centres                                       1952 values, 0 differ PASS
+B resnet_signs, 61 tiles, 244 arrays: squared mean per group, both centres                                            1952 values, 0 differ PASS
+B resnet_signs, 61 tiles, 244 arrays: mean square of the data codes                                                    976 values, 0 differ PASS
+B resnet_signs, 61 tiles, 244 arrays: healthy windows, both centres                                                2170880 values, 0 differ PASS
+B resnet_signs, 61 tiles, 244 arrays: group with a fault, every fault, both centres                                4060160 values, 0 differ PASS
+B resnet_signs, 61 tiles, 244 arrays: change by every fault over the width of the law                                25376 values, 0 differ PASS
+B resnet_signs: width of the law over that of t0, both centres                                                        1952 values, 0 differ PASS
+B resnet_row_signs, 61 tiles, 244 arrays: converter step                                                               244 values, 0 differ PASS
+B resnet_row_signs, 61 tiles, 244 arrays: width of t0, both centres                                                   3392 values, 0 differ PASS
+B resnet_row_signs, 61 tiles, 244 arrays: mean square of the residual, both centres                                   1952 values, 0 differ PASS
+B resnet_row_signs, 61 tiles, 244 arrays: squared mean per group, both centres                                        1952 values, 0 differ PASS
+B resnet_row_signs, 61 tiles, 244 arrays: mean square of the data codes                                                976 values, 0 differ PASS
+B resnet_row_signs, 61 tiles, 244 arrays: healthy windows, both centres                                            2170880 values, 0 differ PASS
+B resnet_row_signs, 61 tiles, 244 arrays: group with a fault, every fault, both centres                            4060160 values, 0 differ PASS
+B resnet_row_signs, 61 tiles, 244 arrays: change by every fault over the width of the law                            25376 values, 0 differ PASS
+B resnet_row_signs: width of the law over that of t0, both centres                                                    1952 values, 0 differ PASS
+B resnet_on_vit_magnitudes, 61 tiles, 244 arrays: converter step                                                       244 values, 0 differ PASS
+B resnet_on_vit_magnitudes, 61 tiles, 244 arrays: width of t0, both centres                                           3392 values, 0 differ PASS
+B resnet_on_vit_magnitudes, 61 tiles, 244 arrays: mean square of the residual, both centres                           1952 values, 0 differ PASS
+B resnet_on_vit_magnitudes, 61 tiles, 244 arrays: squared mean per group, both centres                                1952 values, 0 differ PASS
+B resnet_on_vit_magnitudes, 61 tiles, 244 arrays: mean square of the data codes                                        976 values, 0 differ PASS
+B resnet_on_vit_magnitudes, 61 tiles, 244 arrays: healthy windows, both centres                                    2170880 values, 0 differ PASS
+B resnet_on_vit_magnitudes, 61 tiles, 244 arrays: group with a fault, every fault, both centres                    4060160 values, 0 differ PASS
+B resnet_on_vit_magnitudes, 61 tiles, 244 arrays: change by every fault over the width of the law                    25376 values, 0 differ PASS
+B resnet_on_vit_magnitudes: width of the law over that of t0, both centres                                            1952 values, 23 differ FAIL
+B vit, 84 tiles, 336 arrays: converter step                                                                            336 values, 0 differ PASS
+B vit, 84 tiles, 336 arrays: width of t0, both centres                                                                5376 values, 0 differ PASS
+B vit, 84 tiles, 336 arrays: mean square of the residual, both centres                                                2688 values, 0 differ PASS
+B vit, 84 tiles, 336 arrays: squared mean per group, both centres                                                     2688 values, 0 differ PASS
+B vit, 84 tiles, 336 arrays: mean square of the data codes                                                            1344 values, 0 differ PASS
+B vit, 84 tiles, 336 arrays: healthy windows, both centres                                                         3440640 values, 0 differ PASS
+B vit, 84 tiles, 336 arrays: group with a fault, every fault, both centres                                         5591040 values, 0 differ PASS
+B vit, 84 tiles, 336 arrays: change by every fault over the width of the law                                         34944 values, 0 differ PASS
+B vit: width of the law over that of t0, both centres                                                                 2688 values, 0 differ PASS
+B vit_magnitudes, 84 tiles, 336 arrays: converter step                                                                 336 values, 0 differ PASS
+B vit_magnitudes, 84 tiles, 336 arrays: width of t0, both centres                                                     5376 values, 0 differ PASS
+B vit_magnitudes, 84 tiles, 336 arrays: mean square of the residual, both centres                                     2688 values, 0 differ PASS
+B vit_magnitudes, 84 tiles, 336 arrays: squared mean per group, both centres                                          2688 values, 0 differ PASS
+B vit_magnitudes, 84 tiles, 336 arrays: mean square of the data codes                                                 1344 values, 0 differ PASS
+B vit_magnitudes, 84 tiles, 336 arrays: healthy windows, both centres                                              3440640 values, 0 differ PASS
+B vit_magnitudes, 84 tiles, 336 arrays: group with a fault, every fault, both centres                              5591040 values, 0 differ PASS
+B vit_magnitudes, 84 tiles, 336 arrays: change by every fault over the width of the law                              34944 values, 0 differ PASS
+B vit_magnitudes: width of the law over that of t0, both centres                                                      2688 values, 8 differ FAIL
+B vit_positive, 84 tiles, 336 arrays: converter step                                                                   336 values, 0 differ PASS
+B vit_positive, 84 tiles, 336 arrays: width of t0, both centres                                                       5376 values, 0 differ PASS
+B vit_positive, 84 tiles, 336 arrays: mean square of the residual, both centres                                       2688 values, 0 differ PASS
+B vit_positive, 84 tiles, 336 arrays: squared mean per group, both centres                                            2688 values, 0 differ PASS
+B vit_positive, 84 tiles, 336 arrays: mean square of the data codes                                                   1344 values, 0 differ PASS
+B vit_positive, 84 tiles, 336 arrays: healthy windows, both centres                                                3440640 values, 0 differ PASS
+B vit_positive, 84 tiles, 336 arrays: group with a fault, every fault, both centres                                5591040 values, 0 differ PASS
+B vit_positive, 84 tiles, 336 arrays: change by every fault over the width of the law                                34944 values, 0 differ PASS
+B vit_positive: width of the law over that of t0, both centres                                                        2688 values, 0 differ PASS
+B vit_on_resnet_inputs, 84 tiles, 336 arrays: converter step                                                           336 values, 0 differ PASS
+B vit_on_resnet_inputs, 84 tiles, 336 arrays: width of t0, both centres                                               5376 values, 0 differ PASS
+B vit_on_resnet_inputs, 84 tiles, 336 arrays: mean square of the residual, both centres                               2688 values, 0 differ PASS
+B vit_on_resnet_inputs, 84 tiles, 336 arrays: squared mean per group, both centres                                    2688 values, 0 differ PASS
+B vit_on_resnet_inputs, 84 tiles, 336 arrays: mean square of the data codes                                           1344 values, 0 differ PASS
+B vit_on_resnet_inputs, 84 tiles, 336 arrays: healthy windows, both centres                                        3440640 values, 0 differ PASS
+B vit_on_resnet_inputs, 84 tiles, 336 arrays: group with a fault, every fault, both centres                        5591040 values, 0 differ PASS
+B vit_on_resnet_inputs, 84 tiles, 336 arrays: change by every fault over the width of the law                        34944 values, 0 differ PASS
+B vit_on_resnet_inputs: width of the law over that of t0, both centres                                                2688 values, 0 differ PASS
+  largest departure of a width of the law 1.7e-04, allowed 1e-04
+  571 s
+C parts.csv: parts of the residual                                                                                     288 values, 0 differ PASS
+C shifts.csv: change by a fault                                                                                        832 values, 0 differ PASS
+C rates.csv: healthy windows reported with their intervals                                                             384 values, 0 differ PASS
+C detection.csv: faults reported with their intervals                                                                 5376 values, 0 differ PASS
+C primary.csv: claims with their intervals                                                                              21 values, 0 differ PASS
+C primary.csv: p values, Holm                                                                                           14 values, 0 differ PASS
+R3 independent check: FAIL (600 s)
