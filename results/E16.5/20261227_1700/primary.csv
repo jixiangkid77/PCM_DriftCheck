@@ -1,0 +1,8 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"largest over the ages of the windows of healthy groups reported over the network, minus 0.01: hermes2 of E16.1, width median, limits quarter",-0.004084627388166251,-0.0058395410123610655,-0.0002231266016188949,0.038,0.06
+P2,"largest over the ages of the windows of healthy groups reported over the network, minus 0.01: shared of E16.1, width median, limits quarter",-0.0041355106099082595,-0.005709162609800171,-0.0007288083736479705,0.014,0.042
+P3,"largest over the ages of the windows of healthy groups reported over the network, minus 0.01: cold_20_renewed of E16.1, width median, limits quarter",-0.003974764750349686,-0.005747872712531474,-0.00044540556805111896,0.03,0.06
+P4,"largest over the ages of the windows of healthy groups reported over the network, minus 0.01: together of E16.1, width median, limits quarter",-0.004335221864078134,-0.005687855252407,-0.0011005368443820693,0.006,0.03
+P5,"largest over the ages of the windows of healthy groups reported over the network, minus 0.01: hermes2 of E16.1, width law_own, limits quarter_own",-0.004463562066029433,-0.006290024237140268,-0.001199711721193043,0.008,0.032
+P6,"largest over the ages of the windows of healthy groups reported over the network, minus 0.01: cold_20_renewed of E16.1, width law, limits quarter",0.009954498937332709,0.0051592311544547175,0.020432143486445554,0.002,0.014
+P7,"largest over the ages of the windows of healthy groups reported over the network, minus 0.01: cold_20_rescaled of E16.1, width median, limits quarter",0.05575167235472906,0.037380544188959995,0.08128437662919401,0.002,0.014

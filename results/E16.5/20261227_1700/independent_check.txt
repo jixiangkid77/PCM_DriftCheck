@@ -1,0 +1,75 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          47 values, 0 differ  ok
+A plan: seed, ages, chips, replicates, all tiles, the first one of every stage compared                      6 values, 0 differ  ok
+A plan: modelled arrays of the law, share that is kept, level                                                3 values, 0 differ  ok
+A plan: conditions, settings, shares, own devices, claims, faults                                            6 values, 0 differ  ok
+A plan: the conditions stand at these places in the plans of E16.1 and E16.2                                31 values, 0 differ  ok
+A plan: earlier runs, those of E17.8                                                                         5 values, 0 differ  ok
+A references.csv of E17.8: one cap per stage                                                                 4 values, 0 differ  ok
+A records: one of every tile, shapes, finite values, group with the fault                                   61 values, 0 differ  ok
+A records: shares with a fault under the settings that apply to the condition, and no others          21239712 values, 0 differ  ok
+B chip 8, t/t0 1e+06, images dim: input codes of every tile                                            9476480 values, 0 differ [changed by rounding, share and most, by stage (two orders of summation here): 1e-05, 15 (1e-05, 15); 1e-03, 7 (6e-04, 5); 2e-02, 16 (1e-02, 16); 9e-02, 13 (6e-02, 13)] ok
+B chip 8, t/t0 1e+06, images bright: input codes of every tile                                         9476480 values, 0 differ [changed by rounding, share and most, by stage (two orders of summation here): 0e+00, 0 (1e-04, 5); 8e-04, 5 (1e-03, 10); 2e-02, 12 (2e-02, 11); 8e-02, 13 (7e-02, 15)] ok
+B chip 8, t/t0 1e+06, images noisy: input codes of every tile                                          9476480 values, 0 differ [changed by rounding, share and most, by stage (two orders of summation here): 2e-06, 1 (2e-05, 5); 4e-04, 5 (3e-04, 6); 2e-02, 15 (1e-02, 10); 9e-02, 12 (7e-02, 13)] ok
+B chip 8, t/t0 1e+06, images repeat: input codes of every tile                                        62464000 values, 0 differ [changed by rounding, share and most, by stage (two orders of summation here): 0e+00, 0 (0e+00, 0); 0e+00, 0 (0e+00, 0); 1e-02, 6 (0e+00, 0); 8e-02, 9 (0e+00, 0)] ok
+B development arrays of hermes2, 70 tiles, 8 chips: window sums at t0, both centres                     634880 values, 0 differ  ok
+B development arrays of pcmlike, 70 tiles, 8 chips: window sums at t0, both centres                     634880 values, 0 differ  ok
+B tile 4 (layer1.0.conv2), every chip: widths of the law of hermes2 and pcmlike                             72 values, 0 differ  ok
+B tile 4 (layer1.0.conv2), chip 4: window sums, every condition and age, both centres                   158720 values, 0 differ  ok
+B tile 4 (layer1.0.conv2), chip 4: mean squares at the last renewal                                        992 values, 0 differ  ok
+B tile 4 (layer1.0.conv2), chip 4: mean squares at the renewal of t0                                       248 values, 0 differ  ok
+B tile 4 (layer1.0.conv2), chip 4: shares of the windows with a fault, every setting                     25584 values, 0 differ [0 from a window at its limit, 0 from a sum at an edge] ok
+B tile 12 (layer1.1.conv2), every chip: widths of the law of hermes2 and pcmlike                            72 values, 0 differ  ok
+B tile 12 (layer1.1.conv2), chip 8: window sums, every condition and age, both centres                  158720 values, 0 differ  ok
+B tile 12 (layer1.1.conv2), chip 8: mean squares at the last renewal                                       992 values, 0 differ  ok
+B tile 12 (layer1.1.conv2), chip 8: mean squares at the renewal of t0                                      248 values, 0 differ  ok
+B tile 12 (layer1.1.conv2), chip 8: shares of the windows with a fault, every setting                    25584 values, 0 differ [0 from a window at its limit, 0 from a sum at an edge] ok
+B tile 17 (layer2.0.conv1), every chip: widths of the law of hermes2 and pcmlike                            72 values, 0 differ  ok
+B tile 17 (layer2.0.conv1), chip 12: window sums, every condition and age, both centres                 317440 values, 0 differ  ok
+B tile 17 (layer2.0.conv1), chip 12: mean squares at the last renewal                                     1984 values, 0 differ  ok
+B tile 17 (layer2.0.conv1), chip 12: mean squares at the renewal of t0                                     496 values, 0 differ  ok
+B tile 17 (layer2.0.conv1), chip 12: shares of the windows with a fault, every setting                   25584 values, 0 differ [0 from a window at its limit, 0 from a sum at an edge] ok
+B tile 21 (layer2.1.conv1), every chip: widths of the law of hermes2 and pcmlike                            72 values, 0 differ  ok
+B tile 21 (layer2.1.conv1), chip 7: window sums, every condition and age, both centres                  317440 values, 0 differ  ok
+B tile 21 (layer2.1.conv1), chip 7: mean squares at the last renewal                                      1984 values, 0 differ  ok
+B tile 21 (layer2.1.conv1), chip 7: mean squares at the renewal of t0                                      496 values, 0 differ  ok
+B tile 21 (layer2.1.conv1), chip 7: shares of the windows with a fault, every setting                    25584 values, 0 differ [0 from a window at its limit, 0 from a sum at an edge] ok
+B tile 27 (layer3.0.conv2), every chip: widths of the law of hermes2 and pcmlike                            72 values, 0 differ  ok
+B tile 27 (layer3.0.conv2), chip 11: window sums, every condition and age, both centres                 317440 values, 0 differ  ok
+B tile 27 (layer3.0.conv2), chip 11: mean squares at the last renewal                                     1984 values, 0 differ  ok
+B tile 27 (layer3.0.conv2), chip 11: mean squares at the renewal of t0                                     496 values, 0 differ  ok
+B tile 27 (layer3.0.conv2), chip 11: shares of the windows with a fault, every setting                   25584 values, 0 differ [0 from a window at its limit, 0 from a sum at an edge] ok
+B tile 36 (layer3.1.conv1), every chip: widths of the law of hermes2 and pcmlike                            72 values, 0 differ  ok
+B tile 36 (layer3.1.conv1), chip 6: window sums, every condition and age, both centres                  317440 values, 0 differ  ok
+B tile 36 (layer3.1.conv1), chip 6: mean squares at the last renewal                                      1984 values, 0 differ  ok
+B tile 36 (layer3.1.conv1), chip 6: mean squares at the renewal of t0                                      496 values, 0 differ  ok
+B tile 36 (layer3.1.conv1), chip 6: shares of the windows with a fault, every setting                    25584 values, 0 differ [0 from a window at its limit, 0 from a sum at an edge] ok
+B tile 46 (layer4.0.conv2), every chip: widths of the law of hermes2 and pcmlike                            72 values, 0 differ  ok
+B tile 46 (layer4.0.conv2), chip 10: window sums, every condition and age, both centres                 317440 values, 0 differ  ok
+B tile 46 (layer4.0.conv2), chip 10: mean squares at the last renewal                                     1984 values, 0 differ  ok
+B tile 46 (layer4.0.conv2), chip 10: mean squares at the renewal of t0                                     496 values, 0 differ  ok
+B tile 46 (layer4.0.conv2), chip 10: shares of the windows with a fault, every setting                   25584 values, 0 differ [0 from a window at its limit, 0 from a sum at an edge] ok
+B tile 56 (layer4.1.conv1), every chip: widths of the law of hermes2 and pcmlike                            72 values, 0 differ  ok
+B tile 56 (layer4.1.conv1), chip 5: window sums, every condition and age, both centres                  317440 values, 0 differ  ok
+B tile 56 (layer4.1.conv1), chip 5: mean squares at the last renewal                                      1984 values, 0 differ  ok
+B tile 56 (layer4.1.conv1), chip 5: mean squares at the renewal of t0                                      496 values, 0 differ  ok
+B tile 56 (layer4.1.conv1), chip 5: shares of the windows with a fault, every setting                    25584 values, 0 differ [0 from a window at its limit, 0 from a sum at an edge] ok
+B 61 tiles, every chip: widths of the law, those of E17.2                                                 2196 values, 0 differ  ok
+B 61 tiles, every chip: window sums of `base`, those of E17 and E17.2                                  4884480 values, 0 differ  ok
+B 61 tiles, every chip: mean squares of `base` and of renewals that a condition leaves as they are      589360 values, 0 differ  ok
+C limits.csv: every row once                                                                               144 values, 0 differ  ok
+C limits.csv with its intervals                                                                            432 values, 0 differ  ok
+C limits `full` of the devices of E17: those of E17                                                         16 values, 0 differ  ok
+C rates.csv: every row once                                                                               9840 values, 0 differ  ok
+C rates.csv: shares with their intervals, lowest and highest chip, largest tile                          59040 values, 0 differ  ok
+C arrays.csv: every row once                                                                              1968 values, 0 differ  ok
+C arrays.csv                                                                                              9840 values, 0 differ  ok
+C kept.csv: every row once                                                                                2460 values, 0 differ  ok
+C kept.csv: largest rate over the ages with its interval, and its age                                     9840 values, 0 differ  ok
+C kept.csv: what holds over every age and at each of them                                                12300 values, 0 differ  ok
+C detection.csv: every row once                                                                          27552 values, 0 differ  ok
+C detection.csv: shares with their intervals                                                             82656 values, 0 differ  ok
+C primary.csv: every row once                                                                                7 values, 0 differ  ok
+C primary.csv: every claim names its condition, width and limits                                             7 values, 0 differ  ok
+C primary.csv: estimates with their intervals                                                               21 values, 0 differ  ok
+C primary.csv: p values, Holm                                                                               14 values, 0 differ  ok
+R3 independent check: PASS (270 s)

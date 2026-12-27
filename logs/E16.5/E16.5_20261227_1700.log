@@ -1,0 +1,249 @@
+[2026-12-27 17:00:33 JST] INFO E16.5 run 20261227_1700 starting (smoke=False, 31 conditions, 24 settings of width and limits, 4 ages, 549 arrays)
+[2026-12-27 17:01:49 JST] INFO network and laws ready (75 s)
+[2026-12-27 17:01:49 JST] INFO job hermes2_9 done (0 s); 10 of 140, 76 s since the start
+[2026-12-27 17:01:51 JST] INFO job hermes2_19 done (0 s); 20 of 140, 77 s since the start
+[2026-12-27 17:01:52 JST] INFO job hermes2_29 done (0 s); 30 of 140, 79 s since the start
+[2026-12-27 17:01:53 JST] INFO job hermes2_39 done (0 s); 40 of 140, 80 s since the start
+[2026-12-27 17:01:54 JST] INFO job hermes2_49 done (0 s); 50 of 140, 81 s since the start
+[2026-12-27 17:01:56 JST] INFO job hermes2_58 done (0 s); 60 of 140, 82 s since the start
+[2026-12-27 17:01:58 JST] INFO job hermes2_69 done (0 s); 70 of 140, 84 s since the start
+[2026-12-27 17:01:59 JST] INFO job pcmlike_9 done (0 s); 80 of 140, 86 s since the start
+[2026-12-27 17:02:01 JST] INFO job pcmlike_19 done (0 s); 90 of 140, 88 s since the start
+[2026-12-27 17:02:04 JST] INFO job pcmlike_29 done (0 s); 100 of 140, 90 s since the start
+[2026-12-27 17:02:06 JST] INFO job pcmlike_39 done (0 s); 110 of 140, 93 s since the start
+[2026-12-27 17:02:08 JST] INFO job pcmlike_49 done (0 s); 120 of 140, 95 s since the start
+[2026-12-27 17:02:11 JST] INFO job pcmlike_59 done (0 s); 130 of 140, 97 s since the start
+[2026-12-27 17:02:13 JST] INFO job pcmlike_69 done (0 s); 140 of 140, 100 s since the start
+[2026-12-27 17:10:06 JST] INFO job dim_6 done (110 s); 10 of 36, 573 s since the start
+[2026-12-27 17:17:24 JST] INFO job noisy_8 done (103 s); 20 of 36, 1011 s since the start
+[2026-12-27 17:25:09 JST] INFO job bright_11 done (117 s); 30 of 36, 1476 s since the start
+[2026-12-27 17:29:06 JST] INFO job noisy_12 done (108 s); 36 of 36, 1713 s since the start
+[2026-12-27 17:33:27 JST] INFO job tile_9 done (54 s); 10 of 61, 1974 s since the start
+[2026-12-27 17:38:46 JST] INFO job tile_19 done (78 s); 20 of 61, 2292 s since the start
+[2026-12-27 17:45:32 JST] INFO job tile_29 done (73 s); 30 of 61, 2699 s since the start
+[2026-12-27 17:51:43 JST] INFO job tile_39 done (74 s); 40 of 61, 3070 s since the start
+[2026-12-27 17:58:17 JST] INFO job tile_49 done (82 s); 50 of 61, 3464 s since the start
+[2026-12-27 18:05:07 JST] INFO job tile_59 done (75 s); 60 of 61, 3874 s since the start
+[2026-12-27 18:06:19 JST] INFO job tile_60 done (74 s); 61 of 61, 3946 s since the start
+[2026-12-27 18:06:19 JST] INFO R0: limits against those of E17, largest difference 0.0e+00
+[2026-12-27 18:06:20 JST] INFO R0: development arrays of tile 0 with the device model of the limits against E17, largest difference 0.0e+00
+[2026-12-27 18:06:59 JST] INFO R0: windows of 4 tiles on chip 0 with the measured width against E16.1 and E16.2: 0 of 208320 differ by more than the rounding to 16 bits, largest difference 4.9e-04
+[2026-12-27 18:09:44 JST] INFO job noisy_0 done (83 s); 4 of 4, 4151 s since the start
+[2026-12-27 18:09:47 JST] INFO R0: input codes of the change dim on chip 0 against E16.1: 0 of 187392000 differ, largest difference 0
+[2026-12-27 18:09:50 JST] INFO R0: input codes of the change bright on chip 0 against E16.1: 0 of 187392000 differ, largest difference 0
+[2026-12-27 18:09:52 JST] INFO R0: input codes of the change noisy on chip 0 against E16.1: 0 of 187392000 differ, largest difference 0
+[2026-12-27 18:09:54 JST] INFO R0: input codes of the change repeat on chip 0 against E16.1: 223098 of 187392000 differ, largest difference 4
+[2026-12-27 18:10:45 JST] INFO R2: first tile computed again, every record equal: True
+[2026-12-27 18:12:51 JST] INFO E16.1 base, width law, limits full: largest rate 0.0158 (0.0117 to 0.0221) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 base, width law, limits half: largest rate 0.0091 (0.0067 to 0.0138) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 base, width law, limits quarter: largest rate 0.0053 (0.0035 to 0.0087) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 base, width median, limits full: largest rate 0.0142 (0.0110 to 0.0197) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 base, width median, limits half: largest rate 0.0083 (0.0063 to 0.0121) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 base, width median, limits quarter: largest rate 0.0047 (0.0034 to 0.0077) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width law, limits full: largest rate 0.0559 (0.0454 to 0.0718) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width law, limits half: largest rate 0.0347 (0.0274 to 0.0482) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width law, limits quarter: largest rate 0.0211 (0.0159 to 0.0320) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width median, limits full: largest rate 0.0169 (0.0133 to 0.0235) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width median, limits half: largest rate 0.0099 (0.0075 to 0.0147) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width median, limits quarter: largest rate 0.0059 (0.0042 to 0.0098) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width law_own, limits full_own: largest rate 0.0154 (0.0116 to 0.0222) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width law_own, limits half_own: largest rate 0.0089 (0.0065 to 0.0136) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width law_own, limits quarter_own: largest rate 0.0055 (0.0037 to 0.0088) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width median, limits full_own: largest rate 0.0142 (0.0111 to 0.0199) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width median, limits half_own: largest rate 0.0083 (0.0061 to 0.0125) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 hermes2, width median, limits quarter_own: largest rate 0.0052 (0.0035 to 0.0082) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width law, limits full: largest rate 0.0736 (0.0580 to 0.0948) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width law, limits half: largest rate 0.0493 (0.0371 to 0.0672) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width law, limits quarter: largest rate 0.0336 (0.0235 to 0.0472) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width median, limits full: largest rate 0.0563 (0.0439 to 0.0750) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width median, limits half: largest rate 0.0376 (0.0271 to 0.0530) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width median, limits quarter: largest rate 0.0255 (0.0168 to 0.0368) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width law_own, limits full_own: largest rate 0.0121 (0.0082 to 0.0203) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width law_own, limits half_own: largest rate 0.0070 (0.0045 to 0.0136) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width law_own, limits quarter_own: largest rate 0.0039 (0.0024 to 0.0085) at 1 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width median, limits full_own: largest rate 0.0121 (0.0079 to 0.0196) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width median, limits half_own: largest rate 0.0070 (0.0041 to 0.0130) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 pcmlike, width median, limits quarter_own: largest rate 0.0039 (0.0021 to 0.0083) at 1 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 unconverged, width law, limits full: largest rate 0.0142 (0.0107 to 0.0196) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 unconverged, width law, limits half: largest rate 0.0080 (0.0058 to 0.0124) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 unconverged, width law, limits quarter: largest rate 0.0045 (0.0031 to 0.0078) at 1 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 unconverged, width median, limits full: largest rate 0.0142 (0.0108 to 0.0196) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 unconverged, width median, limits half: largest rate 0.0080 (0.0061 to 0.0124) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 unconverged, width median, limits quarter: largest rate 0.0045 (0.0034 to 0.0078) at 1 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 shared, width law, limits full: largest rate 0.0252 (0.0200 to 0.0335) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 shared, width law, limits half: largest rate 0.0147 (0.0115 to 0.0214) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 shared, width law, limits quarter: largest rate 0.0086 (0.0063 to 0.0134) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 shared, width median, limits full: largest rate 0.0170 (0.0135 to 0.0231) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 shared, width median, limits half: largest rate 0.0100 (0.0078 to 0.0143) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 shared, width median, limits quarter: largest rate 0.0059 (0.0043 to 0.0093) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 gain, width law, limits full: largest rate 0.0158 (0.0116 to 0.0221) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 gain, width law, limits half: largest rate 0.0091 (0.0066 to 0.0138) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 gain, width law, limits quarter: largest rate 0.0053 (0.0036 to 0.0087) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 gain, width median, limits full: largest rate 0.0141 (0.0110 to 0.0194) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 gain, width median, limits half: largest rate 0.0083 (0.0062 to 0.0121) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 gain, width median, limits quarter: largest rate 0.0047 (0.0034 to 0.0078) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 compress, width law, limits full: largest rate 0.0156 (0.0115 to 0.0219) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 compress, width law, limits half: largest rate 0.0090 (0.0066 to 0.0136) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 compress, width law, limits quarter: largest rate 0.0052 (0.0035 to 0.0085) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 compress, width median, limits full: largest rate 0.0141 (0.0109 to 0.0194) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 compress, width median, limits half: largest rate 0.0083 (0.0062 to 0.0121) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 compress, width median, limits quarter: largest rate 0.0047 (0.0034 to 0.0077) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05, width law, limits full: largest rate 0.0919 (0.0775 to 0.1138) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05, width law, limits half: largest rate 0.0656 (0.0528 to 0.0850) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05, width law, limits quarter: largest rate 0.0479 (0.0345 to 0.0635) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05, width median, limits full: largest rate 0.0804 (0.0687 to 0.1010) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05, width median, limits half: largest rate 0.0574 (0.0462 to 0.0747) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05, width median, limits quarter: largest rate 0.0419 (0.0300 to 0.0558) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05_zero, width law, limits full: largest rate 0.0171 (0.0127 to 0.0239) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05_zero, width law, limits half: largest rate 0.0097 (0.0070 to 0.0147) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05_zero, width law, limits quarter: largest rate 0.0056 (0.0038 to 0.0092) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05_zero, width median, limits full: largest rate 0.0150 (0.0118 to 0.0210) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05_zero, width median, limits half: largest rate 0.0086 (0.0066 to 0.0128) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 offset_05_zero, width median, limits quarter: largest rate 0.0050 (0.0035 to 0.0081) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_5_rescaled, width law, limits full: largest rate 0.0192 (0.0140 to 0.0273) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_5_rescaled, width law, limits half: largest rate 0.0105 (0.0074 to 0.0172) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_5_rescaled, width law, limits quarter: largest rate 0.0057 (0.0038 to 0.0104) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_5_rescaled, width median, limits full: largest rate 0.0192 (0.0140 to 0.0273) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_5_rescaled, width median, limits half: largest rate 0.0105 (0.0072 to 0.0172) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_5_rescaled, width median, limits quarter: largest rate 0.0057 (0.0037 to 0.0104) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_10_rescaled, width law, limits full: largest rate 0.0426 (0.0328 to 0.0568) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_10_rescaled, width law, limits half: largest rate 0.0252 (0.0189 to 0.0362) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_10_rescaled, width law, limits quarter: largest rate 0.0149 (0.0100 to 0.0228) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_10_rescaled, width median, limits full: largest rate 0.0426 (0.0328 to 0.0568) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_10_rescaled, width median, limits half: largest rate 0.0252 (0.0189 to 0.0362) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_10_rescaled, width median, limits quarter: largest rate 0.0149 (0.0100 to 0.0228) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_rescaled, width law, limits full: largest rate 0.1599 (0.1322 to 0.1984) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_rescaled, width law, limits half: largest rate 0.1119 (0.0911 to 0.1467) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_rescaled, width law, limits quarter: largest rate 0.0777 (0.0595 to 0.1065) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_rescaled, width median, limits full: largest rate 0.1599 (0.1322 to 0.1984) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_rescaled, width median, limits half: largest rate 0.1119 (0.0911 to 0.1467) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_rescaled, width median, limits quarter: largest rate 0.0777 (0.0595 to 0.1065) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_10_rescaled, width law, limits full: largest rate 0.0444 (0.0359 to 0.0614) at 10000 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_10_rescaled, width law, limits half: largest rate 0.0273 (0.0215 to 0.0407) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_10_rescaled, width law, limits quarter: largest rate 0.0172 (0.0128 to 0.0269) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_10_rescaled, width median, limits full: largest rate 0.0399 (0.0328 to 0.0551) at 10000 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_10_rescaled, width median, limits half: largest rate 0.0246 (0.0199 to 0.0365) at 10000 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_10_rescaled, width median, limits quarter: largest rate 0.0150 (0.0116 to 0.0234) at 10000 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_rescaled, width law, limits full: largest rate 0.1360 (0.1098 to 0.1729) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_rescaled, width law, limits half: largest rate 0.0976 (0.0773 to 0.1324) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_rescaled, width law, limits quarter: largest rate 0.0710 (0.0520 to 0.0986) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_rescaled, width median, limits full: largest rate 0.1267 (0.1023 to 0.1624) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_rescaled, width median, limits half: largest rate 0.0912 (0.0716 to 0.1225) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_rescaled, width median, limits quarter: largest rate 0.0658 (0.0474 to 0.0913) at 100 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_renewed, width law, limits full: largest rate 0.0624 (0.0514 to 0.0815) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_renewed, width law, limits half: largest rate 0.0353 (0.0278 to 0.0499) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_renewed, width law, limits quarter: largest rate 0.0190 (0.0143 to 0.0300) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_renewed, width median, limits full: largest rate 0.0120 (0.0096 to 0.0171) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_renewed, width median, limits half: largest rate 0.0065 (0.0050 to 0.0098) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 warm_20_renewed, width median, limits quarter: largest rate 0.0036 (0.0026 to 0.0059) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_renewed, width law, limits full: largest rate 0.0530 (0.0427 to 0.0679) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_renewed, width law, limits half: largest rate 0.0325 (0.0260 to 0.0449) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_renewed, width law, limits quarter: largest rate 0.0200 (0.0152 to 0.0304) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_renewed, width median, limits full: largest rate 0.0167 (0.0130 to 0.0226) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_renewed, width median, limits half: largest rate 0.0101 (0.0075 to 0.0146) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 cold_20_renewed, width median, limits quarter: largest rate 0.0060 (0.0043 to 0.0096) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width law, limits full: largest rate 0.0782 (0.0671 to 0.0963) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width law, limits half: largest rate 0.0516 (0.0431 to 0.0667) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width law, limits quarter: largest rate 0.0336 (0.0268 to 0.0470) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width median, limits full: largest rate 0.0158 (0.0129 to 0.0208) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width median, limits half: largest rate 0.0096 (0.0075 to 0.0135) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width median, limits quarter: largest rate 0.0057 (0.0043 to 0.0089) at 1 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width law_own, limits full_own: largest rate 0.0698 (0.0610 to 0.0868) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width law_own, limits half_own: largest rate 0.0459 (0.0383 to 0.0600) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width law_own, limits quarter_own: largest rate 0.0315 (0.0248 to 0.0424) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width median, limits full_own: largest rate 0.0136 (0.0113 to 0.0184) at 1 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width median, limits half_own: largest rate 0.0082 (0.0064 to 0.0117) at 1 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 together, width median, limits quarter_own: largest rate 0.0052 (0.0038 to 0.0078) at 1 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 dim, width law, limits full: largest rate 0.0097 (0.0073 to 0.0147) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 dim, width law, limits half: largest rate 0.0055 (0.0039 to 0.0091) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 dim, width law, limits quarter: largest rate 0.0030 (0.0020 to 0.0056) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 dim, width median, limits full: largest rate 0.0089 (0.0069 to 0.0141) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 dim, width median, limits half: largest rate 0.0050 (0.0037 to 0.0086) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 dim, width median, limits quarter: largest rate 0.0027 (0.0019 to 0.0053) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.1 bright, width law, limits full: largest rate 0.0234 (0.0171 to 0.0333) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 bright, width law, limits half: largest rate 0.0131 (0.0098 to 0.0207) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 bright, width law, limits quarter: largest rate 0.0080 (0.0055 to 0.0127) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 bright, width median, limits full: largest rate 0.0206 (0.0157 to 0.0282) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 bright, width median, limits half: largest rate 0.0120 (0.0091 to 0.0175) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 bright, width median, limits quarter: largest rate 0.0072 (0.0053 to 0.0109) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.1 noisy, width law, limits full: largest rate 0.0489 (0.0337 to 0.0693) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 noisy, width law, limits half: largest rate 0.0328 (0.0214 to 0.0490) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 noisy, width law, limits quarter: largest rate 0.0226 (0.0130 to 0.0342) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 noisy, width median, limits full: largest rate 0.0453 (0.0313 to 0.0641) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 noisy, width median, limits half: largest rate 0.0311 (0.0201 to 0.0452) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 noisy, width median, limits quarter: largest rate 0.0217 (0.0124 to 0.0327) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 repeat, width law, limits full: largest rate 0.0333 (0.0273 to 0.0432) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 repeat, width law, limits half: largest rate 0.0246 (0.0181 to 0.0322) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 repeat, width law, limits quarter: largest rate 0.0178 (0.0119 to 0.0253) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 repeat, width median, limits full: largest rate 0.0318 (0.0264 to 0.0406) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 repeat, width median, limits half: largest rate 0.0230 (0.0173 to 0.0308) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.1 repeat, width median, limits quarter: largest rate 0.0173 (0.0109 to 0.0242) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_05, width law, limits full: largest rate 0.0117 (0.0088 to 0.0165) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_05, width law, limits half: largest rate 0.0065 (0.0047 to 0.0100) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_05, width law, limits quarter: largest rate 0.0037 (0.0023 to 0.0063) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_05, width median, limits full: largest rate 0.0078 (0.0059 to 0.0109) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_05, width median, limits half: largest rate 0.0042 (0.0030 to 0.0065) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_05, width median, limits quarter: largest rate 0.0022 (0.0014 to 0.0039) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_1, width law, limits full: largest rate 0.0088 (0.0061 to 0.0139) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_1, width law, limits half: largest rate 0.0046 (0.0030 to 0.0079) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_1, width law, limits quarter: largest rate 0.0024 (0.0014 to 0.0047) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_1, width median, limits full: largest rate 0.0031 (0.0020 to 0.0049) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_1, width median, limits half: largest rate 0.0016 (0.0009 to 0.0028) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_1, width median, limits quarter: largest rate 0.0009 (0.0004 to 0.0016) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_white, width law, limits full: largest rate 0.0117 (0.0086 to 0.0164) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_white, width law, limits half: largest rate 0.0064 (0.0045 to 0.0100) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_white, width law, limits quarter: largest rate 0.0037 (0.0024 to 0.0061) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_white, width median, limits full: largest rate 0.0110 (0.0082 to 0.0151) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_white, width median, limits half: largest rate 0.0061 (0.0045 to 0.0092) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 noise_white, width median, limits quarter: largest rate 0.0034 (0.0023 to 0.0059) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 line_5, width law, limits full: largest rate 0.0147 (0.0109 to 0.0206) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 line_5, width law, limits half: largest rate 0.0085 (0.0062 to 0.0129) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 line_5, width law, limits quarter: largest rate 0.0050 (0.0033 to 0.0082) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 line_5, width median, limits full: largest rate 0.0141 (0.0108 to 0.0195) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 line_5, width median, limits half: largest rate 0.0085 (0.0064 to 0.0122) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 line_5, width median, limits quarter: largest rate 0.0048 (0.0034 to 0.0078) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 line_10, width law, limits full: largest rate 0.0128 (0.0095 to 0.0181) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 line_10, width law, limits half: largest rate 0.0073 (0.0052 to 0.0113) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 line_10, width law, limits quarter: largest rate 0.0044 (0.0029 to 0.0072) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 line_10, width median, limits full: largest rate 0.0140 (0.0109 to 0.0191) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 line_10, width median, limits half: largest rate 0.0085 (0.0063 to 0.0122) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 line_10, width median, limits quarter: largest rate 0.0049 (0.0034 to 0.0078) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8, width law, limits full: largest rate 0.0139 (0.0104 to 0.0195) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8, width law, limits half: largest rate 0.0080 (0.0057 to 0.0120) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8, width law, limits quarter: largest rate 0.0045 (0.0030 to 0.0075) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8, width median, limits full: largest rate 0.0114 (0.0089 to 0.0160) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8, width median, limits half: largest rate 0.0065 (0.0049 to 0.0098) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8, width median, limits quarter: largest rate 0.0037 (0.0026 to 0.0061) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8_noise_05, width law, limits full: largest rate 0.0112 (0.0083 to 0.0159) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8_noise_05, width law, limits half: largest rate 0.0060 (0.0042 to 0.0092) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8_noise_05, width law, limits quarter: largest rate 0.0032 (0.0021 to 0.0056) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8_noise_05, width median, limits full: largest rate 0.0062 (0.0048 to 0.0096) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8_noise_05, width median, limits half: largest rate 0.0031 (0.0022 to 0.0053) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 ck_8_noise_05, width median, limits quarter: largest rate 0.0016 (0.0010 to 0.0030) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise, width law, limits full: largest rate 0.0747 (0.0638 to 0.0921) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise, width law, limits half: largest rate 0.0542 (0.0418 to 0.0688) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise, width law, limits quarter: largest rate 0.0395 (0.0265 to 0.0525) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise, width median, limits full: largest rate 0.0585 (0.0504 to 0.0736) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise, width median, limits half: largest rate 0.0419 (0.0323 to 0.0543) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise, width median, limits quarter: largest rate 0.0302 (0.0193 to 0.0407) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise_16, width law, limits full: largest rate 0.0137 (0.0104 to 0.0190) at 1e+06 t0, 1 % exceeded
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise_16, width law, limits half: largest rate 0.0076 (0.0055 to 0.0114) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise_16, width law, limits quarter: largest rate 0.0042 (0.0028 to 0.0071) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise_16, width median, limits full: largest rate 0.0091 (0.0070 to 0.0129) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise_16, width median, limits half: largest rate 0.0050 (0.0036 to 0.0076) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 offset_noise_16, width median, limits quarter: largest rate 0.0027 (0.0017 to 0.0045) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 together, width law, limits full: largest rate 0.0097 (0.0072 to 0.0141) at 1e+06 t0, 1 % open
+[2026-12-27 18:12:51 JST] INFO E16.2 together, width law, limits half: largest rate 0.0053 (0.0037 to 0.0087) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 together, width law, limits quarter: largest rate 0.0029 (0.0016 to 0.0053) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 together, width median, limits full: largest rate 0.0066 (0.0049 to 0.0096) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 together, width median, limits half: largest rate 0.0035 (0.0023 to 0.0056) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO E16.2 together, width median, limits quarter: largest rate 0.0018 (0.0010 to 0.0033) at 1e+06 t0, 1 % kept
+[2026-12-27 18:12:51 JST] INFO P1 largest over the ages of the windows of healthy groups reported over the network, minus 0.01: hermes2 of E16.1, width median, limits quarter: -0.0041 (-0.0058 to -0.0002), p at most 0.0380, Holm 0.0600
+[2026-12-27 18:12:51 JST] INFO P2 largest over the ages of the windows of healthy groups reported over the network, minus 0.01: shared of E16.1, width median, limits quarter: -0.0041 (-0.0057 to -0.0007), p at most 0.0140, Holm 0.0420
+[2026-12-27 18:12:51 JST] INFO P3 largest over the ages of the windows of healthy groups reported over the network, minus 0.01: cold_20_renewed of E16.1, width median, limits quarter: -0.0040 (-0.0057 to -0.0004), p at most 0.0300, Holm 0.0600
+[2026-12-27 18:12:51 JST] INFO P4 largest over the ages of the windows of healthy groups reported over the network, minus 0.01: together of E16.1, width median, limits quarter: -0.0043 (-0.0057 to -0.0011), p at most 0.0060, Holm 0.0300
+[2026-12-27 18:12:51 JST] INFO P5 largest over the ages of the windows of healthy groups reported over the network, minus 0.01: hermes2 of E16.1, width law_own, limits quarter_own: -0.0045 (-0.0063 to -0.0012), p at most 0.0080, Holm 0.0320
+[2026-12-27 18:12:51 JST] INFO P6 largest over the ages of the windows of healthy groups reported over the network, minus 0.01: cold_20_renewed of E16.1, width law, limits quarter: +0.0100 (+0.0052 to +0.0204), p at most 0.0020, Holm 0.0140
+[2026-12-27 18:12:51 JST] INFO P7 largest over the ages of the windows of healthy groups reported over the network, minus 0.01: cold_20_rescaled of E16.1, width median, limits quarter: +0.0558 (+0.0374 to +0.0813), p at most 0.0020, Holm 0.0140
+[2026-12-27 18:12:51 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-27 18:12:51 JST] INFO E16.5 run 20261227_1700 finished (4337 s)

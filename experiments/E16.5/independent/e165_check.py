@@ -339,7 +339,7 @@ def main():
         V, one = net.V[ln][r0:r0 + 128, c0:c0 + cb], c17.Tile(net.V[ln][r0:r0 + 128, c0:c0 + cb], des[f"use{b}"] / 255.0, (s17, 1, 1, b, 0))
         lo = np.array([law_widths(Device(x), V, one.p, one.q, T, [[inputs(c, b, "store", i) for i in range(len(T))] for c in chips], ALWAYS["law_draws"], (e["seed_base"], 5, b, mi)) for mi, x in enumerate(MODELS)])
         equal(f"B tile {b} ({bu[b][0]}), every chip: widths of the law of {' and '.join(MODELS)}", lo, z["law_own"], LAW)
-        sums, ms, first, hit, es, em, eh = rebuild(b, chips[d], rho[m][:, d], lo[:, :, d])
+        sums, ms, first, hit, es, em, eh = rebuild(b, chips[d], rho[m][:, d], z["law_own"][:, :, d])       # the widths just compared: a share moves with a step of 1e-5 in them
         equal(f"{what}: window sums, every condition and age, both centres", np.minimum(sums, TOP), z["healthy"][:, :, d], HALF, TINY, es[..., None, None])
         equal(f"{what}: mean squares at the last renewal", ms, z["ms"][:, :, d], EXACT, 0, em[..., None, None])
         equal(f"{what}: mean squares at the renewal of t0", first, z["first"][:, d], EXACT, 0, em[:, 0, None, None])
