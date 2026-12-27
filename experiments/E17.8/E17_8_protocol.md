@@ -30,3 +30,47 @@ Plan: `experiments/E17.8/E17_8_config.py`; code: `experiments/E17.8/E17_8_shared
 - The table of the changed conditions does not depend on the tiles of the smoke run and is known. The comparison cannot tell a fault from devices or temperatures that depart from the law: at 10^4 t0 and without a fault it reports 0.61 of the tiles with the devices `pcmlike`, 0.47 after a renewal at 20 K below, 0.37 with noise of one step and 0.30 with the devices `hermes2`, against 0.001 without a change. Healthy windows with `hermes2` 3.55 % with the law, 1.56 % with the median, 1.65 % capped.
 
 ## Record
+- Formal run `20261227_1406` (frozen at commit 78f93d2), 320 s. Outputs in `results/E17.8/20261227_1406/`, log `logs/E17.8/E17.8_20261227_1406.log`. The smoke run of the code and its check passed.
+- R0 PASS (against the records of E17.3 a window differs by at most 1.5e-5, the rounding of 32 bits, and a mean square by 2e-15; `groups.csv` against `detection.csv` 3e-16; the table of E17.7 without a difference). R2 PASS. R4 PASS.
+- R3 (`e178_check.py`, all 61 tiles): PASS after one amendment. The code of E17, which forms the window sums, ends them at 6e4, below the largest number of 16 bits. The protocol does not say so, and the check did not do it. Its first report, `independent_check_first.txt`, has 41 of the 99840 windows of one tile and no other difference. The check now ends its sums at the same value and counts them. In the run at most 1673 of 42 million windows can be touched, all more than 100 times over their limit: bit 9 of the checksum converter at 1 and bit 7 of the data converter, in five tiles. If all of them counted as reported with every width, no share in `detection.csv` would change by more than 0.0003, none of a mean over the bits by more than 0.0001. The windows without a fault are not touched.
+- **Primary claims** (10^4 t0, group windows, matched, fault before the renewal, Holm over five, each p at most 0.010): `law` minus `median` P1 `across` +0.466 (+0.448 to +0.486), P2 `tile` +0.240 (+0.192 to +0.295), P3 `checksum` +0.804 (+0.772 to +0.834). P4 `capped` minus `median`, `across` +0.404 (+0.388 to +0.419). P5 `law`, `across`, before minus after the renewal -0.035 (-0.038 to -0.033).
+
+| stuck bits, 10^4 t0, matched: group windows; tile windows | `law` | `median` | `capped` | `measured` | `t0`, `table` | `capped_table` |
+|---|---|---|---|---|---|---|
+| `across`, new | 0.679; 0.893 | 0.678; 0.892 | 0.677; 0.892 | 0.689; 0.901 | 0.672; 0.890 | 0.678; 0.892 |
+| `across`, there before the renewal | 0.643; 0.863 | 0.177; 0.625 | 0.581; 0.805 | 0.177; 0.606 | 0.637; 0.858 | 0.552; 0.785 |
+| `tile`, new | 1.000; 1.000 | 1.000; 1.000 | 1.000; 1.000 | 1.000; 1.000 | 1.000; 1.000 | 1.000; 1.000 |
+| `tile`, there before the renewal | 1.000; 1.000 | 0.760; 0.919 | 1.000; 1.000 | 0.810; 0.919 | 1.000; 1.000 | 1.000; 1.000 |
+| `checksum`, new | 0.975; 1.000 | 0.975; 1.000 | 0.975; 1.000 | 0.975; 1.000 | 0.975; 1.000 | 0.975; 1.000 |
+| `checksum`, there before the renewal | 0.980; 1.000 | 0.176; 0.747 | 0.979; 1.000 | 0.122; 0.539 | 0.980; 1.000 | 0.978; 1.000 |
+
+| limits of t0, 10^4 t0: group windows | `law` | `median` | `capped` | `measured` | `t0` | `table` | `capped_table` |
+|---|---|---|---|---|---|---|---|
+| without a fault (%) | 1.45 | 1.34 | 1.34 | 0.92 | 0.58 | 1.76 | 1.35 |
+| `across`, stuck bits, there before the renewal | 0.660 | 0.194 | 0.596 | 0.179 | 0.546 | 0.655 | 0.567 |
+| `tile`, stuck bits, there before the renewal | 1.000 | 0.792 | 1.000 | 0.817 | 1.000 | 1.000 | 1.000 |
+| `checksum`, stuck bits, there before the renewal | 0.980 | 0.191 | 0.979 | 0.124 | 0.979 | 0.980 | 0.978 |
+
+| stuck bits, there before the renewal in n of the K groups, 10^4 t0, matched, n = 1 to K | `law` | `median` | `capped` |
+|---|---|---|---|
+| `across`, K = 4 | 0.45 0.45 0.44 0.44 | 0.42 0.10 0.01 0.00 | 0.42 0.33 0.31 0.31 |
+| `across`, K = 8 | 0.65 0.65 0.65 0.65 0.65 0.65 0.65 0.65 | 0.63 0.62 0.60 0.45 0.27 0.23 0.20 0.18 | 0.63 0.62 0.61 0.59 0.59 0.59 0.59 0.59 |
+| `tile`, K = 4 | 1.00 1.00 1.00 1.00 | 1.00 0.33 0.00 0.00 | 1.00 0.99 0.99 0.99 |
+| `tile`, K = 8 | 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | 1.00 1.00 1.00 0.99 0.88 0.84 0.80 0.78 | 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 |
+
+| tiles reported by the comparison at the renewal | without a fault | `across` | `tile` | `checksum` |
+|---|---|---|---|---|
+| `law`, 10^2 t0 | 0.007 (0.000 to 0.023) | 0.929 | 1.000 | 1.000 |
+| `law`, 10^4 t0 | 0.014 (0.000 to 0.034) | 0.923 | 1.000 | 1.000 |
+| `law`, 10^6 t0 | 0.022 (0.004 to 0.052) | 0.925 | 1.000 | 1.000 |
+| `table`, 10^2 t0 | 0.014 (0.001 to 0.041) | 0.901 | 1.000 | 1.000 |
+| `table`, 10^4 t0 | 0.022 (0.003 to 0.049) | 0.839 | 1.000 | 1.000 |
+| `table`, 10^6 t0 | 0.017 (0.001 to 0.043) | 0.794 | 1.000 | 1.000 |
+
+- **The median loses a fault that reaches half of the groups or more.** A new fault is found equally well with every width. If the fault of a shared converter is there at the renewal, the median finds 0.177 of the windows of a group for a column of every group, where the law finds 0.643, and 0.176 against 0.980 for the checksum columns. That is about what the spread of the group itself finds. Up to three of eight groups with the fault leave the median almost as it is. In the first stage a tile has four groups, and two are enough. With the fault in all four, a converter of all data columns is found in 0.000 of the windows with the median and in 0.998 with the law.
+- **What is needed is a width that does not come from the renewal of the tile.** The law is one, a table of other chips of the same age is another, and at matched limits they find the same (0.643 and 0.637 of `across`). So does the width of t0, which with its own limits finds less (0.546 against 0.660). The law gives the width without chips that have aged as long.
+- **The median capped by the law keeps most of both.** It finds 0.581, 1.000 and 0.979 of the three layouts, and under the changed conditions it stays near the median: `hermes2` 1.65 % of the healthy windows (law 3.55, median 1.56), `cold_20_renewed` 1.90 % (4.78, 1.48). A cap from other chips finds 0.552 of `across`. The cap was added after the exploration.
+- **The comparison of the median with the law at the renewal** reports the tiles with stuck bits (0.923 of `across`, all of the other two) at 1.4 % of the tiles without a fault. It misses most tiles with an offset of 8 steps or a dead output in one column of every group (0.231 and 0.204) and every lower gain (0.002, 0.000). It cannot tell a fault from devices or temperatures that depart from the law: 0.609 of the tiles with `pcmlike`, 0.473 with `cold_20_renewed`, 0.375 with `noise_1` and 0.298 with `hermes2`, without a fault.
+- **A lower gain is hardly found by any width.** With the law it is 0.009 of the windows for a new one in one column of every group and 0.161 in all data columns, and 0.009 and 0.002 if it is there at the renewal. A dead output that is there at the renewal is found in 0.021 (`across`) and 0.827 (`tile`, median 0.017).
+- Not covered: a converter that is faulty at t0, a shared converter under the changed conditions, and the loss of accuracy with a fault in every group.
+- `records/*.npz` (windows and mean squares of every tile) are not in the history; they are attached to the releases of this repository.

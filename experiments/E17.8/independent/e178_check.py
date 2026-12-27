@@ -4,7 +4,8 @@ Arrays, converters, renewals and window sums are those of the check of E17.
 
   A  hashed inputs of the run, its plan; references.csv, what the chips 16 to 23 show without a fault, from the records of E17.6
   B  tiles of every stage in turn (--tiles for more or fewer), two chips each, rebuilt with every case and age: windows and mean squares.
-     A sum at the edge between two codes can fall to either side, here and in the run; every value that differs has to come from such a sum
+     A sum at the edge between two codes can fall to either side, here and in the run; every value that differs has to come from such a sum.
+     The window statistics end at 6e4, as in the records; windows that this changes are counted
   C  every tile: the group of E17.2's site against the records of E17.3, with a fault of `across` and of `checksum`
   D  detection.csv, healthy.csv, groups.csv, renewal.csv and conditions.csv from the records, with their intervals; the changed
      conditions against the table of E17.7
@@ -43,6 +44,7 @@ PLAN = {"seed_base": 20261340, "t": [1e2, 1e4, 1e6], "t_primary": 1e4, "alpha_wi
 ROUND, EXACT = 1e-6, 1e-9         # windows, stored in 32 bits (6e-8); mean squares and tables, 64 bits
 EDGE = 1e-9                       # a sum is at the edge between two codes if it is less than this from it, in steps: another order of summation moves it by about 1e-13
 LIMIT = 3e-7                      # four roundings to 32 bits; a window that is no further from its limit can fall to either side
+TOP = 6e4                         # the code of E17 ends the window statistics here, below the largest 16-bit float
 NINE = lambda f: f == "data_line_open" or f.startswith("adc")  # noqa: E731
 OWN = lambda q: np.sqrt((q + q.mean(axis=-1, keepdims=True)) / 2)  # noqa: E731
 
@@ -99,10 +101,12 @@ def read(A, y, columns, f, j1):
 
 
 def rebuild(net, des, bu, b, c, U, first, L, s17, T, e2, t17, nl):
-    """Windows (when x age x window x case x group), mean squares (age x case x group), and which of them a sum at an edge can have moved."""
+    """Windows (when x age x window x case x group), mean squares (age x case x group), which of them a sum at an edge can have moved,
+    and the number of windows whose sum of squares the records end at TOP."""
     ln, r0, c0, cb = bu[b]
     A = c17.Tile(net.V[ln][r0:r0 + 128, c0:c0 + cb], des[f"use{b}"] / 255.0, (s17, 1, 1, b, c))
     fp, s0, corr, out = c17.site(s17, b, c, A.R, A.K), OWN(first), e2["corr"], [[], [], [], []]
+    ended = 0
     residual = lambda codes: np.subtract(*A.parts(*codes))  # noqa: E731
     for t in T:
         i, rng = e2["t"].index(t), ss(s17, 2, 1, b, c, t17.index(t))
@@ -117,6 +121,8 @@ def rebuild(net, des, bu, b, c, U, first, L, s17, T, e2, t17, nl):
             (p, ep), (q, eq), (u, eu) = [read(A, v, columns, f, fp["j1"]) for v in y]
             r = residual(u)
             both = [c17.three((r - a * residual(z)) / s0)[..., :2] for z in (sound, p)]
+            ended += sum(int((z > TOP).any(axis=-1).sum()) for z in both)
+            both = [np.minimum(z, TOP) for z in both]
             w.append([np.maximum(z[..., 0] / L[0], np.sqrt(z[..., 1] / L[1])) for z in both])
             ms.append(((residual(q) - at * residual(p)) ** 2).mean(axis=0))
             eu = eu.reshape(-1, 100, A.K).any(axis=1)
@@ -124,7 +130,7 @@ def rebuild(net, des, bu, b, c, U, first, L, s17, T, e2, t17, nl):
             em.append((eq | ep).any(axis=0))
         for o, v in zip(out, (np.moveaxis(np.array(w), 0, 2), ms, np.moveaxis(np.array(ew), 0, 2), em)):
             o.append(v)
-    return np.array(out[0]).swapaxes(0, 1), np.array(out[1]), np.array(out[2]).swapaxes(0, 1), np.array(out[3])
+    return np.array(out[0]).swapaxes(0, 1), np.array(out[1]), np.array(out[2]).swapaxes(0, 1), np.array(out[3]), ended
 
 
 def reach(v, b, W, q):
@@ -181,16 +187,17 @@ def main():
     net, des = c17.Net(), np.load(D["E17"] / "partial" / "design.npz")
     by = {s: sorted((b for b in ids if stage[b] == s), key=lambda b: (0.6180339887 * b + 0.5) % 1) for s in c17.STAGES}         # spread over the layers
     for m, b in enumerate([by[s][n] for n in range(len(ids)) for s in c17.STAGES if n < len(by[s])][:a_.tiles]):
-        n = [0, 0, 0, 0, 0, 0]
+        n, ended = [0, 0, 0, 0, 0, 0], 0
         for c in (chips[m % 4], chips[m % 4 + 4]):
             d, L = c - chips[0], lim[stage[b]]
             with np.load(D["E17.2"] / "partial" / f"chip_{c}.npz") as U:
-                w, ms, ew, em = rebuild(net, des, bu, b, c, U, old[b]["ms"][1, 0, d], L, p17["e17"]["seed_base"], T, e2, p17["e17"]["t"], p17["e15"]["n_learn"])
+                w, ms, ew, em, k9 = rebuild(net, des, bu, b, c, U, old[b]["ms"][1, 0, d], L, p17["e17"]["seed_base"], T, e2, p17["e17"]["t"], p17["e15"]["n_learn"])
+            ended += k9
             for k, (mine, rec, edge, tol) in enumerate(((w, R[b]["windows"][:, :, d], ew, ROUND), (ms, R[b]["ms"][:, d], em, EXACT))):
                 off = np.abs(mine - rec) > tol * np.maximum(np.abs(mine), 1e-3)
                 n[3 * k:3 * k + 3] = n[3 * k] + mine.size, n[3 * k + 1] + int((off & ~edge).sum()), n[3 * k + 2] + int((off & edge).sum())
         name = f"B tile {b} ({bu[b][0]}), chips {chips[m % 4]} and {chips[m % 4 + 4]}"
-        line(f"{name}: windows, every case and age", n[0], n[1], f"[{n[2]} from a sum at an edge]")
+        line(f"{name}: windows, every case and age", n[0], n[1], f"[{n[2]} from a sum at an edge{f', {ended} with a sum of squares above {TOP:g}' if ended else ''}]")
         line(f"{name}: mean squares of the test inferences", n[3], n[4], f"[{n[5]} from a sum at an edge]")
     # C
     n, F3, i3 = [0, 0, 0, 0], p173["faults"], [p173["e17_3"]["t"].index(t) for t in T]

@@ -1,0 +1,6 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"converter of one column of every group, eight bits, fault before the renewal, law minus median, t/t0 = 10000",0.46610354405476706,0.4484586007245113,0.48648999473114996,0.002,0.01
+P2,"converter of all data columns, the same",0.2401887274551947,0.1916984144650039,0.2951840330641102,0.002,0.01
+P3,"converter of all checksum columns, four bits, the same",0.803533855588155,0.7721910768416197,0.8344597976731614,0.002,0.01
+P4,"converter of one column of every group, eight bits, capped minus median, the same",0.4038236082207516,0.3880861258496043,0.4191527410745473,0.002,0.01
+P5,"the same converter, law, fault before minus after the renewal, t/t0 = 10000",-0.03535879432200695,-0.03824985769748636,-0.03260098613469702,0.002,0.01

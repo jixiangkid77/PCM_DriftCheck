@@ -1,0 +1,147 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          43 values, 0 differ  ok
+A plan: tiles, seed, ages, shares, replicates                                                                8 values, 0 differ  ok
+A plan: earlier runs, those of E17.7                                                                         7 values, 0 differ  ok
+A plan: cases, means, widths, limits, before and after the renewal                                           5 values, 0 differ  ok
+A references.csv: every stage and age once                                                                  12 values, 0 differ  ok
+A references.csv: cap, typical, most                                                                        36 values, 0 differ  ok
+A records: one of every tile, all values finite                                                             61 values, 0 differ  ok
+B tile 9 (layer1.1.conv1), chips 8 and 12: windows, every case and age                                   99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 9 (layer1.1.conv1), chips 8 and 12: mean squares of the test inferences                             624 values, 0 differ [0 from a sum at an edge] ok
+B tile 17 (layer2.0.conv1), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 17 (layer2.0.conv1), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 30 (layer3.0.conv2), chips 10 and 14: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 30 (layer3.0.conv2), chips 10 and 14: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 51 (layer4.0.shortcut), chips 11 and 15: windows, every case and age                             199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 51 (layer4.0.shortcut), chips 11 and 15: mean squares of the test inferences                       1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 1 (layer1.0.conv1), chips 8 and 12: windows, every case and age                                   99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 1 (layer1.0.conv1), chips 8 and 12: mean squares of the test inferences                             624 values, 0 differ [0 from a sum at an edge] ok
+B tile 22 (layer2.1.conv2), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 22 (layer2.1.conv2), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 35 (layer3.1.conv1), chips 10 and 14: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 35 (layer3.1.conv1), chips 10 and 14: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 43 (layer4.0.conv1), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 43 (layer4.0.conv1), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 14 (layer1.1.conv2), chips 8 and 12: windows, every case and age                                  99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 14 (layer1.1.conv2), chips 8 and 12: mean squares of the test inferences                            624 values, 0 differ [0 from a sum at an edge] ok
+B tile 19 (layer2.0.conv1), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 19 (layer2.0.conv1), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 27 (layer3.0.conv2), chips 10 and 14: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 27 (layer3.0.conv2), chips 10 and 14: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 56 (layer4.1.conv1), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 56 (layer4.1.conv1), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 6 (layer1.0.conv2), chips 8 and 12: windows, every case and age                                   99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 6 (layer1.0.conv2), chips 8 and 12: mean squares of the test inferences                             624 values, 0 differ [0 from a sum at an edge] ok
+B tile 16 (layer2.0.conv1), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 16 (layer2.0.conv1), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 40 (layer3.1.conv2), chips 10 and 14: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 40 (layer3.1.conv2), chips 10 and 14: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 48 (layer4.0.conv2), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 48 (layer4.0.conv2), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 11 (layer1.1.conv1), chips 8 and 12: windows, every case and age                                  99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 11 (layer1.1.conv1), chips 8 and 12: mean squares of the test inferences                            624 values, 0 differ [0 from a sum at an edge] ok
+B tile 21 (layer2.1.conv1), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 21 (layer2.1.conv1), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 32 (layer3.0.shortcut), chips 10 and 14: windows, every case and age                             199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 32 (layer3.0.shortcut), chips 10 and 14: mean squares of the test inferences                       1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 53 (layer4.1.conv1), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 53 (layer4.1.conv1), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 3 (layer1.0.conv1), chips 8 and 12: windows, every case and age                                   99840 values, 41 differ [0 from a sum at an edge] MISMATCH
+B tile 3 (layer1.0.conv1), chips 8 and 12: mean squares of the test inferences                             624 values, 0 differ [0 from a sum at an edge] ok
+B tile 18 (layer2.0.conv1), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 18 (layer2.0.conv1), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 24 (layer3.0.conv1), chips 10 and 14: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 24 (layer3.0.conv1), chips 10 and 14: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 45 (layer4.0.conv2), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 45 (layer4.0.conv2), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 8 (layer1.1.conv1), chips 8 and 12: windows, every case and age                                   99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 8 (layer1.1.conv1), chips 8 and 12: mean squares of the test inferences                             624 values, 0 differ [0 from a sum at an edge] ok
+B tile 20 (layer2.0.conv2), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 20 (layer2.0.conv2), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 37 (layer3.1.conv2), chips 10 and 14: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 37 (layer3.1.conv2), chips 10 and 14: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 58 (layer4.1.conv2), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 58 (layer4.1.conv2), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 0 (layer1.0.conv1), chips 8 and 12: windows, every case and age                                   99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 0 (layer1.0.conv1), chips 8 and 12: mean squares of the test inferences                             624 values, 0 differ [0 from a sum at an edge] ok
+B tile 29 (layer3.0.conv2), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 29 (layer3.0.conv2), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 50 (layer4.0.shortcut), chips 10 and 14: windows, every case and age                             199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 50 (layer4.0.shortcut), chips 10 and 14: mean squares of the test inferences                       1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 13 (layer1.1.conv2), chips 11 and 15: windows, every case and age                                 99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 13 (layer1.1.conv2), chips 11 and 15: mean squares of the test inferences                           624 values, 0 differ [0 from a sum at an edge] ok
+B tile 34 (layer3.1.conv1), chips 8 and 12: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 34 (layer3.1.conv1), chips 8 and 12: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 42 (layer4.0.conv1), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 42 (layer4.0.conv1), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 5 (layer1.0.conv2), chips 10 and 14: windows, every case and age                                  99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 5 (layer1.0.conv2), chips 10 and 14: mean squares of the test inferences                            624 values, 0 differ [0 from a sum at an edge] ok
+B tile 26 (layer3.0.conv1), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 26 (layer3.0.conv1), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 55 (layer4.1.conv1), chips 8 and 12: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 55 (layer4.1.conv1), chips 8 and 12: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 10 (layer1.1.conv1), chips 9 and 13: windows, every case and age                                  99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 10 (layer1.1.conv1), chips 9 and 13: mean squares of the test inferences                            624 values, 0 differ [0 from a sum at an edge] ok
+B tile 39 (layer3.1.conv2), chips 10 and 14: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 39 (layer3.1.conv2), chips 10 and 14: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 47 (layer4.0.conv2), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 47 (layer4.0.conv2), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 2 (layer1.0.conv1), chips 8 and 12: windows, every case and age                                   99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 2 (layer1.0.conv1), chips 8 and 12: mean squares of the test inferences                             624 values, 0 differ [0 from a sum at an edge] ok
+B tile 31 (layer3.0.shortcut), chips 9 and 13: windows, every case and age                              199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 31 (layer3.0.shortcut), chips 9 and 13: mean squares of the test inferences                        1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 60 (layer4.1.conv2), chips 10 and 14: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 60 (layer4.1.conv2), chips 10 and 14: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 15 (layer1.1.conv2), chips 11 and 15: windows, every case and age                                 99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 15 (layer1.1.conv2), chips 11 and 15: mean squares of the test inferences                           624 values, 0 differ [0 from a sum at an edge] ok
+B tile 23 (layer3.0.conv1), chips 8 and 12: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 23 (layer3.0.conv1), chips 8 and 12: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 52 (layer4.0.shortcut), chips 9 and 13: windows, every case and age                              199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 52 (layer4.0.shortcut), chips 9 and 13: mean squares of the test inferences                        1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 7 (layer1.0.conv2), chips 10 and 14: windows, every case and age                                  99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 7 (layer1.0.conv2), chips 10 and 14: mean squares of the test inferences                            624 values, 0 differ [0 from a sum at an edge] ok
+B tile 36 (layer3.1.conv1), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 36 (layer3.1.conv1), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 44 (layer4.0.conv1), chips 8 and 12: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 44 (layer4.0.conv1), chips 8 and 12: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 12 (layer1.1.conv2), chips 9 and 13: windows, every case and age                                  99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 12 (layer1.1.conv2), chips 9 and 13: mean squares of the test inferences                            624 values, 0 differ [0 from a sum at an edge] ok
+B tile 28 (layer3.0.conv2), chips 10 and 14: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 28 (layer3.0.conv2), chips 10 and 14: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 57 (layer4.1.conv2), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 57 (layer4.1.conv2), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 4 (layer1.0.conv2), chips 8 and 12: windows, every case and age                                   99840 values, 0 differ [0 from a sum at an edge] ok
+B tile 4 (layer1.0.conv2), chips 8 and 12: mean squares of the test inferences                             624 values, 0 differ [0 from a sum at an edge] ok
+B tile 33 (layer3.1.conv1), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 33 (layer3.1.conv1), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 49 (layer4.0.shortcut), chips 10 and 14: windows, every case and age                             199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 49 (layer4.0.shortcut), chips 10 and 14: mean squares of the test inferences                       1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 25 (layer3.0.conv1), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 25 (layer3.0.conv1), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 41 (layer4.0.conv1), chips 8 and 12: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 41 (layer4.0.conv1), chips 8 and 12: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 38 (layer3.1.conv2), chips 9 and 13: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 38 (layer3.1.conv2), chips 9 and 13: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 54 (layer4.1.conv1), chips 10 and 14: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 54 (layer4.1.conv1), chips 10 and 14: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 46 (layer4.0.conv2), chips 11 and 15: windows, every case and age                                199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 46 (layer4.0.conv2), chips 11 and 15: mean squares of the test inferences                          1248 values, 0 differ [0 from a sum at an edge] ok
+B tile 59 (layer4.1.conv2), chips 8 and 12: windows, every case and age                                 199680 values, 0 differ [0 from a sum at an edge] ok
+B tile 59 (layer4.1.conv2), chips 8 and 12: mean squares of the test inferences                           1248 values, 0 differ [0 from a sum at an edge] ok
+C 61 tiles, group of E17.2's site: windows of E17.3                                                    3513600 values, 0 differ  ok
+C 61 tiles, group of E17.2's site: mean squares of E17.3                                                 21960 values, 0 differ  ok
+D detection, healthy, groups, renewal: every row once                                                     4401 values, 0 differ  ok
+D detection.csv: group windows with their intervals                                                      10962 values, 0 differ [0 from a window at its limit] ok
+D detection.csv: tile windows with their intervals                                                       10962 values, 0 differ [0 from a window at its limit] ok
+D healthy.csv: group windows with their intervals                                                          189 values, 0 differ [0 from a window at its limit] ok
+D healthy.csv: tile windows with their intervals                                                           189 values, 0 differ [0 from a window at its limit] ok
+D groups.csv with its intervals                                                                           1512 values, 0 differ [0 from a window at its limit] ok
+D renewal.csv with its intervals                                                                           540 values, 0 differ  ok
+D conditions.csv: every case, width and age once                                                           608 values, 0 differ  ok
+D conditions.csv: healthy windows with their intervals                                                    1824 values, 0 differ  ok
+D conditions.csv: nine faults with their intervals                                                        1824 values, 0 differ  ok
+D conditions.csv: tiles reported at the renewal with their intervals                                      1824 values, 0 differ  ok
+D conditions.csv, law, median and measured: the table of E17.7                                             576 values, 0 differ  ok
+E primary.csv: the five claims                                                                               5 values, 0 differ  ok
+E primary.csv: estimates and intervals                                                                      15 values, 0 differ [0 from a window at its limit] ok
+E primary.csv: p values                                                                                     10 values, 0 differ  ok
+R3 independent check: FAIL (297 s)
