@@ -132,6 +132,7 @@ git history.
 | [E17.6](experiments/E17.6) | [`E17_6_more_chips.py`](experiments/E17.6/E17_6_more_chips.py) | the rules of E17.2 on eight more chips, 976 arrays with those of E17.2, and with limits at half the share of the healthy windows | `20261225_1704`: [tables](results/E17.6/20261225_1704), [log](logs/E17.6/E17.6_20261225_1704.log) |
 | [E17.7](experiments/E17.7) | [`E17_7_tile_median.py`](experiments/E17.7/E17_7_tile_median.py) | the width of the band from the median over the groups of a tile, without a device model, against the variance law: healthy groups, faults present at a renewal, changed arrays and temperatures | `20261225_1816`: [tables](results/E17.7/20261225_1816), [log](logs/E17.7/E17.7_20261225_1816.log) |
 | [E17.8](experiments/E17.8) | [`E17_8_shared_converter.py`](experiments/E17.8/E17_8_shared_converter.py) | a converter shared by many columns fails, so that the fault reaches every group of a tile: the width of the band from the variance law, from the median over the groups with and without a cap, and from other chips, and the comparison of the median with the law at a renewal | `20261227_1406`: [tables](results/E17.8/20261227_1406), [log](logs/E17.8/E17.8_20261227_1406.log) |
+| [E18](experiments/E18) | [`E18_second_network.py`](experiments/E18/E18_second_network.py) | the check in a second network, a vision transformer on CIFAR-100 whose inputs have both signs: false reports and detection of the band, of a constant width and of three factors for the probe at four ages, and the limits of the ResNet-18 on its windows | `20261228_0318`: [tables](results/E18/20261228_0318), [log](logs/E18/E18_20261228_0318.log) |
 
 E6 synthesized `checker_top` without its `NSL` parameter, so
 `synth/E6/out/checker_top_8_4.v` carries the RTL default of 16 band-evaluator
@@ -180,7 +181,7 @@ The header of each later script (E1.1, E2.1, E3.1 and on) gives its commands,
 with `--smoke` for a short pipeline check where there is one. What a script
 reads from earlier runs is in the release `run-records`, whose text says where
 each archive unpacks: per-array records in `results/<id>/<run>/records/`, the
-network weights and the test set of E14 to E17.8 in `data/E14/`. A check reads the
+network weights and the test set of E14 to E17.8 in `data/E14/`, those of E18 in `data/E18/`. A check reads the
 tables and records of its run:
 
 ```bash
@@ -198,11 +199,12 @@ records of E17.2, that of E17.6 the records and codes of E17 and E17.2, that of 
 inputs that E12.4 kept, that of E12.8 the records of E17, E17.2 and E12.7, that of E17.7 only the records of the runs that it names, that of E14.7 its own
 `partial/`, the records of E17, E17.2 and E17.3 and the tables of E17.7, that of E17.8 its own
 `records/`, the records of E16.1 to E16.3, E17.2, E17.3 and E17.6, the codes of E17 and E17.2 and the tables of E17.7, and that of E14.8 its own
-`partial/` and `records/`, `partial/` of E14.7, E17 and E17.2 and the records of E17, E17.2 and E17.3. Codes
+`partial/` and `records/`, `partial/` of E14.7, E17 and E17.2 and the records of E17, E17.2 and E17.3. The check of E18 reads its own `records/` and `partial/`. The input codes in `partial/`
+(2.5 GB) are not in the release; the script writes them again within minutes. Codes
 computed again can differ where an activation lies on a rounding limit, and the check then
 reports differences.
 
-E14.7 compiles one file, which E14.8 uses too, and needs a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.8 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
+E14.7 compiles one file, which E14.8 uses too, and E18 another one; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.8 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
 yosys and OpenSTA; E6.8: Icarus Verilog; E8.2: Icarus Verilog and yosys, called directly). With yosys 0.33 the E6 netlist
 `synth/E6/out/drift_checker_8_4_c1.v` is reproduced byte for byte. The liberty file
 `sky130_fd_sc_hd__tt_025C_1v80.lib` is **not** included here; take it from the

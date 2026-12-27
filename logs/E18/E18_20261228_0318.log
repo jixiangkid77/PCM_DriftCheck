@@ -1,0 +1,103 @@
+[2026-12-28 03:18:00 JST] INFO E18 run 20261228_0318 starting (smoke=False, 6 rules, 13 faults, 4 ages, 8 and 8 chips)
+[2026-12-28 03:18:08 JST] INFO R0: class scores of the first 256 test images against the training script: largest relative difference 2.0e-02, same class 256
+[2026-12-28 03:18:31 JST] INFO network and law ready: 84 development tiles, 84 evaluation tiles, 12 in both (31 s)
+[2026-12-28 03:20:01 JST] INFO job chip use_0 done (50 s); 10 of 16, 122 s since the start
+[2026-12-28 03:22:06 JST] INFO job chip use_7 done (41 s); 16 of 16, 246 s since the start
+[2026-12-28 03:22:08 JST] INFO job tile dev_9 done (0 s); 10 of 168, 248 s since the start
+[2026-12-28 03:22:10 JST] INFO job tile dev_19 done (0 s); 20 of 168, 251 s since the start
+[2026-12-28 03:22:12 JST] INFO job tile dev_29 done (0 s); 30 of 168, 253 s since the start
+[2026-12-28 03:22:14 JST] INFO job tile dev_39 done (0 s); 40 of 168, 255 s since the start
+[2026-12-28 03:22:16 JST] INFO job tile dev_49 done (0 s); 50 of 168, 257 s since the start
+[2026-12-28 03:22:19 JST] INFO job tile dev_59 done (0 s); 60 of 168, 259 s since the start
+[2026-12-28 03:22:21 JST] INFO job tile dev_69 done (0 s); 70 of 168, 261 s since the start
+[2026-12-28 03:22:23 JST] INFO job tile dev_79 done (0 s); 80 of 168, 263 s since the start
+[2026-12-28 03:22:32 JST] INFO job tile use_5 done (3 s); 90 of 168, 272 s since the start
+[2026-12-28 03:22:45 JST] INFO job tile use_15 done (3 s); 100 of 168, 286 s since the start
+[2026-12-28 03:22:59 JST] INFO job tile use_25 done (3 s); 110 of 168, 299 s since the start
+[2026-12-28 03:23:13 JST] INFO job tile use_35 done (3 s); 120 of 168, 313 s since the start
+[2026-12-28 03:23:26 JST] INFO job tile use_45 done (3 s); 130 of 168, 326 s since the start
+[2026-12-28 03:23:39 JST] INFO job tile use_55 done (3 s); 140 of 168, 340 s since the start
+[2026-12-28 03:23:53 JST] INFO job tile use_65 done (2 s); 150 of 168, 353 s since the start
+[2026-12-28 03:24:07 JST] INFO job tile use_75 done (3 s); 160 of 168, 368 s since the start
+[2026-12-28 03:24:18 JST] INFO job tile use_82 done (3 s); 168 of 168, 378 s since the start
+[2026-12-28 03:26:45 JST] INFO codes of the data columns that differ from those in the network: 5336 of 2752512000; checksum codes at the end of their range: 0 of 172032000
+[2026-12-28 03:26:48 JST] INFO R2: first tile computed again, every record equal: True
+[2026-12-28 03:26:48 JST] INFO accuracy, without devices: 0.8820 (0.8540 to 0.9100), chips 0.8820 to 0.8820
+[2026-12-28 03:26:48 JST] INFO accuracy, 1.0: 0.8220 (0.7942 to 0.8533), chips 0.8100 to 0.8460
+[2026-12-28 03:26:48 JST] INFO accuracy, 100.0: 0.8060 (0.7765 to 0.8363), chips 0.7840 to 0.8240
+[2026-12-28 03:26:48 JST] INFO accuracy, 10000.0: 0.7360 (0.7030 to 0.7705), chips 0.7200 to 0.7620
+[2026-12-28 03:26:48 JST] INFO accuracy, 1000000.0: 0.5365 (0.4970 to 0.5760), chips 0.4940 to 0.5780
+[2026-12-28 03:26:48 JST] INFO law, limits full: largest rate 0.0138 (0.0103 to 0.0203) at 1e+06 t0, 1 % exceeded
+[2026-12-28 03:26:48 JST] INFO law, limits half: largest rate 0.0071 (0.0051 to 0.0112) at 1e+06 t0, 1 % open
+[2026-12-28 03:26:48 JST] INFO law, limits quarter: largest rate 0.0036 (0.0023 to 0.0063) at 1e+06 t0, 1 % kept
+[2026-12-28 03:26:48 JST] INFO median, limits full: largest rate 0.0131 (0.0098 to 0.0192) at 1e+06 t0, 1 % open
+[2026-12-28 03:26:48 JST] INFO median, limits half: largest rate 0.0068 (0.0048 to 0.0108) at 1e+06 t0, 1 % open
+[2026-12-28 03:26:48 JST] INFO median, limits quarter: largest rate 0.0034 (0.0022 to 0.0061) at 1e+06 t0, 1 % kept
+[2026-12-28 03:26:48 JST] INFO measured, limits full: largest rate 0.0087 (0.0062 to 0.0135) at 1e+06 t0, 1 % open
+[2026-12-28 03:26:48 JST] INFO measured, limits half: largest rate 0.0040 (0.0027 to 0.0069) at 1e+06 t0, 1 % kept
+[2026-12-28 03:26:48 JST] INFO measured, limits quarter: largest rate 0.0018 (0.0011 to 0.0036) at 1e+06 t0, 1 % kept
+[2026-12-28 03:26:48 JST] INFO law_zero, limits full: largest rate 0.0183 (0.0132 to 0.0275) at 1e+06 t0, 1 % exceeded
+[2026-12-28 03:26:48 JST] INFO law_zero, limits half: largest rate 0.0104 (0.0072 to 0.0166) at 1e+06 t0, 1 % open
+[2026-12-28 03:26:48 JST] INFO law_zero, limits quarter: largest rate 0.0062 (0.0042 to 0.0103) at 1e+06 t0, 1 % open
+[2026-12-28 03:26:48 JST] INFO constant, limits full: largest rate 0.0061 (0.0043 to 0.0097) at 1 t0, 1 % kept
+[2026-12-28 03:26:48 JST] INFO constant, limits half: largest rate 0.0030 (0.0021 to 0.0051) at 1 t0, 1 % kept
+[2026-12-28 03:26:48 JST] INFO constant, limits quarter: largest rate 0.0016 (0.0011 to 0.0028) at 1 t0, 1 % kept
+[2026-12-28 03:26:48 JST] INFO law_projected, limits full: largest rate 0.0136 (0.0105 to 0.0197) at 1e+06 t0, 1 % exceeded
+[2026-12-28 03:26:48 JST] INFO law_projected, limits half: largest rate 0.0075 (0.0053 to 0.0114) at 1e+06 t0, 1 % open
+[2026-12-28 03:26:48 JST] INFO law_projected, limits quarter: largest rate 0.0039 (0.0024 to 0.0067) at 1e+06 t0, 1 % kept
+[2026-12-28 03:26:48 JST] INFO nine faults, law, limits full, t/t0 1: 0.3017 (0.2802 to 0.3314)
+[2026-12-28 03:26:48 JST] INFO nine faults, law, limits matched, t/t0 1: 0.3349 (0.3158 to 0.3588)
+[2026-12-28 03:26:48 JST] INFO nine faults, law, limits full, t/t0 100: 0.3806 (0.3585 to 0.4100)
+[2026-12-28 03:26:48 JST] INFO nine faults, law, limits matched, t/t0 100: 0.4159 (0.3959 to 0.4396)
+[2026-12-28 03:26:48 JST] INFO nine faults, law, limits full, t/t0 10000: 0.4225 (0.4014 to 0.4507)
+[2026-12-28 03:26:48 JST] INFO nine faults, law, limits matched, t/t0 10000: 0.4449 (0.4278 to 0.4627)
+[2026-12-28 03:26:48 JST] INFO nine faults, law, limits full, t/t0 1e+06: 0.4440 (0.4228 to 0.4714)
+[2026-12-28 03:26:48 JST] INFO nine faults, law, limits matched, t/t0 1e+06: 0.4364 (0.4232 to 0.4513)
+[2026-12-28 03:26:48 JST] INFO nine faults, median, limits full, t/t0 1: 0.3017 (0.2802 to 0.3314)
+[2026-12-28 03:26:48 JST] INFO nine faults, median, limits matched, t/t0 1: 0.3349 (0.3158 to 0.3588)
+[2026-12-28 03:26:48 JST] INFO nine faults, median, limits full, t/t0 100: 0.3674 (0.3462 to 0.3960)
+[2026-12-28 03:26:48 JST] INFO nine faults, median, limits matched, t/t0 100: 0.4179 (0.3977 to 0.4408)
+[2026-12-28 03:26:48 JST] INFO nine faults, median, limits full, t/t0 10000: 0.4154 (0.3945 to 0.4438)
+[2026-12-28 03:26:48 JST] INFO nine faults, median, limits matched, t/t0 10000: 0.4448 (0.4283 to 0.4627)
+[2026-12-28 03:26:48 JST] INFO nine faults, median, limits full, t/t0 1e+06: 0.4420 (0.4214 to 0.4697)
+[2026-12-28 03:26:48 JST] INFO nine faults, median, limits matched, t/t0 1e+06: 0.4379 (0.4241 to 0.4528)
+[2026-12-28 03:26:48 JST] INFO nine faults, measured, limits full, t/t0 1: 0.3017 (0.2802 to 0.3314)
+[2026-12-28 03:26:48 JST] INFO nine faults, measured, limits matched, t/t0 1: 0.3349 (0.3158 to 0.3588)
+[2026-12-28 03:26:48 JST] INFO nine faults, measured, limits full, t/t0 100: 0.3688 (0.3467 to 0.3975)
+[2026-12-28 03:26:48 JST] INFO nine faults, measured, limits matched, t/t0 100: 0.4226 (0.4022 to 0.4460)
+[2026-12-28 03:26:48 JST] INFO nine faults, measured, limits full, t/t0 10000: 0.4163 (0.3941 to 0.4440)
+[2026-12-28 03:26:48 JST] INFO nine faults, measured, limits matched, t/t0 10000: 0.4575 (0.4398 to 0.4764)
+[2026-12-28 03:26:48 JST] INFO nine faults, measured, limits full, t/t0 1e+06: 0.4408 (0.4204 to 0.4679)
+[2026-12-28 03:26:48 JST] INFO nine faults, measured, limits matched, t/t0 1e+06: 0.4618 (0.4472 to 0.4771)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_zero, limits full, t/t0 1: 0.2874 (0.2681 to 0.3152)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_zero, limits matched, t/t0 1: 0.3217 (0.3015 to 0.3469)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_zero, limits full, t/t0 100: 0.3669 (0.3463 to 0.3943)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_zero, limits matched, t/t0 100: 0.3956 (0.3738 to 0.4198)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_zero, limits full, t/t0 10000: 0.4075 (0.3871 to 0.4345)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_zero, limits matched, t/t0 10000: 0.4108 (0.3908 to 0.4339)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_zero, limits full, t/t0 1e+06: 0.4279 (0.4065 to 0.4545)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_zero, limits matched, t/t0 1e+06: 0.4013 (0.3823 to 0.4231)
+[2026-12-28 03:26:48 JST] INFO nine faults, constant, limits full, t/t0 1: 0.2874 (0.2681 to 0.3152)
+[2026-12-28 03:26:48 JST] INFO nine faults, constant, limits matched, t/t0 1: 0.3217 (0.3015 to 0.3469)
+[2026-12-28 03:26:48 JST] INFO nine faults, constant, limits full, t/t0 100: 0.2592 (0.2409 to 0.2834)
+[2026-12-28 03:26:48 JST] INFO nine faults, constant, limits matched, t/t0 100: 0.3957 (0.3739 to 0.4203)
+[2026-12-28 03:26:48 JST] INFO nine faults, constant, limits full, t/t0 10000: 0.2544 (0.2361 to 0.2784)
+[2026-12-28 03:26:48 JST] INFO nine faults, constant, limits matched, t/t0 10000: 0.4027 (0.3840 to 0.4234)
+[2026-12-28 03:26:48 JST] INFO nine faults, constant, limits full, t/t0 1e+06: 0.2538 (0.2353 to 0.2789)
+[2026-12-28 03:26:48 JST] INFO nine faults, constant, limits matched, t/t0 1e+06: 0.3765 (0.3580 to 0.4006)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_projected, limits full, t/t0 1: 0.3030 (0.2815 to 0.3329)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_projected, limits matched, t/t0 1: 0.3361 (0.3169 to 0.3599)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_projected, limits full, t/t0 100: 0.3821 (0.3598 to 0.4114)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_projected, limits matched, t/t0 100: 0.4177 (0.3981 to 0.4402)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_projected, limits full, t/t0 10000: 0.4241 (0.4026 to 0.4529)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_projected, limits matched, t/t0 10000: 0.4470 (0.4306 to 0.4646)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_projected, limits full, t/t0 1e+06: 0.4455 (0.4239 to 0.4736)
+[2026-12-28 03:26:48 JST] INFO nine faults, law_projected, limits matched, t/t0 1e+06: 0.4388 (0.4263 to 0.4527)
+[2026-12-28 03:26:48 JST] INFO P1 healthy windows reported over the network, law, limits full, largest over the ages, minus 0.01: +0.0038 (+0.0003 to +0.0103), p at most 0.0280, Holm 0.0280
+[2026-12-28 03:26:48 JST] INFO P2 the same, median, limits quarter: -0.0066 (-0.0078 to -0.0039), p at most 0.0020, Holm 0.0120
+[2026-12-28 03:26:48 JST] INFO P3 healthy windows reported over the network, limits full, constant minus law, t/t0 = 1e+06: -0.0122 (-0.0172 to -0.0092), p at most 0.0020, Holm 0.0120
+[2026-12-28 03:26:48 JST] INFO P4 nine faults, limits full, law minus constant, t/t0 = 10000: +0.1681 (+0.1593 to +0.1771), p at most 0.0020, Holm 0.0120
+[2026-12-28 03:26:48 JST] INFO P5 nine faults at 1 % of the healthy windows of every kind of matrix, law minus constant, t/t0 = 10000: +0.0422 (+0.0321 to +0.0495), p at most 0.0020, Holm 0.0120
+[2026-12-28 03:26:48 JST] INFO P6 the same, law minus law_zero, t/t0 = 10000: +0.0341 (+0.0263 to +0.0409), p at most 0.0020, Holm 0.0120
+[2026-12-28 03:26:48 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-28 03:26:48 JST] INFO E18 run 20261228_0318 finished (528 s)

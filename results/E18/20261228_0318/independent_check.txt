@@ -1,0 +1,67 @@
+A hashed inputs of config.json equal the files or a version of them in the history                                      39 values, 0 differ PASS
+A hashes of the frozen network and the test images                                                                       3 values, 0 differ PASS
+A plan: seed, ages, images, chips, replicates, runs                                                                     11 values, 0 differ PASS
+A plan: device model, tiles, correlation, modelled arrays, levels; rules, shares, faults                                10 values, 0 differ PASS
+A records: one of every tile, shapes, finite values, group with the fault                                              168 values, 0 differ PASS
+A class scores of the first test images against the training script                                                  25600 values, 0 differ [median, most: 0.025, 0.24 (two orders of summation here 0.024, 0.28)] PASS
+A classes of the first test images against the training script                                                         256 values, 0 differ [0 changed by rounding (two orders 2)] PASS
+A predictions without devices, images in use                                                                           500 values, 0 differ [1 changed by rounding (two orders 1)] PASS
+A network.csv: every matrix once, in the order of the file                                                              50 values, 0 differ PASS
+A network.csv: sizes, tiles, weights, full scales                                                                      500 values, 0 differ PASS
+A design.npz: steps and probe of every matrix, one step per tile, probes in whole steps of the input converter          50 values, 0 differ PASS
+A design.npz: step of every tile against that from the calibration images                                              470 values, 0 differ [root mean square, most: 4.9e-03, 1.9e-02 (two orders 4.4e-03, 1.8e-02), 130 equal] PASS
+A design.npz: probe of every row, in steps, against that from the calibration images                                 17088 values, 0 differ [root mean square, most: 3.0e-01, 2.0e+00 (two orders 2.8e-01, 2.0e+00), 15605 equal] PASS
+A network.csv: summed outputs of the targets for the stored probes                                                      50 values, 0 differ PASS
+  46 s
+B chip 4 of the limits, t/t0 1: factors of the matrices                                                                 50 values, 0 differ PASS
+B chip 4 of the limits, t/t0 1: predictions                                                                            500 values, 0 differ [5 changed by rounding (two orders 6)] PASS
+B chip 4 of the limits, t/t0 1: input codes of every tile                                                         51265536 values, 0 differ [mean change of a tile at most 1.85 of 127 steps (two orders 1.77)] PASS
+B chip 2 of the evaluation, t/t0 1: factors of the matrices                                                             50 values, 0 differ PASS
+B chip 2 of the evaluation, t/t0 1: predictions                                                                        500 values, 0 differ [7 changed by rounding (two orders 10)] PASS
+B chip 2 of the evaluation, t/t0 1: input codes of every tile                                                     94273536 values, 0 differ [mean change of a tile at most 1.68 of 127 steps (two orders 1.62)] PASS
+B chip 2 of the evaluation, t/t0 100: factors of the matrices                                                           50 values, 0 differ PASS
+B chip 2 of the evaluation, t/t0 100: predictions                                                                      500 values, 0 differ [17 changed by rounding (two orders 11)] PASS
+B chip 2 of the evaluation, t/t0 100: input codes of every tile                                                   94273536 values, 0 differ [mean change of a tile at most 1.88 of 127 steps (two orders 1.82)] PASS
+B chip 2 of the evaluation, t/t0 10000: factors of the matrices                                                         50 values, 0 differ PASS
+B chip 2 of the evaluation, t/t0 10000: predictions                                                                    500 values, 0 differ [19 changed by rounding (two orders 14)] PASS
+B chip 2 of the evaluation, t/t0 10000: input codes of every tile                                                 94273536 values, 0 differ [mean change of a tile at most 2.32 of 127 steps (two orders 2.20)] PASS
+B chip 2 of the evaluation, t/t0 1e+06: factors of the matrices                                                         50 values, 0 differ PASS
+B chip 2 of the evaluation, t/t0 1e+06: predictions                                                                    500 values, 0 differ [29 changed by rounding (two orders 26)] PASS
+B chip 2 of the evaluation, t/t0 1e+06: input codes of every tile                                                 94273536 values, 0 differ [mean change of a tile at most 2.73 of 127 steps (two orders 2.63)] PASS
+B chip 6 of the evaluation, t/t0 1: factors of the matrices                                                             50 values, 0 differ PASS
+B chip 6 of the evaluation, t/t0 1: predictions                                                                        500 values, 0 differ [4 changed by rounding (two orders 7)] PASS
+B chip 6 of the evaluation, t/t0 1: input codes of every tile                                                     94273536 values, 0 differ [mean change of a tile at most 1.68 of 127 steps (two orders 1.65)] PASS
+B chip 6 of the evaluation, t/t0 100: factors of the matrices                                                           50 values, 0 differ PASS
+B chip 6 of the evaluation, t/t0 100: predictions                                                                      500 values, 0 differ [10 changed by rounding (two orders 4)] PASS
+B chip 6 of the evaluation, t/t0 100: input codes of every tile                                                   94273536 values, 0 differ [mean change of a tile at most 1.91 of 127 steps (two orders 1.84)] PASS
+B chip 6 of the evaluation, t/t0 10000: factors of the matrices                                                         50 values, 0 differ PASS
+B chip 6 of the evaluation, t/t0 10000: predictions                                                                    500 values, 0 differ [12 changed by rounding (two orders 13)] PASS
+B chip 6 of the evaluation, t/t0 10000: input codes of every tile                                                 94273536 values, 0 differ [mean change of a tile at most 2.23 of 127 steps (two orders 2.07)] PASS
+B chip 6 of the evaluation, t/t0 1e+06: factors of the matrices                                                         50 values, 0 differ PASS
+B chip 6 of the evaluation, t/t0 1e+06: predictions                                                                    500 values, 0 differ [24 changed by rounding (two orders 25)] PASS
+B chip 6 of the evaluation, t/t0 1e+06: input codes of every tile                                                 94273536 values, 0 differ [mean change of a tile at most 2.65 of 127 steps (two orders 2.49)] PASS
+  398 s
+C limits, 84 tiles, 672 arrays: mean squares, three centres                                                          16128 values, 0 differ PASS
+C limits, 84 tiles, 672 arrays: healthy windows, three centres                                                     1290240 values, 0 differ PASS
+C evaluation, 84 tiles, 672 arrays: mean squares, three centres                                                      64512 values, 0 differ PASS
+C evaluation, 84 tiles, 672 arrays: healthy windows, three centres                                                10321920 values, 0 differ PASS
+C evaluation, 84 tiles, 672 arrays: group with a fault, every fault, three centres                                16773120 values, 0 differ PASS
+C evaluation, 84 tiles, 672 arrays: mean square of a and of the inputs in use                                         5376 values, 0 differ PASS
+C evaluation, 84 tiles, 672 arrays: number of codes, checksum codes at the end of the range                           8064 values, 0 differ PASS
+C evaluation, 84 tiles, 672 arrays: codes that differ from the chip, at most 1 in 10000                          2752512000 values, 0 differ [5336 differ] PASS
+C 84 evaluation tiles, every chip and age: factor of the law, three centres                                           8064 values, 0 differ PASS
+  largest departure 7.4e-05
+  618 s
+D limits.csv: limits with their intervals                                                                              216 values, 0 differ PASS
+D rates.csv: healthy windows reported with their intervals                                                            1296 values, 0 differ PASS
+D transfer.csv: healthy windows above the limits of the ResNet-18 with their intervals                                  80 values, 0 differ PASS
+D kept.csv: largest rate over the ages with its interval, median of the replicates, its age                            540 values, 0 differ PASS
+D kept.csv: kept, open or exceeded                                                                                     108 values, 0 differ PASS
+D arrays.csv: spread over the arrays                                                                                   360 values, 0 differ PASS
+D detection.csv: faults reported with their intervals                                                                 3744 values, 0 differ PASS
+D nine.csv: nine faults with their intervals                                                                           288 values, 0 differ PASS
+D spread.csv: measured spread over that of the law                                                                     108 values, 0 differ PASS
+D accuracy.csv: accuracy with its intervals                                                                             25 values, 0 differ PASS
+D primary.csv: claims with their intervals                                                                              18 values, 0 differ PASS
+D primary.csv: p values, Holm                                                                                           12 values, 0 differ PASS
+R3 independent check: PASS (656 s)

@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"healthy windows reported over the network, law, limits full, largest over the ages, minus 0.01",0.0038435132575757557,0.0002916555693655305,0.010294392903645833,0.028,0.028
+P2,"the same, median, limits quarter",-0.006594608191287878,-0.007810613458806818,-0.003868334221117424,0.002,0.012
+P3,"healthy windows reported over the network, limits full, constant minus law, t/t0 = 1e+06",-0.012187795928030301,-0.017168523615056813,-0.009186216412168558,0.002,0.012
+P4,"nine faults, limits full, law minus constant, t/t0 = 10000",0.16808619281045745,0.15928462009803931,0.17710731124046847,0.002,0.012
+P5,"nine faults at 1 % of the healthy windows of every kind of matrix, law minus constant, t/t0 = 10000",0.04221303104575169,0.03211860872821356,0.04945869927832243,0.002,0.012
+P6,"the same, law minus law_zero, t/t0 = 10000",0.034055861928104725,0.026331316380718898,0.040930010893246146,0.002,0.012
