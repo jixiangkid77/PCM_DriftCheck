@@ -7,6 +7,7 @@ averages those of the check of E17.12.
      `shared`, chips 0 to 7 of `noise` and `reads`, `centre` at zero and at the probe against E17.2 and E17.6 after a change of the width (every tile)
   B  arrays on new chips rebuilt from the draws and the stored input codes, tiles of every stage: every age, fault, rule or condition of every part.
      A sum at the edge between two codes can fall to either side; a value that differs has to come from such a sum
+     The window sums of E17 end at 6e4; in the renewal part they are ended here as well and counted
   C  every table of every part from the records, with intervals. A window within rounding of its limit can fall to either side
   D  summary.csv against the tables of this run and of the earlier ones, claims.csv with p values and Holm within every experiment
 
@@ -85,6 +86,7 @@ class Run:
         self.dev, self.use = self.J["blocks"]["dev"], self.J["blocks"]["use"]
         self.stage = [x[0].split(".")[0] for x in self.use]
         self.p17, self.e2 = plan_of(folder("E17")), plan_of(folder("E17.2"))["e17_2"]
+        self.ended = 0
         self.s17, self.nl, self.arm = self.p17["e17"]["seed_base"], self.p17["e15"]["n_learn"], [a[0] for a in self.p17["arms"]].index("timed")
         self.rules17 = [r[0] for r in self.p17["rules"]]
         self.net, self.des, self.files = c17.Net(), load(folder("E17") / "partial" / "design.npz"), {}
@@ -332,7 +334,9 @@ def renewal_records(R, seen, base, rec, faults, ages):
                 if every:
                     a, x = with_fault(A, X, S[2], f, fp, sound[2])
                     w = [c17.three(((x - a * u) / s0[o, g])[:, None])[:, 0, :2] for o, u in ((0, 0.0), (1, P0[0, g]), (1, Pg))]
-                    seen.add("B renewal: windows of the group with a fault, new chips, every age, fault and centre", w, rec[b]["faulty"][:, i, d, :, j], SINGLE)
+                    w = np.asarray(w)
+                    R.ended += int((w > 6e4).sum())                          # the window sums of E17 end at 6e4
+                    seen.add("B renewal: windows of the group with a fault, new chips, every age, fault and centre", np.minimum(w, 6e4), rec[b]["faulty"][:, i, d, :, j], SINGLE)
             seen.add("B renewal: mean squares of the test inferences with the fault, every array of the new chips", mine, rec[b]["ms"][i, d], EXACT)
 
 
@@ -789,6 +793,7 @@ def main():
     centre(R, seen)
     conditions(R)
     seen.report(log)
+    print(f"windows of the renewal part that end at 6e4: {R.ended}")
     summary(R)
     claims(R, est, fresh)
     return log.end(R.path)

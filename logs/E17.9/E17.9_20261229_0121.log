@@ -1,0 +1,88 @@
+[2026-12-29 01:21:43 JST] INFO E17.9 run 20261229_0121 starting (smoke=False, 6 parts, 976 arrays each)
+[2026-12-29 01:22:19 JST] INFO network ready (36 s)
+[2026-12-29 01:22:34 JST] INFO job online_9 done (3 s); 10 of 436, 51 s since the start
+[2026-12-29 01:22:51 JST] INFO job online_18 done (4 s); 20 of 436, 68 s since the start
+[2026-12-29 01:23:09 JST] INFO job online_29 done (3 s); 30 of 436, 86 s since the start
+[2026-12-29 01:23:26 JST] INFO job online_39 done (3 s); 40 of 436, 103 s since the start
+[2026-12-29 01:23:42 JST] INFO job online_49 done (4 s); 50 of 436, 120 s since the start
+[2026-12-29 01:24:00 JST] INFO job online_59 done (3 s); 60 of 436, 137 s since the start
+[2026-12-29 01:24:37 JST] INFO job renewal_8 done (8 s); 70 of 436, 174 s since the start
+[2026-12-29 01:25:21 JST] INFO job renewal_18 done (10 s); 80 of 436, 218 s since the start
+[2026-12-29 01:25:51 JST] INFO job renewal_28 done (4 s); 90 of 436, 248 s since the start
+[2026-12-29 01:26:11 JST] INFO job renewal_38 done (4 s); 100 of 436, 269 s since the start
+[2026-12-29 01:26:32 JST] INFO job renewal_48 done (4 s); 110 of 436, 289 s since the start
+[2026-12-29 01:26:51 JST] INFO job renewal_58 done (4 s); 120 of 436, 308 s since the start
+[2026-12-29 01:27:08 JST] INFO job shared_7 done (3 s); 130 of 436, 326 s since the start
+[2026-12-29 01:27:29 JST] INFO job shared_17 done (8 s); 140 of 436, 347 s since the start
+[2026-12-29 01:28:11 JST] INFO job shared_27 done (8 s); 150 of 436, 389 s since the start
+[2026-12-29 01:28:53 JST] INFO job shared_36 done (9 s); 160 of 436, 431 s since the start
+[2026-12-29 01:29:37 JST] INFO job shared_47 done (8 s); 170 of 436, 474 s since the start
+[2026-12-29 01:30:17 JST] INFO job shared_57 done (8 s); 180 of 436, 515 s since the start
+[2026-12-29 01:30:44 JST] INFO job centre_6 done (4 s); 190 of 436, 541 s since the start
+[2026-12-29 01:31:05 JST] INFO job centre_16 done (5 s); 200 of 436, 563 s since the start
+[2026-12-29 01:31:30 JST] INFO job centre_26 done (5 s); 210 of 436, 587 s since the start
+[2026-12-29 01:31:55 JST] INFO job centre_36 done (5 s); 220 of 436, 612 s since the start
+[2026-12-29 01:32:19 JST] INFO job centre_46 done (5 s); 230 of 436, 637 s since the start
+[2026-12-29 01:32:44 JST] INFO job centre_56 done (5 s); 240 of 436, 661 s since the start
+[2026-12-29 01:33:31 JST] INFO job noise_5 done (13 s); 250 of 436, 709 s since the start
+[2026-12-29 01:34:41 JST] INFO job noise_15 done (13 s); 260 of 436, 778 s since the start
+[2026-12-29 01:36:12 JST] INFO job noise_25 done (19 s); 270 of 436, 869 s since the start
+[2026-12-29 01:39:43 JST] INFO job noise_35 done (52 s); 280 of 436, 1080 s since the start
+[2026-12-29 01:44:53 JST] INFO job noise_45 done (38 s); 290 of 436, 1390 s since the start
+[2026-12-29 01:46:30 JST] INFO job noise_55 done (21 s); 300 of 436, 1487 s since the start
+[2026-12-29 01:47:18 JST] INFO job reads_dev_5 done (1 s); 310 of 436, 1535 s since the start
+[2026-12-29 01:47:28 JST] INFO job reads_dev_14 done (1 s); 320 of 436, 1545 s since the start
+[2026-12-29 01:47:39 JST] INFO job reads_dev_24 done (2 s); 330 of 436, 1556 s since the start
+[2026-12-29 01:47:49 JST] INFO job reads_dev_34 done (2 s); 340 of 436, 1567 s since the start
+[2026-12-29 01:48:00 JST] INFO job reads_dev_44 done (2 s); 350 of 436, 1577 s since the start
+[2026-12-29 01:48:10 JST] INFO job reads_dev_54 done (2 s); 360 of 436, 1587 s since the start
+[2026-12-29 01:48:21 JST] INFO job reads_dev_64 done (3 s); 370 of 436, 1598 s since the start
+[2026-12-29 01:48:40 JST] INFO job reads_tile_4 done (5 s); 380 of 436, 1618 s since the start
+[2026-12-29 01:49:10 JST] INFO job reads_tile_14 done (5 s); 390 of 436, 1647 s since the start
+[2026-12-29 01:49:53 JST] INFO job reads_tile_24 done (9 s); 400 of 436, 1690 s since the start
+[2026-12-29 01:50:40 JST] INFO job reads_tile_34 done (11 s); 410 of 436, 1737 s since the start
+[2026-12-29 01:51:56 JST] INFO job reads_tile_44 done (9 s); 420 of 436, 1813 s since the start
+[2026-12-29 01:52:39 JST] INFO job reads_tile_54 done (8 s); 430 of 436, 1856 s since the start
+[2026-12-29 01:53:05 JST] INFO job reads_tile_60 done (9 s); 436 of 436, 1883 s since the start
+[2026-12-29 01:53:11 JST] INFO records of the chips joined (1888 s)
+[2026-12-29 02:01:29 JST] INFO network: width law
+[2026-12-29 02:02:15 JST] INFO network: width median
+[2026-12-29 02:02:51 JST] INFO network: width measured
+[2026-12-29 02:06:54 JST] INFO tables of all chips ready (2711 s)
+[2026-12-29 02:11:57 JST] INFO network: width law
+[2026-12-29 02:12:15 JST] INFO network: width median
+[2026-12-29 02:12:33 JST] INFO network: width measured
+[2026-12-29 02:14:02 JST] INFO tables of the new chips alone ready (3139 s)
+[2026-12-29 02:14:02 JST] INFO R0: centre at zero and at the probe on tile 0 equal the records of E17.2 and E17.6: True
+[2026-12-29 02:14:02 JST] INFO R0: noise, chips 0 to 7 of tile 0 equal the record of E16.4: True
+[2026-12-29 02:14:02 JST] INFO R0: reads, chips 0 to 7 of tile 0 equal the record of E14.6: True
+[2026-12-29 02:14:27 JST] INFO R2: tile 0 of online, renewal, shared, centre, noise computed again, every record equal: True
+[2026-12-29 02:14:27 JST] INFO summary: 599 numbers, 595 with an earlier value; largest difference 0.0357, 2 earlier values outside the new interval
+[2026-12-29 02:14:27 JST] INFO E17.4 P1, nine faults from 4000 inferences after their onset on, band minus online_group, t/t0 = 10000: +0.3499 (+0.3317 to +0.3697), Holm 0.0100; before +0.3554 (+0.3351 to +0.3780); new chips +0.3440 (+0.3244 to +0.3637)
+[2026-12-29 02:14:27 JST] INFO E17.4 P2, nine faults in the first 500 inferences, the same: +0.0003 (-0.0104 to +0.0139), Holm 0.7740; before +0.0048 (-0.0063 to +0.0166); new chips -0.0006 (-0.0177 to +0.0143)
+[2026-12-29 02:14:27 JST] INFO E17.4 P3, nine faults, online_group, from 4000 inferences on minus the first 500: -0.3492 (-0.3635 to -0.3366), Holm 0.0100; before -0.3555 (-0.3722 to -0.3376); new chips -0.3428 (-0.3570 to -0.3311)
+[2026-12-29 02:14:27 JST] INFO E17.4 P4, nine faults from 4000 inferences on, band minus online_tile: +0.0421 (+0.0367 to +0.0465), Holm 0.0100; before +0.0417 (+0.0351 to +0.0490); new chips +0.0421 (+0.0362 to +0.0472)
+[2026-12-29 02:14:27 JST] INFO E17.4 P5, windows of healthy groups reported over the network, band minus online_group: +0.0039 (+0.0009 to +0.0081), Holm 0.0160; before +0.0037 (+0.0003 to +0.0089); new chips +0.0042 (+0.0012 to +0.0081)
+[2026-12-29 02:14:27 JST] INFO E17.3 P1, nine faults present before the renewal, probe_law minus probe_measured, t/t0 = 10000: +0.2779 (+0.2594 to +0.2964), Holm 0.0100; before +0.2797 (+0.2606 to +0.3016); new chips +0.2756 (+0.2576 to +0.2921)
+[2026-12-29 02:14:27 JST] INFO E17.3 P2, bit 5 stuck at 1, the same: +0.2750 (+0.2340 to +0.3228), Holm 0.0100; before +0.2857 (+0.2327 to +0.3384); new chips +0.2628 (+0.2214 to +0.3091)
+[2026-12-29 02:14:27 JST] INFO E17.3 P3, checksum device stuck, the same: +0.5566 (+0.5105 to +0.5983), Holm 0.0100; before +0.5637 (+0.5201 to +0.6051); new chips +0.5492 (+0.4887 to +0.5977)
+[2026-12-29 02:14:27 JST] INFO E17.3 P4, data line open, probe_law, before minus after the renewal, t/t0 = 10000: -0.3667 (-0.4296 to -0.3112), Holm 0.0100; before -0.3663 (-0.4423 to -0.2981); new chips -0.3676 (-0.4282 to -0.3079)
+[2026-12-29 02:14:27 JST] INFO E17.3 P5, nine faults, the same: -0.0705 (-0.0790 to -0.0628), Holm 0.0100; before -0.0721 (-0.0813 to -0.0637); new chips -0.0693 (-0.0773 to -0.0606)
+[2026-12-29 02:14:27 JST] INFO E17.7 P1, nine faults present before the renewal, median minus law, t/t0 = 10000: -0.0134 (-0.0166 to -0.0097), Holm 0.0060; before -0.0120 (-0.0187 to -0.0067); new chips -0.0133 (-0.0170 to -0.0099)
+[2026-12-29 02:14:27 JST] INFO E17.7 P2, the same, median minus measured: +0.2645 (+0.2460 to +0.2845), Holm 0.0060; before +0.2676 (+0.2453 to +0.2898); new chips +0.2623 (+0.2436 to +0.2810)
+[2026-12-29 02:14:27 JST] INFO E17.7 P3, windows of healthy groups reported over the network, median minus law, t/t0 = 1e+06: -0.0010 (-0.0030 to +0.0003), Holm 0.1620; before -0.0010 (-0.0030 to +0.0003); new chips -0.0004 (-0.0032 to +0.0014)
+[2026-12-29 02:14:27 JST] INFO E17.8 P1, converter of one column of every group, eight bits, fault before the renewal, law minus median, t/t0 = 10000: +0.4711 (+0.4548 to +0.4890), Holm 0.0100; before +0.4661 (+0.4485 to +0.4865); new chips +0.4743 (+0.4559 to +0.4951)
+[2026-12-29 02:14:27 JST] INFO E17.8 P2, converter of all data columns, the same: +0.2434 (+0.1938 to +0.3059), Holm 0.0100; before +0.2402 (+0.1917 to +0.2952); new chips +0.2450 (+0.1945 to +0.3123)
+[2026-12-29 02:14:27 JST] INFO E17.8 P3, converter of all checksum columns, four bits, the same: +0.8073 (+0.7773 to +0.8353), Holm 0.0100; before +0.8035 (+0.7722 to +0.8345); new chips +0.8099 (+0.7810 to +0.8375)
+[2026-12-29 02:14:27 JST] INFO E17.8 P4, converter of one column of every group, eight bits, capped minus median, the same: +0.4088 (+0.3930 to +0.4267), Holm 0.0100; before +0.4038 (+0.3881 to +0.4192); new chips +0.4130 (+0.3958 to +0.4338)
+[2026-12-29 02:14:27 JST] INFO E17.8 P5, the same converter, law, fault before minus after the renewal, t/t0 = 10000: -0.0354 (-0.0378 to -0.0328), Holm 0.0100; before -0.0354 (-0.0382 to -0.0326); new chips -0.0353 (-0.0374 to -0.0329)
+[2026-12-29 02:14:27 JST] INFO E16.4 P1, windows of healthy groups reported over the network, width of the law, all minus state, t/t0 = 10000: -0.0076 (-0.0096 to -0.0058), Holm 0.0040; before -0.0067 (-0.0090 to -0.0048); new chips -0.0086 (-0.0115 to -0.0063)
+[2026-12-29 02:14:27 JST] INFO E16.4 P2, nine faults, width of the law, all minus state, t/t0 = 10000: -0.0089 (-0.0124 to -0.0053), Holm 0.0040; before -0.0062 (-0.0106 to -0.0022); new chips -0.0116 (-0.0171 to -0.0053)
+[2026-12-29 02:14:27 JST] INFO E14.6 P1, word_line_open, rows minus weights, t/t0 = 10000: +0.9892 (+0.9809 to +0.9951), Holm 0.0120; before +0.9926 (+0.9845 to +0.9977); new chips +0.9858 (+0.9756 to +0.9935)
+[2026-12-29 02:14:27 JST] INFO E14.6 P2, dac_7_0, rows minus weights, t/t0 = 10000: +0.9928 (+0.9867 to +0.9970), Holm 0.0120; before +0.9950 (+0.9905 to +0.9982); new chips +0.9905 (+0.9823 to +0.9964)
+[2026-12-29 02:14:27 JST] INFO E14.6 P3, data_device_stuck, rows minus weights, t/t0 = 10000: +0.7203 (+0.6732 to +0.7609), Holm 0.0120; before +0.7268 (+0.6556 to +0.7863); new chips +0.7138 (+0.6663 to +0.7529)
+[2026-12-29 02:14:27 JST] INFO E14.6 P4, data_line_open, rows minus weights, t/t0 = 10000: -0.1722 (-0.2163 to -0.1325), Holm 0.0120; before -0.1746 (-0.2265 to -0.1254); new chips -0.1699 (-0.2223 to -0.1175)
+[2026-12-29 02:14:27 JST] INFO E14.6 P5, arrays without a fault reported, rows, minus 0.01, t/t0 = 10000: -0.0094 (-0.0100 to -0.0084), Holm 0.0120; before -0.0090 (-0.0100 to -0.0069); new chips -0.0098 (-0.0100 to -0.0094)
+[2026-12-29 02:14:27 JST] INFO E14.6 P6, word_line_open, rows, noise_1 minus ideal, t/t0 = 10000: -0.0013 (-0.0027 to -0.0002), Holm 0.0120; before -0.0011 (-0.0028 to +0.0000); new chips -0.0015 (-0.0028 to -0.0002); not on the same side of zero
+[2026-12-29 02:14:27 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-29 02:14:27 JST] INFO E17.9 run 20261229_0121 finished (3165 s)

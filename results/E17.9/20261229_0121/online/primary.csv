@@ -1,0 +1,6 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"nine faults from 4000 inferences after their onset on, band minus online_group, t/t0 = 10000",0.3499404870208636,0.33169125633973645,0.36965187693591667,0.002,0.01
+P2,"nine faults in the first 500 inferences, the same",0.00025675238557332225,-0.010442964086165999,0.013929344806015095,0.774,0.774
+P3,"nine faults, online_group, from 4000 inferences on minus the first 500",-0.3492240568898593,-0.36349638291216246,-0.33658290218555,0.002,0.01
+P4,"nine faults from 4000 inferences on, band minus online_tile",0.042130766820313914,0.036696952889921766,0.04653317001041232,0.002,0.01
+P5,"windows of healthy groups reported over the network, band minus online_group",0.003937516840930844,0.0009476425361447543,0.008143547897580202,0.008,0.016

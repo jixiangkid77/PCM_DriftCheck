@@ -1,0 +1,100 @@
+A plan: seed, ages, chips, replicates, parts, rules of the centre, runs                                                       11 values, 0 differ PASS
+A plan of E16.4: as there, except the chips                                                                                    7 values, 0 differ PASS
+A plan of E14.6: as there, except the chips                                                                                   10 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                                67 values, 0 differ PASS
+C online/rates.csv: every row once                                                                                           120 values, 0 differ PASS
+C online/rates.csv with its intervals                                                                                        360 values, largest difference 3.5e-18, 0 differ PASS
+C online/phases.csv: every row once                                                                                          672 values, 0 differ PASS
+C online/phases.csv, tiles with its intervals                                                                               2016 values, largest difference 2.0e-05, 0 differ [2 from a window at its limit] PASS
+C online/phases.csv, matched with its intervals                                                                             2016 values, largest difference 1.9e-07, 0 differ [2 from a window at its limit] PASS
+C online/transient.csv: every row once                                                                                     26880 values, 0 differ PASS
+C online/transient.csv                                                                                                     26880 values, largest difference 3.3e-16, 0 differ PASS
+C online/exact.csv: every row once                                                                                            16 values, 0 differ PASS
+C online/exact.csv with its intervals                                                                                         48 values, largest difference 2.2e-16, 0 differ PASS
+C renewal/detection.csv: every row once                                                                                      612 values, 0 differ PASS
+C renewal/detection.csv, tiles with its intervals                                                                           1836 values, largest difference 0.0e+00, 0 differ PASS
+C renewal/detection.csv, matched with its intervals                                                                         1836 values, largest difference 1.0e-05, 0 differ [7 from a window at its limit] PASS
+C renewal/nine.csv: every row once                                                                                            36 values, 0 differ PASS
+C renewal/nine.csv with its intervals                                                                                        108 values, largest difference 1.3e-07, 0 differ [5 from a window at its limit] PASS
+C renewal/groups.csv: every row once                                                                                          12 values, 0 differ PASS
+C renewal/groups.csv                                                                                                         108 values, largest difference 2.2e-16, 0 differ PASS
+C median/rates.csv: every row once                                                                                            96 values, 0 differ PASS
+C median/rates.csv with its intervals                                                                                        288 values, largest difference 3.5e-18, 0 differ PASS
+C median/detection.csv: every row once                                                                                       612 values, 0 differ PASS
+C median/detection.csv with its intervals                                                                                   1836 values, largest difference 1.0e-05, 0 differ [6 from a window at its limit] PASS
+C median/nine.csv: every row once                                                                                             18 values, 0 differ PASS
+C median/nine.csv with its intervals                                                                                          54 values, largest difference 7.6e-08, 0 differ [2 from a window at its limit] PASS
+C median/groups.csv: every row once                                                                                           12 values, 0 differ PASS
+C median/groups.csv                                                                                                           60 values, largest difference 2.2e-16, 0 differ PASS
+C shared/references.csv: every row once                                                                                       12 values, 0 differ PASS
+C shared/references.csv                                                                                                       36 values, largest difference 0.0e+00, 0 differ PASS
+C shared/detection.csv: every row once                                                                                      3654 values, 0 differ PASS
+C shared/detection.csv, group with its intervals                                                                           10962 values, largest difference 4.4e-16, 0 differ PASS
+C shared/detection.csv, tile with its intervals                                                                            10962 values, largest difference 3.3e-16, 0 differ PASS
+C shared/healthy.csv: every row once                                                                                          63 values, 0 differ PASS
+C shared/healthy.csv, group with its intervals                                                                               189 values, largest difference 1.7e-17, 0 differ PASS
+C shared/healthy.csv, tile with its intervals                                                                                189 values, largest difference 2.8e-17, 0 differ PASS
+C shared/groups.csv: every row once                                                                                          504 values, 0 differ PASS
+C shared/groups.csv with its intervals                                                                                      1512 values, largest difference 3.3e-16, 0 differ PASS
+C shared/renewal.csv: every row once                                                                                         180 values, 0 differ PASS
+C shared/renewal.csv with its intervals                                                                                      540 values, largest difference 0.0e+00, 0 differ PASS
+C noise/rates.csv: every row once                                                                                            120 values, 0 differ PASS
+C noise/rates.csv with its intervals                                                                                         360 values, largest difference 1.7e-18, 0 differ PASS
+C noise/detection.csv: every row once                                                                                        336 values, 0 differ PASS
+C noise/detection.csv with its intervals                                                                                    1008 values, largest difference 3.3e-16, 0 differ PASS
+C reads/limits.csv: every row once                                                                                            12 values, 0 differ PASS
+C reads/limits.csv                                                                                                            60 values, largest difference 0.0e+00, 0 differ PASS
+C reads/healthy.csv: every row once                                                                                           40 values, 0 differ PASS
+C reads/healthy.csv with its intervals                                                                                       120 values, largest difference 0.0e+00, 0 differ PASS
+C reads/healthy.csv: every stage                                                                                             160 values, largest difference 0.0e+00, 0 differ PASS
+C reads/detection.csv: every row once                                                                                       1600 values, 0 differ PASS
+C reads/detection.csv with its intervals                                                                                    4800 values, largest difference 0.0e+00, 0 differ PASS
+C reads/detection.csv: every stage                                                                                          6400 values, largest difference 0.0e+00, 0 differ PASS
+C centre/rates.csv: every row once                                                                                            80 values, 0 differ PASS
+C centre/rates.csv with its intervals                                                                                        240 values, largest difference 1.7e-18, 0 differ PASS
+C centre/detection.csv: every row once                                                                                       288 values, 0 differ PASS
+C centre/detection.csv with its intervals                                                                                    864 values, largest difference 1.1e-06, 0 differ [1 from a window at its limit] PASS
+C centre/nine.csv: every row once                                                                                             32 values, 0 differ PASS
+C centre/nine.csv with its intervals                                                                                          96 values, largest difference 1.3e-07, 0 differ [2 from a window at its limit] PASS
+C conditions/tiles.csv: every row once                                                                                       124 values, 0 differ PASS
+C conditions/tiles.csv with its intervals                                                                                    372 values, largest difference 1.1e-16, 0 differ PASS
+C conditions/tiles.csv: earlier values, those of E17.8                                                                       124 values, largest difference 0.0e+00, 0 differ PASS
+A online: records of the chips 8 to 15 are those of E17.4                                                                  52512 values, largest difference 0.0e+00, 0 differ PASS
+B online: exact equality and size of the residual, new chips, every age                                                     3392 values, largest difference 0.0e+00, 0 differ PASS
+B online: exact equality, group with a fault, new chips, every age and fault                                                3172 values, largest difference 0.0e+00, 0 differ PASS
+A renewal: records of the chips 8 to 15 are those of E17.3                                                              24238464 values, largest difference 0.0e+00, 0 differ PASS
+A renewal: windows with a fault of E17.2 after the renewal, every array                                                 12180480 values, largest difference 0.0e+00, 0 differ PASS
+B renewal: windows of the group with a fault, new chips, every age, fault and centre                                     1028160 values, largest difference 6.0e-08, 0 differ PASS
+B renewal: mean squares of the test inferences with the fault, every array of the new chips                               345984 values, largest difference 0.0e+00, 0 differ PASS
+A shared: records of the chips 8 to 15 are those of E17.8                                                               42596736 values, largest difference 0.0e+00, 0 differ PASS
+B shared: windows, new chips, every case and age                                                                          599040 values, largest difference 6.0e-08, 0 differ PASS
+B shared: mean squares of the test inferences, new chips                                                                    3744 values, largest difference 0.0e+00, 0 differ PASS
+A shared: group of the site, windows of `renewal`, every array                                                           7027200 values, largest difference 1.1e-07, 0 differ PASS
+A shared: group of the site, mean squares of `renewal`, every array                                                        43920 values, largest difference 2.5e-15, 0 differ PASS
+A noise: records of the chips 0 to 7 are those of E16.4                                                                  9387264 values, largest difference 0.0e+00, 0 differ PASS
+A noise: `state` on the new chips, windows of E17.2 over the width of the last renewal                                   3115520 values, largest difference 1.2e-07, 0 differ PASS
+B noise: mean squares at the last renewal, new chips, every condition                                                        672 values, largest difference 9.1e-16, 0 differ PASS
+B noise: healthy windows, new chips, every condition and age                                                               53760 values, largest difference 5.9e-08, 0 differ PASS
+B noise: faulty windows, new chips, every condition and age                                                                99840 values, largest difference 5.9e-08, 0 differ PASS
+A reads: records of the chips 0 to 7 are those of E14.6                                                                   600240 values, largest difference 0.0e+00, 0 differ PASS
+A reads: records of the development arrays are those of E14.6                                                              67200 values, largest difference 0.0e+00, 0 differ PASS
+B reads: five values, new chips, every fault, age and converter                                                             8610 values, largest difference 5.9e-08, 0 differ PASS
+A centre at zero and at the probe, healthy windows: those of E17.2 and E17.6 over the width of the last renewal          8683520 values, largest difference 1.2e-07, 0 differ PASS
+A centre at zero and at the probe, faulty windows: those of E17.2 and E17.6 over the width of the last renewal          11243520 values, largest difference 1.2e-07, 0 differ PASS
+B centre: healthy windows, every rule and age                                                                             552960 values, largest difference 5.9e-08, 0 differ PASS
+B centre: group with a fault, every rule, age and fault                                                                   714240 values, largest difference 6.0e-08, 0 differ PASS
+D summary.csv: values with their intervals and the earlier values stand in the tables                                        599 values, 0 differ [4 without an earlier value] PASS
+D summary.csv: every case once                                                                                               599 values, 0 differ PASS
+D claims.csv: every claim once                                                                                                26 values, 0 differ PASS
+D claims.csv, all arrays: estimates and intervals                                                                             78 values, largest difference 3.3e-16, 0 differ PASS
+D claims.csv, all arrays: p values, Holm                                                                                      52 values, largest difference 0.0e+00, 0 differ PASS
+D claims.csv, the new chips alone: estimates and intervals                                                                    78 values, largest difference 2.2e-16, 0 differ PASS
+D claims.csv, the new chips alone: p values, Holm                                                                             52 values, largest difference 0.0e+00, 0 differ PASS
+D claims.csv: earlier values                                                                                                  78 values, largest difference 0.0e+00, 0 differ PASS
+D claims.csv: same side of zero as before                                                                                     52 values, 0 differ PASS
+D online/primary.csv: the rows of claims.csv                                                                                   5 values, 0 differ PASS
+D renewal/primary.csv: the rows of claims.csv                                                                                  5 values, 0 differ PASS
+D noise/primary.csv: the rows of claims.csv                                                                                    2 values, 0 differ PASS
+D reads/primary.csv: the rows of claims.csv                                                                                    6 values, 0 differ PASS
+(354 s)
+OVERALL PASS
