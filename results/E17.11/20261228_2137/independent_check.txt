@@ -1,0 +1,26 @@
+A plan: runs, ages, shares, widths, development chips, level, sizes                                                            7 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                                13 values, 0 differ PASS
+B resnet: development tiles, evaluated arrays, nine faults                                                                     3 values, 0 differ PASS
+B vit: development tiles, evaluated arrays, nine faults                                                                        3 values, 0 differ PASS
+B choices.csv: every choice, share, width and age once                                                                      5136 values, 0 differ PASS
+B choices.csv: development chips and arrays                                                                                10272 values, largest difference 0.0e+00, 0 differ PASS
+B choices.csv, resnet: healthy windows reported over the network                                                            2568 values, largest difference 6.9e-18, 0 differ PASS
+B choices.csv, vit: healthy windows reported over the network                                                               2568 values, largest difference 5.2e-18, 0 differ PASS
+B choices.csv, resnet: nine faults                                                                                          2568 values, largest difference 3.3e-16, 0 differ PASS
+B choices.csv, vit: nine faults                                                                                             2568 values, largest difference 4.4e-16, 0 differ PASS
+C summary.csv: every size, share, width and age once                                                                         192 values, 0 differ PASS
+C summary.csv: arrays and choices                                                                                            384 values, largest difference 0.0e+00, 0 differ PASS
+C summary.csv: mean                                                                                                          192 values, largest difference 5.2e-18, 0 differ PASS
+C summary.csv: lowest                                                                                                        192 values, largest difference 3.5e-18, 0 differ PASS
+C summary.csv: highest                                                                                                       192 values, largest difference 6.9e-18, 0 differ PASS
+C summary.csv: choices_above_level                                                                                           192 values, largest difference 0.0e+00, 0 differ PASS
+C summary.csv: nine_mean                                                                                                     192 values, largest difference 2.8e-16, 0 differ PASS
+C summary.csv: nine_lowest                                                                                                   192 values, largest difference 3.3e-16, 0 differ PASS
+C summary.csv: nine_highest                                                                                                  192 values, largest difference 3.3e-16, 0 differ PASS
+D eight chips, rates.csv of E17.6, law, limits full and half                                                                   8 values, largest difference 1.7e-18, 0 differ PASS
+D eight chips, nine.csv of E17.6, law, limits full and half                                                                    8 values, largest difference 1.1e-16, 0 differ PASS
+D eight chips, rates.csv of E17.7, law and median, limits full                                                                 8 values, largest difference 1.7e-18, 0 differ PASS
+D eight chips, rates.csv of E18, law and median, every limit                                                                  24 values, largest difference 3.5e-18, 0 differ PASS
+D eight chips, nine.csv of E18, law and median, every limit                                                                   24 values, largest difference 1.1e-16, 0 differ PASS
+(12 s)
+OVERALL PASS

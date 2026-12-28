@@ -1,0 +1,71 @@
+{
+  "config": {
+    "t": [
+      1.0,
+      100.0,
+      10000.0,
+      1000000.0
+    ],
+    "chips": 8,
+    "level": 0.01,
+    "t_primary": 10000.0
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E17.11",
+    "resume": null
+  },
+  "generated_jst": "2026-12-28 21:37:31 JST",
+  "runstamp": "20261228_2137",
+  "plan": {
+    "e17_11": {
+      "t": [
+        1.0,
+        100.0,
+        10000.0,
+        1000000.0
+      ],
+      "chips": 8,
+      "level": 0.01,
+      "t_primary": 10000.0
+    },
+    "runs": [
+      "results/E17/20261224_2358",
+      "results/E17.2/20261225_1413",
+      "results/E17.6/20261225_1704",
+      "results/E18/20261228_0318"
+    ],
+    "sizes": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "shares": {
+      "full": 0.005,
+      "half": 0.0025,
+      "quarter": 0.00125
+    },
+    "widths": [
+      "law",
+      "median"
+    ],
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E17.11/E17_11_limits_from_few_chips.py": "1f1cce0a8e8285b314f810f3ec1424dd1a4cf0690f089b91ecb250a21300433b",
+    "experiments/E17.11/E17_11_config.py": "7983ff39de8d544fc3206dc0180deff1d0da851393da56d8acd54c017cc9afa6",
+    "experiments/E17.11/E17_11_protocol.md": "4549fb5796b0f5093eaf50536e069fc5c6875503892802a4a41f18e7af17b225",
+    "experiments/E17.11/independent/e1711_check.py": "3e368c0c8fec1851bd7b6fe6a43efaca316b8173f09ddfc8d7b9270ebb940325",
+    "experiments/E17.7/E17_7_tile_median.py": "8fcbc7ef2b3d28ded93d7ca428bb19a7efd3127f2878aac78029e283be0add30",
+    "experiments/E17.2/E17_2_band_width.py": "79672d936cbb7c3fb147801a0451fdccd747e2bd8000397ffcaa18a9ae13e818",
+    "experiments/E17/E17_running_network.py": "8adb87c8705433175440c12110a8f11fd002252b488c64eac22daa93586480c6",
+    "experiments/E18/E18_second_network.py": "7e3e579298f7d4126d7ccde45f669786346efeac5530a53e500d9cb0d30461b5",
+    "experiments/E18/E18_config.py": "c2e67c5a6838fc0b3040f5e1aa14d3452600769f49ed1e62ebebfcdfae5707b5",
+    "results/E17/20261224_2358/config.json": "94ebcfc6ef954c54bb2f90bac0f67b20f39169493e3798d8cda78379ceb6fe6a",
+    "results/E17.2/20261225_1413/config.json": "9365751682c9ee2928d652a391a4fbb1c2ca0a4ca6ef37dfa38f6ec167279ebb",
+    "results/E17.6/20261225_1704/config.json": "82d00ca0f95243a3dca8059069a5fcb4523f744d5a29ca78fac96951c2e569ea",
+    "results/E18/20261228_0318/config.json": "1b89c1a6ac99d8ae7d987208161717fc58f0346987bc3ed69a0f0d96835786b3"
+  }
+}
