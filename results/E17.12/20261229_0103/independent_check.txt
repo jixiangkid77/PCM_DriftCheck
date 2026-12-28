@@ -1,0 +1,32 @@
+A plan: seeds, ages, chips, correlation, replicates, sizes, widths, shares, faults, runs                                      17 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                                41 values, 0 differ PASS
+A records in use: shapes, finite values, group with the fault                                                                183 values, 0 differ PASS
+A records of the development arrays: shapes, finite values                                                                   210 values, 0 differ PASS
+B 8 columns, development arrays: windows at t0                                                                             79360 values, largest difference 5.9e-08, 0 differ PASS
+B 16 columns, development arrays: windows at t0                                                                            39680 values, largest difference 5.9e-08, 0 differ PASS
+B 32 columns, development arrays: windows at t0                                                                            19840 values, largest difference 5.9e-08, 0 differ PASS
+B 8 columns, arrays in use: mean squares of the test inferences                                                            10176 values, largest difference 3.2e-15, 0 differ PASS
+B 8 columns, arrays in use: healthy windows, every age                                                                   1628160 values, largest difference 6.0e-08, 0 differ PASS
+B 8 columns, arrays in use: group with a fault, every age and fault                                                      1522560 values, largest difference 6.0e-08, 0 differ PASS
+B 8 columns: width of the law over that of t0                                                                                732 values, largest difference 1.2e-05, 0 differ PASS
+B 16 columns, arrays in use: mean squares of the test inferences                                                            5088 values, largest difference 1.6e-15, 0 differ PASS
+B 16 columns, arrays in use: healthy windows, every age                                                                   814080 values, largest difference 6.0e-08, 0 differ PASS
+B 16 columns, arrays in use: group with a fault, every age and fault                                                     1522560 values, largest difference 6.0e-08, 0 differ PASS
+B 16 columns: width of the law over that of t0                                                                               732 values, largest difference 7.5e-05, 0 differ PASS
+B 32 columns, arrays in use: mean squares of the test inferences                                                            2544 values, largest difference 1.7e-15, 0 differ PASS
+B 32 columns, arrays in use: healthy windows, every age                                                                   407040 values, largest difference 5.9e-08, 0 differ PASS
+B 32 columns, arrays in use: group with a fault, every age and fault                                                     1522560 values, largest difference 6.0e-08, 0 differ PASS
+B 32 columns: width of the law over that of t0                                                                               732 values, largest difference 7.1e-05, 0 differ PASS
+C limits.csv: every row once                                                                                                  24 values, 0 differ PASS
+C limits.csv                                                                                                                  48 values, largest difference 0.0e+00, 0 differ PASS
+C rates.csv: every row once                                                                                                  240 values, 0 differ PASS
+C rates.csv with its intervals                                                                                               720 values, largest difference 2.4e-07, 0 differ [1 from a window at its limit] PASS
+C detection.csv: every row once                                                                                             1248 values, 0 differ PASS
+C detection.csv with its intervals                                                                                          3744 values, largest difference 7.2e-05, 0 differ [8 from a window at its limit] PASS
+C nine.csv: every row once                                                                                                    96 values, 0 differ PASS
+C nine.csv with its intervals                                                                                                288 values, largest difference 2.2e-07, 0 differ [1 from a window at its limit] PASS
+C primary.csv: every claim once, in order                                                                                      4 values, 0 differ PASS
+C primary.csv: estimates and intervals                                                                                        12 values, largest difference 3.5e-18, 0 differ PASS
+C primary.csv: p values, Holm                                                                                                  8 values, largest difference 0.0e+00, 0 differ PASS
+(200 s)
+OVERALL PASS

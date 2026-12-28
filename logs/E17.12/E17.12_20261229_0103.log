@@ -1,0 +1,196 @@
+[2026-12-29 01:03:18 JST] INFO E17.12 run 20261229_0103 starting (smoke=False, 3 group sizes, 4 ages, 9 chips)
+[2026-12-29 01:04:21 JST] INFO network and law ready (63 s)
+[2026-12-29 01:04:25 JST] INFO job dev8_9 done (0 s); 10 of 393, 67 s since the start
+[2026-12-29 01:04:28 JST] INFO job dev8_20 done (1 s); 20 of 393, 69 s since the start
+[2026-12-29 01:04:31 JST] INFO job dev8_29 done (1 s); 30 of 393, 73 s since the start
+[2026-12-29 01:04:34 JST] INFO job dev8_39 done (0 s); 40 of 393, 76 s since the start
+[2026-12-29 01:04:37 JST] INFO job dev8_49 done (1 s); 50 of 393, 79 s since the start
+[2026-12-29 01:04:40 JST] INFO job dev8_59 done (1 s); 60 of 393, 82 s since the start
+[2026-12-29 01:04:43 JST] INFO job dev8_69 done (0 s); 70 of 393, 85 s since the start
+[2026-12-29 01:05:20 JST] INFO job use8_9 done (9 s); 80 of 393, 122 s since the start
+[2026-12-29 01:05:57 JST] INFO job use8_18 done (9 s); 90 of 393, 158 s since the start
+[2026-12-29 01:06:51 JST] INFO job use8_29 done (13 s); 100 of 393, 213 s since the start
+[2026-12-29 01:07:49 JST] INFO job use8_39 done (13 s); 110 of 393, 271 s since the start
+[2026-12-29 01:08:28 JST] INFO job use8_49 done (5 s); 120 of 393, 310 s since the start
+[2026-12-29 01:08:48 JST] INFO job use8_59 done (4 s); 130 of 393, 330 s since the start
+[2026-12-29 01:08:51 JST] INFO job dev16_9 done (0 s); 140 of 393, 332 s since the start
+[2026-12-29 01:08:53 JST] INFO job dev16_18 done (0 s); 150 of 393, 334 s since the start
+[2026-12-29 01:08:54 JST] INFO job dev16_28 done (0 s); 160 of 393, 336 s since the start
+[2026-12-29 01:08:56 JST] INFO job dev16_38 done (0 s); 170 of 393, 337 s since the start
+[2026-12-29 01:08:57 JST] INFO job dev16_48 done (0 s); 180 of 393, 339 s since the start
+[2026-12-29 01:08:58 JST] INFO job dev16_58 done (0 s); 190 of 393, 340 s since the start
+[2026-12-29 01:09:00 JST] INFO job dev16_68 done (0 s); 200 of 393, 341 s since the start
+[2026-12-29 01:09:15 JST] INFO job use16_8 done (3 s); 210 of 393, 357 s since the start
+[2026-12-29 01:09:33 JST] INFO job use16_18 done (4 s); 220 of 393, 374 s since the start
+[2026-12-29 01:09:52 JST] INFO job use16_29 done (4 s); 230 of 393, 394 s since the start
+[2026-12-29 01:10:11 JST] INFO job use16_39 done (4 s); 240 of 393, 412 s since the start
+[2026-12-29 01:10:29 JST] INFO job use16_48 done (4 s); 250 of 393, 431 s since the start
+[2026-12-29 01:10:47 JST] INFO job use16_58 done (3 s); 260 of 393, 448 s since the start
+[2026-12-29 01:10:49 JST] INFO job dev32_8 done (0 s); 270 of 393, 451 s since the start
+[2026-12-29 01:10:51 JST] INFO job dev32_17 done (0 s); 280 of 393, 453 s since the start
+[2026-12-29 01:10:52 JST] INFO job dev32_27 done (0 s); 290 of 393, 454 s since the start
+[2026-12-29 01:10:54 JST] INFO job dev32_37 done (0 s); 300 of 393, 455 s since the start
+[2026-12-29 01:10:55 JST] INFO job dev32_47 done (0 s); 310 of 393, 457 s since the start
+[2026-12-29 01:10:57 JST] INFO job dev32_57 done (0 s); 320 of 393, 458 s since the start
+[2026-12-29 01:10:58 JST] INFO job dev32_67 done (0 s); 330 of 393, 460 s since the start
+[2026-12-29 01:11:12 JST] INFO job use32_7 done (3 s); 340 of 393, 474 s since the start
+[2026-12-29 01:11:30 JST] INFO job use32_17 done (4 s); 350 of 393, 492 s since the start
+[2026-12-29 01:11:51 JST] INFO job use32_27 done (5 s); 360 of 393, 513 s since the start
+[2026-12-29 01:12:34 JST] INFO job use32_37 done (8 s); 370 of 393, 556 s since the start
+[2026-12-29 01:13:24 JST] INFO job use32_47 done (8 s); 380 of 393, 606 s since the start
+[2026-12-29 01:14:07 JST] INFO job use32_57 done (9 s); 390 of 393, 649 s since the start
+[2026-12-29 01:14:20 JST] INFO job use32_60 done (5 s); 393 of 393, 661 s since the start
+[2026-12-29 01:16:19 JST] INFO tables: 8 columns
+[2026-12-29 01:17:30 JST] INFO tables: 16 columns
+[2026-12-29 01:18:15 JST] INFO tables: 32 columns
+[2026-12-29 01:18:18 JST] INFO R2: one tile computed again, every record equal: True
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits full, t/t0 1: healthy windows reported 0.0094 (0.0065 to 0.0152)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits quarter, t/t0 1: healthy windows reported 0.0021 (0.0015 to 0.0046)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits full, t/t0 100: healthy windows reported 0.0117 (0.0085 to 0.0185)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits quarter, t/t0 100: healthy windows reported 0.0029 (0.0021 to 0.0063)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits full, t/t0 10000: healthy windows reported 0.0143 (0.0101 to 0.0213)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits quarter, t/t0 10000: healthy windows reported 0.0041 (0.0029 to 0.0082)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits full, t/t0 1e+06: healthy windows reported 0.0158 (0.0118 to 0.0222)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits quarter, t/t0 1e+06: healthy windows reported 0.0050 (0.0035 to 0.0089)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits full, t/t0 1: healthy windows reported 0.0094 (0.0065 to 0.0152)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits quarter, t/t0 1: healthy windows reported 0.0021 (0.0015 to 0.0046)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits full, t/t0 100: healthy windows reported 0.0107 (0.0075 to 0.0169)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits quarter, t/t0 100: healthy windows reported 0.0026 (0.0018 to 0.0056)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits full, t/t0 10000: healthy windows reported 0.0128 (0.0095 to 0.0187)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits quarter, t/t0 10000: healthy windows reported 0.0039 (0.0028 to 0.0070)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits full, t/t0 1e+06: healthy windows reported 0.0154 (0.0116 to 0.0213)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits quarter, t/t0 1e+06: healthy windows reported 0.0053 (0.0037 to 0.0088)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits full, t/t0 1: healthy windows reported 0.0103 (0.0074 to 0.0165)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits quarter, t/t0 1: healthy windows reported 0.0030 (0.0020 to 0.0059)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits full, t/t0 100: healthy windows reported 0.0107 (0.0078 to 0.0170)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits quarter, t/t0 100: healthy windows reported 0.0033 (0.0023 to 0.0054)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits full, t/t0 10000: healthy windows reported 0.0126 (0.0100 to 0.0191)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits quarter, t/t0 10000: healthy windows reported 0.0043 (0.0031 to 0.0070)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits full, t/t0 1e+06: healthy windows reported 0.0154 (0.0124 to 0.0218)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits quarter, t/t0 1e+06: healthy windows reported 0.0060 (0.0044 to 0.0087)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits full, t/t0 1: healthy windows reported 0.0103 (0.0074 to 0.0165)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits quarter, t/t0 1: healthy windows reported 0.0030 (0.0020 to 0.0059)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits full, t/t0 100: healthy windows reported 0.0095 (0.0070 to 0.0158)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits quarter, t/t0 100: healthy windows reported 0.0029 (0.0020 to 0.0050)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits full, t/t0 10000: healthy windows reported 0.0126 (0.0100 to 0.0192)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits quarter, t/t0 10000: healthy windows reported 0.0043 (0.0031 to 0.0069)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits full, t/t0 1e+06: healthy windows reported 0.0146 (0.0116 to 0.0207)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits quarter, t/t0 1e+06: healthy windows reported 0.0058 (0.0042 to 0.0087)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits full, t/t0 1: healthy windows reported 0.0083 (0.0057 to 0.0136)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits quarter, t/t0 1: healthy windows reported 0.0018 (0.0012 to 0.0037)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits full, t/t0 100: healthy windows reported 0.0107 (0.0078 to 0.0159)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits quarter, t/t0 100: healthy windows reported 0.0031 (0.0020 to 0.0051)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits full, t/t0 10000: healthy windows reported 0.0135 (0.0098 to 0.0216)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits quarter, t/t0 10000: healthy windows reported 0.0048 (0.0031 to 0.0087)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits full, t/t0 1e+06: healthy windows reported 0.0177 (0.0132 to 0.0269)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits quarter, t/t0 1e+06: healthy windows reported 0.0061 (0.0044 to 0.0103)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits full, t/t0 1: healthy windows reported 0.0083 (0.0057 to 0.0136)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits quarter, t/t0 1: healthy windows reported 0.0018 (0.0012 to 0.0037)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits full, t/t0 100: healthy windows reported 0.0096 (0.0067 to 0.0148)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits quarter, t/t0 100: healthy windows reported 0.0028 (0.0017 to 0.0050)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits full, t/t0 10000: healthy windows reported 0.0100 (0.0077 to 0.0146)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits quarter, t/t0 10000: healthy windows reported 0.0036 (0.0025 to 0.0059)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits full, t/t0 1e+06: healthy windows reported 0.0133 (0.0102 to 0.0194)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits quarter, t/t0 1e+06: healthy windows reported 0.0044 (0.0031 to 0.0074)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits full, t/t0 1: nine faults 0.7968 (0.7727 to 0.8242)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits quarter, t/t0 1: nine faults 0.7291 (0.7052 to 0.7592)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits matched, t/t0 1: nine faults 0.8040 (0.7841 to 0.8258)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits matched_tile, t/t0 1: nine faults 0.7673 (0.7455 to 0.7920)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits full, t/t0 100: nine faults 0.8364 (0.8143 to 0.8628)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits quarter, t/t0 100: nine faults 0.7721 (0.7481 to 0.8023)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits matched, t/t0 100: nine faults 0.8222 (0.8047 to 0.8422)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits matched_tile, t/t0 100: nine faults 0.7855 (0.7658 to 0.8066)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits full, t/t0 10000: nine faults 0.8279 (0.8054 to 0.8518)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits quarter, t/t0 10000: nine faults 0.7635 (0.7393 to 0.7931)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits matched, t/t0 10000: nine faults 0.8031 (0.7866 to 0.8238)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits matched_tile, t/t0 10000: nine faults 0.7629 (0.7456 to 0.7853)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits full, t/t0 1e+06: nine faults 0.8121 (0.7914 to 0.8353)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits quarter, t/t0 1e+06: nine faults 0.7501 (0.7269 to 0.7786)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits matched, t/t0 1e+06: nine faults 0.7794 (0.7645 to 0.7960)
+[2026-12-29 01:18:18 JST] INFO 8 columns, law, limits matched_tile, t/t0 1e+06: nine faults 0.7364 (0.7192 to 0.7582)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits full, t/t0 1: nine faults 0.7968 (0.7727 to 0.8242)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits quarter, t/t0 1: nine faults 0.7291 (0.7052 to 0.7592)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits matched, t/t0 1: nine faults 0.8040 (0.7841 to 0.8258)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits matched_tile, t/t0 1: nine faults 0.7673 (0.7455 to 0.7920)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits full, t/t0 100: nine faults 0.8278 (0.8052 to 0.8548)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits quarter, t/t0 100: nine faults 0.7637 (0.7396 to 0.7942)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits matched, t/t0 100: nine faults 0.8217 (0.8044 to 0.8416)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits matched_tile, t/t0 100: nine faults 0.7842 (0.7655 to 0.8064)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits full, t/t0 10000: nine faults 0.8266 (0.8041 to 0.8508)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits quarter, t/t0 10000: nine faults 0.7618 (0.7380 to 0.7916)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits matched, t/t0 10000: nine faults 0.8021 (0.7857 to 0.8235)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits matched_tile, t/t0 10000: nine faults 0.7630 (0.7456 to 0.7862)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits full, t/t0 1e+06: nine faults 0.8121 (0.7915 to 0.8360)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits quarter, t/t0 1e+06: nine faults 0.7509 (0.7278 to 0.7797)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits matched, t/t0 1e+06: nine faults 0.7768 (0.7602 to 0.7936)
+[2026-12-29 01:18:18 JST] INFO 8 columns, median, limits matched_tile, t/t0 1e+06: nine faults 0.7323 (0.7141 to 0.7560)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits full, t/t0 1: nine faults 0.5981 (0.5765 to 0.6265)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits quarter, t/t0 1: nine faults 0.5306 (0.5089 to 0.5590)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits matched, t/t0 1: nine faults 0.6062 (0.5885 to 0.6268)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits matched_tile, t/t0 1: nine faults 0.6062 (0.5885 to 0.6268)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits full, t/t0 100: nine faults 0.6470 (0.6239 to 0.6767)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits quarter, t/t0 100: nine faults 0.5814 (0.5580 to 0.6118)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits matched, t/t0 100: nine faults 0.6359 (0.6138 to 0.6605)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits matched_tile, t/t0 100: nine faults 0.6359 (0.6138 to 0.6605)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits full, t/t0 10000: nine faults 0.6552 (0.6317 to 0.6848)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits quarter, t/t0 10000: nine faults 0.5924 (0.5677 to 0.6236)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits matched, t/t0 10000: nine faults 0.6299 (0.6095 to 0.6509)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits matched_tile, t/t0 10000: nine faults 0.6299 (0.6095 to 0.6509)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits full, t/t0 1e+06: nine faults 0.6461 (0.6228 to 0.6764)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits quarter, t/t0 1e+06: nine faults 0.5852 (0.5603 to 0.6174)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits matched, t/t0 1e+06: nine faults 0.6074 (0.5907 to 0.6267)
+[2026-12-29 01:18:18 JST] INFO 16 columns, law, limits matched_tile, t/t0 1e+06: nine faults 0.6074 (0.5907 to 0.6267)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits full, t/t0 1: nine faults 0.5981 (0.5765 to 0.6265)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits quarter, t/t0 1: nine faults 0.5306 (0.5089 to 0.5590)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits matched, t/t0 1: nine faults 0.6062 (0.5885 to 0.6268)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits matched_tile, t/t0 1: nine faults 0.6062 (0.5885 to 0.6268)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits full, t/t0 100: nine faults 0.6374 (0.6135 to 0.6679)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits quarter, t/t0 100: nine faults 0.5725 (0.5481 to 0.6029)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits matched, t/t0 100: nine faults 0.6382 (0.6151 to 0.6633)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits matched_tile, t/t0 100: nine faults 0.6382 (0.6151 to 0.6633)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits full, t/t0 10000: nine faults 0.6550 (0.6319 to 0.6836)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits quarter, t/t0 10000: nine faults 0.5918 (0.5675 to 0.6230)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits matched, t/t0 10000: nine faults 0.6317 (0.6110 to 0.6530)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits matched_tile, t/t0 10000: nine faults 0.6317 (0.6110 to 0.6530)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits full, t/t0 1e+06: nine faults 0.6454 (0.6210 to 0.6760)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits quarter, t/t0 1e+06: nine faults 0.5850 (0.5593 to 0.6162)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits matched, t/t0 1e+06: nine faults 0.6066 (0.5905 to 0.6261)
+[2026-12-29 01:18:18 JST] INFO 16 columns, median, limits matched_tile, t/t0 1e+06: nine faults 0.6066 (0.5905 to 0.6261)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits full, t/t0 1: nine faults 0.3815 (0.3545 to 0.4133)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits quarter, t/t0 1: nine faults 0.3175 (0.2926 to 0.3505)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits matched, t/t0 1: nine faults 0.3894 (0.3672 to 0.4142)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits matched_tile, t/t0 1: nine faults 0.4295 (0.4094 to 0.4546)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits full, t/t0 100: nine faults 0.4462 (0.4234 to 0.4747)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits quarter, t/t0 100: nine faults 0.3815 (0.3586 to 0.4151)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits matched, t/t0 100: nine faults 0.4293 (0.4054 to 0.4564)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits matched_tile, t/t0 100: nine faults 0.4754 (0.4548 to 0.4992)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits full, t/t0 10000: nine faults 0.4682 (0.4418 to 0.5011)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits quarter, t/t0 10000: nine faults 0.4050 (0.3804 to 0.4396)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits matched, t/t0 10000: nine faults 0.4435 (0.4209 to 0.4707)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits matched_tile, t/t0 10000: nine faults 0.4905 (0.4686 to 0.5127)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits full, t/t0 1e+06: nine faults 0.4826 (0.4526 to 0.5199)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits quarter, t/t0 1e+06: nine faults 0.4188 (0.3889 to 0.4586)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits matched, t/t0 1e+06: nine faults 0.4451 (0.4144 to 0.4793)
+[2026-12-29 01:18:18 JST] INFO 32 columns, law, limits matched_tile, t/t0 1e+06: nine faults 0.4922 (0.4643 to 0.5242)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits full, t/t0 1: nine faults 0.3815 (0.3545 to 0.4133)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits quarter, t/t0 1: nine faults 0.3175 (0.2926 to 0.3505)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits matched, t/t0 1: nine faults 0.3894 (0.3672 to 0.4142)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits matched_tile, t/t0 1: nine faults 0.4295 (0.4094 to 0.4546)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits full, t/t0 100: nine faults 0.4329 (0.4092 to 0.4612)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits quarter, t/t0 100: nine faults 0.3710 (0.3481 to 0.4043)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits matched, t/t0 100: nine faults 0.4266 (0.4031 to 0.4543)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits matched_tile, t/t0 100: nine faults 0.4754 (0.4555 to 0.4994)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits full, t/t0 10000: nine faults 0.4631 (0.4366 to 0.4953)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits quarter, t/t0 10000: nine faults 0.4006 (0.3768 to 0.4348)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits matched, t/t0 10000: nine faults 0.4515 (0.4300 to 0.4757)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits matched_tile, t/t0 10000: nine faults 0.4960 (0.4762 to 0.5182)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits full, t/t0 1e+06: nine faults 0.4763 (0.4472 to 0.5148)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits quarter, t/t0 1e+06: nine faults 0.4133 (0.3852 to 0.4543)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits matched, t/t0 1e+06: nine faults 0.4514 (0.4237 to 0.4854)
+[2026-12-29 01:18:18 JST] INFO 32 columns, median, limits matched_tile, t/t0 1e+06: nine faults 0.4939 (0.4696 to 0.5256)
+[2026-12-29 01:18:18 JST] INFO P1 nine faults at the same number of healthy reports per tile, 8 columns minus 16, law, t/t0 = 10000: +0.1329 (+0.1148 to +0.1544), p at most 0.0020, Holm 0.0080
+[2026-12-29 01:18:18 JST] INFO P2 nine faults at the same number of healthy reports per tile, 32 columns minus 16, law, t/t0 = 10000: -0.1395 (-0.1551 to -0.1251), p at most 0.0020, Holm 0.0080
+[2026-12-29 01:18:18 JST] INFO P3 healthy windows reported over the network, limits of t0, 8 columns minus 16, law, t/t0 = 1e+06: +0.0004 (-0.0030 to +0.0040), p at most 0.9700, Holm 0.9700
+[2026-12-29 01:18:18 JST] INFO P4 healthy windows reported over the network, limits of t0, 32 columns minus 16, law, t/t0 = 1e+06: +0.0023 (-0.0021 to +0.0081), p at most 0.3360, Holm 0.6720
+[2026-12-29 01:18:18 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-29 01:18:18 JST] INFO E17.12 run 20261229_0103 finished (900 s)

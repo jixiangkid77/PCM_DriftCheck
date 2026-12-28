@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"nine faults at the same number of healthy reports per tile, 8 columns minus 16, law, t/t0 = 10000",0.13294427372544804,0.11477495861605042,0.1543546027754752,0.002,0.008
+P2,"nine faults at the same number of healthy reports per tile, 32 columns minus 16, law, t/t0 = 10000",-0.13946349309037315,-0.15512921770620458,-0.12509454576871057,0.002,0.008
+P3,"healthy windows reported over the network, limits of t0, 8 columns minus 16, law, t/t0 = 1e+06",0.0003614928558173629,-0.003041714961164822,0.004006026282032051,0.97,0.97
+P4,"healthy windows reported over the network, limits of t0, 32 columns minus 16, law, t/t0 = 1e+06",0.0022792348904406255,-0.0021173608173351973,0.008112637155792975,0.336,0.672
