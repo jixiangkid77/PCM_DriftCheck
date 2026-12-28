@@ -1,0 +1,68 @@
+A plan: seed, ages, chips, replicates, intervals, widths, shares, faults, runs                                                13 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                                39 values, 0 differ PASS
+A records: shapes, finite values, group with the fault                                                                        61 values, 0 differ PASS
+A input codes of chip 8 at 10000 t0: every interval and tile, 768 stored and 8000 in use                                     610 values, 0 differ PASS
+A no other input codes are left                                                                                                1 values, 0 differ [predictions of every chip and the kept codes] PASS
+A input codes of interval 2 equal those of E17.2                                                                        68460544 values, 0 differ PASS
+B chip 8, 10000 t0, interval 0: predictions of the images in use                                                             500 values, 0 differ [7 other, up to 2 % allowed] PASS
+B chip 8, 10000 t0, interval 0: input codes stored, layer1                                                               1572864 values, 0 differ [3.1e-05 of them changed by rounding, up to 0.001 allowed, most 4 steps] PASS
+B chip 8, 10000 t0, interval 0: input codes in use, layer1                                                              16384000 values, 0 differ [1.7e-05 of them changed by rounding, up to 0.001 allowed, most 4 steps] PASS
+B chip 8, 10000 t0, interval 0: input codes stored, layer2                                                                688128 values, 0 differ [8.1e-04 of them changed by rounding, up to 0.01 allowed, most 6 steps] PASS
+B chip 8, 10000 t0, interval 0: input codes in use, layer2                                                               7168000 values, 0 differ [4.2e-04 of them changed by rounding, up to 0.01 allowed, most 6 steps] PASS
+B chip 8, 10000 t0, interval 0: input codes stored, layer3                                                               1769472 values, 0 differ [1.6e-02 of them changed by rounding, up to 0.05 allowed, most 8 steps] PASS
+B chip 8, 10000 t0, interval 0: input codes in use, layer3                                                              18432000 values, 0 differ [9.1e-03 of them changed by rounding, up to 0.05 allowed, most 11 steps] PASS
+B chip 8, 10000 t0, interval 0: input codes stored, layer4                                                               1966080 values, 0 differ [7.4e-02 of them changed by rounding, up to 0.2 allowed, most 8 steps] PASS
+B chip 8, 10000 t0, interval 0: input codes in use, layer4                                                              20480000 values, 0 differ [8.2e-02 of them changed by rounding, up to 0.2 allowed, most 7 steps] PASS
+B chip 8, 10000 t0, interval 0: mean squares of the test inferences from the inputs computed here                            424 values, 0 differ [median relative difference per stage 2e-16 (interval 2: 3e-01), 3e-04 (interval 2: 4e-01), 3e-03 (interval 2: 3e-01), 8e-03 (interval 2: 4e-01)] PASS
+B chip 8, 10000 t0, interval 0: healthy windows from the inputs computed here                                              67840 values, 0 differ [median relative difference per stage 2e-08 (interval 2: 6e-01), 3e-08 (interval 2: 6e-01), 3e-03 (interval 2: 8e-01), 1e-02 (interval 2: 7e-01)] PASS
+B chip 8, 10000 t0, interval 0: group with a fault, every fault from the inputs computed here                             126880 values, 0 differ [median relative difference per stage 2e-08 (interval 2: 4e-01), 2e-08 (interval 2: 4e-01), 1e-03 (interval 2: 6e-01), 6e-03 (interval 2: 5e-01)] PASS
+B chip 8, 10000 t0, interval 0: width of the law from the inputs computed here                                                61 values, 0 differ [median relative difference per stage 2e-06 (interval 2: 2e-01), 8e-06 (interval 2: 2e-01), 3e-05 (interval 2: 7e-02), 2e-04 (interval 2: 6e-02)] PASS
+B chip 12, 1e+06 t0, interval 100: predictions of the images in use                                                          500 values, 0 differ [2 other, up to 2 % allowed] PASS
+B chip 12, 1e+06 t0, interval 100: mean squares of the test inferences from the inputs computed here                         424 values, 0 differ [median relative difference per stage 5e-16 (interval 2: 1e-01), 9e-05 (interval 2: 6e-02), 4e-03 (interval 2: 7e-02), 8e-03 (interval 2: 8e-02)] PASS
+B chip 12, 1e+06 t0, interval 100: healthy windows from the inputs computed here                                           67840 values, 0 differ [median relative difference per stage 2e-08 (interval 2: 3e-01), 3e-08 (interval 2: 3e-01), 3e-03 (interval 2: 5e-01), 1e-02 (interval 2: 4e-01)] PASS
+B chip 12, 1e+06 t0, interval 100: group with a fault, every fault from the inputs computed here                          126880 values, 0 differ [median relative difference per stage 2e-08 (interval 2: 1e-01), 3e-08 (interval 2: 2e-01), 1e-03 (interval 2: 2e-01), 7e-03 (interval 2: 3e-01)] PASS
+B chip 12, 1e+06 t0, interval 100: width of the law from the inputs computed here                                             61 values, 0 differ [median relative difference per stage 2e-06 (interval 2: 2e-02), 8e-06 (interval 2: 2e-02), 7e-05 (interval 2: 4e-02), 2e-04 (interval 2: 3e-02)] PASS
+B chip 16, 100 t0, interval 0: predictions of the images in use                                                              500 values, 0 differ [2 other, up to 2 % allowed] PASS
+B chip 16, 100 t0, interval 0: mean squares of the test inferences from the inputs computed here                             424 values, 0 differ [median relative difference per stage 3e-16 (interval 2: 2e-01), 6e-04 (interval 2: 3e-01), 3e-03 (interval 2: 2e-01), 6e-03 (interval 2: 3e-01)] PASS
+B chip 16, 100 t0, interval 0: healthy windows from the inputs computed here                                               67840 values, 0 differ [median relative difference per stage 2e-08 (interval 2: 5e-01), 3e-08 (interval 2: 4e-01), 3e-03 (interval 2: 6e-01), 1e-02 (interval 2: 5e-01)] PASS
+B chip 16, 100 t0, interval 0: group with a fault, every fault from the inputs computed here                              126880 values, 0 differ [median relative difference per stage 2e-08 (interval 2: 2e-01), 3e-08 (interval 2: 3e-01), 1e-03 (interval 2: 3e-01), 6e-03 (interval 2: 3e-01)] PASS
+B chip 16, 100 t0, interval 0: width of the law from the inputs computed here                                                 61 values, 0 differ [median relative difference per stage 8e-07 (interval 2: 8e-02), 1e-06 (interval 2: 7e-02), 4e-05 (interval 2: 5e-02), 2e-04 (interval 2: 1e-02)] PASS
+C mean squares of the test inferences at t0                                                                                 1556 values, largest difference 1.9e-15, 0 differ PASS
+C interval 2: mean squares of the test inferences                                                                           1272 values, largest difference 3.0e-02, 129 differ FAIL
+C interval 2: healthy windows                                                                                             203520 values, largest difference 4.7e-01, 15161 differ FAIL
+C interval 2: group with a fault, every fault                                                                             380640 values, largest difference 2.7e-01, 24579 differ FAIL
+C interval 2: width of the law over that of t0                                                                               183 values, largest difference 1.2e-03, 4 differ FAIL
+C interval 2, chip 8 at 10000 t0: mean squares of the test inferences                                                        424 values, largest difference 9.8e-16, 0 differ PASS
+C interval 2, chip 8 at 10000 t0: healthy windows                                                                          67840 values, largest difference 5.9e-08, 0 differ PASS
+C interval 2, chip 8 at 10000 t0: group with a fault, every fault                                                         126880 values, largest difference 5.9e-08, 0 differ PASS
+C interval 2, chip 8 at 10000 t0: width of the law over that of t0                                                            61 values, largest difference 3.4e-05, 0 differ PASS
+C interval 4, chip 8 at 10000 t0: mean squares of the test inferences                                                        424 values, largest difference 9.1e-16, 0 differ PASS
+C interval 4, chip 8 at 10000 t0: healthy windows                                                                          67840 values, largest difference 5.9e-08, 0 differ PASS
+C interval 4, chip 8 at 10000 t0: group with a fault, every fault                                                         126880 values, largest difference 5.9e-08, 0 differ PASS
+C interval 4, chip 8 at 10000 t0: width of the law over that of t0                                                            61 values, largest difference 3.3e-05, 0 differ PASS
+C interval 10, chip 8 at 10000 t0: mean squares of the test inferences                                                       424 values, largest difference 1.2e-15, 0 differ PASS
+C interval 10, chip 8 at 10000 t0: healthy windows                                                                         67840 values, largest difference 5.9e-08, 0 differ PASS
+C interval 10, chip 8 at 10000 t0: group with a fault, every fault                                                        126880 values, largest difference 6.0e-08, 0 differ PASS
+C interval 10, chip 8 at 10000 t0: width of the law over that of t0                                                           61 values, largest difference 3.2e-05, 0 differ PASS
+C interval 100, chip 8 at 10000 t0: mean squares of the test inferences                                                      424 values, largest difference 1.1e-15, 0 differ PASS
+C interval 100, chip 8 at 10000 t0: healthy windows                                                                        67840 values, largest difference 5.9e-08, 0 differ PASS
+C interval 100, chip 8 at 10000 t0: group with a fault, every fault                                                       126880 values, largest difference 5.9e-08, 0 differ PASS
+C interval 100, chip 8 at 10000 t0: width of the law over that of t0                                                          61 values, largest difference 2.8e-05, 0 differ PASS
+C interval 0, chip 8 at 10000 t0: mean squares of the test inferences                                                        424 values, largest difference 1.5e-15, 0 differ PASS
+C interval 0, chip 8 at 10000 t0: healthy windows                                                                          67840 values, largest difference 5.9e-08, 0 differ PASS
+C interval 0, chip 8 at 10000 t0: group with a fault, every fault                                                         126880 values, largest difference 6.0e-08, 0 differ PASS
+C interval 0, chip 8 at 10000 t0: width of the law over that of t0                                                            61 values, largest difference 1.6e-05, 0 differ PASS
+C rates.csv: every row once                                                                                                  900 values, 0 differ PASS
+C rates.csv with its intervals                                                                                              2700 values, largest difference 1.6e-07, 0 differ [2 from a window at its limit] PASS
+C detection.csv: every row once                                                                                             1755 values, 0 differ PASS
+C detection.csv with its intervals                                                                                          5265 values, largest difference 3.6e-05, 0 differ [5 from a window at its limit] PASS
+C nine.csv: every row once                                                                                                   135 values, 0 differ PASS
+C nine.csv with its intervals                                                                                                405 values, largest difference 7.0e-06, 0 differ [4 from a window at its limit] PASS
+D accuracy.csv: every row once                                                                                                15 values, 0 differ PASS
+D accuracy.csv                                                                                                                45 values, largest difference 0.0e+00, 0 differ PASS
+D accuracy.csv: renewals up to 10^6 t0                                                                                        12 values, largest difference 0.0e+00, 0 differ PASS
+C primary.csv: every claim once, in order                                                                                      8 values, 0 differ PASS
+C primary.csv: estimates and intervals                                                                                        24 values, largest difference 2.2e-07, 0 differ [4 from a window at its limit] PASS
+C primary.csv: p values, Holm                                                                                                 16 values, largest difference 0.0e+00, 0 differ PASS
+(449 s)
+OVERALL FAIL

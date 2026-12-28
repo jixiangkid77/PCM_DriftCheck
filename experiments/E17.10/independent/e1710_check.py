@@ -175,12 +175,24 @@ def main():
             log.item(f"{name}: {k} from the inputs computed here", sum(x[0].size for s in STAGES for x in size[k, s]), sum(not x <= max(0.1 * y, SINGLE) for x, y in v.values()), None,
                      "median relative difference per stage " + ", ".join(f"{x:.0e} (interval 2: {y:.0e})" for x, y in v.values()))
     # C
+    size, where = {}, []
     for n, c in enumerate(chips):
         with np.load(source(c) / "partial" / f"chip_{c}.npz") as Z:
             for b in [b for b in range(len(bl)) if (n - b) % len(chips) == 0]:
                 for i, t in enumerate(T):
-                    _, w, rho = rebuilt("interval 2", b, c, i, 2, [Z[f"{k}_{T172.index(t)}_{b}"] / 255.0 for k in ("store", "use")], True)
-                    seen.add("C interval 2: width of the law over that of t0", w, rho, LAW)
+                    same = c < 16                                              # inputs of the later chips were stored with other rounding: compared by size
+                    got, w, rho = rebuilt("interval 2, chips of E17.2", b, c, i, 2, [Z[f"{k}_{T172.index(t)}_{b}"] / 255.0 for k in ("store", "use")], same)
+                    if same:
+                        seen.add("C interval 2, chips of E17.2: width of the law over that of t0", w, rho, LAW)
+                        continue
+                    where.append(b)
+                    for (k, v), key in zip(got.items(), ("ms", "healthy", "faulty")):
+                        far = R[b][key][intervals.index(100), i, chips.index(c)]
+                        size.setdefault(k, []).append([(np.abs(x - v[1]) / np.maximum(np.abs(v[1]), 1e-3)).ravel() for x in (v[0], far)])
+                    size.setdefault("width of the law", []).append([np.abs(x - rho) / rho for x in (np.array([w]), np.array([R[b]["rho"][intervals.index(100), i, chips.index(c)]]))])
+    for k, v in size.items():
+        near, far = (float(np.median(np.concatenate(z))) for z in zip(*v))
+        log.item(f"C interval 2, chip of E17.6 with the inputs stored there: {k}", sum(z[0].size for z in v), int(not near <= 0.1 * far), None, f"{len(set(where))} tiles, median relative difference {near:.0e} (to interval 100: {far:.0e})")
     for r in intervals:
         for b in range(len(bl)):
             _, w, rho = rebuilt(f"interval {r}, chip {KEPT[0]} at {KEPT[1]:g} t0", b, KEPT[0], ik, r, [codes[f"{k}_{ik}_{r}_{b}"] / 255.0 for k in ("store", "use")], True)

@@ -1,0 +1,9 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"healthy windows reported over the network, limits of t0, interval 4 minus 2, law, t/t0 = 10000",-0.00020031064493306917,-0.001024346027185787,0.0007325785131369555,0.704,0.704
+P2,"healthy windows reported over the network, limits of t0, interval 10 minus 2, law, t/t0 = 10000",0.0015315837634364508,-0.00047104025904752165,0.0037999476217329946,0.134,0.268
+P3,"healthy windows reported over the network, limits of t0, interval 100 minus 2, law, t/t0 = 10000",0.02093458717908348,0.01218024585366176,0.03129541669018192,0.002,0.016
+P4,"healthy windows reported over the network, limits of t0, interval none after t0 minus 2, law, t/t0 = 10000",0.10905576039833384,0.0850800472214155,0.13456245727321273,0.002,0.016
+P5,"nine faults at 1 % of the healthy windows, interval 4 minus 2, law, t/t0 = 10000",-0.009937867270472633,-0.015301181577661404,-0.003065184125871806,0.004,0.016
+P6,"nine faults at 1 % of the healthy windows, interval 10 minus 2, law, t/t0 = 10000",-0.04332174241198972,-0.05959985290468213,-0.024846898816185004,0.002,0.016
+P7,"nine faults at 1 % of the healthy windows, interval 100 minus 2, law, t/t0 = 10000",-0.18812604453070236,-0.21432696319560054,-0.15036423417092912,0.002,0.016
+P8,"nine faults at 1 % of the healthy windows, interval none after t0 minus 2, law, t/t0 = 10000",-0.39859066975757884,-0.4237004708760092,-0.35866165864944843,0.002,0.016
