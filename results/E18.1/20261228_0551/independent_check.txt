@@ -1,0 +1,39 @@
+A hashed inputs of config.json equal the files or a version of them in the history; records and design of E18 among them       206 values, 0 differ PASS
+A plan: seed, chips, images, thresholds, replicates; run and plan of E18                                                21 values, 0 differ PASS
+A plan: age, batches, lead, hidden, shares, level; rules, faults, plan of the run of E18                                11 values, 0 differ PASS
+A partial/: a file for every look, chip and batch, shapes, finite leads                                                360 values, 0 differ PASS
+A the first look takes every tile, fault and chip once, and the floor; every batch the same cases                      360 values, 0 differ PASS
+A labels are those of the images: the first ones in use in E18, then those that follow in the permutation            18000 values, 0 differ PASS
+A classes without a fault, first look: those of E18                                                                   2000 values, 0 differ PASS
+A a class is right where the lead is above zero                                                                    7542250 values, 0 differ PASS
+A one case of every batch as a whole pass: the same scores                                                             360 values, 0 differ [48 matrices] PASS
+B 4 chips, 20 batches: lead without a fault                                                                           1000 values, 0 differ [scatter 0.204, between two orders of summation 0.185, size of the lead 3.49] PASS
+B 4 chips, 20 batches: classes without a fault                                                                        1000 values, 0 differ [29 changed by rounding (two orders 23)] PASS
+B 743 cases: classes with a fault                                                                                    37150 values, 0 differ [1058 changed by rounding (two orders 875)] PASS
+B 743 cases: change of the lead by the fault, scatter case by case                                                     743 values, 0 differ [over all 0.138, between two orders 0.131, size of the change 0.287] PASS
+B size of the change, cases in which it is above the noise and tells one column from another                           264 values, 0 differ [42 matrices, 6 faults, 48 of the second look; middle 1.01] PASS
+B last block, data_line_open                                                                                           112 values, 0 differ [size 1.21 within 0.70; other column +1.14 within 0.63; other polarity +1.27 within 0.63] PASS
+B last block, adc_7_0                                                                                                   56 values, 0 differ [size 0.98 within 0.09; other value +0.98 within 0.09; other neighbouring bit +0.98 within 0.12] PASS
+B last block, adc_7_1                                                                                                   56 values, 0 differ [size 0.99 within 0.07; other column +1.01 within 0.08; other value +1.00 within 0.08; other neighbouring bit +1.00 within 0.09] PASS
+B last block, adc_6_0                                                                                                   56 values, 0 differ [size 1.01 within 0.12; other value +1.01 within 0.09; other neighbouring bit +1.04 within 0.42] PASS
+B last block, adc_6_1                                                                                                   56 values, 0 differ [size 1.00 within 0.11; other value +1.01 within 0.14; other neighbouring bit +0.97 within 0.35] PASS
+B last block, adc_5_0                                                                                                   56 values, 0 differ [size 1.02 within 0.26; other value +1.01 within 0.16; other neighbouring bit +1.19 within 1.10] PASS
+B last block, adc_5_1                                                                                                   56 values, 0 differ [size 1.02 within 0.18; other column +1.03 within 0.20; other value +1.02 within 0.24; other neighbouring bit +1.01 within 0.58] PASS
+B last block, adc_4_0                                                                                                   56 values, 0 differ [size 0.90 within 0.72; other value +0.95 within 0.41; other neighbouring bit +1.17 within 0.99] PASS
+B last block, adc_4_1                                                                                                   56 values, 0 differ [size 0.85 within 0.51; other value +0.83 within 0.58; other neighbouring bit +0.94 within 0.46] PASS
+B last block, adc_0_1, the floor: root mean square of the change                                                        20 values, 0 differ [0.030, here 0.026; too small to tell the column] PASS
+B wrong faults that the last block does not tell from the right one                                                     10 values, 0 differ [none] PASS
+  515 s
+C reports of the nine faults, windows of 100: detection.csv of E18                                                      54 values, 0 differ PASS
+C cases of the second look: by their loss, their lead, hidden ones of the first chips, floor                          2986 values, 0 differ [2068, 755, 655, 161; 493 only as hidden] PASS
+  harmful: 225 by their loss or lead (by chip 20, 29, 46, 16, 17, 15, 53, 29), 0 only as hidden; expected by chance 39.09, share of the wrong side by the floor 0.42, 0.49, 0.59, 0.53, 0.50, 0.38, 0.55, 0.54
+C cases.csv: losses, changes, change of the lead, reports with the limits of t0                                      68299 values, 0 differ PASS
+C accuracy.csv: images right without a fault, losses by the floor and by all faults                                     56 values, 0 differ PASS
+D coverage.csv: reports with their intervals                                                                           540 values, 0 differ PASS
+D rest.csv: hidden cases, their losses and what is left                                                                 90 values, 0 differ PASS
+D faults.csv: every fault with the floor                                                                               140 values, 0 differ PASS
+D kinds.csv: every kind of matrix                                                                                       56 values, 0 differ PASS
+D primary.csv: claims with their intervals                                                                              16 values, 0 differ PASS
+D primary.csv: p values, Holm                                                                                            8 values, 0 differ PASS
+  553 s
+R3 independent check: PASS (553 s)

@@ -1,0 +1,159 @@
+[2026-12-28 05:51:59 JST] INFO E18.1 run 20261228_0551 starting (smoke=False, 9 faults, 8 chips)
+[2026-12-28 06:19:19 JST] INFO job use_1_1 done (256 s); 10 of 40, 1640 s since the start
+[2026-12-28 06:41:26 JST] INFO job use_3_2 done (249 s); 20 of 40, 2967 s since the start
+[2026-12-28 07:02:52 JST] INFO job use_5_3 done (247 s); 30 of 40, 4253 s since the start
+[2026-12-28 07:25:51 JST] INFO job use_6_4 done (306 s); 40 of 40, 5632 s since the start
+[2026-12-28 07:25:51 JST] INFO R0: classes without a fault that differ from those of E18: 0 of 2000
+[2026-12-28 07:25:52 JST] INFO second look: 2332 faults by their loss or lead, 655 hidden ones on the first 2 chips (2616 on all), 2825 together of 6048, and 161 with bit 0
+[2026-12-28 07:38:57 JST] INFO job further_1_1 done (178 s); 10 of 320, 6418 s since the start
+[2026-12-28 07:50:20 JST] INFO E18.1 run 20261228_0551 resumed
+[2026-12-28 07:50:25 JST] INFO job use_1_1 done (0 s); 10 of 40, 5 s since the start
+[2026-12-28 07:50:25 JST] INFO job use_3_2 done (0 s); 20 of 40, 5 s since the start
+[2026-12-28 07:50:25 JST] INFO job use_5_3 done (0 s); 30 of 40, 5 s since the start
+[2026-12-28 07:50:25 JST] INFO job use_7_4 done (0 s); 40 of 40, 5 s since the start
+[2026-12-28 07:50:25 JST] INFO R0: classes without a fault that differ from those of E18: 0 of 2000
+[2026-12-28 07:50:26 JST] INFO second look: 2332 faults by their loss or lead, 655 hidden ones on the first 2 chips (2616 on all), 2825 together of 6048, and 161 with bit 0
+[2026-12-28 07:50:26 JST] INFO job further_1_1 done (0 s); 10 of 320, 6 s since the start
+[2026-12-28 07:53:27 JST] INFO job further_4_2 done (181 s); 20 of 320, 187 s since the start
+[2026-12-28 08:04:10 JST] INFO job further_5_3 done (107 s); 30 of 320, 830 s since the start
+[2026-12-28 08:15:06 JST] INFO job further_6_4 done (127 s); 40 of 320, 1486 s since the start
+[2026-12-28 08:27:23 JST] INFO job further_0_6 done (213 s); 50 of 320, 2223 s since the start
+[2026-12-28 08:39:22 JST] INFO job further_2_7 done (179 s); 60 of 320, 2941 s since the start
+[2026-12-28 08:50:22 JST] INFO job further_5_8 done (98 s); 70 of 320, 3602 s since the start
+[2026-12-28 09:00:47 JST] INFO job further_6_9 done (118 s); 80 of 320, 4227 s since the start
+[2026-12-28 09:12:13 JST] INFO job further_0_11 done (198 s); 90 of 320, 4913 s since the start
+[2026-12-28 09:24:28 JST] INFO job further_2_12 done (179 s); 100 of 320, 5648 s since the start
+[2026-12-28 09:34:58 JST] INFO job further_5_13 done (100 s); 110 of 320, 6278 s since the start
+[2026-12-28 09:46:03 JST] INFO job further_6_14 done (131 s); 120 of 320, 6943 s since the start
+[2026-12-28 09:48:41 JST] INFO E18.1 run 20261228_0551 resumed
+[2026-12-28 09:48:45 JST] INFO job use_1_1 done (0 s); 10 of 40, 4 s since the start
+[2026-12-28 09:48:45 JST] INFO job use_3_2 done (0 s); 20 of 40, 4 s since the start
+[2026-12-28 09:48:45 JST] INFO job use_5_3 done (0 s); 30 of 40, 4 s since the start
+[2026-12-28 09:48:45 JST] INFO job use_7_4 done (0 s); 40 of 40, 5 s since the start
+[2026-12-28 09:48:45 JST] INFO R0: classes without a fault that differ from those of E18: 0 of 2000
+[2026-12-28 09:48:46 JST] INFO second look: 2332 faults by their loss or lead, 655 hidden ones on the first 2 chips (2616 on all), 2825 together of 6048, and 161 with bit 0
+[2026-12-28 09:48:46 JST] INFO job further_1_1 done (0 s); 10 of 320, 5 s since the start
+[2026-12-28 09:48:46 JST] INFO job further_3_2 done (0 s); 20 of 320, 6 s since the start
+[2026-12-28 09:48:46 JST] INFO job further_5_3 done (0 s); 30 of 320, 6 s since the start
+[2026-12-28 09:48:46 JST] INFO job further_7_4 done (0 s); 40 of 320, 6 s since the start
+[2026-12-28 09:48:46 JST] INFO job further_1_6 done (0 s); 50 of 320, 6 s since the start
+[2026-12-28 09:48:46 JST] INFO job further_3_7 done (0 s); 60 of 320, 6 s since the start
+[2026-12-28 09:48:46 JST] INFO job further_5_8 done (0 s); 70 of 320, 6 s since the start
+[2026-12-28 09:48:46 JST] INFO job further_7_9 done (0 s); 80 of 320, 6 s since the start
+[2026-12-28 09:48:46 JST] INFO job further_1_11 done (0 s); 90 of 320, 6 s since the start
+[2026-12-28 09:48:47 JST] INFO job further_3_12 done (0 s); 100 of 320, 6 s since the start
+[2026-12-28 09:48:47 JST] INFO job further_5_13 done (0 s); 110 of 320, 6 s since the start
+[2026-12-28 09:48:47 JST] INFO job further_7_14 done (0 s); 120 of 320, 6 s since the start
+[2026-12-28 10:01:12 JST] INFO job further_1_16 done (175 s); 130 of 320, 751 s since the start
+[2026-12-28 10:13:29 JST] INFO job further_2_17 done (183 s); 140 of 320, 1489 s since the start
+[2026-12-28 10:24:37 JST] INFO job further_5_18 done (102 s); 150 of 320, 2156 s since the start
+[2026-12-28 10:35:54 JST] INFO job further_6_19 done (127 s); 160 of 320, 2834 s since the start
+[2026-12-28 10:47:52 JST] INFO job further_1_21 done (166 s); 170 of 320, 3552 s since the start
+[2026-12-28 10:59:48 JST] INFO job further_2_22 done (188 s); 180 of 320, 4267 s since the start
+[2026-12-28 11:11:06 JST] INFO job further_5_23 done (102 s); 190 of 320, 4945 s since the start
+[2026-12-28 11:22:13 JST] INFO job further_6_24 done (121 s); 200 of 320, 5612 s since the start
+[2026-12-28 11:34:01 JST] INFO job further_1_26 done (167 s); 210 of 320, 6320 s since the start
+[2026-12-28 11:45:33 JST] INFO job further_2_27 done (182 s); 220 of 320, 7013 s since the start
+[2026-12-28 11:47:01 JST] INFO E18.1 run 20261228_0551 resumed
+[2026-12-28 11:47:06 JST] INFO job use_1_1 done (0 s); 10 of 40, 4 s since the start
+[2026-12-28 11:47:06 JST] INFO job use_3_2 done (0 s); 20 of 40, 4 s since the start
+[2026-12-28 11:47:06 JST] INFO job use_5_3 done (0 s); 30 of 40, 5 s since the start
+[2026-12-28 11:47:06 JST] INFO job use_7_4 done (0 s); 40 of 40, 5 s since the start
+[2026-12-28 11:47:06 JST] INFO R0: classes without a fault that differ from those of E18: 0 of 2000
+[2026-12-28 11:47:07 JST] INFO second look: 2332 faults by their loss or lead, 655 hidden ones on the first 2 chips (2616 on all), 2825 together of 6048, and 161 with bit 0
+[2026-12-28 11:47:07 JST] INFO job further_1_1 done (0 s); 10 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_3_2 done (0 s); 20 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_5_3 done (0 s); 30 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_7_4 done (0 s); 40 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_1_6 done (0 s); 50 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_3_7 done (0 s); 60 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_5_8 done (0 s); 70 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_7_9 done (0 s); 80 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_1_11 done (0 s); 90 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_3_12 done (0 s); 100 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_5_13 done (0 s); 110 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_7_14 done (0 s); 120 of 320, 6 s since the start
+[2026-12-28 11:47:07 JST] INFO job further_1_16 done (0 s); 130 of 320, 6 s since the start
+[2026-12-28 11:47:08 JST] INFO job further_3_17 done (0 s); 140 of 320, 6 s since the start
+[2026-12-28 11:47:08 JST] INFO job further_5_18 done (0 s); 150 of 320, 6 s since the start
+[2026-12-28 11:47:08 JST] INFO job further_7_19 done (0 s); 160 of 320, 6 s since the start
+[2026-12-28 11:47:08 JST] INFO job further_1_21 done (0 s); 170 of 320, 6 s since the start
+[2026-12-28 11:47:08 JST] INFO job further_3_22 done (0 s); 180 of 320, 6 s since the start
+[2026-12-28 11:47:08 JST] INFO job further_5_23 done (0 s); 190 of 320, 6 s since the start
+[2026-12-28 11:47:08 JST] INFO job further_7_24 done (0 s); 200 of 320, 6 s since the start
+[2026-12-28 11:47:08 JST] INFO job further_1_26 done (0 s); 210 of 320, 6 s since the start
+[2026-12-28 11:47:08 JST] INFO job further_3_27 done (0 s); 220 of 320, 6 s since the start
+[2026-12-28 11:57:28 JST] INFO job further_5_28 done (101 s); 230 of 320, 627 s since the start
+[2026-12-28 12:08:08 JST] INFO job further_6_29 done (122 s); 240 of 320, 1267 s since the start
+[2026-12-28 12:19:18 JST] INFO job further_0_31 done (191 s); 250 of 320, 1936 s since the start
+[2026-12-28 12:31:11 JST] INFO job further_2_32 done (184 s); 260 of 320, 2649 s since the start
+[2026-12-28 12:41:46 JST] INFO job further_5_33 done (96 s); 270 of 320, 3284 s since the start
+[2026-12-28 12:52:28 JST] INFO job further_6_34 done (126 s); 280 of 320, 3926 s since the start
+[2026-12-28 13:04:32 JST] INFO job further_1_36 done (179 s); 290 of 320, 4650 s since the start
+[2026-12-28 13:16:51 JST] INFO job further_2_37 done (194 s); 300 of 320, 5390 s since the start
+[2026-12-28 13:27:38 JST] INFO job further_5_38 done (97 s); 310 of 320, 6037 s since the start
+[2026-12-28 13:38:21 JST] INFO job further_6_39 done (128 s); 320 of 320, 6679 s since the start
+[2026-12-28 13:38:21 JST] INFO R1: one case of every batch as a whole pass, the same scores: 360 of 360
+[2026-12-28 13:42:47 JST] INFO R2: first batch computed again, every record equal: True
+[2026-12-28 13:43:42 JST] INFO rule constant, limits t0, inferences 100, set harmful, cases 225, reported 0.7663, lo 0.7187, hi 0.8129, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits t0, inferences 100, set other, cases 5823, reported 0.2268, lo 0.2107, hi 0.2494, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits t0, inferences 100, set healthy, cases , reported 0.000958, lo 0.0004045, hi 0.002028, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits matched, inferences 100, set harmful, cases 225, reported 0.8837, lo 0.8367, hi 0.9281, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits matched, inferences 100, set other, cases 5823, reported 0.3739, lo 0.3572, hi 0.3921, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits matched, inferences 100, set healthy, cases , reported 0.009993, lo 0.009982, hi 0.009993, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits t0, inferences 1000, set harmful, cases 225, reported 0.8917, lo 0.8619, hi 0.9282, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits t0, inferences 1000, set other, cases 5823, reported 0.3473, lo 0.3241, hi 0.3816, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits t0, inferences 1000, set healthy, cases , reported 0.006813, lo 0.00344, hi 0.01295, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits matched, inferences 1000, set harmful, cases 225, reported 0.9544, lo 0.9298, hi 0.9818, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits matched, inferences 1000, set other, cases 5823, reported 0.5209, lo 0.5045, hi 0.5388, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits matched, inferences 1000, set healthy, cases , reported 0.04997, lo 0.04985, hi 0.04997, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits t0, inferences 100, set harmful, cases 225, reported 0.9026, lo 0.8713, hi 0.9358, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits t0, inferences 100, set other, cases 5823, reported 0.3944, lo 0.3734, hi 0.4219, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits t0, inferences 100, set healthy, cases , reported 0.008152, lo 0.005873, hi 0.01248, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits matched, inferences 100, set harmful, cases 225, reported 0.9077, lo 0.8709, hi 0.9454, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits matched, inferences 100, set other, cases 5823, reported 0.4138, lo 0.4008, hi 0.4287, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits matched, inferences 100, set healthy, cases , reported 0.009993, lo 0.009982, hi 0.009993, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits t0, inferences 1000, set harmful, cases 225, reported 0.9839, lo 0.9685, hi 0.9981, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits t0, inferences 1000, set other, cases 5823, reported 0.5788, lo 0.5481, hi 0.621, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits t0, inferences 1000, set healthy, cases , reported 0.06329, lo 0.04664, hi 0.09268, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits matched, inferences 1000, set harmful, cases 225, reported 0.9789, lo 0.9596, hi 0.9941, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits matched, inferences 1000, set other, cases 5823, reported 0.5609, lo 0.5506, hi 0.5758, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits matched, inferences 1000, set healthy, cases , reported 0.04997, lo 0.04985, hi 0.04997, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits t0, inferences 100, set harmful, cases 225, reported 0.8979, lo 0.8669, hi 0.9304, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits t0, inferences 100, set other, cases 5823, reported 0.3873, lo 0.3675, hi 0.4148, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits t0, inferences 100, set healthy, cases , reported 0.007368, lo 0.005222, hi 0.01131, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits matched, inferences 100, set harmful, cases 225, reported 0.9096, lo 0.8758, hi 0.9444, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits matched, inferences 100, set other, cases 5823, reported 0.4138, lo 0.4012, hi 0.4293, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits matched, inferences 100, set healthy, cases , reported 0.009993, lo 0.009982, hi 0.009993, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits t0, inferences 1000, set harmful, cases 225, reported 0.9756, lo 0.9603, hi 0.9933, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits t0, inferences 1000, set other, cases 5823, reported 0.5689, lo 0.5385, hi 0.6128, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits t0, inferences 1000, set healthy, cases , reported 0.05762, lo 0.04231, hi 0.08478, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits matched, inferences 1000, set harmful, cases 225, reported 0.9717, lo 0.9542, hi 0.9897, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits matched, inferences 1000, set other, cases 5823, reported 0.5641, lo 0.5524, hi 0.5769, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits matched, inferences 1000, set healthy, cases , reported 0.04997, lo 0.04985, hi 0.04997, undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits t0, inferences 1000, hidden 970, hidden_on_further_images 747, harmful 5, harmful_by_chance 0.151, harmful_sure 3, largest_loss 2.25, mean_loss -0.06165, lo -0.2745, hi 0.145, undefined 0, mean_loss_of_the_floor -0.07635, left_loss 0.202, left_lo 0.008452, left_hi 0.3976, left_undefined 0
+[2026-12-28 13:43:42 JST] INFO rule constant, limits matched, inferences 1000, hidden 702, hidden_on_further_images 640, harmful 3, harmful_by_chance 0.09592, harmful_sure 1, largest_loss 1.7, mean_loss -0.0793, lo -0.2911, hi 0.1256, undefined 0, mean_loss_of_the_floor -0.07635, left_loss 0.1363, left_lo -0.004483, left_hi 0.2776, left_undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits t0, inferences 1000, hidden 612, hidden_on_further_images 612, harmful 1, harmful_by_chance 0.08349, harmful_sure 0, largest_loss 1.15, mean_loss -0.08783, lo -0.2989, hi 0.1227, undefined 0, mean_loss_of_the_floor -0.07635, left_loss 0.1195, left_lo -0.009989, left_hi 0.2471, left_undefined 0
+[2026-12-28 13:43:42 JST] INFO rule law, limits matched, inferences 1000, hidden 642, hidden_on_further_images 642, harmful 1, harmful_by_chance 0.08239, harmful_sure 0, largest_loss 1.15, mean_loss -0.08505, lo -0.2941, hi 0.1202, undefined 0, mean_loss_of_the_floor -0.07635, left_loss 0.1243, left_lo -0.01043, left_hi 0.2508, left_undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits t0, inferences 1000, hidden 628, hidden_on_further_images 615, harmful 1, harmful_by_chance 0.07726, harmful_sure 0, largest_loss 1.15, mean_loss -0.08366, lo -0.2922, hi 0.124, undefined 0, mean_loss_of_the_floor -0.07635, left_loss 0.1245, left_lo -0.009018, left_hi 0.2535, left_undefined 0
+[2026-12-28 13:43:42 JST] INFO rule median, limits matched, inferences 1000, hidden 636, hidden_on_further_images 624, harmful 1, harmful_by_chance 0.07718, harmful_sure 0, largest_loss 1.15, mean_loss -0.08558, lo -0.2957, hi 0.1196, undefined 0, mean_loss_of_the_floor -0.07635, left_loss 0.1251, left_lo -0.009417, left_hi 0.2522, left_undefined 0
+[2026-12-28 13:43:42 JST] INFO fault data_line_open, cases 672, on_further_images 313, mean_loss 0.2792, lo -0.03754, hi 0.5774, undefined 0, mean_change_of_lead -0.002172, images_changed 27.2, harmful 0, harmful_by_chance 0.518, harmful_sure 0, largest_loss 0.6, reported_law_100 0.0138, reported_law_1000 0.09803
+[2026-12-28 13:43:42 JST] INFO fault adc_7_0, cases 672, on_further_images 393, mean_loss 0.7054, lo 0.3142, hi 1.158, undefined 0, mean_change_of_lead -0.03734, images_changed 59.43, harmful 83, harmful_by_chance 14.11, harmful_sure 50, largest_loss 7.45, reported_law_100 0.9674, reported_law_1000 0.9987
+[2026-12-28 13:43:42 JST] INFO fault adc_7_1, cases 672, on_further_images 350, mean_loss 0.6673, lo 0.2937, hi 1.105, undefined 0, mean_change_of_lead -0.03148, images_changed 58.6, harmful 72, harmful_by_chance 12.5, harmful_sure 51, largest_loss 10.6, reported_law_100 0.9742, reported_law_1000 0.9996
+[2026-12-28 13:43:42 JST] INFO fault adc_6_0, cases 672, on_further_images 258, mean_loss 0.4018, lo 0.07972, hi 0.7381, undefined 0, mean_change_of_lead -0.009509, images_changed 39.79, harmful 13, harmful_by_chance 2.727, harmful_sure 10, largest_loss 6.6, reported_law_100 0.7104, reported_law_1000 0.9656
+[2026-12-28 13:43:42 JST] INFO fault adc_6_1, cases 672, on_further_images 315, mean_loss 0.5167, lo 0.1654, hi 0.9, undefined 0, mean_change_of_lead -0.01876, images_changed 46.67, harmful 38, harmful_by_chance 5.663, harmful_sure 26, largest_loss 4.9, reported_law_100 0.708, reported_law_1000 0.9784
+[2026-12-28 13:43:42 JST] INFO fault adc_5_0, cases 672, on_further_images 273, mean_loss 0.3256, lo 0.01543, hi 0.653, undefined 0, mean_change_of_lead -0.00355, images_changed 30.93, harmful 4, harmful_by_chance 0.9239, harmful_sure 3, largest_loss 2.2, reported_law_100 0.1496, reported_law_1000 0.527
+[2026-12-28 13:43:42 JST] INFO fault adc_5_1, cases 672, on_further_images 304, mean_loss 0.3649, lo 0.04225, hi 0.7226, undefined 0, mean_change_of_lead -0.007926, images_changed 34.94, harmful 12, harmful_by_chance 1.75, harmful_sure 6, largest_loss 2.75, reported_law_100 0.1461, reported_law_1000 0.4877
+[2026-12-28 13:43:42 JST] INFO fault adc_4_0, cases 672, on_further_images 302, mean_loss 0.2631, lo -0.04652, hi 0.553, undefined 0, mean_change_of_lead -0.001178, images_changed 26.7, harmful 1, harmful_by_chance 0.3827, harmful_sure 1, largest_loss 1.35, reported_law_100 0.02507, reported_law_1000 0.151
+[2026-12-28 13:43:42 JST] INFO fault adc_4_1, cases 672, on_further_images 317, mean_loss 0.2851, lo -0.01379, hi 0.578, undefined 0, mean_change_of_lead -0.002633, images_changed 28.16, harmful 2, harmful_by_chance 0.5171, harmful_sure 0, largest_loss 1.15, reported_law_100 0.02541, reported_law_1000 0.1388
+[2026-12-28 13:43:42 JST] INFO fault adc_0_1, cases 161, on_further_images 161, mean_loss 0.241, lo -0.1615, hi 0.7357, undefined 0, mean_change_of_lead -0.0003348, images_changed 19.91, harmful 0, harmful_by_chance 0.03315, harmful_sure 0, largest_loss 0.7, reported_law_100 , reported_law_1000 
+[2026-12-28 13:43:42 JST] INFO kind qkv, cases 1728, on_further_images 759, mean_loss 0.3963, lo 0.05576, hi 0.7869, undefined 0, mean_change_of_lead -0.01032, images_changed 37.17, harmful 46, harmful_by_chance 8.663, harmful_sure 30, largest_loss 10.6, reported_law_100 0.4081, reported_law_1000 0.5958
+[2026-12-28 13:43:42 JST] INFO kind proj, cases 864, on_further_images 499, mean_loss 0.5875, lo 0.2264, hi 1.043, undefined 0, mean_change_of_lead -0.02721, images_changed 50.01, harmful 84, harmful_by_chance 13.26, harmful_sure 56, largest_loss 7.05, reported_law_100 0.3405, reported_law_1000 0.5683
+[2026-12-28 13:43:42 JST] INFO kind fc1, cases 1728, on_further_images 755, mean_loss 0.3813, lo 0.06921, hi 0.7122, undefined 0, mean_change_of_lead -0.01039, images_changed 37.87, harmful 51, harmful_by_chance 7.643, harmful_sure 33, largest_loss 4.05, reported_law_100 0.4359, reported_law_1000 0.6144
+[2026-12-28 13:43:42 JST] INFO kind fc2, cases 1728, on_further_images 812, mean_loss 0.41, lo 0.081, hi 0.7502, undefined 0, mean_change_of_lead -0.01023, images_changed 38.96, harmful 44, harmful_by_chance 9.53, harmful_sure 28, largest_loss 8.85, reported_law_100 0.4324, reported_law_1000 0.5842
+[2026-12-28 13:43:42 JST] INFO id P1, claim harmful faults, windows of 100, limits of t0, law minus constant, estimate 0.1363, lo 0.109, hi 0.1651, undefined 0, p_at_most 0.002, p_holm 0.008
+[2026-12-28 13:43:42 JST] INFO id P2, claim the same, matched, law minus constant, estimate 0.024, lo 0.01094, hi 0.04292, undefined 0, p_at_most 0.002, p_holm 0.008
+[2026-12-28 13:43:42 JST] INFO id P3, claim the same, matched, median minus law, estimate 0.001833, lo -0.005401, hi 0.009688, undefined 0, p_at_most 0.598, p_holm 0.598
+[2026-12-28 13:43:42 JST] INFO id P4, claim law, limits of t0, windows of 100, harmful faults minus the others, estimate 0.5082, lo 0.4684, hi 0.5464, undefined 0, p_at_most 0.002, p_holm 0.008
+[2026-12-28 13:43:42 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-28 13:43:42 JST] INFO E18.1 run 20261228_0551 finished (7001 s)
