@@ -1,0 +1,29 @@
+A hashed inputs of config.json equal the files or a version of them in the history                              56 values, 0 differ PASS
+A hashes of the files with the input codes of every chip are there                                              16 values, 0 differ PASS
+A plan: seed, ages, chips, correlation, law, replicates; residuals, rules, widths, shares, faults; array of E15        29 values, 0 differ PASS
+A records: every tile and development tile, shapes, finite values, group with the fault                        168 values, 0 differ PASS
+A converter steps: those of E18.2 with the signs; the larger one of its positive part and the negative part       168 values, largest difference 6.7e-16, 0 differ PASS
+B 84 tiles, 252 arrays: converter steps                                                                        504 values, largest difference 0.0e+00, 0 differ PASS
+B 84 tiles, 252 arrays: healthy windows, signed, both centres                                              2580480 values, largest difference 6.0e-08, 0 differ PASS
+B 84 tiles, 252 arrays: healthy windows, positive, both centres                                            2580480 values, largest difference 6.0e-08, 0 differ PASS
+B 84 tiles, 252 arrays: healthy windows, negative, both centres                                            2580480 values, largest difference 6.0e-08, 0 differ PASS
+B 84 tiles, 252 arrays: healthy windows, difference, both centres                                          2580480 values, largest difference 6.0e-08, 0 differ PASS
+B 84 tiles, 252 arrays: group with a fault, 13 faults, signed, both centres                                4193280 values, largest difference 6.0e-08, 0 differ PASS
+B 84 tiles, 252 arrays: group with a fault, 13 faults, positive, both centres                              4193280 values, largest difference 6.0e-08, 0 differ PASS
+B 84 tiles, 252 arrays: group with a fault, 13 faults, negative, both centres                              4193280 values, largest difference 6.0e-08, 0 differ PASS
+B 84 tiles, 252 arrays: group with a fault, 13 faults, difference, both centres                            4193280 values, largest difference 6.0e-08, 0 differ PASS
+B 84 tiles, 252 arrays: width of the law over that of t0, signed, both centres                                2016 values, largest difference 7.1e-05, 0 differ PASS
+B 84 tiles, 252 arrays: width of the law over that of t0, positive, both centres                              2016 values, largest difference 7.2e-05, 0 differ PASS
+B 84 tiles, 252 arrays: width of the law over that of t0, negative, both centres                              2016 values, largest difference 1.6e-04, 0 differ PASS
+B 84 tiles, 252 arrays: width of the law over that of t0, difference, both centres                            2016 values, largest difference 7.1e-05, 0 differ PASS
+B 84 development tiles, 84 arrays, t0: healthy windows, signed, both centres                                107520 values, largest difference 5.9e-08, 0 differ PASS
+B 84 development tiles, 84 arrays, t0: healthy windows, positive, both centres                              107520 values, largest difference 6.0e-08, 0 differ PASS
+B 84 development tiles, 84 arrays, t0: healthy windows, negative, both centres                              107520 values, largest difference 6.0e-08, 0 differ PASS
+B 84 development tiles, 84 arrays, t0: healthy windows, difference, both centres                            107520 values, largest difference 5.9e-08, 0 differ PASS
+  242 s
+C rates.csv: healthy windows reported with their intervals                                                     288 values, largest difference 0.0e+00, 0 differ PASS
+C detection.csv: faults reported with their intervals                                                         6048 values, largest difference 2.2e-16, 0 differ PASS
+C primary.csv: claims with their intervals                                                                      15 values, largest difference 4.7e-13, 0 differ PASS
+C primary.csv: p values, Holm                                                                                   10 values, largest difference 0.0e+00, 0 differ PASS
+  487 s
+OVERALL PASS

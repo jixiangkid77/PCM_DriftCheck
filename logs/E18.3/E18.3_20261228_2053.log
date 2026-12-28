@@ -1,0 +1,411 @@
+[2026-12-28 20:53:14 JST] INFO E18.3 run 20261228_2053 starting (smoke=False, 6 rules, 4 ages, 8 chips)
+[2026-12-28 20:54:11 JST] INFO stored values and law ready: 84 development tiles, 84 of the evaluation (57 s)
+[2026-12-28 20:54:19 JST] INFO job dev_9 done (1 s); 10 of 168, 66 s since the start
+[2026-12-28 20:54:29 JST] INFO job dev_19 done (2 s); 20 of 168, 75 s since the start
+[2026-12-28 20:54:39 JST] INFO job dev_29 done (2 s); 30 of 168, 85 s since the start
+[2026-12-28 20:54:49 JST] INFO job dev_39 done (2 s); 40 of 168, 95 s since the start
+[2026-12-28 20:54:59 JST] INFO job dev_49 done (2 s); 50 of 168, 105 s since the start
+[2026-12-28 20:55:09 JST] INFO job dev_59 done (2 s); 60 of 168, 115 s since the start
+[2026-12-28 20:55:20 JST] INFO job dev_69 done (2 s); 70 of 168, 126 s since the start
+[2026-12-28 20:55:30 JST] INFO job dev_79 done (2 s); 80 of 168, 136 s since the start
+[2026-12-28 20:56:37 JST] INFO job use_4 done (14 s); 90 of 168, 203 s since the start
+[2026-12-28 20:57:58 JST] INFO job use_14 done (19 s); 100 of 168, 284 s since the start
+[2026-12-28 20:59:28 JST] INFO job use_25 done (18 s); 110 of 168, 375 s since the start
+[2026-12-28 21:00:49 JST] INFO job use_35 done (16 s); 120 of 168, 455 s since the start
+[2026-12-28 21:02:13 JST] INFO job use_45 done (12 s); 130 of 168, 539 s since the start
+[2026-12-28 21:03:39 JST] INFO job use_55 done (18 s); 140 of 168, 626 s since the start
+[2026-12-28 21:05:09 JST] INFO job use_64 done (18 s); 150 of 168, 716 s since the start
+[2026-12-28 21:06:32 JST] INFO job use_74 done (18 s); 160 of 168, 798 s since the start
+[2026-12-28 21:07:45 JST] INFO job use_83 done (18 s); 168 of 168, 871 s since the start
+[2026-12-28 21:15:20 JST] INFO R2: one tile computed again, every record equal: True
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1, limits full, windows_reported 0.006573, lo 0.00465, hi 0.01058
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1, limits quarter, windows_reported 0.001693, lo 0.001067, hi 0.002993
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 100, limits full, windows_reported 0.006134, lo 0.004427, hi 0.009632
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 100, limits quarter, windows_reported 0.001523, lo 0.0009974, hi 0.002602
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+04, limits full, windows_reported 0.00841, lo 0.006326, hi 0.01242
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+04, limits quarter, windows_reported 0.002207, lo 0.001516, hi 0.003497
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+06, limits full, windows_reported 0.01165, lo 0.009003, hi 0.0168
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+06, limits quarter, windows_reported 0.003488, lo 0.002446, hi 0.005355
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1, limits full, windows_reported 0.006431, lo 0.004415, hi 0.01058
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1, limits quarter, windows_reported 0.001518, lo 0.0009881, hi 0.002912
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 100, limits full, windows_reported 0.0009184, lo 0.0005464, hi 0.001823
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 100, limits quarter, windows_reported 0.0001511, lo 6.975e-05, hi 0.0003444
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+04, limits full, windows_reported 0.0008394, lo 0.0004767, hi 0.001693
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+04, limits quarter, windows_reported 0.0001349, lo 6.278e-05, hi 0.0003442
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+06, limits full, windows_reported 0.001521, lo 0.0007881, hi 0.002726
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+06, limits quarter, windows_reported 0.0003674, lo 0.0001534, hi 0.0007394
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1, limits full, windows_reported 0.006162, lo 0.00432, hi 0.009531
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1, limits quarter, windows_reported 0.001544, lo 0.0009812, hi 0.0028
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 100, limits full, windows_reported 0.006601, lo 0.004878, hi 0.009608
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 100, limits quarter, windows_reported 0.001672, lo 0.001102, hi 0.002772
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+04, limits full, windows_reported 0.007327, lo 0.005461, hi 0.01078
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+04, limits quarter, windows_reported 0.002081, lo 0.001414, hi 0.00333
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+06, limits full, windows_reported 0.009203, lo 0.007056, hi 0.01285
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+06, limits quarter, windows_reported 0.002625, lo 0.001807, hi 0.004033
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1, limits full, windows_reported 0.005752, lo 0.004306, hi 0.008487
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1, limits quarter, windows_reported 0.001293, lo 0.0008788, hi 0.002302
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 100, limits full, windows_reported 0.0006324, lo 0.0004184, hi 0.001095
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 100, limits quarter, windows_reported 0.0001442, lo 7.44e-05, hi 0.0002698
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+04, limits full, windows_reported 0.0007371, lo 0.0003929, hi 0.001249
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+04, limits quarter, windows_reported 0.0001674, lo 6.045e-05, hi 0.0003302
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+06, limits full, windows_reported 0.001156, lo 0.0005975, hi 0.001962
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+06, limits quarter, windows_reported 0.0003488, lo 0.0001278, hi 0.0007139
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1, limits full, windows_reported 0.005169, lo 0.003669, hi 0.007599
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1, limits quarter, windows_reported 0.001325, lo 0.0007905, hi 0.002507
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 100, limits full, windows_reported 0.007771, lo 0.005284, hi 0.0115
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 100, limits quarter, windows_reported 0.001535, lo 0.0009835, hi 0.003274
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+04, limits full, windows_reported 0.007912, lo 0.005791, hi 0.01129
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+04, limits quarter, windows_reported 0.001986, lo 0.001346, hi 0.003542
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+06, limits full, windows_reported 0.01011, lo 0.007389, hi 0.01435
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+06, limits quarter, windows_reported 0.002788, lo 0.001739, hi 0.005001
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1, limits full, windows_reported 0.00711, lo 0.005347, hi 0.009175
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1, limits quarter, windows_reported 0.001979, lo 0.00109, hi 0.00333
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 100, limits full, windows_reported 0.001597, lo 0.0009254, hi 0.002604
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 100, limits quarter, windows_reported 0.0005325, lo 0.0001372, hi 0.001151
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+04, limits full, windows_reported 0.002897, lo 0.001709, hi 0.004334
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+04, limits quarter, windows_reported 0.001274, lo 0.0005673, hi 0.002333
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+06, limits full, windows_reported 0.003072, lo 0.001881, hi 0.004681
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+06, limits quarter, windows_reported 0.0009277, lo 0.00043, hi 0.001895
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1, limits full, windows_reported 0.006669, lo 0.004657, hi 0.01041
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1, limits quarter, windows_reported 0.001802, lo 0.001165, hi 0.003095
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 100, limits full, windows_reported 0.00628, lo 0.00448, hi 0.009638
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 100, limits quarter, windows_reported 0.00159, lo 0.001046, hi 0.00264
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+04, limits full, windows_reported 0.008301, lo 0.006229, hi 0.01217
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+04, limits quarter, windows_reported 0.002362, lo 0.001592, hi 0.003639
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+06, limits full, windows_reported 0.01129, lo 0.008666, hi 0.01614
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+06, limits quarter, windows_reported 0.003423, lo 0.002374, hi 0.005149
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1, limits full, windows_reported 0.006457, lo 0.004448, hi 0.01053
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1, limits quarter, windows_reported 0.001525, lo 0.0009881, hi 0.002939
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 100, limits full, windows_reported 0.0009161, lo 0.000551, hi 0.001825
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 100, limits quarter, windows_reported 0.0001558, lo 7.202e-05, hi 0.0003512
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+04, limits full, windows_reported 0.0008417, lo 0.0004835, hi 0.001672
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+04, limits quarter, windows_reported 0.0001349, lo 6.278e-05, hi 0.0003395
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+06, limits full, windows_reported 0.001516, lo 0.0007811, hi 0.002742
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+06, limits quarter, windows_reported 0.000365, lo 0.0001535, hi 0.0007417
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1, limits full, windows_reported 0.005683, lo 0.004083, hi 0.008645
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1, limits quarter, windows_reported 0.001509, lo 0.001023, hi 0.002679
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 100, limits full, windows_reported 0.006557, lo 0.00495, hi 0.01009
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 100, limits quarter, windows_reported 0.001546, lo 0.001109, hi 0.00283
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+04, limits full, windows_reported 0.007582, lo 0.005812, hi 0.01111
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+04, limits quarter, windows_reported 0.002186, lo 0.001637, hi 0.003619
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+06, limits full, windows_reported 0.009661, lo 0.007331, hi 0.01389
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+06, limits quarter, windows_reported 0.002985, lo 0.002076, hi 0.004978
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1, limits full, windows_reported 0.006455, lo 0.00511, hi 0.009015
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1, limits quarter, windows_reported 0.00159, lo 0.001076, hi 0.002963
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 100, limits full, windows_reported 0.001202, lo 0.0006556, hi 0.002012
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 100, limits quarter, windows_reported 0.0004023, lo 0.0001278, hi 0.0009605
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+04, limits full, windows_reported 0.002269, lo 0.001355, hi 0.003583
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+04, limits quarter, windows_reported 0.0008487, lo 0.0003603, hi 0.00187
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+06, limits full, windows_reported 0.002323, lo 0.001451, hi 0.0037
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+06, limits quarter, windows_reported 0.0006975, lo 0.0003441, hi 0.001495
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1, limits full, windows_reported 0.004771, lo 0.003436, hi 0.007557
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1, limits quarter, windows_reported 0.001283, lo 0.0008579, hi 0.002342
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 100, limits full, windows_reported 0.005087, lo 0.003901, hi 0.008383
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 100, limits quarter, windows_reported 0.001216, lo 0.0008672, hi 0.002377
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+04, limits full, windows_reported 0.006266, lo 0.004917, hi 0.009608
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+04, limits quarter, windows_reported 0.001874, lo 0.001346, hi 0.003188
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+06, limits full, windows_reported 0.008457, lo 0.006668, hi 0.01262
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+06, limits quarter, windows_reported 0.00266, lo 0.001846, hi 0.004585
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1, limits full, windows_reported 0.005527, lo 0.004189, hi 0.008251
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1, limits quarter, windows_reported 0.001316, lo 0.0008836, hi 0.002648
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 100, limits full, windows_reported 0.0009673, lo 0.0005115, hi 0.001742
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 100, limits quarter, windows_reported 0.0003232, lo 9.533e-05, hi 0.0008603
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+04, limits full, windows_reported 0.001893, lo 0.001062, hi 0.003118
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+04, limits quarter, windows_reported 0.000665, lo 0.000258, hi 0.001625
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+06, limits full, windows_reported 0.001953, lo 0.001186, hi 0.003274
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+06, limits quarter, windows_reported 0.0005348, lo 0.0002555, hi 0.001258
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1, limits full, fault data_line_open, found 0.01298, lo 0.008854, hi 0.02312
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1, limits full, fault nine, found 0.2383, lo 0.2184, hi 0.2654
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1, limits quarter, fault data_line_open, found 0.003869, lo 0.002269, hi 0.007312
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1, limits quarter, fault nine, found 0.1674, lo 0.1471, hi 0.1936
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1, limits matched, fault data_line_open, found 0.02096, lo 0.01721, hi 0.02671
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1, limits matched, fault nine, found 0.2676, lo 0.2487, hi 0.2882
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 100, limits full, fault data_line_open, found 0.01283, lo 0.008743, hi 0.0256
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 100, limits full, fault nine, found 0.3131, lo 0.293, hi 0.3404
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 100, limits quarter, fault data_line_open, found 0.002474, lo 0.001618, hi 0.005675
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 100, limits quarter, fault nine, found 0.2443, lo 0.2252, hi 0.2694
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 100, limits matched, fault data_line_open, found 0.02628, lo 0.02067, hi 0.03378
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 100, limits matched, fault nine, found 0.3499, lo 0.3324, hi 0.3698
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+04, limits full, fault data_line_open, found 0.01572, lo 0.01109, hi 0.02692
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+04, limits full, fault nine, found 0.3559, lo 0.3348, hi 0.3832
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+04, limits quarter, fault data_line_open, found 0.004167, lo 0.002436, hi 0.008335
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+04, limits quarter, fault nine, found 0.2827, lo 0.2637, hi 0.3082
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+04, limits matched, fault data_line_open, found 0.0215, lo 0.01747, hi 0.02736
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+04, limits matched, fault nine, found 0.3754, lo 0.3611, hi 0.3904
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+06, limits full, fault data_line_open, found 0.01724, lo 0.01205, hi 0.02848
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+06, limits full, fault nine, found 0.3778, lo 0.357, hi 0.4049
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+06, limits quarter, fault data_line_open, found 0.005915, lo 0.00318, hi 0.009952
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+06, limits quarter, fault nine, found 0.3032, lo 0.2832, hi 0.329
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+06, limits matched, fault data_line_open, found 0.0184, lo 0.01466, hi 0.02247
+[2026-12-28 21:15:20 JST] INFO rule one, width law, t_rel 1e+06, limits matched, fault nine, found 0.3755, lo 0.3603, hi 0.3903
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1, limits full, fault data_line_open, found 0.01343, lo 0.009131, hi 0.02794
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1, limits full, fault nine, found 0.2255, lo 0.2047, hi 0.252
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1, limits quarter, fault data_line_open, found 0.00346, lo 0.002139, hi 0.007965
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1, limits quarter, fault nine, found 0.1529, lo 0.1341, hi 0.1804
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1, limits matched, fault data_line_open, found 0.02271, lo 0.01858, hi 0.0306
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1, limits matched, fault nine, found 0.2551, lo 0.2363, hi 0.2766
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 100, limits full, fault data_line_open, found 0.001507, lo 0.0008743, hi 0.005451
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 100, limits full, fault nine, found 0.1968, lo 0.1773, hi 0.2207
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 100, limits quarter, fault data_line_open, found 0.000279, lo 9.301e-05, hi 0.0007817
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 100, limits quarter, fault nine, found 0.1325, lo 0.1147, hi 0.159
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 100, limits matched, fault data_line_open, found 0.02898, lo 0.02087, hi 0.04039
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 100, limits matched, fault nine, found 0.3309, lo 0.3123, hi 0.35
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+04, limits full, fault data_line_open, found 0.001042, lo 0.0003902, hi 0.002382
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+04, limits full, fault nine, found 0.1907, lo 0.1711, hi 0.2144
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+04, limits quarter, fault data_line_open, found 0.0001116, lo 1.86e-05, hi 0.0004097
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+04, limits quarter, fault nine, found 0.127, lo 0.1093, hi 0.1531
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+04, limits matched, fault data_line_open, found 0.02046, lo 0.01505, hi 0.02673
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+04, limits matched, fault nine, found 0.3366, lo 0.3206, hi 0.3555
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+06, limits full, fault data_line_open, found 0.001879, lo 0.000725, hi 0.003739
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+06, limits full, fault nine, found 0.1896, lo 0.1698, hi 0.2142
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+06, limits quarter, fault data_line_open, found 0.0004092, lo 9.301e-05, hi 0.001042
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+06, limits quarter, fault nine, found 0.1262, lo 0.1085, hi 0.1522
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+06, limits matched, fault data_line_open, found 0.01568, lo 0.01207, hi 0.02013
+[2026-12-28 21:15:20 JST] INFO rule one, width constant, t_rel 1e+06, limits matched, fault nine, found 0.3164, lo 0.3006, hi 0.3392
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1, limits full, fault data_line_open, found 0.5063, lo 0.4745, hi 0.5513
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1, limits full, fault nine, found 0.3086, lo 0.2887, hi 0.3344
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1, limits quarter, fault data_line_open, found 0.3536, lo 0.3137, hi 0.4065
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1, limits quarter, fault nine, found 0.2269, lo 0.2054, hi 0.2514
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1, limits matched, fault data_line_open, found 0.5577, lo 0.5283, hi 0.5926
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1, limits matched, fault nine, found 0.3452, lo 0.3276, hi 0.3655
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 100, limits full, fault data_line_open, found 0.4736, lo 0.4392, hi 0.5145
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 100, limits full, fault nine, found 0.3792, lo 0.3597, hi 0.404
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 100, limits quarter, fault data_line_open, found 0.3303, lo 0.2934, hi 0.3793
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 100, limits quarter, fault nine, found 0.2974, lo 0.2764, hi 0.3238
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 100, limits matched, fault data_line_open, found 0.5196, lo 0.4853, hi 0.5552
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 100, limits matched, fault nine, found 0.4163, lo 0.3971, hi 0.4348
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+04, limits full, fault data_line_open, found 0.3876, lo 0.3531, hi 0.4306
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+04, limits full, fault nine, found 0.4097, lo 0.3904, hi 0.4346
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+04, limits quarter, fault data_line_open, found 0.25, lo 0.2134, hi 0.2973
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+04, limits quarter, fault nine, found 0.3273, lo 0.3061, hi 0.3528
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+04, limits matched, fault data_line_open, found 0.4143, lo 0.3798, hi 0.4491
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+04, limits matched, fault nine, found 0.4371, lo 0.4213, hi 0.4544
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+06, limits full, fault data_line_open, found 0.2727, lo 0.2427, hi 0.3095
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+06, limits full, fault nine, found 0.4185, lo 0.3986, hi 0.444
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+06, limits quarter, fault data_line_open, found 0.1476, lo 0.1206, hi 0.1838
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+06, limits quarter, fault nine, found 0.3359, lo 0.315, hi 0.3619
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+06, limits matched, fault data_line_open, found 0.2701, lo 0.2442, hi 0.2979
+[2026-12-28 21:15:20 JST] INFO rule first, width law, t_rel 1e+06, limits matched, fault nine, found 0.4316, lo 0.4158, hi 0.4467
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1, limits full, fault data_line_open, found 0.3582, lo 0.329, hi 0.3975
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1, limits full, fault nine, found 0.2522, lo 0.2352, hi 0.2755
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1, limits quarter, fault data_line_open, found 0.2557, lo 0.2288, hi 0.2867
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1, limits quarter, fault nine, found 0.1803, lo 0.1636, hi 0.2048
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1, limits matched, fault data_line_open, found 0.4094, lo 0.3805, hi 0.439
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1, limits matched, fault nine, found 0.2888, lo 0.2738, hi 0.3046
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 100, limits full, fault data_line_open, found 0.1642, lo 0.1411, hi 0.1914
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 100, limits full, fault nine, found 0.2058, lo 0.1905, hi 0.2262
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 100, limits quarter, fault data_line_open, found 0.08994, lo 0.0707, hi 0.1099
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 100, limits quarter, fault nine, found 0.1444, lo 0.1291, hi 0.1672
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 100, limits matched, fault data_line_open, found 0.3651, lo 0.3342, hi 0.3986
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 100, limits matched, fault nine, found 0.3527, lo 0.3376, hi 0.368
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+04, limits full, fault data_line_open, found 0.06276, lo 0.04957, hi 0.08066
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+04, limits full, fault nine, found 0.1891, lo 0.1736, hi 0.2097
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+04, limits quarter, fault data_line_open, found 0.02762, lo 0.01862, hi 0.03981
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+04, limits quarter, fault nine, found 0.1323, lo 0.1165, hi 0.1546
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+04, limits matched, fault data_line_open, found 0.2161, lo 0.1903, hi 0.2486
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+04, limits matched, fault nine, found 0.3406, lo 0.3272, hi 0.3579
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+06, limits full, fault data_line_open, found 0.03566, lo 0.0245, hi 0.052
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+06, limits full, fault nine, found 0.1847, lo 0.1694, hi 0.2052
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+06, limits quarter, fault data_line_open, found 0.01181, lo 0.00677, hi 0.01948
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+06, limits quarter, fault nine, found 0.1301, lo 0.1148, hi 0.1522
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+06, limits matched, fault data_line_open, found 0.1164, lo 0.09656, hi 0.1462
+[2026-12-28 21:15:20 JST] INFO rule first, width constant, t_rel 1e+06, limits matched, fault nine, found 0.3173, lo 0.3016, hi 0.3412
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1, limits full, fault data_line_open, found 0.723, lo 0.6905, hi 0.7603
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1, limits full, fault nine, found 0.3864, lo 0.3667, hi 0.409
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1, limits quarter, fault data_line_open, found 0.5709, lo 0.5293, hi 0.6206
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1, limits quarter, fault nine, found 0.3113, lo 0.2936, hi 0.3363
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1, limits matched, fault data_line_open, found 0.778, lo 0.7459, hi 0.8098
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1, limits matched, fault nine, found 0.4269, lo 0.4085, hi 0.4485
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 100, limits full, fault data_line_open, found 0.6947, lo 0.6601, hi 0.7336
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 100, limits full, fault nine, found 0.455, lo 0.4361, hi 0.4779
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 100, limits quarter, fault data_line_open, found 0.5389, lo 0.4968, hi 0.5898
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 100, limits quarter, fault nine, found 0.3776, lo 0.3591, hi 0.4037
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 100, limits matched, fault data_line_open, found 0.7256, lo 0.6947, hi 0.757
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 100, limits matched, fault nine, found 0.4741, lo 0.4549, hi 0.4941
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+04, limits full, fault data_line_open, found 0.6062, lo 0.5687, hi 0.6494
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+04, limits full, fault nine, found 0.4831, lo 0.4645, hi 0.5047
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+04, limits quarter, fault data_line_open, found 0.44, lo 0.3996, hi 0.4964
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+04, limits quarter, fault nine, found 0.4041, lo 0.3865, hi 0.4297
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+04, limits matched, fault data_line_open, found 0.627, lo 0.587, hi 0.6672
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+04, limits matched, fault nine, found 0.4977, lo 0.4799, hi 0.5171
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+06, limits full, fault data_line_open, found 0.4731, lo 0.4293, hi 0.5141
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+06, limits full, fault nine, found 0.4885, lo 0.4692, hi 0.5105
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+06, limits quarter, fault data_line_open, found 0.3149, lo 0.2779, hi 0.3734
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+06, limits quarter, fault nine, found 0.4083, lo 0.3916, hi 0.4339
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+06, limits matched, fault data_line_open, found 0.4716, lo 0.4359, hi 0.5036
+[2026-12-28 21:15:20 JST] INFO rule second, width law, t_rel 1e+06, limits matched, fault nine, found 0.4877, lo 0.4673, hi 0.5058
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1, limits full, fault data_line_open, found 0.5323, lo 0.4963, hi 0.567
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1, limits full, fault nine, found 0.3223, lo 0.3043, hi 0.3403
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1, limits quarter, fault data_line_open, found 0.4012, lo 0.3625, hi 0.4444
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1, limits quarter, fault nine, found 0.2602, lo 0.2389, hi 0.2814
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1, limits matched, fault data_line_open, found 0.5788, lo 0.5444, hi 0.614
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1, limits matched, fault nine, found 0.3461, lo 0.3285, hi 0.3661
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 100, limits full, fault data_line_open, found 0.3111, lo 0.2783, hi 0.3452
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 100, limits full, fault nine, found 0.2739, lo 0.2559, hi 0.2924
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 100, limits quarter, fault data_line_open, found 0.2058, lo 0.1648, hi 0.2428
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 100, limits quarter, fault nine, found 0.2187, lo 0.1959, hi 0.2403
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 100, limits matched, fault data_line_open, found 0.5097, lo 0.4695, hi 0.5473
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 100, limits matched, fault nine, found 0.3807, lo 0.36, hi 0.4033
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+04, limits full, fault data_line_open, found 0.1557, lo 0.129, hi 0.1859
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+04, limits full, fault nine, found 0.2513, lo 0.2326, hi 0.27
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+04, limits quarter, fault data_line_open, found 0.08257, lo 0.05376, hi 0.1145
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+04, limits quarter, fault nine, found 0.1998, lo 0.1776, hi 0.2213
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+04, limits matched, fault data_line_open, found 0.3121, lo 0.2651, hi 0.3539
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+04, limits matched, fault nine, found 0.3506, lo 0.3218, hi 0.3759
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+06, limits full, fault data_line_open, found 0.08093, lo 0.06174, hi 0.1043
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+06, limits full, fault nine, found 0.2431, lo 0.2247, hi 0.262
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+06, limits quarter, fault data_line_open, found 0.04795, lo 0.03231, hi 0.0666
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+06, limits quarter, fault nine, found 0.1964, lo 0.1755, hi 0.2168
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+06, limits matched, fault data_line_open, found 0.1519, lo 0.1274, hi 0.1916
+[2026-12-28 21:15:20 JST] INFO rule second, width constant, t_rel 1e+06, limits matched, fault nine, found 0.3156, lo 0.2954, hi 0.3408
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1, limits full, fault data_line_open, found 0.01313, lo 0.008909, hi 0.0229
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1, limits full, fault nine, found 0.1531, lo 0.1359, hi 0.1751
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1, limits quarter, fault data_line_open, found 0.00372, lo 0.002268, hi 0.006882
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1, limits quarter, fault nine, found 0.09003, lo 0.07142, hi 0.1109
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1, limits matched, fault data_line_open, found 0.02169, lo 0.01726, hi 0.02785
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1, limits matched, fault nine, found 0.1826, lo 0.1648, hi 0.2031
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 100, limits full, fault data_line_open, found 0.01315, lo 0.008835, hi 0.02463
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 100, limits full, fault nine, found 0.2294, lo 0.2106, hi 0.2531
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 100, limits quarter, fault data_line_open, found 0.002641, lo 0.001655, hi 0.005227
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 100, limits quarter, fault nine, found 0.1614, lo 0.1448, hi 0.1824
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 100, limits matched, fault data_line_open, found 0.02617, lo 0.02057, hi 0.03417
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 100, limits matched, fault nine, found 0.2693, lo 0.2516, hi 0.2881
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+04, limits full, fault data_line_open, found 0.01609, lo 0.01131, hi 0.02736
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+04, limits full, fault nine, found 0.2763, lo 0.2559, hi 0.3015
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+04, limits quarter, fault data_line_open, found 0.004836, lo 0.002846, hi 0.008892
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+04, limits quarter, fault nine, found 0.1995, lo 0.1822, hi 0.2229
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+04, limits matched, fault data_line_open, found 0.02199, lo 0.01797, hi 0.02846
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+04, limits matched, fault nine, found 0.2979, lo 0.2846, hi 0.3128
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+06, limits full, fault data_line_open, found 0.01791, lo 0.01201, hi 0.02867
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+06, limits full, fault nine, found 0.2996, lo 0.279, hi 0.3243
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+06, limits quarter, fault data_line_open, found 0.005673, lo 0.002902, hi 0.01001
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+06, limits quarter, fault nine, found 0.2206, lo 0.2004, hi 0.2459
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+06, limits matched, fault data_line_open, found 0.01914, lo 0.01482, hi 0.02385
+[2026-12-28 21:15:20 JST] INFO rule difference, width law, t_rel 1e+06, limits matched, fault nine, found 0.2955, lo 0.2807, hi 0.3107
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1, limits full, fault data_line_open, found 0.01337, lo 0.009226, hi 0.02813
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1, limits full, fault nine, found 0.1428, lo 0.124, hi 0.1649
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1, limits quarter, fault data_line_open, found 0.003516, lo 0.002158, hi 0.008149
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1, limits quarter, fault nine, found 0.07702, lo 0.05867, hi 0.1019
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1, limits matched, fault data_line_open, found 0.02308, lo 0.01867, hi 0.03088
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1, limits matched, fault nine, found 0.1738, lo 0.156, hi 0.1946
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 100, limits full, fault data_line_open, found 0.001525, lo 0.0008738, hi 0.005488
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 100, limits full, fault nine, found 0.1083, lo 0.09018, hi 0.1282
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 100, limits quarter, fault data_line_open, found 0.0002976, lo 0.0001111, hi 0.0007812
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 100, limits quarter, fault nine, found 0.05416, lo 0.03823, hi 0.07868
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 100, limits matched, fault data_line_open, found 0.02881, lo 0.02081, hi 0.04032
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 100, limits matched, fault nine, found 0.2524, lo 0.2331, hi 0.2729
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+04, limits full, fault data_line_open, found 0.001079, lo 0.0003902, hi 0.002437
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+04, limits full, fault nine, found 0.1004, lo 0.08162, hi 0.1205
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+04, limits quarter, fault data_line_open, found 0.0001302, lo 1.86e-05, hi 0.0004278
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+04, limits quarter, fault nine, found 0.04884, lo 0.03324, hi 0.073
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+04, limits matched, fault data_line_open, found 0.02039, lo 0.01496, hi 0.02669
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+04, limits matched, fault nine, found 0.2552, lo 0.2384, hi 0.2762
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+06, limits full, fault data_line_open, found 0.001916, lo 0.000725, hi 0.003702
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+06, limits full, fault nine, found 0.09844, lo 0.07859, hi 0.1195
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+06, limits quarter, fault data_line_open, found 0.0004092, lo 9.301e-05, hi 0.001023
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+06, limits quarter, fault nine, found 0.04757, lo 0.03211, hi 0.07134
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+06, limits matched, fault data_line_open, found 0.01596, lo 0.01203, hi 0.02007
+[2026-12-28 21:15:20 JST] INFO rule difference, width constant, t_rel 1e+06, limits matched, fault nine, found 0.2292, lo 0.209, hi 0.2562
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1, limits full, fault data_line_open, found 0.8039, lo 0.7714, hi 0.8405
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1, limits full, fault nine, found 0.4236, lo 0.4058, hi 0.4486
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1, limits quarter, fault data_line_open, found 0.638, lo 0.5994, hi 0.6985
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1, limits quarter, fault nine, found 0.3499, lo 0.3333, hi 0.3752
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1, limits matched, fault data_line_open, found 0.8534, lo 0.8254, hi 0.8822
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1, limits matched, fault nine, found 0.4646, lo 0.4486, hi 0.4836
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 100, limits full, fault data_line_open, found 0.76, lo 0.7258, hi 0.8034
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 100, limits full, fault nine, found 0.4988, lo 0.4811, hi 0.5229
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 100, limits quarter, fault data_line_open, found 0.6013, lo 0.5614, hi 0.662
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 100, limits quarter, fault nine, found 0.4239, lo 0.4065, hi 0.4491
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 100, limits matched, fault data_line_open, found 0.7982, lo 0.7676, hi 0.8294
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 100, limits matched, fault nine, found 0.5247, lo 0.5085, hi 0.5422
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+04, limits full, fault data_line_open, found 0.6738, lo 0.6329, hi 0.7249
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+04, limits full, fault nine, found 0.5323, lo 0.5146, hi 0.5557
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+04, limits quarter, fault data_line_open, found 0.4941, lo 0.455, hi 0.5588
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+04, limits quarter, fault nine, found 0.4557, lo 0.4383, hi 0.4813
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+04, limits matched, fault data_line_open, found 0.7039, lo 0.6674, hi 0.7414
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+04, limits matched, fault nine, found 0.5512, lo 0.5367, hi 0.5692
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+06, limits full, fault data_line_open, found 0.524, lo 0.4778, hi 0.5831
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+06, limits full, fault nine, found 0.5423, lo 0.5251, hi 0.5666
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+06, limits quarter, fault data_line_open, found 0.3423, lo 0.3031, hi 0.4074
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+06, limits quarter, fault nine, found 0.4637, lo 0.4479, hi 0.4889
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+06, limits matched, fault data_line_open, found 0.53, lo 0.4882, hi 0.5694
+[2026-12-28 21:15:20 JST] INFO rule either, width law, t_rel 1e+06, limits matched, fault nine, found 0.5456, lo 0.5271, hi 0.5627
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1, limits full, fault data_line_open, found 0.5883, lo 0.5538, hi 0.6248
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1, limits full, fault nine, found 0.3603, lo 0.3431, hi 0.3809
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1, limits quarter, fault data_line_open, found 0.4605, lo 0.425, hi 0.5048
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1, limits quarter, fault nine, found 0.2941, lo 0.2744, hi 0.3183
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1, limits matched, fault data_line_open, found 0.6343, lo 0.603, hi 0.6683
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1, limits matched, fault nine, found 0.3879, lo 0.372, hi 0.4061
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 100, limits full, fault data_line_open, found 0.3305, lo 0.2928, hi 0.3685
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 100, limits full, fault nine, found 0.3054, lo 0.2871, hi 0.3254
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 100, limits quarter, fault data_line_open, found 0.2138, lo 0.1746, hi 0.2583
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 100, limits quarter, fault nine, found 0.2465, lo 0.2255, hi 0.2716
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 100, limits matched, fault data_line_open, found 0.5708, lo 0.5317, hi 0.6073
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 100, limits matched, fault nine, found 0.4312, lo 0.413, hi 0.451
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+04, limits full, fault data_line_open, found 0.1501, lo 0.118, hi 0.185
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+04, limits full, fault nine, found 0.2813, lo 0.2619, hi 0.3025
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+04, limits quarter, fault data_line_open, found 0.0739, lo 0.05007, hi 0.1115
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+04, limits quarter, fault nine, found 0.2262, lo 0.2066, hi 0.2511
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+04, limits matched, fault data_line_open, found 0.3512, lo 0.3027, hi 0.3967
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+04, limits matched, fault nine, found 0.4002, lo 0.3723, hi 0.4248
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+06, limits full, fault data_line_open, found 0.07852, lo 0.06079, hi 0.1026
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+06, limits full, fault nine, found 0.2766, lo 0.2582, hi 0.2978
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+06, limits quarter, fault data_line_open, found 0.04271, lo 0.02659, hi 0.06273
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+06, limits quarter, fault nine, found 0.225, lo 0.2052, hi 0.2486
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+06, limits matched, fault data_line_open, found 0.1761, lo 0.1505, hi 0.2185
+[2026-12-28 21:15:20 JST] INFO rule either, width constant, t_rel 1e+06, limits matched, fault nine, found 0.3663, lo 0.3468, hi 0.3922
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1, limits full, fault data_line_open, found 0.7564, lo 0.7204, hi 0.8015
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1, limits full, fault nine, found 0.3998, lo 0.383, hi 0.426
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1, limits quarter, fault data_line_open, found 0.59, lo 0.5507, hi 0.6522
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1, limits quarter, fault nine, found 0.3312, lo 0.3159, hi 0.3576
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1, limits matched, fault data_line_open, found 0.829, lo 0.7985, hi 0.8612
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1, limits matched, fault nine, found 0.4525, lo 0.4361, hi 0.4721
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 100, limits full, fault data_line_open, found 0.7119, lo 0.6777, hi 0.7639
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 100, limits full, fault nine, found 0.4751, lo 0.459, hi 0.5009
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 100, limits quarter, fault data_line_open, found 0.5553, lo 0.5161, hi 0.6169
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 100, limits quarter, fault nine, found 0.4049, lo 0.3878, hi 0.4311
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 100, limits matched, fault data_line_open, found 0.7751, lo 0.7434, hi 0.8097
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 100, limits matched, fault nine, found 0.5149, lo 0.4988, hi 0.5335
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+04, limits full, fault data_line_open, found 0.6169, lo 0.5779, hi 0.6784
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+04, limits full, fault nine, found 0.5082, lo 0.4914, hi 0.5344
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+04, limits quarter, fault data_line_open, found 0.4479, lo 0.4081, hi 0.5113
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+04, limits quarter, fault nine, found 0.436, lo 0.4194, hi 0.4629
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+04, limits matched, fault data_line_open, found 0.6745, lo 0.6353, hi 0.7121
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+04, limits matched, fault nine, found 0.5406, lo 0.5254, hi 0.5573
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+06, limits full, fault data_line_open, found 0.4599, lo 0.418, hi 0.5306
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+06, limits full, fault nine, found 0.5167, lo 0.501, hi 0.5429
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+06, limits quarter, fault data_line_open, found 0.3018, lo 0.2653, hi 0.3648
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+06, limits quarter, fault nine, found 0.4447, lo 0.43, hi 0.4708
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+06, limits matched, fault data_line_open, found 0.4901, lo 0.4484, hi 0.5285
+[2026-12-28 21:15:20 JST] INFO rule three, width law, t_rel 1e+06, limits matched, fault nine, found 0.5307, lo 0.5128, hi 0.5489
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1, limits full, fault data_line_open, found 0.5521, lo 0.5156, hi 0.5897
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1, limits full, fault nine, found 0.3459, lo 0.3274, hi 0.3675
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1, limits quarter, fault data_line_open, found 0.4276, lo 0.3895, hi 0.4706
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1, limits quarter, fault nine, found 0.2805, lo 0.2591, hi 0.3055
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1, limits matched, fault data_line_open, found 0.6131, lo 0.5804, hi 0.6482
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1, limits matched, fault nine, found 0.382, lo 0.3648, hi 0.4014
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 100, limits full, fault data_line_open, found 0.2917, lo 0.2538, hi 0.3307
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 100, limits full, fault nine, found 0.2894, lo 0.2706, hi 0.3107
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 100, limits quarter, fault data_line_open, found 0.1879, lo 0.1488, hi 0.2356
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 100, limits quarter, fault nine, found 0.2334, lo 0.2113, hi 0.2587
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 100, limits matched, fault data_line_open, found 0.5479, lo 0.509, hi 0.588
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 100, limits matched, fault nine, found 0.4265, lo 0.4078, hi 0.4483
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+04, limits full, fault data_line_open, found 0.1225, lo 0.09147, hi 0.1567
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+04, limits full, fault nine, found 0.2656, lo 0.2461, hi 0.2874
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+04, limits quarter, fault data_line_open, found 0.0627, lo 0.04029, hi 0.09859
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+04, limits quarter, fault nine, found 0.2142, lo 0.1934, hi 0.2393
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+04, limits matched, fault data_line_open, found 0.3315, lo 0.2859, hi 0.3807
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+04, limits matched, fault nine, found 0.3954, lo 0.3678, hi 0.4217
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+06, limits full, fault data_line_open, found 0.06629, lo 0.04899, hi 0.08847
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+06, limits full, fault nine, found 0.263, lo 0.2434, hi 0.2855
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+06, limits quarter, fault data_line_open, found 0.0362, lo 0.01982, hi 0.05724
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+06, limits quarter, fault nine, found 0.2132, lo 0.1913, hi 0.2374
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+06, limits matched, fault data_line_open, found 0.1624, lo 0.1361, hi 0.2039
+[2026-12-28 21:15:20 JST] INFO rule three, width constant, t_rel 1e+06, limits matched, fault nine, found 0.3606, lo 0.3412, hi 0.3877
+[2026-12-28 21:15:20 JST] INFO id P1, claim open data line found, either of two steps minus one step, at 1 % of the healthy windows, law, t/t0 = 10000, estimate 0.6824, lo 0.6447, hi 0.7207, p_at_most 0.002, p_holm 0.01
+[2026-12-28 21:15:20 JST] INFO id P2, claim the same, either minus the first step alone, estimate 0.2896, lo 0.2633, hi 0.3168, p_at_most 0.002, p_holm 0.01
+[2026-12-28 21:15:20 JST] INFO id P3, claim nine faults, either of two steps minus one step, at 1 % of the healthy windows, law, t/t0 = 10000, estimate 0.1757, lo 0.1629, hi 0.1897, p_at_most 0.002, p_holm 0.01
+[2026-12-28 21:15:20 JST] INFO id P4, claim nine faults, three residuals minus either, estimate -0.01056, lo -0.01368, hi -0.009033, p_at_most 0.002, p_holm 0.01
+[2026-12-28 21:15:20 JST] INFO id P5, claim healthy windows reported with the limits of t0, either, law, minus 0.01, t/t0 = 10000, estimate -0.002418, lo -0.004188, hi 0.001109, p_at_most 0.182, p_holm 0.182
+[2026-12-28 21:15:23 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-28 21:15:23 JST] INFO E18.3 run 20261228_2053 finished (1329 s)

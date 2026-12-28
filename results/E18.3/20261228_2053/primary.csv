@@ -1,0 +1,6 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"open data line found, either of two steps minus one step, at 1 % of the healthy windows, law, t/t0 = 10000",0.6824218750000001,0.6446554129464286,0.7206533668154762,0.002,0.01
+P2,"the same, either minus the first step alone",0.28963913690476195,0.26334821428571425,0.3168470982142855,0.002,0.01
+P3,"nine faults, either of two steps minus one step, at 1 % of the healthy windows, law, t/t0 = 10000",0.17574198082010573,0.16285176917989425,0.18970951140873024,0.002,0.01
+P4,"nine faults, three residuals minus either",-0.010563409391534107,-0.013680193865740733,-0.009033151455026445,0.002,0.01
+P5,"healthy windows reported with the limits of t0, either, law, minus 0.01, t/t0 = 10000",-0.0024176897321428565,-0.004187651134672617,0.0011085728236607125,0.182,0.182

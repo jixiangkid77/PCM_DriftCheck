@@ -31,3 +31,43 @@ Plan: `experiments/E18.3/E18_3_config.py`; code: `experiments/E18.3/E18_3_two_st
 - Smoke run (10 tiles, two chips), before and after the variance law of the difference was corrected for the common devices of the two probes, with the limits set on the evaluated arrays. The last of these, 10^4 t0, `matched`: open data line 0.04 with `one`, 0.47 with `first`, 0.57 with `second`, 0.62 with `either`; `nine` 0.37, 0.46, 0.49 and 0.53; `three` adds nothing (0.53). Healthy windows with the limits `full` 1.1 % with `one` and 1.6 % (0.8 to 3.4) with `either`. With the limits from development arrays the open data line is found in 0.04, 0.46, 0.57 and 0.64, `nine` in 0.38, 0.46, 0.50 and 0.54, and 1.4 % (0.6 to 3.7) of the healthy windows are reported with `either`.
 
 ## Record
+- Formal run `20261228_2053` (frozen at commit 6f785e3), 1329 s in one segment. Outputs in `results/E18.3/20261228_2053/`, log `logs/E18.3/E18.3_20261228_2053.log`. The smoke run of the code and its check passed. `kinds.csv`, `steps.csv` and `widths.csv` were added after the run (`E18_3_kinds.py`, limits and replicates of the run).
+- R2 PASS. R4 PASS. R3 (`e183_check.py`): 252 arrays (every tile on three chips) in one step and in two, with every fault and age, the law of the four residuals, 84 development arrays, and every table with its intervals, PASS.
+- **Primary claims** (`law`, 10^4 t0; Holm over the five, p at most): P1 open data line at 1 % of the healthy windows, `either` minus `one` +0.682 (+0.645 to +0.721), p 0.010. P2 `either` minus `first` +0.290 (+0.263 to +0.317), p 0.010. P3 `nine`, `either` minus `one` +0.176 (+0.163 to +0.190), p 0.010. P4 `nine`, `three` minus `either` -0.011 (-0.014 to -0.009), p 0.010: the third residual costs more than it finds. P5 healthy windows with the limits of t0, `either`, minus 1 % -0.24 points (-0.42 to +0.11), p 0.18.
+
+| `law`, 10^4 t0, 1 % of the healthy windows | `one` | `first` | `second` | `either` | `three` |
+|---|---|---|---|---|---|
+| data line open | 0.022 | 0.414 | 0.627 | 0.704 | 0.674 |
+| checksum line open | 0.557 | 0.999 | 1.000 | 1.000 | 1.000 |
+| checksum device stuck | 0.764 | 0.673 | 0.789 | 0.921 | 0.915 |
+| bit 7 at 0; at 1 | 0.964; 0.952 | 0.945; 0.943 | 0.882; 0.936 | 0.976; 0.981 | 0.974; 0.979 |
+| bit 6 at 0; at 1 | 0.605; 0.579 | 0.643; 0.676 | 0.577; 0.667 | 0.714; 0.776 | 0.694; 0.758 |
+| bit 5 at 0; at 1 | 0.114; 0.096 | 0.132; 0.131 | 0.256; 0.292 | 0.277; 0.308 | 0.268; 0.298 |
+| `nine` | 0.375 | 0.437 | 0.498 | 0.551 | 0.541 |
+
+| healthy windows reported (%), limits `full`; `quarter` | t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|---|
+| `one`, `law` | 0.66; 0.17 | 0.61; 0.15 | 0.84; 0.22 | 1.17 (0.90 to 1.68); 0.35 |
+| `either`, `law` | 0.57; 0.15 | 0.66; 0.15 | 0.76; 0.22 | 0.97 (0.73 to 1.39); 0.30 |
+| `one`, `constant` | 0.64; 0.15 | 0.09; 0.02 | 0.08; 0.01 | 0.15; 0.04 |
+| `either`, `constant` | 0.65; 0.16 | 0.12; 0.04 | 0.23; 0.08 | 0.23; 0.07 |
+
+| `either`, `law`, limits `full`; `quarter` | t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|---|
+| data line open | 0.804; 0.638 | 0.760; 0.601 | 0.674; 0.494 | 0.524; 0.342 |
+| `nine` | 0.424; 0.350 | 0.499; 0.424 | 0.532; 0.456 | 0.542; 0.464 |
+
+- **An open data line in the transformer is hidden by the signs of the inputs and not by the network.** In one step the missing part of a sum changes its sign and averages out; in two steps it has one sign in each and is found in 0.70 of the windows instead of 0.02. With the age it is found less often (0.85, 0.80, 0.70 and 0.53 at the four ages, at 1 %), although the band becomes narrower: the width of the law falls to 0.69 of that of t0 at 10^4 and 0.64 at 10^6 t0 (`widths.csv`). What the open line no longer carries falls with the drift of its devices as well; how the two compare was not measured.
+- **Both steps have to be checked.** The first alone, the case of E18.2, finds 0.41, the second alone 0.63, either 0.70: 0.29 more than the first (P2) and 0.08 more than the second (0.06 to 0.10, `steps.csv`, not a claim of the plan). Which step finds more depends on the matrix:
+
+| data line open, 10^4 t0, 1 % (`kinds.csv`) | `one` | `first` | `second` | `either` |
+|---|---|---|---|---|
+| `qkv` | 0.02 | 0.69 | 0.62 | 0.77 |
+| projections | 0.02 | 0.27 | 0.27 | 0.33 |
+| `fc1` | 0.02 | 0.55 | 0.51 | 0.63 |
+| `fc2` | 0.04 | 0.07 | 0.92 | 0.90 |
+
+- The lead of the second step is that of `fc2`, behind the GELU, where the first step finds hardly more than one step. Each step alone is worse than one step for some faults (stuck checksum device 0.67 with the first against 0.76, bit 7 at 0 0.88 with the second against 0.96); `either` is at least as good as `one` for all 13 faults at every age.
+- **The check has to come before the subtraction.** The difference of the two readings (`difference`) finds the open data line as rarely as one step (0.022) and fewer of the nine faults (0.298 against 0.375).
+- With `constant` the two steps help as well, but at equal shares it finds the open line in 0.35 and `nine` in 0.40 of the windows, against 0.70 and 0.55 with `law`.
+- **Cost and limits**: two steps are two readings of data and checksum columns per input and two sums per group and window; a design that applies signed inputs in one step would need twice the reads. The range is common to both steps; a range for each was not tried. The limits come from development arrays on other chips, with other tiles of the same matrices (the same tile only for the 12 projections). The accuracy of the network with its products formed in two steps was not measured.
