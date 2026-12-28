@@ -1,0 +1,40 @@
+A hashed inputs of config.json equal the files or a version of them in the history                                     36 values, 0 differ PASS
+A plan: seed, age, chips, images, replicates; bits, lengths, source runs, tiles                                        12 values, 0 differ PASS
+A records: one of every batch and chip, shapes, finite values                                                          90 values, 0 differ PASS
+A labels are those of the images in use                                                                              4500 values, 0 differ PASS
+A inputs with the error per image                                                                                   43920 values, 0 differ PASS
+B R0: classes without an error against those of E17.2 and E17.6                                                      4500 values, 0 differ (5 images at the edge between two classes, up to 0.5 % allowed) PASS
+B layers with at most 100 positions: `100` and `image` are the same case                                           684000 values, 0 differ PASS
+B 128 cases on the chips 8, 11, 13, 16: lead without an error                                                         100 values, 0 differ (scatter 0.058, between two orders of summation 0.039) PASS
+B 128 cases on the chips 8, 11, 13, 16: classes with an error                                                        3200 values, 0 differ (3 at the edge between two classes, two scores within 0.65) PASS
+B 128 cases on the chips 8, 11, 13, 16: change of the lead by the error, case by case                                 128 values, 0 differ (6 of them in 6 orders of summation) PASS
+B bit 7, 1 inputs: size of the change of the lead over that here                                                      400 values, 0 differ (0.877, 1 within 0.402, correlation 0.668) PASS
+B bit 7, 10 inputs: size of the change of the lead over that here                                                     400 values, 0 differ (0.982, 1 within 0.081, correlation 0.973) PASS
+B bit 7, 100 inputs: size of the change of the lead over that here                                                    400 values, 0 differ (1.006, 1 within 0.039, correlation 0.993) PASS
+B bit 7, all inputs: size of the change of the lead over that here                                                    400 values, 0 differ (1.002, 1 within 0.029, correlation 0.998) PASS
+B bit 6, 1 inputs: size of the change of the lead over that here                                                      400 values, 0 differ (0.798, 1 within 0.538, correlation 0.629) PASS
+B bit 6, 10 inputs: size of the change of the lead over that here                                                     400 values, 0 differ (0.879, 1 within 0.332, correlation 0.760) PASS
+B bit 6, 100 inputs: size of the change of the lead over that here                                                    400 values, 0 differ (0.992, 1 within 0.094, correlation 0.957) PASS
+B bit 6, all inputs: size of the change of the lead over that here                                                    400 values, 0 differ (1.008, 1 within 0.040, correlation 0.993) PASS
+B 1 inputs: starts of the protocol against those of the next image                                                     32 values, 0 differ (scatter 0.053 against 0.075, 5.9 standard errors) PASS
+B 10 inputs: starts of the protocol against those of the next image                                                    32 values, 0 differ (scatter 0.069 against 0.164, 7.5 standard errors) PASS
+B 100 inputs: starts of the protocol against those of the next image                                                   16 values, 0 differ (scatter 0.085 against 0.383, 6.0 standard errors) PASS
+  349 s
+C sites.csv: every site, bit and length once                                                                         4392 values, 0 differ PASS
+C sites.csv: layers, images right to wrong and wrong to right                                                       13176 values, 0 differ PASS
+C accuracy.csv: images, right ones and mean lead without an error                                                      36 values, largest difference 7.8e-08, 0 differ PASS
+C effect.csv: every bit, length, scale and part once                                                                   80 values, 0 differ PASS
+C effect.csv: inputs with the error per image                                                                          80 values, largest difference 0.0e+00, 0 differ PASS
+C effect.csv: loss with its intervals                                                                                 240 values, largest difference 7.8e-16, 0 differ PASS
+C effect.csv: right_to_wrong with its intervals                                                                       240 values, largest difference 5.5e-16, 0 differ PASS
+C effect.csv: wrong_to_right with its intervals                                                                       240 values, largest difference 3.3e-16, 0 differ PASS
+C effect.csv: classes_changed with its intervals                                                                      240 values, largest difference 5.2e-16, 0 differ PASS
+C effect.csv: change_of_lead with its intervals                                                                       240 values, largest difference 1.5e-10, 0 differ PASS
+C effect.csv: images_lost_per_100_errors with its intervals                                                           240 values, largest difference 7.8e-16, 0 differ PASS
+C effect.csv: images right to wrong and wrong to right, pairs of site and image                                       240 values, largest difference 0.0e+00, 0 differ PASS
+C effect.csv: bound without an event                                                                                   80 values, largest difference 4.3e-19, 0 differ PASS
+C primary.csv: the five claims                                                                                          5 values, 0 differ PASS
+C primary.csv: estimates and intervals                                                                                 15 values, largest difference 5.6e-17, 0 differ PASS
+C primary.csv: p values, Holm                                                                                          10 values, largest difference 0.0e+00, 0 differ PASS
+  354 s
+OVERALL PASS

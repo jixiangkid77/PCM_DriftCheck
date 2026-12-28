@@ -1,0 +1,46 @@
+[2026-12-28 21:23:35 JST] INFO E14.9 run 20261228_2123 starting (smoke=False, 8 errors, 9 chips, 500 images)
+[2026-12-28 21:24:28 JST] INFO network ready (53 s)
+[2026-12-28 21:57:28 JST] INFO job use_8_1 done (261 s); 10 of 90, 2033 s since the start
+[2026-12-28 22:10:48 JST] INFO job use_9_2 done (149 s); 20 of 90, 2833 s since the start
+[2026-12-28 22:23:02 JST] INFO job use_10_3 done (145 s); 30 of 90, 3568 s since the start
+[2026-12-28 22:35:28 JST] INFO job use_10_4 done (148 s); 40 of 90, 4314 s since the start
+[2026-12-28 22:48:21 JST] INFO job use_12_5 done (156 s); 50 of 90, 5087 s since the start
+[2026-12-28 23:02:53 JST] INFO job use_13_6 done (198 s); 60 of 90, 5958 s since the start
+[2026-12-28 23:17:14 JST] INFO job use_14_7 done (151 s); 70 of 90, 6820 s since the start
+[2026-12-28 23:21:55 JST] INFO E14.9 run 20261228_2123 resumed
+[2026-12-28 23:22:30 JST] INFO network ready (35 s)
+[2026-12-28 23:22:30 JST] INFO job use_8_1 done (0 s); 10 of 90, 35 s since the start
+[2026-12-28 23:22:30 JST] INFO job use_9_2 done (0 s); 20 of 90, 35 s since the start
+[2026-12-28 23:22:30 JST] INFO job use_10_3 done (0 s); 30 of 90, 35 s since the start
+[2026-12-28 23:22:30 JST] INFO job use_11_4 done (0 s); 40 of 90, 35 s since the start
+[2026-12-28 23:22:30 JST] INFO job use_12_5 done (0 s); 50 of 90, 35 s since the start
+[2026-12-28 23:22:31 JST] INFO job use_13_6 done (0 s); 60 of 90, 35 s since the start
+[2026-12-28 23:22:31 JST] INFO job use_14_7 done (0 s); 70 of 90, 35 s since the start
+[2026-12-28 23:33:22 JST] INFO job use_15_8 done (153 s); 80 of 90, 686 s since the start
+[2026-12-28 23:46:03 JST] INFO job use_15_9 done (161 s); 90 of 90, 1448 s since the start
+[2026-12-28 23:46:03 JST] INFO R0: images whose class without an error differs from E17.2 and E17.6: 5 of 4500
+[2026-12-28 23:46:03 JST] INFO R1: whole pass with an error equal to the pass resumed at its layer: 90 of 90 batches
+[2026-12-28 23:48:36 JST] INFO R2: first batch computed again, every record equal: True
+[2026-12-28 23:48:36 JST] INFO bit 7, 1 inputs, by tiles: loss 0.0069 points (-0.0250 to 0.0396), classes changed 0.0562 %, images lost per 100 errors 0.0069
+[2026-12-28 23:48:36 JST] INFO bit 7, 1 inputs, by conversions: loss -0.0093 points (-0.0494 to 0.0312), classes changed 0.1112 %, images lost per 100 errors -0.0093
+[2026-12-28 23:48:36 JST] INFO bit 7, 10 inputs, by tiles: loss 0.0097 points (-0.0522 to 0.0699), classes changed 0.2538 %, images lost per 100 errors 0.0097
+[2026-12-28 23:48:36 JST] INFO bit 7, 10 inputs, by conversions: loss -0.0082 points (-0.0828 to 0.0604), classes changed 0.2997 %, images lost per 100 errors -0.0082
+[2026-12-28 23:48:36 JST] INFO bit 7, 100 inputs, by tiles: loss 0.0327 points (-0.0508 to 0.1209), classes changed 0.5897 %, images lost per 100 errors 0.0661
+[2026-12-28 23:48:36 JST] INFO bit 7, 100 inputs, by conversions: loss 0.0658 points (-0.0751 to 0.2176), classes changed 1.0388 %, images lost per 100 errors 0.0846
+[2026-12-28 23:48:36 JST] INFO bit 7, image inputs, by tiles: loss 0.0732 points (-0.0175 to 0.1648), classes changed 0.6988 %, images lost per 100 errors 0.0732
+[2026-12-28 23:48:36 JST] INFO bit 7, image inputs, by conversions: loss 0.6043 points (0.3475 to 0.9147), classes changed 2.4792 %, images lost per 100 errors 0.6043
+[2026-12-28 23:48:36 JST] INFO bit 6, 1 inputs, by tiles: loss 0.0012 points (-0.0144 to 0.0199), classes changed 0.0302 %, images lost per 100 errors 0.0012
+[2026-12-28 23:48:36 JST] INFO bit 6, 1 inputs, by conversions: loss -0.0173 points (-0.0548 to 0.0148), classes changed 0.0845 %, images lost per 100 errors -0.0173
+[2026-12-28 23:48:36 JST] INFO bit 6, 10 inputs, by tiles: loss 0.0122 points (-0.0324 to 0.0586), classes changed 0.1279 %, images lost per 100 errors 0.0122
+[2026-12-28 23:48:36 JST] INFO bit 6, 10 inputs, by conversions: loss -0.0015 points (-0.0611 to 0.0555), classes changed 0.1814 %, images lost per 100 errors -0.0015
+[2026-12-28 23:48:36 JST] INFO bit 6, 100 inputs, by tiles: loss 0.0267 points (-0.0285 to 0.0842), classes changed 0.2540 %, images lost per 100 errors 0.1498
+[2026-12-28 23:48:36 JST] INFO bit 6, 100 inputs, by conversions: loss 0.0079 points (-0.0882 to 0.0999), classes changed 0.5194 %, images lost per 100 errors 0.0429
+[2026-12-28 23:48:36 JST] INFO bit 6, image inputs, by tiles: loss 0.0385 points (-0.0178 to 0.0982), classes changed 0.3084 %, images lost per 100 errors 0.0385
+[2026-12-28 23:48:36 JST] INFO bit 6, image inputs, by conversions: loss 0.1901 points (0.0193 to 0.3721), classes changed 1.2724 %, images lost per 100 errors 0.1901
+[2026-12-28 23:48:36 JST] INFO P1 loss of an image with bit 7 inverted for 1 input, points: +0.0069 (-0.0250 to +0.0396), p at most 0.6620, Holm 1.0000
+[2026-12-28 23:48:36 JST] INFO P2 loss of an image with bit 7 inverted for 10 inputs, points: +0.0097 (-0.0522 to +0.0699), p at most 0.7480, Holm 1.0000
+[2026-12-28 23:48:36 JST] INFO P3 loss of an image with bit 7 inverted for 100 inputs, points: +0.0327 (-0.0508 to +0.1209), p at most 0.4360, Holm 1.0000
+[2026-12-28 23:48:36 JST] INFO P4 loss of an image with bit 7 inverted for all inputs, points: +0.0732 (-0.0175 to +0.1648), p at most 0.1080, Holm 0.5400
+[2026-12-28 23:48:36 JST] INFO P5 the same, bit 7 minus bit 6, all inputs: +0.0347 (-0.0266 to +0.0990), p at most 0.2540, Holm 1.0000
+[2026-12-28 23:48:36 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-28 23:48:36 JST] INFO E14.9 run 20261228_2123 finished (1601 s)

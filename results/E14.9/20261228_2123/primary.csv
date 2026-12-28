@@ -1,0 +1,6 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"loss of an image with bit 7 inverted for 1 input, points",0.006857512534368429,-0.02502255117713133,0.03955083746426802,0.662,1.0
+P2,"loss of an image with bit 7 inverted for 10 inputs, points",0.009720200549894871,-0.05224062981471062,0.06989345806445668,0.748,1.0
+P3,"loss of an image with bit 7 inverted for 100 inputs, points",0.03268639818858158,-0.05081125552303895,0.12093814628684198,0.436,1.0
+P4,"loss of an image with bit 7 inverted for all inputs, points",0.0731845382500404,-0.01745626321624484,0.16483566215952142,0.108,0.54
+P5,"the same, bit 7 minus bit 6, all inputs",0.03469189713731195,-0.02657804808748204,0.09902919629624601,0.254,1.0
