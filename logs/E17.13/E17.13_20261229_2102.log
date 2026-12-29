@@ -1,0 +1,94 @@
+[2026-12-29 21:02:47 JST] INFO E17.13 run 20261229_2102 starting (smoke=False, 5 widths, 3 shares, 4 ages, 34 faults)
+[2026-12-29 21:03:31 JST] INFO resnet, law, quarter, t/t0 1: groups 0.0026 (0.0016 to 0.0048) kept, tiles 0.0175, per image 7.3 (4.6 to 13.8); groups without a report 0.926, above a tenth 0.0031
+[2026-12-29 21:03:32 JST] INFO resnet, law, quarter, t/t0 100: groups 0.0035 (0.0022 to 0.0066) kept, tiles 0.0213, per image 9.9 (6.3 to 18.8); groups without a report 0.920, above a tenth 0.0074
+[2026-12-29 21:03:33 JST] INFO resnet, law, quarter, t/t0 10000: groups 0.0042 (0.0028 to 0.0073) kept, tiles 0.0265, per image 12.1 (8.1 to 20.8); groups without a report 0.891, above a tenth 0.0090
+[2026-12-29 21:03:34 JST] INFO resnet, law, quarter, t/t0 1e+06: groups 0.0054 (0.0038 to 0.0087) kept, tiles 0.0336, per image 15.5 (10.7 to 24.9); groups without a report 0.870, above a tenth 0.0128
+[2026-12-29 21:03:35 JST] INFO resnet, median, quarter, t/t0 1: groups 0.0026 (0.0016 to 0.0048) kept, tiles 0.0175, per image 7.3 (4.6 to 13.8); groups without a report 0.926, above a tenth 0.0031
+[2026-12-29 21:03:36 JST] INFO resnet, median, quarter, t/t0 100: groups 0.0028 (0.0019 to 0.0049) kept, tiles 0.0186, per image 8.0 (5.3 to 13.9); groups without a report 0.929, above a tenth 0.0068
+[2026-12-29 21:03:37 JST] INFO resnet, median, quarter, t/t0 10000: groups 0.0040 (0.0028 to 0.0064) kept, tiles 0.0256, per image 11.3 (8.0 to 18.2); groups without a report 0.898, above a tenth 0.0088
+[2026-12-29 21:03:38 JST] INFO resnet, median, quarter, t/t0 1e+06: groups 0.0052 (0.0035 to 0.0082) kept, tiles 0.0330, per image 14.8 (10.1 to 23.3); groups without a report 0.873, above a tenth 0.0137
+[2026-12-29 21:03:40 JST] INFO resnet, measured, quarter, t/t0 1: groups 0.0026 (0.0016 to 0.0048) kept, tiles 0.0175, per image 7.3 (4.6 to 13.8); groups without a report 0.926, above a tenth 0.0031
+[2026-12-29 21:03:41 JST] INFO resnet, measured, quarter, t/t0 100: groups 0.0025 (0.0016 to 0.0044) kept, tiles 0.0161, per image 7.2 (4.6 to 12.6); groups without a report 0.934, above a tenth 0.0057
+[2026-12-29 21:03:42 JST] INFO resnet, measured, quarter, t/t0 10000: groups 0.0023 (0.0015 to 0.0042) kept, tiles 0.0149, per image 6.6 (4.4 to 11.9); groups without a report 0.919, above a tenth 0.0035
+[2026-12-29 21:03:43 JST] INFO resnet, measured, quarter, t/t0 1e+06: groups 0.0026 (0.0017 to 0.0042) kept, tiles 0.0162, per image 7.4 (4.7 to 12.1); groups without a report 0.906, above a tenth 0.0046
+[2026-12-29 21:03:44 JST] INFO resnet, t0, quarter, t/t0 1: groups 0.0026 (0.0016 to 0.0048) kept, tiles 0.0175, per image 7.3 (4.6 to 13.8); groups without a report 0.926, above a tenth 0.0031
+[2026-12-29 21:03:45 JST] INFO resnet, t0, quarter, t/t0 100: groups 0.0009 (0.0005 to 0.0025) kept, tiles 0.0053, per image 2.6 (1.3 to 7.1); groups without a report 0.977, above a tenth 0.0013
+[2026-12-29 21:03:46 JST] INFO resnet, t0, quarter, t/t0 10000: groups 0.0014 (0.0006 to 0.0036) kept, tiles 0.0074, per image 3.9 (1.8 to 10.2); groups without a report 0.968, above a tenth 0.0016
+[2026-12-29 21:03:47 JST] INFO resnet, t0, quarter, t/t0 1e+06: groups 0.0025 (0.0011 to 0.0060) kept, tiles 0.0118, per image 7.0 (3.1 to 17.0); groups without a report 0.954, above a tenth 0.0031
+[2026-12-29 21:03:48 JST] INFO resnet, constant, quarter, t/t0 1: groups 0.0023 (0.0017 to 0.0042) kept, tiles 0.0157, per image 6.5 (4.9 to 11.9); groups without a report 0.931, above a tenth 0.0046
+[2026-12-29 21:03:49 JST] INFO resnet, constant, quarter, t/t0 100: groups 0.0026 (0.0016 to 0.0064) kept, tiles 0.0161, per image 7.3 (4.5 to 18.2); groups without a report 0.964, above a tenth 0.0062
+[2026-12-29 21:03:50 JST] INFO resnet, constant, quarter, t/t0 10000: groups 0.0120 (0.0071 to 0.0242) open, tiles 0.0641, per image 34.2 (20.2 to 68.8); groups without a report 0.906, above a tenth 0.0239
+[2026-12-29 21:03:51 JST] INFO resnet, constant, quarter, t/t0 1e+06: groups 0.0261 (0.0155 to 0.0477) exceeded, tiles 0.1223, per image 74.2 (44.3 to 135.8); groups without a report 0.846, above a tenth 0.0526
+[2026-12-29 21:03:51 JST] INFO ResNet-18 without a fault done (65 s)
+[2026-12-29 21:04:10 JST] INFO vit, law, quarter, t/t0 1: groups 0.0014 (0.0010 to 0.0028) kept, tiles 0.0105, per image 3.0 (2.0 to 5.7); groups without a report 0.924, above a tenth 0.0004
+[2026-12-29 21:04:11 JST] INFO vit, law, quarter, t/t0 100: groups 0.0017 (0.0011 to 0.0032) kept, tiles 0.0128, per image 3.6 (2.2 to 6.5); groups without a report 0.924, above a tenth 0.0009
+[2026-12-29 21:04:13 JST] INFO vit, law, quarter, t/t0 10000: groups 0.0020 (0.0013 to 0.0037) kept, tiles 0.0147, per image 4.1 (2.6 to 7.6); groups without a report 0.918, above a tenth 0.0013
+[2026-12-29 21:04:14 JST] INFO vit, law, quarter, t/t0 1e+06: groups 0.0036 (0.0023 to 0.0063) kept, tiles 0.0272, per image 7.4 (4.7 to 12.9); groups without a report 0.901, above a tenth 0.0063
+[2026-12-29 21:04:16 JST] INFO vit, median, quarter, t/t0 1: groups 0.0014 (0.0010 to 0.0028) kept, tiles 0.0105, per image 3.0 (2.0 to 5.7); groups without a report 0.924, above a tenth 0.0004
+[2026-12-29 21:04:17 JST] INFO vit, median, quarter, t/t0 100: groups 0.0013 (0.0008 to 0.0024) kept, tiles 0.0098, per image 2.7 (1.7 to 5.0); groups without a report 0.937, above a tenth 0.0004
+[2026-12-29 21:04:19 JST] INFO vit, median, quarter, t/t0 10000: groups 0.0017 (0.0011 to 0.0032) kept, tiles 0.0122, per image 3.5 (2.2 to 6.5); groups without a report 0.927, above a tenth 0.0007
+[2026-12-29 21:04:20 JST] INFO vit, median, quarter, t/t0 1e+06: groups 0.0034 (0.0021 to 0.0061) kept, tiles 0.0259, per image 7.0 (4.4 to 12.5); groups without a report 0.905, above a tenth 0.0050
+[2026-12-29 21:04:22 JST] INFO vit, measured, quarter, t/t0 1: groups 0.0014 (0.0010 to 0.0028) kept, tiles 0.0105, per image 3.0 (2.0 to 5.7); groups without a report 0.924, above a tenth 0.0004
+[2026-12-29 21:04:23 JST] INFO vit, measured, quarter, t/t0 100: groups 0.0013 (0.0008 to 0.0024) kept, tiles 0.0096, per image 2.6 (1.6 to 4.9); groups without a report 0.939, above a tenth 0.0004
+[2026-12-29 21:04:25 JST] INFO vit, measured, quarter, t/t0 10000: groups 0.0013 (0.0008 to 0.0025) kept, tiles 0.0100, per image 2.8 (1.7 to 5.2); groups without a report 0.934, above a tenth 0.0002
+[2026-12-29 21:04:26 JST] INFO vit, measured, quarter, t/t0 1e+06: groups 0.0018 (0.0011 to 0.0036) kept, tiles 0.0138, per image 3.8 (2.3 to 7.4); groups without a report 0.925, above a tenth 0.0017
+[2026-12-29 21:04:28 JST] INFO vit, t0, quarter, t/t0 1: groups 0.0014 (0.0010 to 0.0028) kept, tiles 0.0105, per image 3.0 (2.0 to 5.7); groups without a report 0.924, above a tenth 0.0004
+[2026-12-29 21:04:29 JST] INFO vit, t0, quarter, t/t0 100: groups 0.0002 (0.0001 to 0.0005) kept, tiles 0.0017, per image 0.5 (0.2 to 1.1); groups without a report 0.990, above a tenth 0.0002
+[2026-12-29 21:04:30 JST] INFO vit, t0, quarter, t/t0 10000: groups 0.0001 (0.0000 to 0.0002) kept, tiles 0.0007, per image 0.2 (0.1 to 0.4); groups without a report 0.996, above a tenth 0.0000
+[2026-12-29 21:04:32 JST] INFO vit, t0, quarter, t/t0 1e+06: groups 0.0001 (0.0000 to 0.0003) kept, tiles 0.0010, per image 0.3 (0.1 to 0.7); groups without a report 0.995, above a tenth 0.0004
+[2026-12-29 21:04:33 JST] INFO vit, constant, quarter, t/t0 1: groups 0.0016 (0.0011 to 0.0028) kept, tiles 0.0117, per image 3.2 (2.2 to 5.7); groups without a report 0.925, above a tenth 0.0009
+[2026-12-29 21:04:35 JST] INFO vit, constant, quarter, t/t0 100: groups 0.0002 (0.0001 to 0.0005) kept, tiles 0.0018, per image 0.5 (0.2 to 1.1); groups without a report 0.992, above a tenth 0.0002
+[2026-12-29 21:04:36 JST] INFO vit, constant, quarter, t/t0 10000: groups 0.0002 (0.0001 to 0.0006) kept, tiles 0.0017, per image 0.5 (0.1 to 1.2); groups without a report 0.994, above a tenth 0.0004
+[2026-12-29 21:04:38 JST] INFO vit, constant, quarter, t/t0 1e+06: groups 0.0004 (0.0002 to 0.0009) kept, tiles 0.0028, per image 0.8 (0.4 to 1.9); groups without a report 0.988, above a tenth 0.0009
+[2026-12-29 21:04:38 JST] INFO transformer without a fault done (111 s)
+[2026-12-29 21:04:53 JST] INFO nine faults, law, fault after the renewal, t/t0 100: full 0.6526, quarter 0.5779
+[2026-12-29 21:05:08 JST] INFO nine faults, law, fault after the renewal, t/t0 10000: full 0.6601, quarter 0.5875
+[2026-12-29 21:05:22 JST] INFO nine faults, law, fault after the renewal, t/t0 1e+06: full 0.6538, quarter 0.5839
+[2026-12-29 21:05:37 JST] INFO nine faults, law, fault before the renewal, t/t0 100: full 0.5655, quarter 0.5037
+[2026-12-29 21:05:57 JST] INFO nine faults, law, fault before the renewal, t/t0 10000: full 0.5872, quarter 0.5262
+[2026-12-29 21:06:18 JST] INFO nine faults, law, fault before the renewal, t/t0 1e+06: full 0.5954, quarter 0.5343
+[2026-12-29 21:06:40 JST] INFO nine faults, median, fault after the renewal, t/t0 100: full 0.6431, quarter 0.5688
+[2026-12-29 21:06:59 JST] INFO nine faults, median, fault after the renewal, t/t0 10000: full 0.6567, quarter 0.5843
+[2026-12-29 21:07:16 JST] INFO nine faults, median, fault after the renewal, t/t0 1e+06: full 0.6547, quarter 0.5837
+[2026-12-29 21:07:32 JST] INFO nine faults, median, fault before the renewal, t/t0 100: full 0.5476, quarter 0.4871
+[2026-12-29 21:07:47 JST] INFO nine faults, median, fault before the renewal, t/t0 10000: full 0.5735, quarter 0.5131
+[2026-12-29 21:08:04 JST] INFO nine faults, median, fault before the renewal, t/t0 1e+06: full 0.5816, quarter 0.5207
+[2026-12-29 21:08:20 JST] INFO nine faults, measured, fault after the renewal, t/t0 100: full 0.6443, quarter 0.5706
+[2026-12-29 21:08:35 JST] INFO nine faults, measured, fault after the renewal, t/t0 10000: full 0.6567, quarter 0.5844
+[2026-12-29 21:08:50 JST] INFO nine faults, measured, fault after the renewal, t/t0 1e+06: full 0.6531, quarter 0.5828
+[2026-12-29 21:09:03 JST] INFO nine faults, measured, fault before the renewal, t/t0 100: full 0.2866, quarter 0.1820
+[2026-12-29 21:09:15 JST] INFO nine faults, measured, fault before the renewal, t/t0 10000: full 0.2956, quarter 0.1874
+[2026-12-29 21:09:28 JST] INFO nine faults, measured, fault before the renewal, t/t0 1e+06: full 0.3006, quarter 0.1923
+[2026-12-29 21:09:42 JST] INFO nine faults, constant, fault after the renewal, t/t0 100: full 0.4761, quarter 0.4225
+[2026-12-29 21:09:56 JST] INFO nine faults, constant, fault after the renewal, t/t0 10000: full 0.4851, quarter 0.4310
+[2026-12-29 21:10:11 JST] INFO nine faults, constant, fault after the renewal, t/t0 1e+06: full 0.4990, quarter 0.4425
+[2026-12-29 21:10:11 JST] INFO fault classes done (444 s)
+[2026-12-29 21:11:18 JST] INFO job shared_9 done (7 s); 10 of 61, 511 s since the start
+[2026-12-29 21:12:17 JST] INFO job shared_19 done (17 s); 20 of 61, 571 s since the start
+[2026-12-29 21:13:43 JST] INFO job shared_29 done (17 s); 30 of 61, 656 s since the start
+[2026-12-29 21:15:07 JST] INFO job shared_39 done (17 s); 40 of 61, 740 s since the start
+[2026-12-29 21:16:33 JST] INFO job shared_49 done (18 s); 50 of 61, 826 s since the start
+[2026-12-29 21:17:55 JST] INFO job shared_58 done (16 s); 60 of 61, 909 s since the start
+[2026-12-29 21:18:12 JST] INFO job shared_60 done (16 s); 61 of 61, 925 s since the start
+[2026-12-29 21:18:13 JST] INFO shared converter, across, law, fault after the renewal, t/t0 10000: groups 0.628, tiles 0.839
+[2026-12-29 21:18:13 JST] INFO shared converter, tile, law, fault after the renewal, t/t0 10000: groups 1.000, tiles 1.000
+[2026-12-29 21:18:13 JST] INFO shared converter, checksum, law, fault after the renewal, t/t0 10000: groups 0.973, tiles 1.000
+[2026-12-29 21:18:13 JST] INFO shared converter, across, law, fault before the renewal, t/t0 10000: groups 0.592, tiles 0.803
+[2026-12-29 21:18:13 JST] INFO shared converter, tile, law, fault before the renewal, t/t0 10000: groups 1.000, tiles 1.000
+[2026-12-29 21:18:13 JST] INFO shared converter, checksum, law, fault before the renewal, t/t0 10000: groups 0.979, tiles 1.000
+[2026-12-29 21:18:13 JST] INFO shared converter, across, median, fault after the renewal, t/t0 10000: groups 0.625, tiles 0.837
+[2026-12-29 21:18:13 JST] INFO shared converter, tile, median, fault after the renewal, t/t0 10000: groups 1.000, tiles 1.000
+[2026-12-29 21:18:13 JST] INFO shared converter, checksum, median, fault after the renewal, t/t0 10000: groups 0.972, tiles 1.000
+[2026-12-29 21:18:13 JST] INFO shared converter, across, median, fault before the renewal, t/t0 10000: groups 0.102, tiles 0.463
+[2026-12-29 21:18:13 JST] INFO shared converter, tile, median, fault before the renewal, t/t0 10000: groups 0.594, tiles 0.821
+[2026-12-29 21:18:13 JST] INFO shared converter, checksum, median, fault before the renewal, t/t0 10000: groups 0.122, tiles 0.626
+[2026-12-29 21:18:14 JST] INFO shared converter, across, capped, fault after the renewal, t/t0 10000: groups 0.625, tiles 0.837
+[2026-12-29 21:18:14 JST] INFO shared converter, tile, capped, fault after the renewal, t/t0 10000: groups 1.000, tiles 1.000
+[2026-12-29 21:18:14 JST] INFO shared converter, checksum, capped, fault after the renewal, t/t0 10000: groups 0.972, tiles 1.000
+[2026-12-29 21:18:14 JST] INFO shared converter, across, capped, fault before the renewal, t/t0 10000: groups 0.532, tiles 0.743
+[2026-12-29 21:18:14 JST] INFO shared converter, tile, capped, fault before the renewal, t/t0 10000: groups 1.000, tiles 1.000
+[2026-12-29 21:18:14 JST] INFO shared converter, checksum, capped, fault before the renewal, t/t0 10000: groups 0.977, tiles 1.000
+[2026-12-29 21:18:14 JST] INFO R0: 80 rates without a fault against E17.6 and E18, largest difference 3.5e-18; 408 detection rates with the full share against E17.9, 0.0e+00
+[2026-12-29 21:18:19 JST] INFO R2: first tile of the shared converters computed again, equal: True
+[2026-12-29 21:18:19 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-29 21:18:19 JST] INFO E17.13 run 20261229_2102 finished (933 s)

@@ -1,0 +1,17 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          46 values, 0 differ  ok
+A limits.csv                                                                                                96 values, 0 differ  ok
+A limits.csv: every row once                                                                                48 values, 0 differ  ok
+B rates.csv: every row once                                                                                600 values, 0 differ  ok
+B rates.csv with its intervals                                                                            4680 values, 0 differ  ok
+B rates.csv: verdicts                                                                                      600 values, 0 differ  ok
+B groups.csv                                                                                              1680 values, 0 differ  ok
+B groups.csv: every row once                                                                               120 values, 0 differ  ok
+B histogram.csv                                                                                           3131 values, 0 differ  ok
+B network.csv: group windows and products of an image from the shapes of the layers                         22 values, 0 differ  ok
+C detection.csv with its intervals                                                                        4284 values, 0 differ  ok
+C nine.csv with its intervals                                                                              126 values, 0 differ  ok
+C every row once                                                                                          1470 values, 0 differ  ok
+D windows of the shared converters from the arrays, two tiles per stage                                2096640 values, 0 differ (0 at the edge of a code or a limit) ok
+D shared.csv with its intervals                                                                           3132 values, 0 differ  ok
+D shared.csv: every row once                                                                               522 values, 0 differ  ok
+R3 independent check: PASS (223 s)

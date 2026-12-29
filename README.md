@@ -13,7 +13,7 @@ holds the experiments that quantify the failure, derive the replacement rule
 
 ## Repository layout
 
-Every experiment has an id (E1, E1.1, ..., E17.3), and each top-level directory
+Every experiment has an id (E1, E1.1, ..., E18.4), and each top-level directory
 holds one folder per id, so everything about an experiment is found under the
 same folder name.
 
@@ -27,8 +27,8 @@ PCM_DriftCheck/
 │   └── partial/         one file per configuration or job, written as the run progresses
 ├── logs/<id>/           log of every run
 ├── rtl/<id>/            design files: E6 checker, E6.3 checker with writable band tables, E6.5 checker
-│                        with probe correction and CUSUM, E6.6 and E6.7 checkers with window sums, E8.2
-│                        online estimators (cost reference)
+│                        with probe correction and CUSUM, E6.6, E6.7 and E6.9 checkers with window
+│                        sums, E8.2 online estimators (cost reference)
 ├── tb/<id>/             testbenches and vectors of the same designs
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and timing reports in out/
 ├── figures/             make_paper_figs.py and the figures it produces
@@ -80,6 +80,7 @@ git history.
 | [E6.6](experiments/E6.6) | [`E6_6_window_checker.py`](experiments/E6.6/E6_6_window_checker.py) | the rule of E15.1 in hardware: widths and an integer model on E15.1's arrays against the float rule, bit-true RTL simulation, every register bit stuck at 0 and at 1 with a self-test for the renewal, sky130 area, timing and power against the checker of E6.1 and against a monitor of the converter bits | `20261224_1559`: [tables](results/E6.6/20261224_1559), [log](logs/E6.6/E6.6_20261224_1559.log) |
 | [E6.7](experiments/E6.7) | [`E6_7_stage_checker.py`](experiments/E6.7/E6_7_stage_checker.py) | the rule of E17 in hardware: wider sums for limits per stage, a limit on a single inference, integer model on E17's arrays, bit-true RTL simulation, register faults with a self-test, sky130 area, timing and power | `20261225_0725`: [tables](results/E6.7/20261225_0725), [log](logs/E6.7/E6.7_20261225_0725.log); `20261225_0705`, a first run with another self-test: [tables](results/E6.7/20261225_0705) |
 | [E6.8](experiments/E6.8) | [`E6_8_register_faults.py`](experiments/E6.8/E6_8_register_faults.py) | stuck-at faults in the registers of E6.7's checker, judged window by window on one array per stage, and the self-test as in use at two margins | `20261225_0938`: [tables](results/E6.8/20261225_0938), [log](logs/E6.8/E6.8_20261225_0938.log) |
+| [E6.9](experiments/E6.9) | [`E6_9_quarter_checker.py`](experiments/E6.9/E6_9_quarter_checker.py) | E6.7's checker for limits at a quarter of the share and for inputs with both signs: wider sums, a signed mean input code, integer model on 549 arrays of the ResNet-18 and 672 of the transformer at four ages, bit-true RTL simulation, register faults with a self-test, sky130 area, timing and power | `20261229_2044`: [tables](results/E6.9/20261229_2044), [log](logs/E6.9/E6.9_20261229_2044.log) |
 | [E8](experiments/E8) | [`E8_published_baselines.py`](experiments/E8/E8_published_baselines.py) | the band against the published decision rules (exact equality, constant tolerance, mean tracking, online variance-adaptive thresholds) on the E3 ensembles and the E4 fault set | `20261220_0231`: [log](logs/E8/E8_20261220_0231.log) |
 | [E8.1](experiments/E8.1) | [`E8_1_transient.py`](experiments/E8.1/E8_1_transient.py) | exploratory: excess alarms after a fault appears, band vs online estimators | `20261220_0233`: [log](logs/E8.1/E8.1_20261220_0233.log) |
 | [E8.2](experiments/E8.2) | [`E8_2_online_hw.py`](experiments/E8.2/E8_2_online_hw.py) | RTL, bit-true check and synthesis of the online estimators as a cost reference | `20261220_0233`: [log](logs/E8.2/E8.2_20261220_0233.log) |
@@ -91,6 +92,7 @@ git history.
 | [E9.3](experiments/E9.3) | [`E9_3_operating_point.py`](experiments/E9.3/E9_3_operating_point.py) | at which nominal rate, from 3 % to 0.01 %, the constant tolerance, the band and the probe-corrected rules should run when a group is judged by its alarms in a window; 1000 new arrays of the measured model, window false-alarm rate exactly 1 % | `20261224_0231`: [tables](results/E9.3/20261224_0231), [log](logs/E9.3/E9.3_20261224_0231.log) |
 | [E9.4](experiments/E9.4) | [`E9_4_encodings.py`](experiments/E9.4/E9_4_encodings.py) | the bias mapping, the differential pair and sign-magnitude under the measured statistics: mean and spread of the residual, and sign devices that drift across a reference device or a threshold that follows the age | `20261225_1540`: [tables](results/E9.4/20261225_1540), [log](logs/E9.4/E9.4_20261225_1540.log) |
 | [E9.5](experiments/E9.5) | [`E9_5_exact_equality.py`](experiments/E9.5/E9_5_exact_equality.py) | exact equality of the rounded checksum output and the rounded sum at 1 to 12 bits under the measured statistics: false alarms, the law that explains them, detection against a limit with the same false alarms, and counts of unequal codes over 100 inferences | `20261227_2053`: [tables](results/E9.5/20261227_2053), [log](logs/E9.5/E9.5_20261227_2053.log) |
+| [E9.6](experiments/E9.6) | [`E9_6_measured_values.py`](experiments/E9.6/E9_6_measured_values.py) | the device models of the simulations beside published measurements: spread after programming, drift exponent, and decrease and spread after 14 h | `20261229_2044`: [tables](results/E9.6/20261229_2044), [log](logs/E9.6/E9.6_20261229_2044.log) |
 | [E10](experiments/E10) | [`E10_detection_bound.py`](experiments/E10/E10_detection_bound.py) | a bound on detection for every rule that observes the checksum residuals of one read state (row law from sampled devices), d_min(t), and what a pre-fault reference, two read states and design measures change (check G1 against simulated rows) | `20261220_0851`: [tables](results/E10/20261220_0851), [log](logs/E10/E10_20261220_0851.log) |
 | [E10.1](experiments/E10.1) | [`E10_1_probe_bound.py`](experiments/E10.1/E10_1_probe_bound.py) | the bound of E10 for an observer who also holds one probe read from before the fault, with independent, correlated and identical read noise | `20261225_0949`: [tables](results/E10.1/20261225_0949), [log](logs/E10.1/E10.1_20261225_0949.log) |
 | [E10.2](experiments/E10.2) | [`E10_2_linear_codes.py`](experiments/E10.2/E10_2_linear_codes.py) | the detection bound of one deviating device for every linear code with a given number of check values, and eleven codes: weighted sums, several sums over the same columns, sums over rows, both directions; check values in devices or exact | `20261227_2053`: [tables](results/E10.2/20261227_2053), [log](logs/E10.2/E10.2_20261227_2053.log) |
@@ -139,6 +141,7 @@ git history.
 | [E17.10](experiments/E17.10) | [`E17_10_renewal_interval.py`](experiments/E17.10/E17_10_renewal_interval.py) | the band renewed at every doubling of the age, every fourfold, tenfold or hundredfold, or never after t0: false reports, detection, and the accuracy of the network that takes its layer factors from the same renewals | `20261228_2354`: [tables](results/E17.10/20261228_2354), [log](logs/E17.10/E17.10_20261228_2354.log) |
 | [E17.11](experiments/E17.11) | [`E17_11_limits_from_few_chips.py`](experiments/E17.11/E17_11_limits_from_few_chips.py) | limits set on 1, 2, 4 or 8 development chips, every choice of them, in both networks: false reports and detection on other chips | `20261228_2137`: [tables](results/E17.11/20261228_2137), [log](logs/E17.11/E17.11_20261228_2137.log) |
 | [E17.12](experiments/E17.12) | [`E17_12_group_size.py`](experiments/E17.12/E17_12_group_size.py) | 8, 16 or 32 data columns per checksum column in the running network, with limits and widths set for each size: false reports and detection, also at the same number of reports per tile | `20261229_0103`: [tables](results/E17.12/20261229_0103), [log](logs/E17.12/E17.12_20261229_0103.log) |
+| [E17.13](experiments/E17.13) | [`E17_13_quarter_share.py`](experiments/E17.13/E17_13_quarter_share.py) | limits at a quarter of the share, from the records of both networks: false reports per group, tile and image and how they spread over the groups, the 34 fault classes after and before a renewal, and shared converters on 976 arrays | `20261229_2102`: [tables](results/E17.13/20261229_2102), [log](logs/E17.13/E17.13_20261229_2102.log) |
 | [E18](experiments/E18) | [`E18_second_network.py`](experiments/E18/E18_second_network.py) | the check in a second network, a vision transformer on CIFAR-100 whose inputs have both signs: false reports and detection of the band, of a constant width and of three factors for the probe at four ages, and the limits of the ResNet-18 on its windows | `20261228_0318`: [tables](results/E18/20261228_0318), [log](logs/E18/E18_20261228_0318.log) |
 | [E18.1](experiments/E18.1) | [`E18_1_fault_cost.py`](experiments/E18.1/E18_1_fault_cost.py) | what one fault costs in the vision transformer: accuracy lost to 6048 single faults on eight chips, those with more than one point measured on 2000 further images, and the share of them that the band, a constant width and the median report | `20261228_0551`: [tables](results/E18.1/20261228_0551), [log](logs/E18.1/E18.1_20261228_0551.log) |
 | [E18.2](experiments/E18.2) | [`E18_2_input_signs.py`](experiments/E18.2/E18_2_input_signs.py) | the inputs of the ResNet-18 with random signs, those of the transformer without their signs or with the positive ones only, and inputs and stored values of the two networks exchanged: which way a constant width fails, and when an open data line is found | `20261228_0516`: [tables](results/E18.2/20261228_0516), [log](logs/E18.2/E18.2_20261228_0516.log) |
@@ -192,14 +195,14 @@ The header of each later script (E1.1, E2.1, E3.1 and on) gives its commands,
 with `--smoke` for a short pipeline check where there is one. What a script
 reads from earlier runs is in the release `run-records`, whose text says where
 each archive unpacks: per-array records in `results/<id>/<run>/records/`, the
-network weights and the test set of E14 to E17.12 in `data/E14/`, those of E18 to E18.4 in `data/E18/`. A check reads the
+network weights and the test set of E14 to E17.13 in `data/E14/`, those of E18 to E18.4 in `data/E18/`. A check reads the
 tables and records of its run:
 
 ```bash
 python experiments/E3.3/independent/e33_check.py --run results/E3.3/20261224_0328
 ```
 
-The checks of the runs on the trained network from E14.1 on, of E6.5 to E6.8 and
+The checks of the runs on the trained network from E14.1 on, of E6.5 to E6.9 and
 of E12.1 to E12.9 also read the 8-bit input codes of a run
 (`results/<id>/<run>/partial/*.npz`), which are in the release too: their own,
 or those of E17 for the runs on its arrays (E6.7, E6.8, E12.3 to E12.8, E14.5,
@@ -217,11 +220,12 @@ the `records/` and `partial/` of E18 and `data/E18/`. The checks of E12.9, E14.9
 and E17.12 read their own `records/` or `partial/`, the codes and records of E17, E17.2 and E17.6, and those of the runs that
 they extend: E12.9 those of E12.3 to E12.8, E14.9 `partial/` of E14.7, E14.10 those of E14.7, E14.8, E18 and E18.1, E17.9 those of E14.6, E16.4, E16.5, E17.3,
 E17.4 and E17.8. That of E17.11 reads the records of E17, E17.2, E17.6 and E18; those of E18.3 and E18.4 read their own
-`records/` and the codes and records of E18. The script of E17.9 joins its new arrays with the records of the earlier runs again when it is started with `--resume`. Codes
+`records/` and the codes and records of E18. The check of E6.9 reads its own `records/` and the codes and records of E17.2, E17.6 and E18,
+that of E17.13 its own `records/`, the records of E17, E17.2, E17.6, E17.9 and E18 and the codes of E17.2 and E17.6, that of E9.6 only tables. The script of E17.9 joins its new arrays with the records of the earlier runs again when it is started with `--resume`. Codes
 computed again can differ where an activation lies on a rounding limit, and the check then
 reports differences.
 
-E14.7 compiles one file, which E14.8, E14.9 and E14.10 use too, and E18 another one, which E14.10 and E18.1 to E18.4 use; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.8 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
+E14.7 compiles one file, which E14.8, E14.9 and E14.10 use too, and E18 another one, which E14.10, E17.13 and E18.1 to E18.4 use; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.9 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
 yosys and OpenSTA; E6.8: Icarus Verilog; E8.2: Icarus Verilog and yosys, called directly). With yosys 0.33 the E6 netlist
 `synth/E6/out/drift_checker_8_4_c1.v` is reproduced byte for byte. The liberty file
 `sky130_fd_sc_hd__tt_025C_1v80.lib` is **not** included here; take it from the

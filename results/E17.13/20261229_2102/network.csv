@@ -1,0 +1,11 @@
+network,part,tiles,group_windows_per_image,products_per_image
+resnet,layer1,16,860.16,
+resnet,layer2,7,675.84,
+resnet,layer3,18,655.36,
+resnet,layer4,20,655.4,
+resnet,network,61,2846.76,555422720
+vit,qkv,24,561.6,
+vit,proj,12,187.2,
+vit,fc1,24,748.8,
+vit,fc2,24,561.6,
+vit,network,84,2059.2,354503424

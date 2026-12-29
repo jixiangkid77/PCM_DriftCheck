@@ -1,0 +1,296 @@
+{
+  "config": {
+    "seed_base": 20261313,
+    "t": [
+      1.0,
+      100.0,
+      10000.0,
+      1000000.0
+    ],
+    "t_faults": [
+      100.0,
+      10000.0,
+      1000000.0
+    ],
+    "level_kept": 0.01,
+    "n_boot": 1000,
+    "level": 0.95,
+    "workers": 2
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E17.13",
+    "resume": null
+  },
+  "generated_jst": "2026-12-29 21:02:47 JST",
+  "runstamp": "20261229_2102",
+  "plan": {
+    "e17_13": {
+      "seed_base": 20261313,
+      "t": [
+        1.0,
+        100.0,
+        10000.0,
+        1000000.0
+      ],
+      "t_faults": [
+        100.0,
+        10000.0,
+        1000000.0
+      ],
+      "level_kept": 0.01,
+      "n_boot": 1000,
+      "level": 0.95,
+      "workers": 2
+    },
+    "runs": {
+      "E17": "20261224_2358",
+      "E17.2": "20261225_1413",
+      "E17.6": "20261225_1704",
+      "E17.9": "20261229_0121",
+      "E18": "20261228_0318"
+    },
+    "shares": {
+      "full": 0.005,
+      "half": 0.0025,
+      "quarter": 0.00125
+    },
+    "widths": [
+      [
+        "law",
+        "probe"
+      ],
+      [
+        "median",
+        "probe"
+      ],
+      [
+        "measured",
+        "probe"
+      ],
+      [
+        "t0",
+        "probe"
+      ],
+      [
+        "constant",
+        "zero"
+      ]
+    ],
+    "widths_faults": [
+      "law",
+      "median",
+      "measured",
+      "constant"
+    ],
+    "widths_shared": [
+      "law",
+      "median",
+      "capped"
+    ],
+    "faults": [
+      "data_line_open",
+      "data_line_half",
+      "data_pair_open",
+      "data_dead",
+      "data_short",
+      "data_device_stuck",
+      "data_group8_stuck",
+      "adc_7_0",
+      "adc_7_1",
+      "adc_6_0",
+      "adc_6_1",
+      "adc_5_0",
+      "adc_5_1",
+      "adc_4_0",
+      "adc_4_1",
+      "offset_1",
+      "offset_2",
+      "offset_4",
+      "offset_8",
+      "gain_5",
+      "gain_20",
+      "checksum_line_open",
+      "checksum_pair_open",
+      "checksum_device_stuck",
+      "ckadc_9_1",
+      "ckadc_8_1",
+      "ckadc_7_1",
+      "ckadc_6_1",
+      "word_line_open",
+      "word_line_break",
+      "dac_7_1",
+      "dac_7_0",
+      "two_lines_open",
+      "line_and_adc_5_1"
+    ],
+    "nine": [
+      "data_line_open",
+      "adc_7_0",
+      "adc_7_1",
+      "adc_6_0",
+      "adc_6_1",
+      "adc_5_0",
+      "adc_5_1",
+      "adc_4_0",
+      "adc_4_1"
+    ],
+    "cases": [
+      [
+        "across",
+        "adc_7_0"
+      ],
+      [
+        "across",
+        "adc_7_1"
+      ],
+      [
+        "across",
+        "adc_6_0"
+      ],
+      [
+        "across",
+        "adc_6_1"
+      ],
+      [
+        "across",
+        "adc_5_0"
+      ],
+      [
+        "across",
+        "adc_5_1"
+      ],
+      [
+        "across",
+        "adc_4_0"
+      ],
+      [
+        "across",
+        "adc_4_1"
+      ],
+      [
+        "across",
+        "offset_8"
+      ],
+      [
+        "across",
+        "gain_20"
+      ],
+      [
+        "across",
+        "data_dead"
+      ],
+      [
+        "tile",
+        "adc_7_0"
+      ],
+      [
+        "tile",
+        "adc_7_1"
+      ],
+      [
+        "tile",
+        "adc_6_0"
+      ],
+      [
+        "tile",
+        "adc_6_1"
+      ],
+      [
+        "tile",
+        "adc_5_0"
+      ],
+      [
+        "tile",
+        "adc_5_1"
+      ],
+      [
+        "tile",
+        "adc_4_0"
+      ],
+      [
+        "tile",
+        "adc_4_1"
+      ],
+      [
+        "tile",
+        "offset_8"
+      ],
+      [
+        "tile",
+        "gain_20"
+      ],
+      [
+        "tile",
+        "data_dead"
+      ],
+      [
+        "checksum",
+        "ckadc_9_1"
+      ],
+      [
+        "checksum",
+        "ckadc_8_1"
+      ],
+      [
+        "checksum",
+        "ckadc_7_1"
+      ],
+      [
+        "checksum",
+        "ckadc_6_1"
+      ]
+    ],
+    "verify": 8,
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E17.13/E17_13_quarter_share.py": "0d5a94e2476c46ccabc544d7c6258d2eb28ae4d8bb456dde271d17a90c05e11c",
+    "experiments/E17.13/E17_13_config.py": "7080682b9fcbd03f6e41e16af5181ed15209c53274697191e2ae7d1005b3fa44",
+    "experiments/E17.13/E17_13_protocol.md": "ead6815fca2b8acf6783f5696df17765e543d1517fa0541e8f45f75ba0a35488",
+    "experiments/E17.13/independent/e1713_check.py": "0fa17c2e13e5ebdac177bedc134d7a63e2453d24b31642e19d15361390a27472",
+    "experiments/E17.8/E17_8_shared_converter.py": "5e1f71a0f085479774a380fbfbd79e7d7a2c3a80210a9b9b4e0d3bacfedfd950",
+    "experiments/E17.8/E17_8_config.py": "54c07d497b9428f930acaa851aefc51a8cb70de5c9cf55e1e5a008fcf95f5759",
+    "experiments/E17.7/E17_7_tile_median.py": "8fcbc7ef2b3d28ded93d7ca428bb19a7efd3127f2878aac78029e283be0add30",
+    "experiments/E17.7/E17_7_config.py": "6dfd1ee35a0b002825ca2e045c77c36b2f1f060381f085fe8d03a4e6415c32eb",
+    "experiments/E17.3/E17_3_fault_before_renewal.py": "2279e5bf8bb55dbe52582bd1778ffa5b93744dc1a1a76fbb90aaa39915aa1db4",
+    "experiments/E17.3/E17_3_config.py": "2218e467c4a2f073455d8e7990ac178f98122ff7576abdfbfecf0a38c8238320",
+    "experiments/E17.2/E17_2_band_width.py": "79672d936cbb7c3fb147801a0451fdccd747e2bd8000397ffcaa18a9ae13e818",
+    "experiments/E17.2/E17_2_config.py": "2024b659c75db8a4476d1b2968c09a07187eedad6f3c81e59bd247db68f6d8ed",
+    "experiments/E18/E18_second_network.py": "7e3e579298f7d4126d7ccde45f669786346efeac5530a53e500d9cb0d30461b5",
+    "experiments/E18/E18_config.py": "c2e67c5a6838fc0b3040f5e1aa14d3452600769f49ed1e62ebebfcdfae5707b5",
+    "experiments/E14.4/E14_4_costly_faults.py": "7ed66c8d2ddf4d21b56f6bdb9ccd813a2644dc2467e49251fa12a47a5c9e8130",
+    "experiments/E14.4/E14_4_config.py": "f1b1d32f253bc4cb6ec19818a75c27bd042537cc66240cf828c0008179507776",
+    "experiments/E17/E17_running_network.py": "8adb87c8705433175440c12110a8f11fd002252b488c64eac22daa93586480c6",
+    "experiments/E17/E17_config.py": "3a17d6a0a092a4867553934808eb3f7ffd17dec91be845ffae89ead15a3ad373",
+    "experiments/E14.2/E14_2_faults.py": "7f6003af16334c57766446198de0429c8f38e3fcc1828cc38cedca77229ce9f1",
+    "experiments/E14.2/E14_2_config.py": "d57371cd6af998df5c4e6386defa4d09e4e14bafd783101e087939f05c18689a",
+    "experiments/E15.1/E15_1_group_spread.py": "cd585a9b378b73b33e440065c367265b3d8f34fde8ed28daa571fffc60fb19e5",
+    "experiments/E15.1/E15_1_config.py": "7f538bfd9d09282234334c578e7d1443188bac1dffe89a46234a5f79a24e7887",
+    "experiments/E15/E15_rule_design.py": "5d994f5460d47d50e5dfb28cc22526277a8e92d8b53b7a9478acbbeaf81277ad",
+    "experiments/E15/E15_config.py": "f7c6bbd7ded5a4301dde0193f721a10ca07687add834fec3a214b8f03a31c74e",
+    "experiments/E14.1/E14_1_probe_rules.py": "73b3ce07ec17ec555a879939459fa0b5d202a44565e9e60e2aac8793fac7dc21",
+    "experiments/E14.1/E14_1_config.py": "0026df75aa3997c415fab3381b670266e0bd8a5be191ea1cac04c6b4dc757d8b",
+    "experiments/E14/E14_workload.py": "12846f6ba18288cb3c95cc777515e0d04279b5f8e677b07dedca14999ad5cac8",
+    "experiments/E14/E14_config.py": "10a53290e03cbe39b2e17580e1dc315df0686d23028175d05ce7e9605b6f4ce1",
+    "src/pcm_drift/__init__.py": "ebf31db83a4293117786631e51a194a704d21008609cbe1472494e0c5942767a",
+    "src/pcm_drift/checksum.py": "d505ac9267645f2f1850a163e1474e793a83bb7f1dc5b6f29d49aafa1fe19e4a",
+    "src/pcm_drift/crossbar.py": "3c639efb6e3d8252deee422d39cba8b9eefd53016c4a2220151bac1e6eb04f0f",
+    "src/pcm_drift/drift_model.py": "ce1cc4c83daff579fa11c95284bd3a2d29644e18626d958f6fddc55283321922",
+    "src/pcm_drift/encodings.py": "227973abf5c43a243378cfb0fab6593f028c8dcc36454e93060fde4ead205be0",
+    "src/pcm_drift/faults.py": "09483f37f1aea5c6f771ce0f4ad41a0e9ec20fa4b4f0e7d1320829a9a85611dc",
+    "src/pcm_drift/io_utils.py": "3ab73b10a6b7fb577128c234a24558e41ecb3665862b8d6af3b2e1228307f315",
+    "src/pcm_drift/metrics.py": "abd107db91447fca0fc12cf9dc6b6ffe14c242fd4e2b12914b5153bf0b88e8f4",
+    "src/pcm_drift/model.py": "f21d039ad6f4043291ff04b262f1527dcdae3178fb0e50dbc071c90334950790",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936",
+    "src/pcm_drift/measured_model.py": "e4ba7874c28f683722ecce7b76b2721775090ec844d348153691dda485451f7e",
+    "results/E17/20261224_2358/config.json": "94ebcfc6ef954c54bb2f90bac0f67b20f39169493e3798d8cda78379ceb6fe6a",
+    "results/E17.2/20261225_1413/config.json": "9365751682c9ee2928d652a391a4fbb1c2ca0a4ca6ef37dfa38f6ec167279ebb",
+    "results/E17.6/20261225_1704/config.json": "82d00ca0f95243a3dca8059069a5fcb4523f744d5a29ca78fac96951c2e569ea",
+    "results/E17.9/20261229_0121/config.json": "1823b4ae8427ea177a8c22cfc36f59a63c91b87d8e5aa14ef2698bcd2ea56cb8",
+    "results/E18/20261228_0318/config.json": "1b89c1a6ac99d8ae7d987208161717fc58f0346987bc3ed69a0f0d96835786b3",
+    "results/E17.9/20261229_0121/shared/references.csv": "4b9bc654e1597b16e1bed8a138787c5f9000783f87eb2e089b5d9440377f5841",
+    "results/E17/20261224_2358/limits.csv": "aff421e7bb36b9b2b59919c22673984f18d2a9154fde41486574fa57b6eebfd6"
+  }
+}
