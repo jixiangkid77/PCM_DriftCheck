@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"costly caught within 1000 inferences, law_equal minus constant_equal",0.027267156862745057,0.018684895833333326,0.03538985906862746,0.002,0.008
+P2,"nine faults caught within 1000 inferences, law_equal minus constant_equal",0.05882352941176461,0.04717967047930278,0.06978826252723312,0.002,0.008
+P3,"verifications without a fault per group and 1000 inferences, quarter, largest over the ages, minus 0.1",-0.06421490293560606,-0.07337480024857955,-0.053938247218276524,0.002,0.008
+P4,"costly caught within 1000 inferences, quarter minus law",-0.043658088235294046,-0.05438495710784319,-0.03339077818627456,0.002,0.008

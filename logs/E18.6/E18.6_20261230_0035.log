@@ -1,0 +1,71 @@
+[2026-12-30 00:35:48 JST] INFO E18.6 run 20261230_0035 starting (smoke=False, 4 ages, 7 policies, 8 chips)
+[2026-12-30 00:35:56 JST] INFO network ready: 84 development tiles, 84 tiles (8 s)
+[2026-12-30 00:36:03 JST] INFO job dev_8 done (1 s); 10 of 84, 15 s since the start
+[2026-12-30 00:36:11 JST] INFO job dev_19 done (2 s); 20 of 84, 23 s since the start
+[2026-12-30 00:36:17 JST] INFO job dev_29 done (1 s); 30 of 84, 29 s since the start
+[2026-12-30 00:36:24 JST] INFO job dev_38 done (2 s); 40 of 84, 37 s since the start
+[2026-12-30 00:36:32 JST] INFO job dev_49 done (1 s); 50 of 84, 44 s since the start
+[2026-12-30 00:36:39 JST] INFO job dev_60 done (1 s); 60 of 84, 52 s since the start
+[2026-12-30 00:36:46 JST] INFO job dev_69 done (1 s); 70 of 84, 58 s since the start
+[2026-12-30 00:36:52 JST] INFO job dev_78 done (1 s); 80 of 84, 65 s since the start
+[2026-12-30 00:36:55 JST] INFO job dev_82 done (1 s); 84 of 84, 67 s since the start
+[2026-12-30 00:36:55 JST] INFO R0: windows of the development arrays against E18, largest difference 0.0e+00
+[2026-12-30 00:39:10 JST] INFO job tile_9 done (25 s); 10 of 84, 202 s since the start
+[2026-12-30 00:41:20 JST] INFO job tile_19 done (29 s); 20 of 84, 333 s since the start
+[2026-12-30 00:43:10 JST] INFO job tile_29 done (21 s); 30 of 84, 443 s since the start
+[2026-12-30 00:45:06 JST] INFO job tile_39 done (24 s); 40 of 84, 559 s since the start
+[2026-12-30 00:46:57 JST] INFO job tile_49 done (19 s); 50 of 84, 669 s since the start
+[2026-12-30 00:48:44 JST] INFO job tile_59 done (23 s); 60 of 84, 776 s since the start
+[2026-12-30 00:50:26 JST] INFO job tile_69 done (18 s); 70 of 84, 879 s since the start
+[2026-12-30 00:52:20 JST] INFO job tile_79 done (24 s); 80 of 84, 993 s since the start
+[2026-12-30 00:53:03 JST] INFO job tile_83 done (18 s); 84 of 84, 1035 s since the start
+[2026-12-30 00:53:03 JST] INFO R0: windows against E18, largest difference: healthy 0.0e+00, with a fault 0.0e+00
+[2026-12-30 00:53:16 JST] INFO R2: the first tile computed again, every record equal: True
+[2026-12-30 00:53:47 JST] INFO policy constant, t_rel 1e+04, fault costly, within 1000, caught 0.7742, lo 0.7471, hi 0.803
+[2026-12-30 00:53:47 JST] INFO policy constant, t_rel 1e+04, fault nine, within 1000, caught 0.3644, lo 0.3487, hi 0.3816
+[2026-12-30 00:53:47 JST] INFO policy law, t_rel 1e+04, fault costly, within 1000, caught 0.9827, lo 0.9775, hi 0.9877
+[2026-12-30 00:53:47 JST] INFO policy law, t_rel 1e+04, fault nine, within 1000, caught 0.5728, lo 0.557, hi 0.5903
+[2026-12-30 00:53:47 JST] INFO policy quarter, t_rel 1e+04, fault costly, within 1000, caught 0.939, lo 0.9259, hi 0.9516
+[2026-12-30 00:53:47 JST] INFO policy quarter, t_rel 1e+04, fault nine, within 1000, caught 0.4762, lo 0.4612, hi 0.4933
+[2026-12-30 00:53:47 JST] INFO policy median_quarter, t_rel 1e+04, fault costly, within 1000, caught 0.926, lo 0.9107, hi 0.941
+[2026-12-30 00:53:47 JST] INFO policy median_quarter, t_rel 1e+04, fault nine, within 1000, caught 0.4639, lo 0.4483, hi 0.4826
+[2026-12-30 00:53:47 JST] INFO policy band_quarter, t_rel 1e+04, fault costly, within 1000, caught 0.9439, lo 0.9314, hi 0.9563
+[2026-12-30 00:53:47 JST] INFO policy band_quarter, t_rel 1e+04, fault nine, within 1000, caught 0.4839, lo 0.4682, hi 0.5014
+[2026-12-30 00:53:47 JST] INFO policy constant_equal, t_rel 1e+04, fault costly, within 1000, caught 0.9612, lo 0.952, hi 0.9706
+[2026-12-30 00:53:47 JST] INFO policy constant_equal, t_rel 1e+04, fault nine, within 1000, caught 0.5416, lo 0.5272, hi 0.5583
+[2026-12-30 00:53:47 JST] INFO policy law_equal, t_rel 1e+04, fault costly, within 1000, caught 0.9885, lo 0.9841, hi 0.9925
+[2026-12-30 00:53:47 JST] INFO policy law_equal, t_rel 1e+04, fault nine, within 1000, caught 0.6004, lo 0.5848, hi 0.6173
+[2026-12-30 00:53:47 JST] INFO policy constant, t_rel 1, verifications 0.06126, lo 0.04633, hi 0.07718, failed 0.00125, failed_lo 0.0007694, failed_hi 0.001857
+[2026-12-30 00:53:47 JST] INFO policy law, t_rel 1, verifications 0.0628, lo 0.0468, hi 0.08037, failed 0.001332, failed_lo 0.0008064, failed_hi 0.001946
+[2026-12-30 00:53:47 JST] INFO policy quarter, t_rel 1, verifications 0.01446, lo 0.01007, hi 0.0195, failed 0.0005105, failed_lo 0.0002514, failed_hi 0.0008286
+[2026-12-30 00:53:47 JST] INFO policy median_quarter, t_rel 1, verifications 0.01446, lo 0.01007, hi 0.0195, failed 0.0005105, failed_lo 0.0002514, failed_hi 0.0008286
+[2026-12-30 00:53:47 JST] INFO policy band_quarter, t_rel 1, verifications 0.01711, lo 0.01202, hi 0.02256, failed 0.002959, failed_lo 0.001701, failed_hi 0.004557
+[2026-12-30 00:53:47 JST] INFO policy constant_equal, t_rel 1, verifications 0.09996, lo 0.0782, hi 0.1231, failed 0.00142, failed_lo 0.0008358, failed_hi 0.002168
+[2026-12-30 00:53:47 JST] INFO policy law_equal, t_rel 1, verifications 0.09998, lo 0.07688, hi 0.1245, failed 0.001554, failed_lo 0.0009248, failed_hi 0.002294
+[2026-12-30 00:53:47 JST] INFO policy constant, t_rel 100, verifications 0.01058, lo 0.006436, hi 0.01554, failed 0.0001998, failed_lo 5.16e-05, failed_hi 0.0003773
+[2026-12-30 00:53:47 JST] INFO policy law, t_rel 100, verifications 0.06796, lo 0.05073, hi 0.08718, failed 0.0009248, failed_lo 0.0004733, failed_hi 0.001458
+[2026-12-30 00:53:47 JST] INFO policy quarter, t_rel 100, verifications 0.01739, lo 0.01166, hi 0.02406, failed 0.0003255, failed_lo 0.0001404, failed_hi 0.0005697
+[2026-12-30 00:53:47 JST] INFO policy median_quarter, t_rel 100, verifications 0.01334, lo 0.008752, hi 0.01875, failed 0.0002219, failed_lo 5.919e-05, failed_hi 0.0004143
+[2026-12-30 00:53:47 JST] INFO policy band_quarter, t_rel 100, verifications 0.01968, lo 0.01369, hi 0.02663, failed 0.002427, failed_lo 0.001502, failed_hi 0.003485
+[2026-12-30 00:53:47 JST] INFO policy constant_equal, t_rel 100, verifications 0.1, lo 0.07592, hi 0.1259, failed 0.001028, failed_lo 0.0005549, failed_hi 0.001598
+[2026-12-30 00:53:47 JST] INFO policy law_equal, t_rel 100, verifications 0.09998, lo 0.07691, hi 0.1259, failed 0.001184, failed_lo 0.0005845, failed_hi 0.001887
+[2026-12-30 00:53:47 JST] INFO policy constant, t_rel 1e+04, verifications 0.01003, lo 0.004461, hi 0.01721, failed 0.0002367, failed_lo 7.398e-05, failed_hi 0.0004145
+[2026-12-30 00:53:47 JST] INFO policy law, t_rel 1e+04, verifications 0.0826, lo 0.06359, hi 0.1027, failed 0.000984, failed_lo 0.0005697, failed_hi 0.001406
+[2026-12-30 00:53:47 JST] INFO policy quarter, t_rel 1e+04, verifications 0.02014, lo 0.01423, hi 0.02716, failed 0.0003921, failed_lo 0.0001554, failed_hi 0.0006732
+[2026-12-30 00:53:47 JST] INFO policy median_quarter, t_rel 1e+04, verifications 0.01688, lo 0.01169, hi 0.02313, failed 0.0003699, failed_lo 0.0001184, failed_hi 0.0006658
+[2026-12-30 00:53:47 JST] INFO policy band_quarter, t_rel 1e+04, verifications 0.0239, lo 0.01713, hi 0.03129, failed 0.003662, failed_lo 0.002359, failed_hi 0.005038
+[2026-12-30 00:53:47 JST] INFO policy constant_equal, t_rel 1e+04, verifications 0.1, lo 0.07318, hi 0.13, failed 0.001228, failed_lo 0.0007248, failed_hi 0.001805
+[2026-12-30 00:53:47 JST] INFO policy law_equal, t_rel 1e+04, verifications 0.09999, lo 0.07889, hi 0.1221, failed 0.001487, failed_lo 0.0007988, failed_hi 0.002294
+[2026-12-30 00:53:47 JST] INFO policy constant, t_rel 1e+06, verifications 0.01656, lo 0.009673, hi 0.02466, failed 9.618e-05, failed_lo 0, failed_hi 0.0002219
+[2026-12-30 00:53:47 JST] INFO policy law, t_rel 1e+06, verifications 0.1384, lo 0.1147, hi 0.1624, failed 0.001443, failed_lo 0.0007546, failed_hi 0.002301
+[2026-12-30 00:53:47 JST] INFO policy quarter, t_rel 1e+06, verifications 0.03579, lo 0.02663, hi 0.04606, failed 0.0006288, failed_lo 0.0002514, failed_hi 0.001073
+[2026-12-30 00:53:47 JST] INFO policy median_quarter, t_rel 1e+06, verifications 0.03405, lo 0.02469, hi 0.04607, failed 0.0006214, failed_lo 0.0002809, failed_hi 0.001043
+[2026-12-30 00:53:47 JST] INFO policy band_quarter, t_rel 1e+06, verifications 0.04296, lo 0.03132, hi 0.05628, failed 0.006651, failed_lo 0.003736, failed_hi 0.01003
+[2026-12-30 00:53:47 JST] INFO policy constant_equal, t_rel 1e+06, verifications 0.09997, lo 0.07002, hi 0.1371, failed 0.001065, failed_lo 0.0004513, failed_hi 0.001784
+[2026-12-30 00:53:47 JST] INFO policy law_equal, t_rel 1e+06, verifications 0.1, lo 0.08327, hi 0.119, failed 0.001339, failed_lo 0.0006287, failed_hi 0.002242
+[2026-12-30 00:53:47 JST] INFO id P1, claim costly caught within 1000 inferences, law_equal minus constant_equal, estimate 0.02727, lo 0.01868, hi 0.03539, p_at_most 0.002, p_holm 0.008
+[2026-12-30 00:53:47 JST] INFO id P2, claim nine faults caught within 1000 inferences, law_equal minus constant_equal, estimate 0.05882, lo 0.04718, hi 0.06979, p_at_most 0.002, p_holm 0.008
+[2026-12-30 00:53:47 JST] INFO id P3, claim verifications without a fault per group and 1000 inferences, quarter, largest over the ages, minus 0.1, estimate -0.06421, lo -0.07337, hi -0.05394, p_at_most 0.002, p_holm 0.008
+[2026-12-30 00:53:47 JST] INFO id P4, claim costly caught within 1000 inferences, quarter minus law, estimate -0.04366, lo -0.05438, hi -0.03339, p_at_most 0.002, p_holm 0.008
+[2026-12-30 00:53:54 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-30 00:53:54 JST] INFO E18.6 run 20261230_0035 finished (1087 s)

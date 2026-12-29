@@ -27,4 +27,41 @@ Plan: `experiments/E18.6/E18_6_config.py`; code: `experiments/E18.6/E18_6_time_t
 - Smoke run (every tenth tile, two chips, t0 and 10^4 t0): R0 and R2 hold. `costly` within 1000 inferences at 10^4 t0: 0.74 (`constant`), 0.94 (`law`), 0.92 (`quarter`). An open checksum line is reported in most arrays within 1000 inferences but confirmed in about half of them, since the current that is missing has either sign and is small in many inferences.
 
 ## Record
-- Pending.
+- Formal run `20261230_0035` (frozen at commit 43b9133), 1087 s. Outputs in `results/E18.6/20261230_0035/`, log `logs/E18.6/E18.6_20261230_0035.log`. The smoke run of the code and its check passed.
+- R0: no window differs from E18, neither of the development arrays nor of the healthy groups nor with a fault. R2 PASS. R4 PASS. R3 (`e186_check.py`): PASS.
+
+| P (Holm over the four) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 `costly` found within 1000 inferences, 10^4 t0, `law_equal` minus `constant_equal` | +0.027 | 0.019 to 0.035 | 0.008 |
+| P2 `nine`, the same | +0.059 | 0.047 to 0.070 | 0.008 |
+| P3 verifications without a fault per group and 1000 inferences, `quarter`, largest age, minus 0.1 | -0.064 | -0.073 to -0.054 | 0.008 |
+| P4 `costly` within 1000 inferences, 10^4 t0, `quarter` minus `law` | -0.044 | -0.054 to -0.033 | 0.008 |
+
+| 10^4 t0 | `constant` | `law` | `quarter` | `median_quarter` | `band_quarter` |
+|---|---|---|---|---|---|
+| `costly` found within 100; 1000; 7000 inferences | 0.41; 0.77; 0.89 | 0.73; 0.98; 1.00 | 0.61; 0.94; 0.99 | 0.60; 0.93; 0.98 | 0.65; 0.94; 0.99 |
+| `nine` within 1000 | 0.36 | 0.57 | 0.48 | 0.46 | 0.48 |
+| data line open within 1000 | 0.00 | 0.04 | 0.01 | 0.00 | 0.01 |
+| checksum line open within 1000 | 0.29 | 0.41 | 0.37 | 0.36 | 0.69 |
+| bit 7 inverted for 1; 10; 100 inferences, caught | 0.00; 0.06; 1.00 | 0.00; 0.35; 1.00 | 0.00; 0.16; 1.00 | 0.00; 0.15; 1.00 | 0.33; 0.68; 1.00 |
+
+| median inferences until found, 10^4 t0 | `constant` | `law` | `quarter` |
+|---|---|---|---|
+| bit 7 at 0 | 69 (63 to 74) | 31 (28 to 32) | 42 (39 to 45) |
+| bit 7 at 1 | 65 (59 to 73) | 30 (28 to 32) | 39 (36 to 43) |
+| bit 6 at 0 | 653 (430 to 809) | 94 (83 to 105) | 153 (133 to 192) |
+| bit 6 at 1 | 858 (569 to 1495) | 98 (89 to 116) | 166 (144 to 207) |
+
+| verifications without a fault per group and 1000 inferences | t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|---|
+| `constant` | 0.061 | 0.011 | 0.010 (0.004 to 0.017) | 0.017 (0.010 to 0.025) |
+| `law` | 0.063 | 0.068 | 0.083 (0.064 to 0.103) | 0.138 (0.115 to 0.162) |
+| `quarter` | 0.014 | 0.017 | 0.020 (0.014 to 0.027) | 0.036 (0.027 to 0.046) |
+| `median_quarter` | 0.014 | 0.013 | 0.017 (0.012 to 0.023) | 0.034 (0.025 to 0.046) |
+| `band_quarter` | 0.017 | 0.020 | 0.024 (0.017 to 0.031) | 0.043 (0.031 to 0.056) |
+
+- `quarter` finds the stuck bits that cost accuracy in 0.94 of the arrays within 1000 inferences, with one verification without a fault in 28 000 inferences of a group or fewer. One report is enough in nearly every case: 1.02 to 1.04 verifications up to the catch for the stuck bits 7 and 6.
+- With the same nominal limits the constant tolerance causes fewer verifications than the band from 10^2 t0 on, because its width is too large for the residual in this network (E18.2), and it finds less. At equal shares of reported healthy windows the band is ahead, by less than in the ResNet-18 (E12.9: +0.25).
+- An open data line is hardly found. None of the 225 faults that cost more than one point in this network is one (E14.10).
+- An open checksum line is confirmed in 0.37 of the arrays within 1000 inferences with `quarter`. It does not change the outputs of the network.
+- Limits of this experiment: test reads as in E12.9 (`tests`) are not among the policies.

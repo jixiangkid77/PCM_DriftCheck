@@ -1,0 +1,27 @@
+A plan: numbers, policies, shares, faults, errors, runs, plan of E18                                                          19 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               224 values, 0 differ PASS
+A records: tiles, shapes                                                                                                     504 values, 0 differ PASS
+B development arrays rebuilt: window statistics, errors of a verification                                                3978240 values, 0 differ [largest relative difference 6e-08] PASS
+B tolerances.csv: kinds of matrix                                                                                              4 values, 0 differ PASS
+B tolerances.csv: every limit, factor and tolerance                                                                           84 values, largest difference 2.3e-07, 0 differ PASS
+C arrays rebuilt, reports                                                                                                   3808 values, 0 differ [68 arrays and ages, 0 differ, up to one in a thousand allowed (a sum at an edge)] PASS
+C arrays rebuilt, failed                                                                                                    3808 values, 0 differ [68 arrays and ages, 0 differ, up to one in a thousand allowed (a sum at an edge)] PASS
+C arrays rebuilt, burst                                                                                                    53312 values, 0 differ [68 arrays and ages, 0 differ, up to one in a thousand allowed (a sum at an edge)] PASS
+C arrays rebuilt, first                                                                                                     5236 values, 0 differ [68 arrays and ages, 0 differ, up to one in a thousand allowed (a sum at an edge)] PASS
+C arrays rebuilt, caught                                                                                                    5236 values, 0 differ [68 arrays and ages, 0 differ, up to one in a thousand allowed (a sum at an edge)] PASS
+C arrays rebuilt, verified                                                                                                  5236 values, 0 differ [68 arrays and ages, 0 differ, up to one in a thousand allowed (a sum at an edge)] PASS
+C found.csv: every row once                                                                                                 1092 values, 0 differ PASS
+C found.csv with its intervals                                                                                              3276 values, largest difference 0.0e+00, 0 differ PASS
+C cost.csv: every row once                                                                                                    28 values, 0 differ PASS
+C cost.csv with its intervals                                                                                                 84 values, largest difference 2.8e-17, 0 differ PASS
+D cost.csv: verifications that fail without a fault                                                                           84 values, largest difference 1.7e-18, 0 differ PASS
+C bursts.csv: every row once                                                                                                 392 values, 0 differ PASS
+C bursts.csv with its intervals                                                                                             1176 values, largest difference 0.0e+00, 0 differ PASS
+D times.csv: every row once                                                                                                  308 values, 0 differ PASS
+D times.csv: quantiles with their intervals                                                                                 1848 values, 0 differ PASS
+D times.csv: verifications up to the catch                                                                                   308 values, largest difference 0.0e+00, 0 differ PASS
+C primary.csv: every claim once, in order                                                                                      4 values, 0 differ PASS
+C primary.csv: estimates and intervals                                                                                        12 values, largest difference 1.4e-17, 0 differ PASS
+C primary.csv: p values, Holm                                                                                                  8 values, largest difference 0.0e+00, 0 differ PASS
+(147 s)
+OVERALL PASS
