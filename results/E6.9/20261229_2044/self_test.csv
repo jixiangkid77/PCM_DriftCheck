@@ -1,0 +1,17 @@
+network,part,silent,reported,groups,passed
+resnet,layer1,0.85,1.15,2304,2304
+resnet,layer1,0.95,1.05,2304,2304
+resnet,layer2,0.85,1.15,2016,2016
+resnet,layer2,0.95,1.05,2016,2016
+resnet,layer3,0.85,1.15,5184,5184
+resnet,layer3,0.95,1.05,5184,5184
+resnet,layer4,0.85,1.15,5760,5760
+resnet,layer4,0.95,1.05,5760,5760
+vit,qkv,0.85,1.15,6144,6144
+vit,qkv,0.95,1.05,6144,6144
+vit,proj,0.85,1.15,3072,3072
+vit,proj,0.95,1.05,3072,3072
+vit,fc1,0.85,1.15,6144,6144
+vit,fc1,0.95,1.05,6144,6144
+vit,fc2,0.85,1.15,6144,6144
+vit,fc2,0.95,1.05,6144,6144

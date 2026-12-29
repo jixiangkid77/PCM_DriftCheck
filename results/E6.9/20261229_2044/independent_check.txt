@@ -1,0 +1,22 @@
+A hashed inputs of config.json equal the files or a version of them in the history                          47 values, 0 differ  ok
+A limits.csv                                                                                                64 values, 0 differ  ok
+B three arrays of each network: windows of the integer model                                             80000 values, 0 differ  ok
+B three arrays of each network: windows of the float rule                                                80000 values, 0 differ  ok
+B three arrays of each network: groups in the self-tests                                                   352 values, 0 differ  ok
+B three arrays of each network: coefficients and ranges                                                    288 values, 0 differ  ok
+C RTL against the scalar model on random codes, signs, coefficients and limits (8512 past a limit)        9600 values, 0 differ  ok
+C RTL report of the run: no mismatch                                                                     38400 values, 0 differ  ok
+C resnet_layer1: vectors of the array                                                                    18241 values, 0 differ  ok
+C resnet_layer1: every register fault simulated again                                                     1023 values, 0 differ  ok
+C resnet_layer1: reports without a register fault                                                           48 values, 0 differ  ok
+C vit_fc2: vectors of the array                                                                          15033 values, 0 differ  ok
+C vit_fc2: every register fault simulated again                                                           1023 values, 0 differ  ok
+C vit_fc2: reports without a register fault                                                                 48 values, 0 differ  ok
+C area.json against the reports, and the netlists of the synthesis repeated                                 25 values, 0 differ  ok
+D windows.csv: shares, differences, intervals                                                             1408 values, 0 differ  ok
+D self_test.csv                                                                                             32 values, 0 differ  ok
+D codes.csv                                                                                              63492 values, 0 differ  ok
+D G2 as in the log                                                                                           1 values, 0 differ  ok
+D registers.csv                                                                                           2464 values, 0 differ  ok
+D missed.csv                                                                                                46 values, 0 differ  ok
+R3 independent check: PASS (408 s)

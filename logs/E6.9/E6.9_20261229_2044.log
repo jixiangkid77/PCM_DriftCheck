@@ -1,0 +1,136 @@
+[2026-12-29 20:44:15 JST] INFO E6.9 run 20261229_2044 starting (smoke=False, 9 and 8 chips, 4 ages)
+[2026-12-29 20:45:00 JST] INFO limits: resnet layer1 1082 13680; resnet layer2 716 8162; resnet layer3 454 4728; resnet layer4 333 4655; vit qkv 548 5541; vit proj 887 10967; vit fc1 605 5844; vit fc2 648 8304
+[2026-12-29 20:45:00 JST] INFO limits past the registers of E6.7: ['resnet layer1']; past those here: []
+[2026-12-29 20:45:39 JST] INFO job resnet_8 done (5 s); 10 of 145, 84 s since the start
+[2026-12-29 20:46:01 JST] INFO job resnet_19 done (5 s); 20 of 145, 106 s since the start
+[2026-12-29 20:46:25 JST] INFO job resnet_29 done (5 s); 30 of 145, 130 s since the start
+[2026-12-29 20:46:48 JST] INFO job resnet_39 done (4 s); 40 of 145, 153 s since the start
+[2026-12-29 20:47:11 JST] INFO job resnet_49 done (5 s); 50 of 145, 176 s since the start
+[2026-12-29 20:47:34 JST] INFO job resnet_59 done (5 s); 60 of 145, 199 s since the start
+[2026-12-29 20:47:50 JST] INFO job vit_7 done (3 s); 70 of 145, 215 s since the start
+[2026-12-29 20:48:06 JST] INFO job vit_18 done (3 s); 80 of 145, 231 s since the start
+[2026-12-29 20:48:22 JST] INFO job vit_28 done (3 s); 90 of 145, 247 s since the start
+[2026-12-29 20:48:37 JST] INFO job vit_38 done (3 s); 100 of 145, 263 s since the start
+[2026-12-29 20:48:53 JST] INFO job vit_48 done (3 s); 110 of 145, 278 s since the start
+[2026-12-29 20:49:09 JST] INFO job vit_58 done (3 s); 120 of 145, 294 s since the start
+[2026-12-29 20:49:25 JST] INFO job vit_68 done (3 s); 130 of 145, 310 s since the start
+[2026-12-29 20:49:41 JST] INFO job vit_78 done (3 s); 140 of 145, 326 s since the start
+[2026-12-29 20:49:50 JST] INFO job vit_83 done (3 s); 145 of 145, 335 s since the start
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, window sums, no fault: windows reported 0.00243, float rule 0.00240 (difference +0.00003, -0.00001 to +0.00007)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, window sums, data_line_open: windows reported 0.44458, float rule 0.44301 (difference +0.00157, +0.00038 to +0.00273)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, window sums, adc_7_1: windows reported 0.95907, float rule 0.95944 (difference -0.00038, -0.00091 to +0.00006)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, window sums, adc_6_1: windows reported 0.74716, float rule 0.74792 (difference -0.00076, -0.00225 to +0.00065)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, window sums, adc_5_1: windows reported 0.23911, float rule 0.23844 (difference +0.00068, -0.00097 to +0.00236)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, window sums, flip_7: windows reported 0.00535, float rule 0.00545 (difference -0.00010, -0.00049 to +0.00022)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, with one inference, no fault: windows reported 0.00265, float rule 0.00264 (difference +0.00000, -0.00005 to +0.00005)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, with one inference, data_line_open: windows reported 0.44509, float rule 0.44357 (difference +0.00151, +0.00032 to +0.00268)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, with one inference, adc_7_1: windows reported 0.96347, float rule 0.96386 (difference -0.00039, -0.00093 to +0.00004)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, with one inference, adc_6_1: windows reported 0.74799, float rule 0.74881 (difference -0.00082, -0.00230 to +0.00059)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, with one inference, adc_5_1: windows reported 0.23928, float rule 0.23868 (difference +0.00060, -0.00108 to +0.00231)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1, with one inference, flip_7: windows reported 0.07554, float rule 0.08129 (difference -0.00575, -0.00867 to -0.00327)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, window sums, no fault: windows reported 0.00352, float rule 0.00347 (difference +0.00005, +0.00002 to +0.00009)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, window sums, data_line_open: windows reported 0.40462, float rule 0.40371 (difference +0.00091, -0.00079 to +0.00246)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, window sums, adc_7_1: windows reported 0.97593, float rule 0.97607 (difference -0.00014, -0.00038 to +0.00006)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, window sums, adc_6_1: windows reported 0.84266, float rule 0.84149 (difference +0.00116, +0.00018 to +0.00222)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, window sums, adc_5_1: windows reported 0.34910, float rule 0.34709 (difference +0.00201, +0.00045 to +0.00337)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, window sums, flip_7: windows reported 0.00637, float rule 0.00632 (difference +0.00004, -0.00024 to +0.00033)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, with one inference, no fault: windows reported 0.00383, float rule 0.00380 (difference +0.00003, -0.00002 to +0.00008)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, with one inference, data_line_open: windows reported 0.40481, float rule 0.40402 (difference +0.00079, -0.00086 to +0.00233)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, with one inference, adc_7_1: windows reported 0.98162, float rule 0.98192 (difference -0.00029, -0.00064 to -0.00000)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, with one inference, adc_6_1: windows reported 0.84389, float rule 0.84279 (difference +0.00110, +0.00014 to +0.00214)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, with one inference, adc_5_1: windows reported 0.34921, float rule 0.34722 (difference +0.00199, +0.00042 to +0.00335)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 100, with one inference, flip_7: windows reported 0.21282, float rule 0.22081 (difference -0.00799, -0.01183 to -0.00469)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, window sums, no fault: windows reported 0.00436, float rule 0.00428 (difference +0.00008, +0.00001 to +0.00014)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, window sums, data_line_open: windows reported 0.27131, float rule 0.27175 (difference -0.00044, -0.00207 to +0.00107)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, window sums, adc_7_1: windows reported 0.97705, float rule 0.97701 (difference +0.00004, -0.00010 to +0.00023)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, window sums, adc_6_1: windows reported 0.87868, float rule 0.87719 (difference +0.00149, +0.00020 to +0.00293)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, window sums, adc_5_1: windows reported 0.41624, float rule 0.41689 (difference -0.00064, -0.00288 to +0.00125)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, window sums, flip_7: windows reported 0.01266, float rule 0.01309 (difference -0.00043, -0.00086 to -0.00004)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, with one inference, no fault: windows reported 0.00525, float rule 0.00523 (difference +0.00002, -0.00005 to +0.00010)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, with one inference, data_line_open: windows reported 0.27149, float rule 0.27191 (difference -0.00041, -0.00206 to +0.00112)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, with one inference, adc_7_1: windows reported 0.98221, float rule 0.98221 (difference +0.00001, -0.00016 to +0.00019)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, with one inference, adc_6_1: windows reported 0.87963, float rule 0.87821 (difference +0.00142, +0.00013 to +0.00285)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, with one inference, adc_5_1: windows reported 0.41635, float rule 0.41699 (difference -0.00063, -0.00288 to +0.00127)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 10000, with one inference, flip_7: windows reported 0.26945, float rule 0.27875 (difference -0.00930, -0.01294 to -0.00585)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, window sums, no fault: windows reported 0.00554, float rule 0.00552 (difference +0.00002, -0.00005 to +0.00009)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, window sums, data_line_open: windows reported 0.17024, float rule 0.17019 (difference +0.00005, -0.00120 to +0.00120)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, window sums, adc_7_1: windows reported 0.97865, float rule 0.97855 (difference +0.00010, -0.00005 to +0.00029)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, window sums, adc_6_1: windows reported 0.88271, float rule 0.88119 (difference +0.00151, +0.00022 to +0.00316)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, window sums, adc_5_1: windows reported 0.44299, float rule 0.44366 (difference -0.00068, -0.00206 to +0.00055)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, window sums, flip_7: windows reported 0.02739, float rule 0.02711 (difference +0.00029, -0.00027 to +0.00092)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, with one inference, no fault: windows reported 0.00632, float rule 0.00639 (difference -0.00007, -0.00019 to +0.00004)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, with one inference, data_line_open: windows reported 0.17036, float rule 0.17033 (difference +0.00003, -0.00120 to +0.00119)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, with one inference, adc_7_1: windows reported 0.98376, float rule 0.98377 (difference -0.00001, -0.00017 to +0.00017)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, with one inference, adc_6_1: windows reported 0.88363, float rule 0.88217 (difference +0.00146, +0.00015 to +0.00312)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, with one inference, adc_5_1: windows reported 0.44309, float rule 0.44378 (difference -0.00069, -0.00208 to +0.00054)
+[2026-12-29 20:49:51 JST] INFO B resnet, t/t0 1e+06, with one inference, flip_7: windows reported 0.29011, float rule 0.29775 (difference -0.00764, -0.01108 to -0.00457)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 1, window sums, no fault: windows reported 0.00150, float rule 0.00145 (difference +0.00005, -0.00000 to +0.00011)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 1, window sums, data_line_open: windows reported 0.00287, float rule 0.00276 (difference +0.00011, -0.00004 to +0.00031)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 1, window sums, adc_7_1: windows reported 0.83629, float rule 0.83522 (difference +0.00107, -0.00032 to +0.00262)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 1, window sums, adc_6_1: windows reported 0.18749, float rule 0.18669 (difference +0.00080, -0.00038 to +0.00191)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 1, window sums, adc_5_1: windows reported 0.01648, float rule 0.01606 (difference +0.00041, +0.00015 to +0.00070)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 100, window sums, no fault: windows reported 0.00177, float rule 0.00174 (difference +0.00003, -0.00001 to +0.00008)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 100, window sums, data_line_open: windows reported 0.00235, float rule 0.00235 (difference +0.00000, -0.00012 to +0.00012)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 100, window sums, adc_7_1: windows reported 0.94280, float rule 0.94266 (difference +0.00014, -0.00054 to +0.00080)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 100, window sums, adc_6_1: windows reported 0.37839, float rule 0.37873 (difference -0.00034, -0.00179 to +0.00103)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 100, window sums, adc_5_1: windows reported 0.03476, float rule 0.03441 (difference +0.00034, +0.00006 to +0.00063)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 10000, window sums, no fault: windows reported 0.00201, float rule 0.00201 (difference +0.00000, -0.00004 to +0.00005)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 10000, window sums, data_line_open: windows reported 0.00301, float rule 0.00274 (difference +0.00027, +0.00002 to +0.00062)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 10000, window sums, adc_7_1: windows reported 0.96395, float rule 0.96320 (difference +0.00075, +0.00036 to +0.00114)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 10000, window sums, adc_6_1: windows reported 0.50788, float rule 0.50551 (difference +0.00237, +0.00090 to +0.00378)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 10000, window sums, adc_5_1: windows reported 0.06080, float rule 0.06054 (difference +0.00026, -0.00031 to +0.00084)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 1e+06, window sums, no fault: windows reported 0.00362, float rule 0.00358 (difference +0.00004, -0.00002 to +0.00009)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 1e+06, window sums, data_line_open: windows reported 0.00275, float rule 0.00255 (difference +0.00020, -0.00000 to +0.00042)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 1e+06, window sums, adc_7_1: windows reported 0.96474, float rule 0.96474 (difference -0.00000, -0.00035 to +0.00040)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 1e+06, window sums, adc_6_1: windows reported 0.57420, float rule 0.57324 (difference +0.00097, -0.00064 to +0.00250)
+[2026-12-29 20:49:51 JST] INFO B vit, t/t0 1e+06, window sums, adc_5_1: windows reported 0.08324, float rule 0.08336 (difference -0.00012, -0.00106 to +0.00069)
+[2026-12-29 20:49:51 JST] INFO B: ranges {'resnet': {'width_min': 5.61997704439954, 'width_max': 37.23712140646693, 'a_max': 182, 'b_abs_max': 348, 'amp_min': 0, 'amp_max': 61, 'probe_mean': 89, 'r_abs_max': 1164}, 'vit': {'width_min': 7.702613021851301, 'width_max': 63.322354032607784, 'a_max': 133, 'b_abs_max': 778, 'amp_min': -20, 'amp_max': 30, 'probe_mean': 41, 'r_abs_max': 696}}; every code and limit fits its width: True
+[2026-12-29 20:49:51 JST] INFO self-test at 0.85 and 1.15 of the limits, resnet layer1: passed by 2304 of 2304 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.95 and 1.05 of the limits, resnet layer1: passed by 2304 of 2304 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.85 and 1.15 of the limits, resnet layer2: passed by 2016 of 2016 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.95 and 1.05 of the limits, resnet layer2: passed by 2016 of 2016 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.85 and 1.15 of the limits, resnet layer3: passed by 5184 of 5184 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.95 and 1.05 of the limits, resnet layer3: passed by 5184 of 5184 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.85 and 1.15 of the limits, resnet layer4: passed by 5760 of 5760 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.95 and 1.05 of the limits, resnet layer4: passed by 5760 of 5760 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.85 and 1.15 of the limits, vit qkv: passed by 6144 of 6144 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.95 and 1.05 of the limits, vit qkv: passed by 6144 of 6144 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.85 and 1.15 of the limits, vit proj: passed by 3072 of 3072 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.95 and 1.05 of the limits, vit proj: passed by 3072 of 3072 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.85 and 1.15 of the limits, vit fc1: passed by 6144 of 6144 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.95 and 1.05 of the limits, vit fc1: passed by 6144 of 6144 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.85 and 1.15 of the limits, vit fc2: passed by 6144 of 6144 sound groups
+[2026-12-29 20:49:51 JST] INFO self-test at 0.95 and 1.05 of the limits, vit fc2: passed by 6144 of 6144 sound groups
+[2026-12-29 20:50:24 JST] INFO R0: window values of the float rule equal the records of E17.2, E17.6 and E18: 16041600 values, 0 differ
+[2026-12-29 20:50:28 JST] INFO F: RTL against the integer model, arrays [('resnet', 0, 8), ('resnet', 16, 8), ('resnet', 23, 8), ('resnet', 41, 8), ('vit', 0, 0), ('vit', 2, 0), ('vit', 3, 0), ('vit', 5, 0)] at t/t0 10000: 0 mismatches of 38400 vectors (893 inferences past a limit)
+[2026-12-29 21:02:28 JST] INFO job registers vit fc2 done (163 s); 8 of 8, 1093 s since the start
+[2026-12-29 21:02:28 JST] INFO R resnet layer1: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-29 21:02:28 JST] INFO R resnet layer1: 353 of 1022 faults change a report (82 suppress one, 293 add one); not found at 1.15: 6 (4 suppress), at 1.05: 0 (0 suppress)
+[2026-12-29 21:02:28 JST] INFO R resnet layer2: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-29 21:02:28 JST] INFO R resnet layer2: 394 of 1022 faults change a report (129 suppress one, 296 add one); not found at 1.15: 27 (19 suppress), at 1.05: 1 (1 suppress)
+[2026-12-29 21:02:28 JST] INFO R resnet layer3: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-29 21:02:28 JST] INFO R resnet layer3: 444 of 1022 faults change a report (114 suppress one, 355 add one); not found at 1.15: 12 (5 suppress), at 1.05: 6 (1 suppress)
+[2026-12-29 21:02:28 JST] INFO R resnet layer4: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-29 21:02:28 JST] INFO R resnet layer4: 491 of 1022 faults change a report (147 suppress one, 401 add one); not found at 1.15: 19 (12 suppress), at 1.05: 12 (9 suppress)
+[2026-12-29 21:02:28 JST] INFO R vit qkv: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-29 21:02:28 JST] INFO R vit qkv: 416 of 1022 faults change a report (131 suppress one, 295 add one); not found at 1.15: 12 (10 suppress), at 1.05: 10 (9 suppress)
+[2026-12-29 21:02:28 JST] INFO R vit proj: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-29 21:02:28 JST] INFO R vit proj: 361 of 1022 faults change a report (76 suppress one, 299 add one); not found at 1.15: 14 (5 suppress), at 1.05: 6 (2 suppress)
+[2026-12-29 21:02:28 JST] INFO R vit fc1: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-29 21:02:28 JST] INFO R vit fc1: 461 of 1022 faults change a report (180 suppress one, 305 add one); not found at 1.15: 15 (14 suppress), at 1.05: 8 (8 suppress)
+[2026-12-29 21:02:28 JST] INFO R vit fc2: without a fault both self-tests pass and the reports equal the integer model: True
+[2026-12-29 21:02:28 JST] INFO R vit fc2: 371 of 1022 faults change a report (95 suppress one, 305 add one); not found at 1.15: 9 (0 suppress), at 1.05: 3 (0 suppress)
+[2026-12-29 21:02:28 JST] INFO R: 8176 faults, 3291 change a report; not found by the self-test at 1.15: 114, at 1.05: 46
+[2026-12-29 21:02:32 JST] INFO S window_checker_E6.7: cells 3426, area 34232.8320 um2, 9120.0 GE, flip-flops 492, worst slack 2.311 ns, Fmax 130.1 MHz, power 4.760 mW
+[2026-12-29 21:02:35 JST] INFO S window_checker: cells 3665, area 36284.8000 um2, 9666.7 GE, flip-flops 520, worst slack 2.053 ns, Fmax 125.8 MHz, power 5.032 mW
+[2026-12-29 21:02:39 JST] INFO S window_checker_4: cells 2947, area 27861.7216 um2, 7422.7 GE, flip-flops 324, worst slack 3.394 ns, Fmax 151.4 MHz, power 3.699 mW
+[2026-12-29 21:02:40 JST] INFO S input_sum_E6.5: cells 290, area 2693.8336 um2, 717.7 GE, flip-flops 15, worst slack 4.421 ns, Fmax 179.2 MHz, power 0.294 mW
+[2026-12-29 21:02:41 JST] INFO S input_sum: cells 465, area 4003.8400 um2, 1066.7 GE, flip-flops 16, worst slack 2.323 ns, Fmax 130.3 MHz, power 0.451 mW
+[2026-12-29 21:02:41 JST] INFO R0: the controls equal E6.7: True
+[2026-12-29 21:02:41 JST] INFO G1 (RTL equals the integer model): True
+[2026-12-29 21:02:41 JST] INFO G2 (healthy windows reported over the network within 0.0010 of the float rule at every age, both networks): True (largest 0.00008 and 0.00005)
+[2026-12-29 21:02:41 JST] INFO G3 (setup met at 10 ns): True
+[2026-12-29 21:02:41 JST] INFO G4 (every sound group passes both self-tests): True
+[2026-12-29 21:02:41 JST] INFO G5 (every code and limit fits its register): True
+[2026-12-29 21:02:41 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-29 21:02:41 JST] INFO E6.9 run 20261229_2044 finished (1107 s)

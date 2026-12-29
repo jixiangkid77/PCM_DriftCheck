@@ -1,0 +1,95 @@
+OpenSTA 3.2.0 cff148051c Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning 441: sta_window_checker.tcl line 1, set_input_delay relative to a clock defined on the same port/pin not allowed.
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: _6549_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ input external delay
+   0.000    0.000 ^ rst_n (in)
+   0.000    0.000 ^ _6549_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+            0.000   data arrival time
+
+  10.000   10.000   clock clk (rise edge)
+   0.000   10.000   clock network delay (ideal)
+   0.000   10.000   clock reconvergence pessimism
+           10.000 ^ _6549_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.228   10.228   library recovery time
+           10.228   data required time
+-----------------------------------------------------------
+           10.228   data required time
+           -0.000   data arrival time
+-----------------------------------------------------------
+           10.228   slack (MET)
+
+
+Startpoint: _6308_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _6420_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ _6308_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   2.271    2.271 ^ _6308_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.691    2.961 v _3659_/X (sky130_fd_sc_hd__mux4_2)
+   0.316    3.278 v _3661_/X (sky130_fd_sc_hd__mux2_1)
+   0.083    3.360 ^ _3662_/Y (sky130_fd_sc_hd__nand2_1)
+   0.130    3.490 ^ _3669_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.150    3.640 ^ _3670_/X (sky130_fd_sc_hd__lpflow_inputiso1p_1)
+   0.142    3.782 ^ _3671_/X (sky130_fd_sc_hd__a21o_1)
+   0.121    3.903 ^ _3672_/X (sky130_fd_sc_hd__a21o_1)
+   0.213    4.115 v _3673_/X (sky130_fd_sc_hd__a21bo_1)
+   0.382    4.497 v _3674_/X (sky130_fd_sc_hd__maj3_1)
+   0.393    4.890 v _3675_/X (sky130_fd_sc_hd__maj3_1)
+   0.386    5.276 v _3676_/X (sky130_fd_sc_hd__maj3_1)
+   0.093    5.369 ^ _3677_/Y (sky130_fd_sc_hd__nand2_1)
+   0.077    5.446 v _3678_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.130    5.576 v _3679_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.297    5.873 v _3680_/X (sky130_fd_sc_hd__a311o_1)
+   0.384    6.257 v _3681_/X (sky130_fd_sc_hd__maj3_1)
+   0.076    6.333 ^ _3682_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.210    6.543 v _3683_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.487    7.030 ^ _3707_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.161    7.191 v _3708_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.441    7.632 ^ _3728_/Y (sky130_fd_sc_hd__a21boi_0)
+   0.147    7.779 v _3864_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.000    7.779 v _6420_/D (sky130_fd_sc_hd__dfxtp_1)
+            7.779   data arrival time
+
+  10.000   10.000   clock clk (rise edge)
+   0.000   10.000   clock network delay (ideal)
+   0.000   10.000   clock reconvergence pessimism
+           10.000 ^ _6420_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.168    9.832   library setup time
+            9.832   data required time
+-----------------------------------------------------------
+            9.832   data required time
+           -7.779   data arrival time
+-----------------------------------------------------------
+            2.053   slack (MET)
+
+
+worst slack max 2.053
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential           2.5345e-03 3.1370e-04 4.4785e-09 2.8482e-03  56.6%
+Combinational        1.2912e-03 8.9218e-04 9.7507e-09 2.1834e-03  43.4%
+Clock                0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00   0.0%
+Macro                0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00   0.0%
+Pad                  0.0000e+00 0.0000e+00 0.0000e+00 0.0000e+00   0.0%
+----------------------------------------------------------------
+Total                3.8257e-03 1.2059e-03 1.4229e-08 5.0316e-03 100.0%
+                          76.0%      24.0%       0.0%

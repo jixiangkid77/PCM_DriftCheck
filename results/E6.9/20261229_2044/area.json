@@ -1,0 +1,58 @@
+{
+  "window_checker_E6.7": {
+    "parameters": {},
+    "cells": 3426,
+    "area_um2": 34232.832,
+    "GE": 9120.0,
+    "flip_flops": 492,
+    "worst_slack_ns": 2.311,
+    "fmax_mhz": 130.05592404734037,
+    "power_mw": 4.7603
+  },
+  "window_checker": {
+    "parameters": {},
+    "cells": 3665,
+    "area_um2": 36284.8,
+    "GE": 9666.666666666668,
+    "flip_flops": 520,
+    "worst_slack_ns": 2.053,
+    "fmax_mhz": 125.83364791745312,
+    "power_mw": 5.0316
+  },
+  "window_checker_4": {
+    "parameters": {
+      "LOGK": 2
+    },
+    "cells": 2947,
+    "area_um2": 27861.7216,
+    "GE": 7422.666666666667,
+    "flip_flops": 324,
+    "worst_slack_ns": 3.394,
+    "fmax_mhz": 151.37753557372085,
+    "power_mw": 3.6985
+  },
+  "input_sum_E6.5": {
+    "parameters": {
+      "NP": 8
+    },
+    "cells": 290,
+    "area_um2": 2693.8336,
+    "GE": 717.6666666666666,
+    "flip_flops": 15,
+    "worst_slack_ns": 4.421,
+    "fmax_mhz": 179.24359204158452,
+    "power_mw": 0.29411
+  },
+  "input_sum": {
+    "parameters": {
+      "NP": 8
+    },
+    "cells": 465,
+    "area_um2": 4003.84,
+    "GE": 1066.6666666666667,
+    "flip_flops": 16,
+    "worst_slack_ns": 2.323,
+    "fmax_mhz": 130.25921583952066,
+    "power_mw": 0.45069000000000004
+  }
+}
