@@ -46,7 +46,7 @@ KINDS, ROWS, LEVELS, TOKENS, STORED, TEST, PROBE = c18.KINDS, 128, 127, 65, 768,
 AGAIN = [(0, 1e4, 0), (1, 1e2, 0), (3, 1e6, 100), (4, 1e4, 10), (6, 1e2, 4), (7, 1e4, 100)]              # chips, ages and intervals of the formal run on which the network runs again
 SOME = 3                                                                     # of these arrays every third tile
 DEPTH = ("blocks 0 to 3", "blocks 4 to 7", "blocks 8 to 11")
-MOVED = 2.0                                                                  # mean change of an input code by the order of summation, in steps of 127; E18 has at most that in a tile
+TWICE = 2.0                                                                  # the inputs of a tile may be this much further from those of E18 (and 0.05 steps) than two orders of summation from each other, as in the check of E18
 
 
 class Chip:
@@ -186,11 +186,13 @@ def main():
     trips = [(0, i, 2)] + ([(0, i, r) for r in intervals if r != 2] if smoke else [(c, T.index(t), r) for c, t, r in AGAIN])
     for c, i, r in trips:
         chip, k, z = Chip(net, D, c), intervals.index(r), Z[c, i]
-        both = [chip.through(i18[i], renewed(T[i], r), turned) for turned in ((False,) if r == 2 else (False, True))]
+        both = [chip.through(i18[i], renewed(T[i], r), turned) for turned in (False, True)]
         (store, use, pred), name = both[0], f"B chip {c}, {T[i]:g} t0, interval {r}"
         if r == 2:
-            d = [np.abs(a[b].astype(int) - R18.partial(1, c, f"{part}_{i18[i]}_{b}")) for part, a in (("store", store), ("use", use)) for b in tiles]
-            log.item(f"{name}: input codes of E18", sum(x.size for x in d), sum(x.size for x in d if x.mean() > MOVED), None, f"mean change of a tile at most {max(x.mean() for x in d):.2f} of {LEVELS} steps")
+            d = [[np.abs(a[b].astype(int) - x).mean() for x in (R18.partial(1, c, f"{part}_{i18[i]}_{b}"), o[b])] for part, a, o in (("store", store, both[1][0]), ("use", use, both[1][1])) for b in tiles]
+            far, orders = np.array(d).T                                      # mean change of the codes of a tile: against E18, between the two orders
+            log.item(f"{name}: input codes of E18, sets of inputs", len(d), int((~(far <= TWICE * orders + 0.05)).sum()), None,
+                     f"mean change of a tile at most {far.max():.2f} of {LEVELS} steps, between two orders of summation {orders.max():.2f}")
             continue
         other, orders = [int((a != b).sum()) for a, b in ((pred, z["pred"][k]), (pred, both[1][2]))]
         log.item(f"{name}: classes of the images in use", len(pred), other if other > 2 * orders + 0.02 * len(pred) else 0, None, f"{other} changed by rounding, {orders} between two orders of summation")
