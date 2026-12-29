@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"resnet: healthy windows, law, limits quarter, 32 test inferences minus 256",0.00012968364013993608,-0.0005712763630842646,0.0008313655101991761,0.68,0.68
+P2,"vit: healthy windows, law, limits quarter, 32 test inferences minus 256",-0.00025745738636363596,-0.0006088719223484845,8.359966856060551e-05,0.146,0.292
+P3,"resnet: nine faults at 1 % of the healthy windows, law, 32 test inferences minus 256",-0.020197391031861578,-0.027212788389738573,-0.013591948749721021,0.002,0.012
+P4,"vit: nine faults at 1 % of the healthy windows, law, 32 test inferences minus 256",-0.009884769880174393,-0.012983238868464008,-0.006199937874455325,0.002,0.012
+P5,"resnet: nine faults present at a renewal found by the check of its 256 test inferences, minus 0.9",0.09688157043506385,0.09512280531772657,0.09865535358755259,0.002,0.012
+P6,"vit: nine faults present at a renewal found by the check of its 256 test inferences, minus 0.9",0.09108115468409583,0.08869825708060997,0.09734477124183005,0.002,0.012

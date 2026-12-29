@@ -27,4 +27,44 @@ Plan: `experiments/E17.15/E17_15_config.py`; code: `experiments/E17.15/E17_15_te
 - Smoke run (every tenth tile, two chips), 10^4 t0: with 8 test inferences `nine` is lower by 0.04 to 0.08 with the limits `quarter`; a fault there since t0 leaves `nine` at 0.27 (ResNet-18) and 0.07 (transformer) with `law` and `quarter`; the check of the 256 test inferences finds 0.98 or more of the nine faults at t0 and at 10^4 t0. The factor of the tile was at first computed with the fault only for the columns of its group; it now holds for the whole tile.
 
 ## Record
-- Pending.
+- Formal run `20261230_0054` (frozen at commit 43b9133), 2029 s. Outputs in `results/E17.15/20261230_0054/`, log `logs/E17.15/E17.15_20261230_0054.log`. The smoke run of the code and its check passed.
+- R0: the mean squares equal those of E17.2, E17.6 and E18, and with a fault those of E17.9 (largest relative difference 2e-15). R2 PASS. R4 PASS. R3 (`e1715_check.py`): PASS.
+
+| P (`law`, 10^4 t0; Holm over the six) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, healthy windows, `quarter`, 32 test inferences minus 256 | +0.01 points | -0.06 to 0.08 | 0.68 |
+| P2 transformer, the same | -0.03 points | -0.06 to 0.01 | 0.29 |
+| P3 ResNet-18, `nine`, `matched`, 32 minus 256 | -0.020 | -0.027 to -0.014 | 0.012 |
+| P4 transformer, the same | -0.010 | -0.013 to -0.006 | 0.012 |
+| P5 ResNet-18, `nine` present at a renewal, found by the check of its test inferences, minus 0.9 | +0.097 | 0.095 to 0.099 | 0.012 |
+| P6 transformer, the same | +0.091 | 0.089 to 0.097 | 0.012 |
+
+| 10^4 t0, `law`, number of test inferences | 256 | 128 | 64 | 32 | 16 | 8 |
+|---|---|---|---|---|---|---|
+| ResNet-18, healthy windows reported, `quarter` (%) | 0.42 | 0.40 | 0.40 | 0.44 | 0.36 | 0.37 |
+| `nine`, `quarter`; `matched` | 0.587; 0.639 | 0.577; 0.635 | 0.570; 0.629 | 0.557; 0.619 | 0.538; 0.603 | 0.506; 0.579 |
+| transformer, healthy windows reported, `quarter` (%) | 0.20 | 0.19 | 0.20 | 0.18 | 0.20 | 0.21 |
+| `nine`, `quarter`; `matched` | 0.342; 0.445 | 0.337; 0.442 | 0.336; 0.438 | 0.328; 0.435 | 0.325; 0.424 | 0.300; 0.399 |
+
+- `median` with fewer test inferences at every renewal behaves the same: healthy windows at 10^6 t0 between 0.46 and 0.56 % in the ResNet-18 and between 0.33 and 0.37 % in the transformer for all six numbers.
+
+| `nine`, limits `quarter`, `law` (`median`) | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|
+| ResNet-18, fault there at the last renewal | 0.504 (0.487) | 0.526 (0.513) | 0.534 (0.521) |
+| ResNet-18, there since t0 | 0.262 (0.241) | 0.294 (0.279) | 0.304 (0.290) |
+| transformer, there at the last renewal | 0.277 (0.258) | 0.317 (0.303) | 0.341 (0.328) |
+| transformer, there since t0 | 0.022 (0.016) | 0.060 (0.050) | 0.100 (0.088) |
+
+| check of the 256 test inferences of a renewal | t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|---|
+| ResNet-18, healthy groups that fail (%) | 0.22 | 0.36 | 1.70 | 3.41 |
+| `nine` found | 0.999 | 0.999 | 0.997 | 0.994 |
+| data line open; checksum line open | 1.00; 1.00 | 1.00; 1.00 | 0.99; 0.95 | 0.98; 0.80 |
+| transformer, healthy groups that fail (%) | 0.04 | 0.24 | 0.96 | 2.02 |
+| `nine` found | 0.997 | 0.998 | 0.991 | 0.969 |
+| data line open; checksum line open | 0.99; 0.44 | 0.98; 0.45 | 0.92; 0.34 | 0.73; 0.20 |
+
+- The width of the band does not need 256 test inferences. With 32 the false reports stay and `nine` loses 0.01 to 0.02; with 8 it loses 0.05 to 0.06 (`matched`).
+- A fault that is there since t0 widens the band of its own group, and the band then misses most of it. The comparison of the test inferences with their products finds 0.99 of the nine faults at t0 and at 10^4 t0 in both networks, among them the open data line that the band misses, and it needs no more reads than the renewal has. With 32 test inferences it finds 0.95 to 1.00 of the nine at every age.
+- Its tolerance is set at t0. The share of healthy groups that fail grows with age, since the errors of the columns spread more: 1 to 3 % from 10^4 t0 on.
+- A single device at the end of its range (checksum device, eight cells of a group) is found in 0.10 to 0.61 of the arrays.

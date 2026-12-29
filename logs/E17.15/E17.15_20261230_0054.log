@@ -1,0 +1,268 @@
+[2026-12-30 00:54:14 JST] INFO E17.15 run 20261230_0054 starting (smoke=False, 6 numbers of test inferences, 4 ages, both networks)
+[2026-12-30 00:55:51 JST] INFO networks ready: 61 tiles x 16 chips, 70 development tiles x 8 of the resnet, 84 tiles x 8 chips, 84 development tiles x 8 of the vit (97 s)
+[2026-12-30 00:55:54 JST] INFO job resnet_dev_9 done (1 s); 10 of 299, 101 s since the start
+[2026-12-30 00:55:58 JST] INFO job resnet_dev_19 done (1 s); 20 of 299, 104 s since the start
+[2026-12-30 00:56:02 JST] INFO job resnet_dev_29 done (1 s); 30 of 299, 108 s since the start
+[2026-12-30 00:56:06 JST] INFO job resnet_dev_39 done (1 s); 40 of 299, 112 s since the start
+[2026-12-30 00:56:10 JST] INFO job resnet_dev_49 done (1 s); 50 of 299, 116 s since the start
+[2026-12-30 00:56:15 JST] INFO job resnet_dev_59 done (1 s); 60 of 299, 121 s since the start
+[2026-12-30 00:56:19 JST] INFO job resnet_dev_69 done (1 s); 70 of 299, 125 s since the start
+[2026-12-30 00:56:25 JST] INFO job vit_dev_8 done (1 s); 80 of 299, 131 s since the start
+[2026-12-30 00:56:32 JST] INFO job vit_dev_19 done (1 s); 90 of 299, 138 s since the start
+[2026-12-30 00:56:38 JST] INFO job vit_dev_29 done (1 s); 100 of 299, 144 s since the start
+[2026-12-30 00:56:44 JST] INFO job vit_dev_39 done (1 s); 110 of 299, 150 s since the start
+[2026-12-30 00:56:48 JST] INFO job vit_dev_49 done (1 s); 120 of 299, 154 s since the start
+[2026-12-30 00:56:52 JST] INFO job vit_dev_59 done (1 s); 130 of 299, 158 s since the start
+[2026-12-30 00:56:56 JST] INFO job vit_dev_69 done (1 s); 140 of 299, 162 s since the start
+[2026-12-30 00:57:00 JST] INFO job vit_dev_79 done (0 s); 150 of 299, 167 s since the start
+[2026-12-30 00:57:10 JST] INFO job resnet_use_5 done (2 s); 160 of 299, 176 s since the start
+[2026-12-30 00:57:25 JST] INFO job resnet_use_15 done (3 s); 170 of 299, 191 s since the start
+[2026-12-30 00:57:43 JST] INFO job resnet_use_25 done (3 s); 180 of 299, 209 s since the start
+[2026-12-30 00:57:59 JST] INFO job resnet_use_35 done (3 s); 190 of 299, 225 s since the start
+[2026-12-30 00:58:15 JST] INFO job resnet_use_45 done (4 s); 200 of 299, 241 s since the start
+[2026-12-30 00:58:31 JST] INFO job resnet_use_55 done (3 s); 210 of 299, 258 s since the start
+[2026-12-30 00:58:56 JST] INFO job vit_use_4 done (7 s); 220 of 299, 282 s since the start
+[2026-12-30 00:59:30 JST] INFO job vit_use_15 done (7 s); 230 of 299, 316 s since the start
+[2026-12-30 01:00:14 JST] INFO job vit_use_24 done (8 s); 240 of 299, 360 s since the start
+[2026-12-30 01:00:54 JST] INFO job vit_use_34 done (9 s); 250 of 299, 401 s since the start
+[2026-12-30 01:01:33 JST] INFO job vit_use_44 done (7 s); 260 of 299, 439 s since the start
+[2026-12-30 01:02:14 JST] INFO job vit_use_54 done (8 s); 270 of 299, 480 s since the start
+[2026-12-30 01:02:50 JST] INFO job vit_use_64 done (8 s); 280 of 299, 516 s since the start
+[2026-12-30 01:03:28 JST] INFO job vit_use_74 done (8 s); 290 of 299, 554 s since the start
+[2026-12-30 01:03:59 JST] INFO job vit_use_83 done (6 s); 299 of 299, 585 s since the start
+[2026-12-30 01:04:00 JST] INFO R2: one array of the transformer computed again, every record equal: True
+[2026-12-30 01:17:02 JST] INFO tables: resnet
+[2026-12-30 01:27:51 JST] INFO tables: vit
+[2026-12-30 01:27:51 JST] INFO R0: mean squares of the test inferences against the earlier runs, largest relative difference: resnet 0.0e+00, 2.0e-15; vit 0.0e+00
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.002566, lo 0.001584, hi 0.004723
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.002566, lo 0.001584, hi 0.004723
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.003479, lo 0.002134, hi 0.00667
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.002825, lo 0.001781, hi 0.004904
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.004238, lo 0.002839, hi 0.007203
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.003964, lo 0.002808, hi 0.006447
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.005432, lo 0.003828, hi 0.008553
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.005184, lo 0.003646, hi 0.008208
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.002359, lo 0.001453, hi 0.004723
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.002359, lo 0.001453, hi 0.004723
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.003221, lo 0.002016, hi 0.006632
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.002652, lo 0.00173, hi 0.004883
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.004026, lo 0.002729, hi 0.007175
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.004036, lo 0.002792, hi 0.006562
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.005078, lo 0.003533, hi 0.008317
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.00518, lo 0.003637, hi 0.008297
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.002372, lo 0.001549, hi 0.004414
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.002372, lo 0.001549, hi 0.004414
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.003152, lo 0.002111, hi 0.006367
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.0028, lo 0.001831, hi 0.005038
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.004002, lo 0.002765, hi 0.007078
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.004129, lo 0.002983, hi 0.006748
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.005121, lo 0.003695, hi 0.008247
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.005384, lo 0.003955, hi 0.008383
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.002663, lo 0.001808, hi 0.004889
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.002663, lo 0.001808, hi 0.004889
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.003543, lo 0.00245, hi 0.00652
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.002949, lo 0.002025, hi 0.00492
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.004367, lo 0.003113, hi 0.007239
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.004394, lo 0.003336, hi 0.00683
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.0052, lo 0.003896, hi 0.008309
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.005558, lo 0.004119, hi 0.008726
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.002423, lo 0.001628, hi 0.004905
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.002423, lo 0.001628, hi 0.004905
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.002985, lo 0.002147, hi 0.005893
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.002537, lo 0.001799, hi 0.004286
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.003603, lo 0.002649, hi 0.006429
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.003628, lo 0.002717, hi 0.005958
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.004154, lo 0.003069, hi 0.006934
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.004591, lo 0.003427, hi 0.007293
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.002871, lo 0.001646, hi 0.004957
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.002871, lo 0.001646, hi 0.004957
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.003461, lo 0.00227, hi 0.005561
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.003133, lo 0.002134, hi 0.004914
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.003689, lo 0.002649, hi 0.005821
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.003862, lo 0.002711, hi 0.005746
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.004091, lo 0.002922, hi 0.006138
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.005069, lo 0.003587, hi 0.007558
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.001446, lo 0.0009387, hi 0.002784
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.001446, lo 0.0009387, hi 0.002784
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.001739, lo 0.001033, hi 0.003176
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.001334, lo 0.0007728, hi 0.002474
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.002014, lo 0.001257, hi 0.003668
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.001688, lo 0.001024, hi 0.003144
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.003579, lo 0.002325, hi 0.006301
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.003405, lo 0.002231, hi 0.006043
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.001401, lo 0.0008884, hi 0.002792
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.001401, lo 0.0008884, hi 0.002792
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.001617, lo 0.0009733, hi 0.003053
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.001204, lo 0.000705, hi 0.002288
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.001909, lo 0.001194, hi 0.003563
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.001617, lo 0.0009921, hi 0.003074
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.003439, lo 0.002314, hi 0.006162
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.003343, lo 0.002215, hi 0.005922
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.001465, lo 0.0008781, hi 0.002819
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.001465, lo 0.0008781, hi 0.002819
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.001722, lo 0.001011, hi 0.003255
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.001249, lo 0.0007286, hi 0.002421
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.001998, lo 0.001238, hi 0.003764
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.001742, lo 0.001048, hi 0.0033
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.003744, lo 0.002409, hi 0.006472
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.003567, lo 0.00238, hi 0.006232
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.001313, lo 0.0008352, hi 0.002612
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.001313, lo 0.0008352, hi 0.002612
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.001508, lo 0.0009268, hi 0.003021
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.001083, lo 0.0006665, hi 0.002273
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.001756, lo 0.001082, hi 0.003523
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.001576, lo 0.0009747, hi 0.003221
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.003298, lo 0.002143, hi 0.006163
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.003325, lo 0.002183, hi 0.006043
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.001611, lo 0.0009993, hi 0.002878
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.001611, lo 0.0009993, hi 0.002878
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.001804, lo 0.001046, hi 0.003307
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.001381, lo 0.0008122, hi 0.002612
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.001989, lo 0.001268, hi 0.003879
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.001864, lo 0.001096, hi 0.003562
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.003509, lo 0.002339, hi 0.006153
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.003746, lo 0.002424, hi 0.006382
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, fault_present after, width law, t_rel 1, limits quarter, part network, windows_reported 0.001654, lo 0.001038, hi 0.003001
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, fault_present after, width median, t_rel 1, limits quarter, part network, windows_reported 0.001654, lo 0.001038, hi 0.003001
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, fault_present after, width law, t_rel 100, limits quarter, part network, windows_reported 0.001878, lo 0.001172, hi 0.003459
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, fault_present after, width median, t_rel 100, limits quarter, part network, windows_reported 0.001425, lo 0.0008588, hi 0.002843
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, fault_present after, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.002098, lo 0.001365, hi 0.003771
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, fault_present after, width median, t_rel 1e+04, limits quarter, part network, windows_reported 0.001967, lo 0.001258, hi 0.003555
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, fault_present after, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.003431, lo 0.002285, hi 0.006043
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, fault_present after, width median, t_rel 1e+06, limits quarter, part network, windows_reported 0.003442, lo 0.002472, hi 0.005909
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width law, t_rel 1e+04, limits quarter, nine_tiles 0.5875, lo 0.5458, hi 0.6279
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width law, t_rel 1e+04, limits matched, nine_tiles 0.639, lo 0.6188, hi 0.66
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present before, width law, t_rel 1e+04, limits quarter, nine_tiles 0.5262, lo 0.4921, hi 0.5642
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present before, width law, t_rel 1e+04, limits matched, nine_tiles 0.5685, lo 0.5454, hi 0.5906
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present since_t0, width law, t_rel 1e+04, limits quarter, nine_tiles 0.2938, lo 0.2179, hi 0.3529
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present since_t0, width law, t_rel 1e+04, limits matched, nine_tiles 0.3704, lo 0.3427, hi 0.3965
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width median, t_rel 1e+04, limits quarter, nine_tiles 0.5843, lo 0.5421, hi 0.6269
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present after, width median, t_rel 1e+04, limits matched, nine_tiles 0.636, lo 0.6162, hi 0.657
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present before, width median, t_rel 1e+04, limits quarter, nine_tiles 0.5131, lo 0.4784, hi 0.5518
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present before, width median, t_rel 1e+04, limits matched, nine_tiles 0.5551, lo 0.5321, hi 0.5776
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present since_t0, width median, t_rel 1e+04, limits quarter, nine_tiles 0.2788, lo 0.2005, hi 0.3378
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, fault_present since_t0, width median, t_rel 1e+04, limits matched, nine_tiles 0.3545, lo 0.328, hi 0.3802
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width law, t_rel 1e+04, limits quarter, nine_tiles 0.5572, lo 0.5312, hi 0.6031
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width law, t_rel 1e+04, limits matched, nine_tiles 0.6188, lo 0.5984, hi 0.6389
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width median, t_rel 1e+04, limits quarter, nine_tiles 0.5561, lo 0.5291, hi 0.6015
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, fault_present after, width median, t_rel 1e+04, limits matched, nine_tiles 0.612, lo 0.5927, hi 0.6327
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width law, t_rel 1e+04, limits quarter, nine_tiles 0.3421, lo 0.32, hi 0.3759
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width law, t_rel 1e+04, limits matched, nine_tiles 0.4449, lo 0.429, hi 0.4616
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present before, width law, t_rel 1e+04, limits quarter, nine_tiles 0.3172, lo 0.2961, hi 0.3491
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present before, width law, t_rel 1e+04, limits matched, nine_tiles 0.4228, lo 0.4037, hi 0.4413
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present since_t0, width law, t_rel 1e+04, limits quarter, nine_tiles 0.06049, lo 0.0437, hi 0.09547
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present since_t0, width law, t_rel 1e+04, limits matched, nine_tiles 0.2036, lo 0.1817, hi 0.2289
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width median, t_rel 1e+04, limits quarter, nine_tiles 0.3369, lo 0.3147, hi 0.3699
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present after, width median, t_rel 1e+04, limits matched, nine_tiles 0.4448, lo 0.4299, hi 0.4611
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present before, width median, t_rel 1e+04, limits quarter, nine_tiles 0.3031, lo 0.2819, hi 0.3334
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present before, width median, t_rel 1e+04, limits matched, nine_tiles 0.4114, lo 0.3942, hi 0.4297
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present since_t0, width median, t_rel 1e+04, limits quarter, nine_tiles 0.04995, lo 0.03598, hi 0.08117
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, fault_present since_t0, width median, t_rel 1e+04, limits matched, nine_tiles 0.1899, lo 0.1707, hi 0.2141
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width law, t_rel 1e+04, limits quarter, nine_tiles 0.3284, lo 0.3085, hi 0.3605
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width law, t_rel 1e+04, limits matched, nine_tiles 0.435, lo 0.4196, hi 0.4519
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width median, t_rel 1e+04, limits quarter, nine_tiles 0.3242, lo 0.3042, hi 0.3564
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, fault_present after, width median, t_rel 1e+04, limits matched, nine_tiles 0.4345, lo 0.4197, hi 0.4504
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, t_rel 1, groups healthy, failed 0.002189, lo 0.0006293, hi 0.007752
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, t_rel 1, groups nine, failed 0.9988, lo 0.9979, hi 0.9997
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, t_rel 100, groups healthy, failed 0.003577, lo 0.002278, hi 0.013
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, t_rel 100, groups nine, failed 0.9986, lo 0.9976, hi 0.9996
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, t_rel 1e+04, groups healthy, failed 0.01705, lo 0.01039, hi 0.03356
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, t_rel 1e+04, groups nine, failed 0.9969, lo 0.9951, hi 0.9987
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, t_rel 1e+06, groups healthy, failed 0.03411, lo 0.02262, hi 0.0609
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 256, t_rel 1e+06, groups nine, failed 0.9936, lo 0.9915, hi 0.9963
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, t_rel 1, groups healthy, failed 0.001639, lo 0.0004596, hi 0.006684
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, t_rel 1, groups nine, failed 0.9985, lo 0.9975, hi 0.9996
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, t_rel 100, groups healthy, failed 0.001988, lo 0.001069, hi 0.0101
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, t_rel 100, groups nine, failed 0.9984, lo 0.9973, hi 0.9994
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, t_rel 1e+04, groups healthy, failed 0.01206, lo 0.006251, hi 0.02923
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, t_rel 1e+04, groups nine, failed 0.9963, lo 0.9948, hi 0.9985
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, t_rel 1e+06, groups healthy, failed 0.0247, lo 0.01538, hi 0.05263
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 128, t_rel 1e+06, groups nine, failed 0.9924, lo 0.9901, hi 0.9959
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, t_rel 1, groups healthy, failed 0.001959, lo 0.0008444, hi 0.007061
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, t_rel 1, groups nine, failed 0.9979, lo 0.9968, hi 0.9993
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, t_rel 100, groups healthy, failed 0.003638, lo 0.001998, hi 0.01161
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, t_rel 100, groups nine, failed 0.9984, lo 0.9973, hi 0.9993
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, t_rel 1e+04, groups healthy, failed 0.01454, lo 0.01004, hi 0.03284
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, t_rel 1e+04, groups nine, failed 0.9964, lo 0.9948, hi 0.9983
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, t_rel 1e+06, groups healthy, failed 0.02839, lo 0.02053, hi 0.05714
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 64, t_rel 1e+06, groups nine, failed 0.9923, lo 0.9899, hi 0.9957
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, t_rel 1, groups healthy, failed 0.001579, lo 0.0007646, hi 0.006422
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, t_rel 1, groups nine, failed 0.9953, lo 0.9924, hi 0.9981
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, t_rel 100, groups healthy, failed 0.003023, lo 0.001439, hi 0.01008
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, t_rel 100, groups nine, failed 0.9948, lo 0.9923, hi 0.9977
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, t_rel 1e+04, groups healthy, failed 0.01311, lo 0.00896, hi 0.02564
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, t_rel 1e+04, groups nine, failed 0.9946, lo 0.9926, hi 0.9974
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, t_rel 1e+06, groups healthy, failed 0.02463, lo 0.01741, hi 0.04871
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 32, t_rel 1e+06, groups nine, failed 0.9894, lo 0.9866, hi 0.9938
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, t_rel 1, groups healthy, failed 0.001619, lo 0.0004497, hi 0.005136
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, t_rel 1, groups nine, failed 0.9878, lo 0.9815, hi 0.9921
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, t_rel 100, groups healthy, failed 0.004442, lo 0.001434, hi 0.009535
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, t_rel 100, groups nine, failed 0.9866, lo 0.9802, hi 0.9916
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, t_rel 1e+04, groups healthy, failed 0.01516, lo 0.00702, hi 0.02603
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, t_rel 1e+04, groups nine, failed 0.9852, lo 0.9765, hi 0.9906
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, t_rel 1e+06, groups healthy, failed 0.02796, lo 0.01289, hi 0.04361
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 16, t_rel 1e+06, groups nine, failed 0.9802, lo 0.9698, hi 0.9856
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, t_rel 1, groups healthy, failed 0.0008297, lo 0.000265, hi 0.007462
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, t_rel 1, groups nine, failed 0.9473, lo 0.931, hi 0.9604
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, t_rel 100, groups healthy, failed 0.001459, lo 0.0002675, hi 0.01094
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, t_rel 100, groups nine, failed 0.9469, lo 0.935, hi 0.9579
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, t_rel 1e+04, groups healthy, failed 0.005242, lo 0.002044, hi 0.018
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, t_rel 1e+04, groups nine, failed 0.9409, lo 0.9281, hi 0.9577
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, t_rel 1e+06, groups healthy, failed 0.01087, lo 0.005011, hi 0.03032
+[2026-12-30 01:27:51 JST] INFO network resnet, inferences 8, t_rel 1e+06, groups nine, failed 0.9273, lo 0.9075, hi 0.9519
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, t_rel 1, groups healthy, failed 0.0003551, lo 0, hi 0.009122
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, t_rel 1, groups nine, failed 0.9965, lo 0.9933, hi 0.9997
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, t_rel 100, groups healthy, failed 0.002367, lo 0.000651, hi 0.01332
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, t_rel 100, groups nine, failed 0.9977, lo 0.9963, hi 0.9996
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, t_rel 1e+04, groups healthy, failed 0.009588, lo 0.004733, hi 0.0299
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, t_rel 1e+04, groups nine, failed 0.9911, lo 0.9887, hi 0.9973
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, t_rel 1e+06, groups healthy, failed 0.02024, lo 0.01254, hi 0.05185
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 256, t_rel 1e+06, groups nine, failed 0.9688, lo 0.9619, hi 0.9845
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, t_rel 1, groups healthy, failed 0.0005919, lo 0, hi 0.01178
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, t_rel 1, groups nine, failed 0.9973, lo 0.9888, hi 0.9992
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, t_rel 100, groups healthy, failed 0.002427, lo 0.0007102, hi 0.01503
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, t_rel 100, groups nine, failed 0.9982, lo 0.9953, hi 0.9994
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, t_rel 1e+04, groups healthy, failed 0.00947, lo 0.004556, hi 0.03315
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, t_rel 1e+04, groups nine, failed 0.9911, lo 0.9853, hi 0.9959
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, t_rel 1e+06, groups healthy, failed 0.01787, lo 0.01006, hi 0.05457
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 128, t_rel 1e+06, groups nine, failed 0.9677, lo 0.9568, hi 0.9794
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, t_rel 1, groups healthy, failed 0.0004143, lo 0, hi 0.01042
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, t_rel 1, groups nine, failed 0.9945, lo 0.9899, hi 0.9984
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, t_rel 100, groups healthy, failed 0.002131, lo 0.0007102, hi 0.01355
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, t_rel 100, groups nine, failed 0.9957, lo 0.994, hi 0.9985
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, t_rel 1e+04, groups healthy, failed 0.008108, lo 0.00426, hi 0.03185
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, t_rel 1e+04, groups nine, failed 0.9888, lo 0.9852, hi 0.9943
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, t_rel 1e+06, groups healthy, failed 0.0142, lo 0.009231, hi 0.04747
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 64, t_rel 1e+06, groups nine, failed 0.9619, lo 0.9568, hi 0.9771
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, t_rel 1, groups healthy, failed 0.0005327, lo 0, hi 0.007812
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, t_rel 1, groups nine, failed 0.9834, lo 0.9754, hi 0.993
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, t_rel 100, groups healthy, failed 0.00219, lo 0.0007102, hi 0.0129
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, t_rel 100, groups nine, failed 0.9904, lo 0.9858, hi 0.9953
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, t_rel 1e+04, groups healthy, failed 0.00728, lo 0.003906, hi 0.028
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, t_rel 1e+04, groups nine, failed 0.9777, lo 0.9722, hi 0.9875
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, t_rel 1e+06, groups healthy, failed 0.0132, lo 0.008285, hi 0.0435
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 32, t_rel 1e+06, groups nine, failed 0.9474, lo 0.9406, hi 0.9669
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, t_rel 1, groups healthy, failed 0.0003551, lo 0, hi 0.00551
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, t_rel 1, groups nine, failed 0.9596, lo 0.9495, hi 0.9786
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, t_rel 100, groups healthy, failed 0.002249, lo 0.000947, hi 0.01012
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, t_rel 100, groups nine, failed 0.9761, lo 0.9692, hi 0.9865
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, t_rel 1e+04, groups healthy, failed 0.007457, lo 0.003846, hi 0.02338
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, t_rel 1e+04, groups nine, failed 0.9626, lo 0.9569, hi 0.9765
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, t_rel 1e+06, groups healthy, failed 0.01444, lo 0.008105, hi 0.0383
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 16, t_rel 1e+06, groups nine, failed 0.9347, lo 0.9233, hi 0.9548
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, t_rel 1, groups healthy, failed 0, lo 0, hi 0.004498
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, t_rel 1, groups nine, failed 0.8937, lo 0.8446, hi 0.9341
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, t_rel 100, groups healthy, failed 0.001598, lo 0.0007102, hi 0.009767
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, t_rel 100, groups nine, failed 0.9173, lo 0.8808, hi 0.9495
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, t_rel 1e+04, groups healthy, failed 0.005327, lo 0.002367, hi 0.02131
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, t_rel 1e+04, groups nine, failed 0.9026, lo 0.8682, hi 0.9364
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, t_rel 1e+06, groups healthy, failed 0.009706, lo 0.005088, hi 0.03244
+[2026-12-30 01:27:51 JST] INFO network vit, inferences 8, t_rel 1e+06, groups nine, failed 0.8736, lo 0.8357, hi 0.9154
+[2026-12-30 01:27:51 JST] INFO id P1, claim resnet: healthy windows, law, limits quarter, 32 test inferences minus 256, estimate 0.0001297, lo -0.0005713, hi 0.0008314, p_at_most 0.68, p_holm 0.68
+[2026-12-30 01:27:51 JST] INFO id P2, claim vit: healthy windows, law, limits quarter, 32 test inferences minus 256, estimate -0.0002575, lo -0.0006089, hi 8.36e-05, p_at_most 0.146, p_holm 0.292
+[2026-12-30 01:27:51 JST] INFO id P3, claim resnet: nine faults at 1 % of the healthy windows, law, 32 test inferences minus 256, estimate -0.0202, lo -0.02721, hi -0.01359, p_at_most 0.002, p_holm 0.012
+[2026-12-30 01:27:51 JST] INFO id P4, claim vit: nine faults at 1 % of the healthy windows, law, 32 test inferences minus 256, estimate -0.009885, lo -0.01298, hi -0.0062, p_at_most 0.002, p_holm 0.012
+[2026-12-30 01:27:51 JST] INFO id P5, claim resnet: nine faults present at a renewal found by the check of its 256 test inferences, minus 0.9, estimate 0.09688, lo 0.09512, hi 0.09866, p_at_most 0.002, p_holm 0.012
+[2026-12-30 01:27:51 JST] INFO id P6, claim vit: nine faults present at a renewal found by the check of its 256 test inferences, minus 0.9, estimate 0.09108, lo 0.0887, hi 0.09734, p_at_most 0.002, p_holm 0.012
+[2026-12-30 01:28:03 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-30 01:28:03 JST] INFO E17.15 run 20261230_0054 finished (2029 s)

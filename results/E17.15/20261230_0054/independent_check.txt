@@ -1,0 +1,37 @@
+A plan: numbers, widths, shares, faults, correlation, runs                                                                    16 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               566 values, 0 differ PASS
+A records: tiles                                                                                                               4 values, 0 differ PASS
+A records: names, shapes, finite values                                                                                      299 values, 0 differ PASS
+A chips                                                                                                                        2 values, 0 differ PASS
+A group with the fault                                                                                                         1 values, 0 differ PASS
+A group with the fault                                                                                                         1 values, 0 differ PASS
+B resnet, development arrays: ms                                                                                             768 values, 0 differ [largest relative difference 2e-15; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B resnet, development arrays: level                                                                                          768 values, 0 differ [largest relative difference 1e-15; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B resnet: ms                                                                                                                3456 values, 0 differ [largest relative difference 3e-15; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B resnet: level                                                                                                             3456 values, 0 differ [largest relative difference 1e-15; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B resnet: ms_f                                                                                                              6552 values, 0 differ [largest relative difference 3e-15; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B resnet: level_f                                                                                                           6552 values, 0 differ [largest relative difference 3e-15; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B resnet: P_f                                                                                                               1092 values, 0 differ [largest relative difference 2e-14; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B vit, development arrays: ms                                                                                               1008 values, 0 differ [largest relative difference 0e+00; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B vit, development arrays: level                                                                                            1008 values, 0 differ [largest relative difference 6e-16; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B vit: ms                                                                                                                   5376 values, 0 differ [largest relative difference 0e+00; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B vit: level                                                                                                                5376 values, 0 differ [largest relative difference 1e-15; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B vit: ms_f                                                                                                                 8736 values, 0 differ [largest relative difference 2e-15; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B vit: level_f                                                                                                              8736 values, 0 differ [largest relative difference 9e-16; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B vit: P_f                                                                                                                  1456 values, 0 differ [largest relative difference 0e+00; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+B vit: windows in use, fault present at the renewal                                                                       232960 values, 0 differ [largest relative difference 6e-08; 0 above 1e-6, up to one in a thousand allowed (a sum at an edge)] PASS
+C mean squares with a fault against E17.9                                                                                  38064 values, 0 differ [largest relative difference 2e-15] PASS
+C rates.csv: every row once                                                                                                  960 values, 0 differ PASS
+C rates.csv with its intervals                                                                                              2880 values, largest difference 5.6e-08, 0 differ [1 from a window at its limit] PASS
+C detection.csv: every row once                                                                                             4680 values, 0 differ PASS
+C detection.csv with its intervals                                                                                         14040 values, largest difference 9.2e-05, 0 differ [19 from a window at its limit] PASS
+C nine.csv: every row once                                                                                                   360 values, 0 differ PASS
+C nine.csv with its intervals                                                                                               1080 values, largest difference 2.5e-06, 0 differ [12 from a window at its limit] PASS
+C check.csv: every row once                                                                                                  720 values, 0 differ PASS
+C check.csv with its intervals                                                                                              2160 values, largest difference 6.9e-18, 0 differ PASS
+C primary.csv: every claim once, in order                                                                                      6 values, 0 differ PASS
+C primary.csv: estimates and intervals                                                                                        18 values, largest difference 8.7e-19, 0 differ PASS
+C primary.csv: p values, Holm                                                                                                 12 values, largest difference 0.0e+00, 0 differ PASS
+D primary.csv: number of claims                                                                                                1 values, largest difference 0.0e+00, 0 differ PASS
+(485 s)
+OVERALL PASS
