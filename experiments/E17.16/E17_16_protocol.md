@@ -25,7 +25,7 @@ Plan: `experiments/E17.16/E17_16_config.py`; code: `experiments/E17.16/E17_16_pa
 - Smoke run (one chip, t0 and 10^4 t0, two blocks of the transformer): with all tiles 0.02 (ResNet-18) and 0.03 points (transformer) more than with the full tiles; `nine` 0.04 lower on the tiles that are not full in both networks.
 
 ## Record
-- Formal run `20261230_0129` (frozen at commit 5ee67cf), 4316 s. Outputs in `results/E17.16/20261230_0129/`, log `logs/E17.16/E17.16_20261230_0129.log`. The smoke run of the code and its check passed.
+- Formal run `20261230_0129` (frozen at commit 5ee67cf), 4373 s. Outputs in `results/E17.16/20261230_0129/`, log `logs/E17.16/E17.16_20261230_0129.log`. The smoke run of the code and its check passed.
 - R2 PASS. R4 PASS. R3 (`e1716_check.py`): PASS. Its first report (`independent_check_first.txt`, stopped after part B) asked for equal inputs in the second stage of the ResNet-18, where some input codes at an edge fall to the other side in a network with another order of summation: the windows differed by 1e-4 to 2e-4 of their size. The check now allows a hundredth of the difference to the same tiles at another age, and it keeps the inputs of one pass at a time in single precision. No record and no table changed.
 - 8.6 % of the group checks per image of the ResNet-18 lie on tiles that are not full, and 48.5 % of those of the transformer.
 
