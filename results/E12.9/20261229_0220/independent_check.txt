@@ -1,0 +1,46 @@
+A hashed inputs of config.json equal the files or a version of them in the history                                      53 values, 0 differ PASS
+A plan: seed, chips, ages, shares, horizons, replicates; policies, faults, errors, source runs, tiles                   19 values, 0 differ PASS
+A records: one of every tile, shapes                                                                                    61 values, 0 differ PASS
+A widths of the law that the run has put together for its chips: those of E17 and E17.2                               3904 values, largest difference 0.0e+00, 0 differ PASS
+A limits at the full and the half share: those of E17 and E12.7                                                         36 values, largest difference 0.0e+00, 0 differ PASS
+A limits.csv: one row for every stage, rule and age                                                                     32 values, 0 differ PASS
+A limits.csv: factors for equal shares, limits at the quarter share                                                    128 values, largest difference 2.2e-16, 0 differ PASS
+B 61 arrays of 61 tiles, chips 4 to 15: reports without a fault, every policy and age                                16960 values, largest difference 0.0e+00, 0 differ PASS
+B 61 arrays of 61 tiles, chips 4 to 15: time of the first report, every policy and age                               39040 values, largest difference 0.0e+00, 0 differ PASS
+B 61 arrays of 61 tiles, chips 4 to 15: time of the catch, every policy and age                                      39040 values, largest difference 0.0e+00, 0 differ PASS
+B 61 arrays of 61 tiles, chips 4 to 15: verifications, every policy and age                                          39040 values, largest difference 0.0e+00, 0 differ PASS
+B 61 arrays of 61 tiles, chips 4 to 15: errors that end, every policy and age                                       273280 values, largest difference 0.0e+00, 0 differ PASS
+  208 s
+B whole images, chip 8, t/t0 10000, part 1, 20 tiles: counts of online_p1, band, quarter                              1920 values, largest difference 1.0e+00, 0 differ PASS
+    9 counts changed by rounding of the inputs
+B whole images, chip 8, t/t0 10000, part 1, 20 tiles: counts of online_p1, band, half                                 1920 values, largest difference 1.0e+00, 0 differ PASS
+    9 counts changed by rounding of the inputs
+B whole images, chip 5, t/t0 100, part 2, 20 tiles: counts of online_p1, band, quarter                                1920 values, largest difference 1.0e+00, 0 differ PASS
+    6 counts changed by rounding of the inputs
+  295 s
+C R0, chips 0 to 3, first seven policies against E12.8: reports                                                      47488 values, 0 differ PASS
+C R0, chips 0 to 3, first seven policies against E12.8: first                                                       109312 values, 0 differ PASS
+C R0, chips 0 to 3, first seven policies against E12.8: caught                                                      109312 values, 0 differ PASS
+C R0, chips 0 to 3, first seven policies against E12.8: verified                                                    109312 values, 0 differ PASS
+C R0, chips 0 to 3, `band`, `half` and `tests` against E12.7: errors that end                                       327936 values, 0 differ PASS
+C first report, catch and number of verifications of every fault fit together                                       624640 values, 0 differ PASS
+C whole images: `online_p1` and `band` are the same in both kinds of record                                          46848 values, 0 differ PASS
+C R0, whole images, chips 0 to 7: counts of `online_p1` and `band` against E12.7                                    374784 values, largest difference 4.0e+00, 0 differ PASS
+    1992 counts changed by rounding of the inputs
+D found.csv: every row once                                                                                            680 values, 0 differ PASS
+D cost.csv: every row once                                                                                             200 values, 0 differ PASS
+D bursts.csv: every row once                                                                                           560 values, 0 differ PASS
+D found.csv: shares caught, with intervals                                                                            6120 values, largest difference 6.9e-18, 0 differ PASS
+D found.csv: quantiles of the times, with intervals                                                                  12240 values, largest difference 0.0e+00, 0 differ PASS
+D found.csv: arrays, quantiles and largest number of verifications                                                    2720 values, largest difference 0.0e+00, 0 differ PASS
+D found.csv: mean verifications, caught and not caught, with intervals                                                4080 values, largest difference 3.5e-18, 0 differ PASS
+D cost.csv, every part, with intervals                                                                                 800 values, largest difference 5.6e-17, 0 differ PASS
+D bursts.csv with intervals                                                                                           1680 values, largest difference 0.0e+00, 0 differ PASS
+D images.csv: every row once                                                                                            12 values, 0 differ PASS
+D images.csv: arrays, inferences, groups and events                                                                    108 values, largest difference 0.0e+00, 0 differ PASS
+D images.csv: reported, caught and declared per image, with intervals                                                  108 values, largest difference 2.7e-16, 0 differ PASS
+E primary.csv: the four claims                                                                                           4 values, 0 differ PASS
+E primary.csv: estimates and intervals                                                                                  12 values, largest difference 4.6e-10, 0 differ PASS
+E primary.csv: p values, Holm                                                                                            8 values, largest difference 0.0e+00, 0 differ PASS
+  326 s
+OVERALL PASS

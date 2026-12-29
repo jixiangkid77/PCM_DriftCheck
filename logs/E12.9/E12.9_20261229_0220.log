@@ -1,0 +1,272 @@
+[2026-12-29 02:20:33 JST] INFO E12.9 run 20261229_0220 starting (smoke=False, 10 policies, 4 ages, 16 faults, 2 errors that end, 16 chips)
+[2026-12-29 02:21:09 JST] INFO network ready (37 s)
+[2026-12-29 02:23:59 JST] INFO job tile_9 done (32 s); 10 of 61, 207 s since the start
+[2026-12-29 02:28:22 JST] INFO job tile_19 done (98 s); 20 of 61, 470 s since the start
+[2026-12-29 02:35:14 JST] INFO job tile_29 done (116 s); 30 of 61, 882 s since the start
+[2026-12-29 02:41:26 JST] INFO job tile_39 done (60 s); 40 of 61, 1254 s since the start
+[2026-12-29 02:46:38 JST] INFO job tile_49 done (63 s); 50 of 61, 1565 s since the start
+[2026-12-29 02:51:44 JST] INFO job tile_59 done (68 s); 60 of 61, 1871 s since the start
+[2026-12-29 02:52:30 JST] INFO job tile_60 done (55 s); 61 of 61, 1918 s since the start
+[2026-12-29 02:56:53 JST] INFO job images_2_0_1 done (54 s); 10 of 120, 2180 s since the start
+[2026-12-29 03:01:39 JST] INFO job images_4_0_2 done (63 s); 20 of 120, 2466 s since the start
+[2026-12-29 03:07:15 JST] INFO job images_7_0_1 done (68 s); 30 of 120, 2803 s since the start
+[2026-12-29 03:12:41 JST] INFO job images_0_1_3 done (61 s); 40 of 120, 3129 s since the start
+[2026-12-29 03:17:44 JST] INFO job images_3_1_1 done (61 s); 50 of 120, 3431 s since the start
+[2026-12-29 03:22:37 JST] INFO job images_5_1_3 done (58 s); 60 of 120, 3725 s since the start
+[2026-12-29 03:27:09 JST] INFO job images_8_1_1 done (54 s); 70 of 120, 3997 s since the start
+[2026-12-29 03:31:49 JST] INFO job images_1_2_3 done (58 s); 80 of 120, 4276 s since the start
+[2026-12-29 03:36:43 JST] INFO job images_4_2_1 done (57 s); 90 of 120, 4570 s since the start
+[2026-12-29 03:41:22 JST] INFO job images_6_2_3 done (55 s); 100 of 120, 4850 s since the start
+[2026-12-29 03:46:01 JST] INFO job half_8_0_1 done (55 s); 110 of 120, 5128 s since the start
+[2026-12-29 03:50:41 JST] INFO job half_8_2_3 done (54 s); 120 of 120, 5409 s since the start
+[2026-12-29 03:50:42 JST] INFO R0: whole images, chips 0 to 7, counts of online_p1 and band against E12.7: 1992 of 374784 differ
+[2026-12-29 03:50:42 JST] INFO R0: chips 0 to 3 against the records of E12.8: 0 of 375424 differ; errors that end against E12.7: 0 of 327936
+[2026-12-29 03:51:12 JST] INFO R2: first tile computed again, every record equal: True
+[2026-12-29 03:51:49 JST] INFO constant, t/t0 1: verifications without a fault per group and 1000 inferences 0.085 (0.069 to 0.101)
+[2026-12-29 03:51:49 JST] INFO sums, t/t0 1: verifications without a fault per group and 1000 inferences 0.093 (0.068 to 0.125)
+[2026-12-29 03:51:49 JST] INFO constant_equal, t/t0 1: verifications without a fault per group and 1000 inferences 0.089 (0.072 to 0.108)
+[2026-12-29 03:51:49 JST] INFO sums_equal, t/t0 1: verifications without a fault per group and 1000 inferences 0.089 (0.064 to 0.120)
+[2026-12-29 03:51:49 JST] INFO band, t/t0 1: verifications without a fault per group and 1000 inferences 0.108 (0.079 to 0.142)
+[2026-12-29 03:51:49 JST] INFO half, t/t0 1: verifications without a fault per group and 1000 inferences 0.056 (0.039 to 0.078)
+[2026-12-29 03:51:49 JST] INFO tests, t/t0 1: verifications without a fault per group and 1000 inferences 0.117 (0.056 to 0.190)
+[2026-12-29 03:51:49 JST] INFO quarter, t/t0 1: verifications without a fault per group and 1000 inferences 0.025 (0.015 to 0.039)
+[2026-12-29 03:51:49 JST] INFO median_quarter, t/t0 1: verifications without a fault per group and 1000 inferences 0.025 (0.015 to 0.039)
+[2026-12-29 03:51:49 JST] INFO band_quarter, t/t0 1: verifications without a fault per group and 1000 inferences 0.029 (0.019 to 0.044)
+[2026-12-29 03:51:49 JST] INFO constant, t/t0 100: verifications without a fault per group and 1000 inferences 0.092 (0.058 to 0.131)
+[2026-12-29 03:51:49 JST] INFO sums, t/t0 100: verifications without a fault per group and 1000 inferences 0.124 (0.092 to 0.163)
+[2026-12-29 03:51:49 JST] INFO constant_equal, t/t0 100: verifications without a fault per group and 1000 inferences 0.091 (0.063 to 0.122)
+[2026-12-29 03:51:49 JST] INFO sums_equal, t/t0 100: verifications without a fault per group and 1000 inferences 0.105 (0.076 to 0.141)
+[2026-12-29 03:51:49 JST] INFO band, t/t0 100: verifications without a fault per group and 1000 inferences 0.150 (0.115 to 0.193)
+[2026-12-29 03:51:49 JST] INFO half, t/t0 100: verifications without a fault per group and 1000 inferences 0.082 (0.062 to 0.106)
+[2026-12-29 03:51:49 JST] INFO tests, t/t0 100: verifications without a fault per group and 1000 inferences 0.129 (0.060 to 0.214)
+[2026-12-29 03:51:49 JST] INFO quarter, t/t0 100: verifications without a fault per group and 1000 inferences 0.037 (0.025 to 0.050)
+[2026-12-29 03:51:49 JST] INFO median_quarter, t/t0 100: verifications without a fault per group and 1000 inferences 0.031 (0.021 to 0.042)
+[2026-12-29 03:51:49 JST] INFO band_quarter, t/t0 100: verifications without a fault per group and 1000 inferences 0.047 (0.034 to 0.062)
+[2026-12-29 03:51:49 JST] INFO constant, t/t0 10000: verifications without a fault per group and 1000 inferences 0.301 (0.181 to 0.438)
+[2026-12-29 03:51:49 JST] INFO sums, t/t0 10000: verifications without a fault per group and 1000 inferences 0.132 (0.105 to 0.161)
+[2026-12-29 03:51:49 JST] INFO constant_equal, t/t0 10000: verifications without a fault per group and 1000 inferences 0.073 (0.044 to 0.106)
+[2026-12-29 03:51:49 JST] INFO sums_equal, t/t0 10000: verifications without a fault per group and 1000 inferences 0.089 (0.070 to 0.112)
+[2026-12-29 03:51:49 JST] INFO band, t/t0 10000: verifications without a fault per group and 1000 inferences 0.178 (0.141 to 0.218)
+[2026-12-29 03:51:49 JST] INFO half, t/t0 10000: verifications without a fault per group and 1000 inferences 0.099 (0.076 to 0.126)
+[2026-12-29 03:51:49 JST] INFO tests, t/t0 10000: verifications without a fault per group and 1000 inferences 0.145 (0.053 to 0.264)
+[2026-12-29 03:51:49 JST] INFO quarter, t/t0 10000: verifications without a fault per group and 1000 inferences 0.037 (0.027 to 0.050)
+[2026-12-29 03:51:49 JST] INFO median_quarter, t/t0 10000: verifications without a fault per group and 1000 inferences 0.036 (0.026 to 0.050)
+[2026-12-29 03:51:49 JST] INFO band_quarter, t/t0 10000: verifications without a fault per group and 1000 inferences 0.057 (0.041 to 0.075)
+[2026-12-29 03:51:49 JST] INFO constant, t/t0 1e+06: verifications without a fault per group and 1000 inferences 0.549 (0.341 to 0.775)
+[2026-12-29 03:51:49 JST] INFO sums, t/t0 1e+06: verifications without a fault per group and 1000 inferences 0.159 (0.128 to 0.192)
+[2026-12-29 03:51:49 JST] INFO constant_equal, t/t0 1e+06: verifications without a fault per group and 1000 inferences 0.084 (0.050 to 0.122)
+[2026-12-29 03:51:49 JST] INFO sums_equal, t/t0 1e+06: verifications without a fault per group and 1000 inferences 0.095 (0.075 to 0.118)
+[2026-12-29 03:51:49 JST] INFO band, t/t0 1e+06: verifications without a fault per group and 1000 inferences 0.220 (0.174 to 0.269)
+[2026-12-29 03:51:49 JST] INFO half, t/t0 1e+06: verifications without a fault per group and 1000 inferences 0.133 (0.103 to 0.167)
+[2026-12-29 03:51:49 JST] INFO tests, t/t0 1e+06: verifications without a fault per group and 1000 inferences 0.109 (0.047 to 0.183)
+[2026-12-29 03:51:49 JST] INFO quarter, t/t0 1e+06: verifications without a fault per group and 1000 inferences 0.051 (0.038 to 0.067)
+[2026-12-29 03:51:49 JST] INFO median_quarter, t/t0 1e+06: verifications without a fault per group and 1000 inferences 0.047 (0.035 to 0.063)
+[2026-12-29 03:51:49 JST] INFO band_quarter, t/t0 1e+06: verifications without a fault per group and 1000 inferences 0.080 (0.060 to 0.102)
+[2026-12-29 03:51:49 JST] INFO data_line_open, constant: caught within 100, 1000, 7000 inferences 0.058, 0.258, 0.346; median >7000 inferences, >7000 images; verifications 1.1730440499671269
+[2026-12-29 03:51:49 JST] INFO adc_7_0, constant: caught within 100, 1000, 7000 inferences 0.957, 0.995, 0.997; median 23.0 inferences, 1.1875 images; verifications 1.0337924115286392
+[2026-12-29 03:51:49 JST] INFO adc_6_1, constant: caught within 100, 1000, 7000 inferences 0.444, 0.826, 0.900; median 117.0 inferences, 5.875 images; verifications 1.1270017681232634
+[2026-12-29 03:51:49 JST] INFO adc_5_1, constant: caught within 100, 1000, 7000 inferences 0.049, 0.234, 0.408; median >7000 inferences, >7000 images; verifications 1.0378787878787878
+[2026-12-29 03:51:49 JST] INFO checksum_line_open, constant: caught within 100, 1000, 7000 inferences 0.691, 0.876, 0.966; median 34.0 inferences, 1.6875 images; verifications 3.568642231225855
+[2026-12-29 03:51:49 JST] INFO data_line_open, sums: caught within 100, 1000, 7000 inferences 0.229, 0.710, 0.853; median 276.0 inferences, 12.5625 images; verifications 1.1542646823491758
+[2026-12-29 03:51:49 JST] INFO adc_7_0, sums: caught within 100, 1000, 7000 inferences 0.980, 0.997, 0.999; median 14.0 inferences, 0.75 images; verifications 1.0355549485568607
+[2026-12-29 03:51:49 JST] INFO adc_6_1, sums: caught within 100, 1000, 7000 inferences 0.791, 0.978, 0.992; median 47.0 inferences, 2.1875 images; verifications 1.110830772053764
+[2026-12-29 03:51:49 JST] INFO adc_5_1, sums: caught within 100, 1000, 7000 inferences 0.324, 0.798, 0.886; median 170.0 inferences, 7.875 images; verifications 1.0810880164228893
+[2026-12-29 03:51:49 JST] INFO checksum_line_open, sums: caught within 100, 1000, 7000 inferences 0.703, 0.893, 0.961; median 23.0 inferences, 1.125 images; verifications 3.493518168054504
+[2026-12-29 03:51:49 JST] INFO data_line_open, constant_equal: caught within 100, 1000, 7000 inferences 0.041, 0.185, 0.260; median >7000 inferences, >7000 images; verifications 1.035302341838518
+[2026-12-29 03:51:49 JST] INFO adc_7_0, constant_equal: caught within 100, 1000, 7000 inferences 0.942, 0.989, 0.996; median 29.0 inferences, 1.4375 images; verifications 1.0402739726027397
+[2026-12-29 03:51:49 JST] INFO adc_6_1, constant_equal: caught within 100, 1000, 7000 inferences 0.283, 0.694, 0.786; median 221.0 inferences, 10.625 images; verifications 1.0814330362310454
+[2026-12-29 03:51:49 JST] INFO adc_5_1, constant_equal: caught within 100, 1000, 7000 inferences 0.028, 0.139, 0.217; median >7000 inferences, >7000 images; verifications 1.0259903584154266
+[2026-12-29 03:51:49 JST] INFO checksum_line_open, constant_equal: caught within 100, 1000, 7000 inferences 0.642, 0.907, 0.964; median 41.0 inferences, 2.0625 images; verifications 3.0
+[2026-12-29 03:51:49 JST] INFO data_line_open, sums_equal: caught within 100, 1000, 7000 inferences 0.220, 0.660, 0.819; median 357.0 inferences, 15.8125 images; verifications 1.1639808846410313
+[2026-12-29 03:51:49 JST] INFO adc_7_0, sums_equal: caught within 100, 1000, 7000 inferences 0.973, 0.997, 0.999; median 15.0 inferences, 0.75 images; verifications 1.0526267868524082
+[2026-12-29 03:51:49 JST] INFO adc_6_1, sums_equal: caught within 100, 1000, 7000 inferences 0.758, 0.963, 0.991; median 51.0 inferences, 2.375 images; verifications 1.1041714469276307
+[2026-12-29 03:51:49 JST] INFO adc_5_1, sums_equal: caught within 100, 1000, 7000 inferences 0.299, 0.758, 0.864; median 195.0 inferences, 8.8125 images; verifications 1.0660208486890597
+[2026-12-29 03:51:49 JST] INFO checksum_line_open, sums_equal: caught within 100, 1000, 7000 inferences 0.703, 0.897, 0.957; median 24.0 inferences, 1.125 images; verifications 3.4640243322878055
+[2026-12-29 03:51:49 JST] INFO data_line_open, band: caught within 100, 1000, 7000 inferences 0.231, 0.713, 0.853; median 276.0 inferences, 12.5625 images; verifications 1.149368303214457
+[2026-12-29 03:51:49 JST] INFO adc_7_0, band: caught within 100, 1000, 7000 inferences 0.992, 0.999, 1.000; median 3.0 inferences, 0.125 images; verifications 1.0073703366696998
+[2026-12-29 03:51:49 JST] INFO adc_6_1, band: caught within 100, 1000, 7000 inferences 0.798, 0.979, 0.992; median 45.0 inferences, 2.0625 images; verifications 1.1017461845180805
+[2026-12-29 03:51:49 JST] INFO adc_5_1, band: caught within 100, 1000, 7000 inferences 0.324, 0.798, 0.888; median 169.0 inferences, 7.875 images; verifications 1.0809799600225514
+[2026-12-29 03:51:49 JST] INFO checksum_line_open, band: caught within 100, 1000, 7000 inferences 0.848, 0.980, 0.992; median 11.0 inferences, 0.4375 images; verifications 3.5484684519442404
+[2026-12-29 03:51:49 JST] INFO data_line_open, half: caught within 100, 1000, 7000 inferences 0.171, 0.623, 0.781; median 464.0 inferences, 17.9375 images; verifications 1.134331837519669
+[2026-12-29 03:51:49 JST] INFO adc_7_0, half: caught within 100, 1000, 7000 inferences 0.988, 0.999, 1.000; median 6.0 inferences, 0.265625 images; verifications 1.0181983621474067
+[2026-12-29 03:51:49 JST] INFO adc_6_1, half: caught within 100, 1000, 7000 inferences 0.755, 0.963, 0.989; median 52.0 inferences, 2.4375 images; verifications 1.1060571218323139
+[2026-12-29 03:51:49 JST] INFO adc_5_1, half: caught within 100, 1000, 7000 inferences 0.264, 0.731, 0.847; median 230.0 inferences, 10.375 images; verifications 1.0441950381269467
+[2026-12-29 03:51:49 JST] INFO checksum_line_open, half: caught within 100, 1000, 7000 inferences 0.832, 0.980, 0.992; median 14.0 inferences, 0.625 images; verifications 3.142274186153141
+[2026-12-29 03:51:49 JST] INFO data_line_open, tests: caught within 100, 1000, 7000 inferences 0.873, 0.992, 1.000; median 41.0 inferences, 2.1875 images; verifications 1.9325689325689326
+[2026-12-29 03:51:49 JST] INFO adc_7_0, tests: caught within 100, 1000, 7000 inferences 0.976, 0.999, 1.000; median 23.0 inferences, 1.1875 images; verifications 1.1763421292083713
+[2026-12-29 03:51:49 JST] INFO adc_6_1, tests: caught within 100, 1000, 7000 inferences 0.952, 0.999, 1.000; median 31.0 inferences, 1.4375 images; verifications 1.3022197962154294
+[2026-12-29 03:51:49 JST] INFO adc_5_1, tests: caught within 100, 1000, 7000 inferences 0.958, 1.000, 1.000; median 26.0 inferences, 1.1875 images; verifications 1.2746997816593886
+[2026-12-29 03:51:49 JST] INFO checksum_line_open, tests: caught within 100, 1000, 7000 inferences 0.007, 0.010, 0.010; median >7000 inferences, >7000 images; verifications 1.4054054054054055
+[2026-12-29 03:51:49 JST] INFO data_line_open, quarter: caught within 100, 1000, 7000 inferences 0.132, 0.548, 0.739; median 757.0 inferences, 30.625 images; verifications 1.1354096140825998
+[2026-12-29 03:51:49 JST] INFO adc_7_0, quarter: caught within 100, 1000, 7000 inferences 0.961, 0.997, 0.999; median 17.0 inferences, 0.875 images; verifications 1.041894353369763
+[2026-12-29 03:51:49 JST] INFO adc_6_1, quarter: caught within 100, 1000, 7000 inferences 0.704, 0.943, 0.984; median 60.0 inferences, 2.875 images; verifications 1.0928006658343736
+[2026-12-29 03:51:49 JST] INFO adc_5_1, quarter: caught within 100, 1000, 7000 inferences 0.192, 0.642, 0.800; median 341.0 inferences, 16.0625 images; verifications 1.0803023414412367
+[2026-12-29 03:51:49 JST] INFO checksum_line_open, quarter: caught within 100, 1000, 7000 inferences 0.703, 0.906, 0.964; median 26.0 inferences, 1.3125 images; verifications 3.4782916470033034
+[2026-12-29 03:51:49 JST] INFO data_line_open, median_quarter: caught within 100, 1000, 7000 inferences 0.124, 0.562, 0.729; median 691.0 inferences, 28.5625 images; verifications 1.1407712467240734
+[2026-12-29 03:51:49 JST] INFO adc_7_0, median_quarter: caught within 100, 1000, 7000 inferences 0.974, 0.997, 0.999; median 17.0 inferences, 0.875 images; verifications 1.0330115654311993
+[2026-12-29 03:51:49 JST] INFO adc_6_1, median_quarter: caught within 100, 1000, 7000 inferences 0.685, 0.954, 0.980; median 60.0 inferences, 2.875 images; verifications 1.107878619153675
+[2026-12-29 03:51:49 JST] INFO adc_5_1, median_quarter: caught within 100, 1000, 7000 inferences 0.198, 0.620, 0.799; median 423.0 inferences, 17.375 images; verifications 1.065360965611478
+[2026-12-29 03:51:49 JST] INFO checksum_line_open, median_quarter: caught within 100, 1000, 7000 inferences 0.714, 0.910, 0.959; median 26.0 inferences, 1.25 images; verifications 3.113360515835388
+[2026-12-29 03:51:49 JST] INFO data_line_open, band_quarter: caught within 100, 1000, 7000 inferences 0.133, 0.549, 0.740; median 745.0 inferences, 29.0625 images; verifications 1.135243130263724
+[2026-12-29 03:51:49 JST] INFO adc_7_0, band_quarter: caught within 100, 1000, 7000 inferences 0.980, 0.999, 1.000; median 13.0 inferences, 0.484375 images; verifications 1.0180163785259326
+[2026-12-29 03:51:49 JST] INFO adc_6_1, band_quarter: caught within 100, 1000, 7000 inferences 0.706, 0.944, 0.985; median 60.0 inferences, 2.875 images; verifications 1.0910182405910875
+[2026-12-29 03:51:49 JST] INFO adc_5_1, band_quarter: caught within 100, 1000, 7000 inferences 0.192, 0.643, 0.802; median 341.0 inferences, 16.0625 images; verifications 1.080165664359469
+[2026-12-29 03:51:49 JST] INFO checksum_line_open, band_quarter: caught within 100, 1000, 7000 inferences 0.816, 0.970, 0.991; median 18.0 inferences, 0.8125 images; verifications 2.9259361233480177
+[2026-12-29 03:51:49 JST] INFO flip_7 for 1 inferences, constant: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 1 inferences, sums: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 1 inferences, constant_equal: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 1 inferences, sums_equal: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 1 inferences, band: caught 0.508 (0.381 to 0.648)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 1 inferences, half: caught 0.410 (0.294 to 0.548)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 1 inferences, tests: caught 0.000 (0.000 to 0.001)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 1 inferences, quarter: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 1 inferences, median_quarter: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 1 inferences, band_quarter: caught 0.294 (0.189 to 0.423)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 5 inferences, constant: caught 0.103 (0.052 to 0.171)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 5 inferences, sums: caught 0.535 (0.406 to 0.661)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 5 inferences, constant_equal: caught 0.027 (0.011 to 0.048)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 5 inferences, sums_equal: caught 0.480 (0.349 to 0.615)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 5 inferences, band: caught 0.751 (0.629 to 0.864)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 5 inferences, half: caught 0.646 (0.514 to 0.777)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 5 inferences, tests: caught 0.253 (0.237 to 0.269)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 5 inferences, quarter: caught 0.337 (0.223 to 0.475)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 5 inferences, median_quarter: caught 0.333 (0.217 to 0.468)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 5 inferences, band_quarter: caught 0.489 (0.365 to 0.630)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 10 inferences, constant: caught 0.626 (0.514 to 0.741)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 10 inferences, sums: caught 0.971 (0.955 to 0.985)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 10 inferences, constant_equal: caught 0.394 (0.266 to 0.544)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 10 inferences, sums_equal: caught 0.954 (0.928 to 0.975)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 10 inferences, band: caught 0.979 (0.964 to 0.991)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 10 inferences, half: caught 0.958 (0.929 to 0.982)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 10 inferences, tests: caught 0.574 (0.557 to 0.589)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 10 inferences, quarter: caught 0.887 (0.823 to 0.940)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 10 inferences, median_quarter: caught 0.878 (0.806 to 0.937)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 10 inferences, band_quarter: caught 0.908 (0.849 to 0.959)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 20 inferences, constant: caught 0.970 (0.951 to 0.983)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 20 inferences, sums: caught 0.999 (0.998 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 20 inferences, constant_equal: caught 0.888 (0.832 to 0.931)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 20 inferences, sums_equal: caught 0.999 (0.997 to 0.999)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 20 inferences, band: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 20 inferences, half: caught 0.998 (0.997 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 20 inferences, tests: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 20 inferences, quarter: caught 0.996 (0.994 to 0.998)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 20 inferences, median_quarter: caught 0.996 (0.994 to 0.998)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 20 inferences, band_quarter: caught 0.997 (0.995 to 0.999)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 50 inferences, constant: caught 0.999 (0.997 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 50 inferences, sums: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 50 inferences, constant_equal: caught 0.995 (0.992 to 0.998)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 50 inferences, sums_equal: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 50 inferences, band: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 50 inferences, half: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 50 inferences, tests: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 50 inferences, quarter: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 50 inferences, median_quarter: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 50 inferences, band_quarter: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 100 inferences, constant: caught 0.999 (0.998 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 100 inferences, sums: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 100 inferences, constant_equal: caught 0.998 (0.996 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 100 inferences, sums_equal: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 100 inferences, band: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 100 inferences, half: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 100 inferences, tests: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 100 inferences, quarter: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 100 inferences, median_quarter: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 100 inferences, band_quarter: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 200 inferences, constant: caught 1.000 (0.999 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 200 inferences, sums: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 200 inferences, constant_equal: caught 0.999 (0.997 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 200 inferences, sums_equal: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 200 inferences, band: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 200 inferences, half: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 200 inferences, tests: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 200 inferences, quarter: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 200 inferences, median_quarter: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_7 for 200 inferences, band_quarter: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 1 inferences, constant: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 1 inferences, sums: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 1 inferences, constant_equal: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 1 inferences, sums_equal: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 1 inferences, band: caught 0.013 (0.008 to 0.018)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 1 inferences, half: caught 0.007 (0.005 to 0.011)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 1 inferences, tests: caught 0.000 (0.000 to 0.001)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 1 inferences, quarter: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 1 inferences, median_quarter: caught 0.000 (0.000 to 0.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 1 inferences, band_quarter: caught 0.004 (0.002 to 0.007)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 5 inferences, constant: caught 0.003 (0.001 to 0.006)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 5 inferences, sums: caught 0.019 (0.010 to 0.029)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 5 inferences, constant_equal: caught 0.001 (0.000 to 0.002)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 5 inferences, sums_equal: caught 0.013 (0.006 to 0.021)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 5 inferences, band: caught 0.050 (0.032 to 0.074)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 5 inferences, half: caught 0.026 (0.016 to 0.039)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 5 inferences, tests: caught 0.253 (0.237 to 0.269)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 5 inferences, quarter: caught 0.004 (0.001 to 0.008)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 5 inferences, median_quarter: caught 0.002 (0.001 to 0.004)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 5 inferences, band_quarter: caught 0.013 (0.008 to 0.019)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 10 inferences, constant: caught 0.023 (0.014 to 0.035)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 10 inferences, sums: caught 0.218 (0.130 to 0.326)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 10 inferences, constant_equal: caught 0.008 (0.004 to 0.012)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 10 inferences, sums_equal: caught 0.180 (0.099 to 0.283)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 10 inferences, band: caught 0.233 (0.146 to 0.343)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 10 inferences, half: caught 0.168 (0.089 to 0.269)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 10 inferences, tests: caught 0.574 (0.557 to 0.589)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 10 inferences, quarter: caught 0.093 (0.039 to 0.169)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 10 inferences, median_quarter: caught 0.090 (0.037 to 0.164)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 10 inferences, band_quarter: caught 0.101 (0.046 to 0.176)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 20 inferences, constant: caught 0.249 (0.175 to 0.345)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 20 inferences, sums: caught 0.710 (0.615 to 0.806)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 20 inferences, constant_equal: caught 0.098 (0.057 to 0.150)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 20 inferences, sums_equal: caught 0.651 (0.547 to 0.755)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 20 inferences, band: caught 0.712 (0.618 to 0.807)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 20 inferences, half: caught 0.625 (0.517 to 0.733)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 20 inferences, tests: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 20 inferences, quarter: caught 0.507 (0.387 to 0.634)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 20 inferences, median_quarter: caught 0.500 (0.375 to 0.629)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 20 inferences, band_quarter: caught 0.511 (0.391 to 0.638)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 50 inferences, constant: caught 0.841 (0.769 to 0.900)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 50 inferences, sums: caught 0.993 (0.990 to 0.997)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 50 inferences, constant_equal: caught 0.661 (0.564 to 0.758)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 50 inferences, sums_equal: caught 0.987 (0.980 to 0.993)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 50 inferences, band: caught 0.994 (0.990 to 0.997)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 50 inferences, half: caught 0.983 (0.974 to 0.991)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 50 inferences, tests: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 50 inferences, quarter: caught 0.967 (0.948 to 0.982)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 50 inferences, median_quarter: caught 0.963 (0.940 to 0.981)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 50 inferences, band_quarter: caught 0.968 (0.948 to 0.983)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 100 inferences, constant: caught 0.981 (0.969 to 0.991)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 100 inferences, sums: caught 1.000 (0.999 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 100 inferences, constant_equal: caught 0.930 (0.893 to 0.957)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 100 inferences, sums_equal: caught 1.000 (0.999 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 100 inferences, band: caught 1.000 (0.999 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 100 inferences, half: caught 0.999 (0.998 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 100 inferences, tests: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 100 inferences, quarter: caught 0.998 (0.997 to 0.999)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 100 inferences, median_quarter: caught 0.998 (0.996 to 0.999)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 100 inferences, band_quarter: caught 0.998 (0.997 to 0.999)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 200 inferences, constant: caught 0.997 (0.995 to 0.999)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 200 inferences, sums: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 200 inferences, constant_equal: caught 0.986 (0.981 to 0.991)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 200 inferences, sums_equal: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 200 inferences, band: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 200 inferences, half: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 200 inferences, tests: caught 1.000 (1.000 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 200 inferences, quarter: caught 1.000 (0.999 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 200 inferences, median_quarter: caught 0.999 (0.999 to 1.000)
+[2026-12-29 03:51:49 JST] INFO flip_6 for 200 inferences, band_quarter: caught 1.000 (0.999 to 1.000)
+[2026-12-29 03:51:49 JST] INFO whole images, online_p1, t/t0 1: reported per image 26.7 (19.8 to 34.4), caught 0.56, declared 0 events
+[2026-12-29 03:51:49 JST] INFO whole images, band, t/t0 1: reported per image 32.4 (24.0 to 42.1), caught 3.38, declared 0 events
+[2026-12-29 03:51:49 JST] INFO whole images, half, t/t0 1: reported per image 16.9 (11.9 to 22.7), caught 2.22, declared 0 events
+[2026-12-29 03:51:49 JST] INFO whole images, quarter, t/t0 1: reported per image 9.0 (6.0 to 12.6), caught 1.38, declared 0 events
+[2026-12-29 03:51:49 JST] INFO whole images, online_p1, t/t0 100: reported per image 23.8 (16.9 to 31.2), caught 0.58, declared 3 events
+[2026-12-29 03:51:49 JST] INFO whole images, band, t/t0 100: reported per image 37.2 (27.9 to 47.6), caught 4.63, declared 0 events
+[2026-12-29 03:51:49 JST] INFO whole images, half, t/t0 100: reported per image 19.7 (14.2 to 26.2), caught 3.24, declared 0 events
+[2026-12-29 03:51:49 JST] INFO whole images, quarter, t/t0 100: reported per image 10.8 (7.4 to 14.8), caught 2.20, declared 0 events
+[2026-12-29 03:51:49 JST] INFO whole images, online_p1, t/t0 10000: reported per image 23.5 (18.1 to 29.2), caught 0.89, declared 2 events
+[2026-12-29 03:51:49 JST] INFO whole images, band, t/t0 10000: reported per image 49.8 (37.8 to 64.1), caught 7.46, declared 5 events
+[2026-12-29 03:51:49 JST] INFO whole images, half, t/t0 10000: reported per image 29.3 (20.6 to 40.2), caught 5.48, declared 0 events
+[2026-12-29 03:51:49 JST] INFO whole images, quarter, t/t0 10000: reported per image 17.3 (11.2 to 25.7), caught 4.08, declared 0 events
+[2026-12-29 03:51:49 JST] INFO P1 bit 7 at 0 and bit 6 at 1 caught within 100 inferences at 1 % of the healthy windows, sums minus constant, t/t0 = 10000: +0.2532 (+0.2183 to +0.2899), p at most 0.0020, Holm 0.0080
+[2026-12-29 03:51:49 JST] INFO P2 data line open caught within 1000 inferences at 1 % of the healthy windows, sums minus constant, t/t0 = 10000: +0.4753 (+0.4233 to +0.5235), p at most 0.0020, Holm 0.0080
+[2026-12-29 03:51:49 JST] INFO P3 bit 7 at 0 and bit 6 at 1 caught within 100 inferences, limits of t0, sums minus tests, t/t0 = 10000: -0.0782 (-0.1100 to -0.0491), p at most 0.0020, Holm 0.0080
+[2026-12-29 03:51:49 JST] INFO P4 verifications without a fault per group and 1000 inferences, limits of t0, sums minus constant, t/t0 = 10000: -0.1697 (-0.2994 to -0.0543), p at most 0.0020, Holm 0.0080
+[2026-12-29 03:51:49 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-29 03:51:49 JST] INFO E12.9 run 20261229_0220 finished (5476 s)
