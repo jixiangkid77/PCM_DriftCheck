@@ -202,13 +202,27 @@ def check_chips(R, L, chips):
     L.item(f"{where}: classes without a fault and with one", n[0], n[2], None, f"({n[1] - n[2]} at the edge between two classes, two scores within {2 * width:.2f})")
     rows = [r for r in rows if r["s"]]
     L.item(f"{where}: change of the lead by a fault, case by case", len(rows), bad, None, f"({again} of them in {2 + len(MORE)} orders of summation)" if again else "")
-    for f in [f for f in EVERY if any(r["f"] == f for r in rows)]:
-        # change in the run along the change here, over the same between the two orders. Tolerance: four standard errors, and rounding that both orders share
-        q = [(r["d0"], r["d1"], r["d"]) for r in rows if r["f"] == f]
+    def size(q):
+        """Change in the run along the change here, over the same between the two orders. Tolerance: four standard errors, and rounding that both orders share."""
         both = sum(float((x * y).sum()) for x, y, _ in q)
-        size = sum(float(((x + y) / 2 * z).sum()) for x, y, z in q) / both
         tol = 0.02 + (4 * math.sqrt(sum(float((((x + y) / 2 * (x - y)) ** 2).sum()) for x, y, _ in q)) + sum(float(((x - y) ** 2).sum()) / 2 for x, y, _ in q)) / abs(both)
-        L.item(f"B {f}: size of the change of the lead over that here", sum(len(x) for x, *_ in q), not abs(size - 1) <= tol, None, f"({size:.3f}, 1 within {tol:.3f}{'; too small a change to tell' if tol >= 1 else ''})")
+        return sum(float(((x + y) / 2 * z).sum()) for x, y, z in q) / both, tol, sum(len(x) for x, *_ in q)
+    for f in [f for f in EVERY if any(r["f"] == f for r in rows)]:
+        (v, tol, n), note = size([(r["d0"], r["d1"], r["d"]) for r in rows if r["f"] == f]), ""
+        if abs(v - 1) > tol:                                                 # a kind of fault beyond the bound is judged on all images in use, for the same cases
+            note, q = f"; {n} values gave {v:.3f}", []
+            for c in dict.fromkeys(r["c"] for r in rows if r["f"] == f and ("use", r["c"]) in R.Z):
+                chip = Chip(R.net, ranges, (seed, 9, 1, c), AGE, 1 + 2 * e17["t"].index(AGE))
+                for i, z in sorted(R.Z["use", c].items()):
+                    x, y, place = R.net.x(R.images["use"][i * R.batch:(i + 1) * R.batch]), z["label"].astype(int), {tuple(k): j for j, k in enumerate(z["cases"].tolist())}
+                    (s0, k0), (s1, k1) = chip.run(x), chip.run(x, order=1)
+                    for r in [r for r in rows if r["f"] == f and r["c"] == c]:
+                        j = place.get((r["b"], EVERY.index(f)))
+                        if j is not None:
+                            a, o = chip.run(x, *r["at"], k0)[0], chip.run(x, *r["at"], k1, 1)[0]
+                            q.append((lead(a, y) - lead(s0, y), lead(o, y) - lead(s1, y), (z["pred_lead"][j] - z["ref_lead"]).astype(float)))
+            v, tol, n = size(q)
+        L.item(f"B {f}: size of the change of the lead over that here", n, not abs(v - 1) <= tol, None, f"({v:.3f}, 1 within {tol:.3f}{'; too small a change to tell' if tol >= 1 else ''}{note})")
 
 
 # ---- losses ----

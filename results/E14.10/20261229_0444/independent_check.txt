@@ -1,0 +1,53 @@
+A hashed inputs of config.json equal the files or a version of them in the history                              53 values, 0 differ PASS
+A plan: seed, chips, images, replicates; faults, rules, shares, spans, harm, source runs, tiles                 21 values, 0 differ PASS
+A batches: labels of the images, whole pass with a fault equal                                                 890 values, 0 differ PASS
+A classes without a fault against those of E17.6                                                              4000 values, 0 differ (3 images at the edge between two classes, up to 0.5 % allowed) PASS
+B own tiles, 61 on 3 chips: converter steps                                                                    366 values, 0 differ [largest difference 1.8e-07] PASS
+B own tiles, 61 on 3 chips: groups with the fault                                                              183 values, 0 differ [largest difference 0.0e+00] PASS
+B own tiles, 61 on 3 chips: mean squares at both renewals                                                     5088 values, 0 differ [largest difference 3.6e-07] PASS
+B own tiles, 61 on 3 chips: factor of the law                                                                  366 values, 0 differ [largest difference 1.1e-04] PASS
+B own tiles, 61 on 3 chips: window sums of the healthy groups                                               407040 values, 0 differ [largest difference 1.1e-02, 145 from a sum at an edge] PASS
+B own tiles, 61 on 3 chips: window sums of the group with a fault                                           527040 values, 0 differ [largest difference 1.4e-02, 211 from a sum at an edge] PASS
+B probe inputs of the own tiles                                                                              30912 values, 0 differ [1 at the edge between two codes, taken as in the run] PASS
+B own tiles: codes of the data columns against those of this network                                     162816000 values, 0 differ [133 at an edge] PASS
+B own tiles: number of codes, and of checksum codes at the end of the range                                    366 values, 0 differ PASS
+B 62 cases on the chips 16, 23, 14: lead without a fault                                                       150 values, 0 differ (scatter 0.052, between two orders of summation 0.044) PASS
+B 62 cases on the chips 16, 23, 14: classes without a fault and with one                                      1700 values, 0 differ (5 at the edge between two classes, two scores within 0.89) PASS
+B 62 cases on the chips 16, 23, 14: change of the lead by a fault, case by case                                 62 values, 0 differ (1 of them in 6 orders of summation) PASS
+B data_line_open: size of the change of the lead over that here                                                100 values, 0 differ (0.988, 1 within 0.068) PASS
+B adc_7_0: size of the change of the lead over that here                                                       450 values, 0 differ (1.001, 1 within 0.027) PASS
+B adc_7_1: size of the change of the lead over that here                                                       100 values, 0 differ (0.994, 1 within 0.059) PASS
+B adc_6_0: size of the change of the lead over that here                                                      2000 values, 0 differ (0.990, 1 within 0.059; 100 values gave 0.937) PASS
+B adc_6_1: size of the change of the lead over that here                                                       150 values, 0 differ (0.999, 1 within 0.034) PASS
+B adc_5_0: size of the change of the lead over that here                                                       100 values, 0 differ (0.936, 1 within 0.118) PASS
+B adc_5_1: size of the change of the lead over that here                                                       100 values, 0 differ (0.982, 1 within 0.052) PASS
+B adc_4_0: size of the change of the lead over that here                                                       100 values, 0 differ (0.992, 1 within 0.144) PASS
+B adc_4_1: size of the change of the lead over that here                                                       100 values, 0 differ (0.998, 1 within 0.071) PASS
+B word_line_open: size of the change of the lead over that here                                                 50 values, 0 differ (1.075, 1 within 0.327) PASS
+B dac_7_1: size of the change of the lead over that here                                                       150 values, 0 differ (0.960, 1 within 0.095) PASS
+B dac_7_0: size of the change of the lead over that here                                                        50 values, 0 differ (1.146, 1 within 0.409) PASS
+  826 s
+C cases.csv: every case of both networks once                                                                14832 values, 0 differ PASS
+C cases.csv: further images and images lost on them                                                          29664 values, largest difference 0.0e+00, 0 differ PASS
+C R0: reports with the full share, those of E14.8 (own tile, chips 8 to 15) and of E18.1                     62640 values, largest difference 2.4e-08, 0 differ PASS
+C cases.csv: reports of every case, every rule, share and span                                              355968 values, largest difference 2.4e-08, 0 differ (1 from a window at its limit) PASS
+C cases of a column: on the images that the protocol says                                                     8784 values, 0 differ PASS
+C cases of a row: on the images that the protocol says                                                         915 values, 0 differ PASS
+D coverage.csv: every row once                                                                                 288 values, 0 differ PASS
+D coverage.csv: cases of every set, reported every time, in less than half, replicates without a case         1152 values, largest difference 0.0e+00, 0 differ PASS
+D coverage.csv, sets with a case in every replicate: reports with their intervals                              864 values, largest difference 5.3e-09, 0 differ (3 from a window at its limit) PASS
+D healthy.csv: every row once                                                                                   48 values, 0 differ PASS
+D healthy.csv with its intervals                                                                               144 values, largest difference 1.4e-17, 0 differ PASS
+D rest.csv: every row once                                                                                      24 values, 0 differ PASS
+D rest.csv: hidden faults, those above 1 and 2 points, largest loss, mean loss with its interval               216 values, largest difference 6.9e-18, 0 differ PASS
+D sizes.csv: every row once                                                                                     48 values, 0 differ PASS
+D sizes.csv with its intervals                                                                                 144 values, largest difference 3.9e-09, 0 differ PASS
+E primary.csv: every row once                                                                                    4 values, 0 differ PASS
+E primary.csv: estimates and intervals                                                                          12 values, largest difference 2.5e-09, 0 differ PASS
+E primary.csv: p values, Holm                                                                                    8 values, largest difference 0.0e+00, 0 differ PASS
+C row_cases.csv: every case once                                                                              1647 values, 0 differ PASS
+C row_cases.csv: images lost in use, further images and images lost on them                                   4941 values, largest difference 0.0e+00, 0 differ PASS
+D rows.csv: every fault once                                                                                     3 values, 0 differ PASS
+D rows.csv with its intervals                                                                                   24 values, largest difference 3.5e-18, 0 differ PASS
+  1093 s
+OVERALL PASS

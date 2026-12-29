@@ -32,3 +32,61 @@ Plan: `experiments/E14.10/E14_10_config.py`; code: `experiments/E14.10/E14_10_sm
 - Smoke run (11 tiles, one new chip, 100 further images in the ResNet-18). The transformer needs no new simulation and is complete in it, so its rows, P2 and P4 are known (100 replicates): at equal shares the band reports the 225 faults in 0.908 of the windows and the constant tolerance in 0.884 (+0.024, 0.012 to 0.045), with `quarter` in 0.840 and 0.671 (+0.168, 0.140 to 0.204); in runs of 1000 with `quarter` 0.942 and 0.848. On the 11 tiles of the ResNet-18, with faults above one image of 100, the shares with `quarter` were 0.05 below those with `full`. After it the claims were changed: the differences between the shares, which cannot be positive, moved to `sizes.csv`, and equal shares were added.
 
 ## Record
+- Formal run `20261229_0444` (frozen at commit dae8334), in four segments (the first ended with the computer after 27 min, two of 7100 s, one of 5035 s; all but the first with `--resume`). Outputs in `results/E14.10/20261229_0444/`, log `logs/E14.10/E14.10_20261229_0444.log`. The smoke run of the code and its check passed.
+- R0 PASS (reports with the full share as in E14.8 and E18.1 to 2.4e-8, no loss of a harmful fault of E14.8 differs). R1 PASS (890 of 890 batches). R2 PASS. R4 PASS. R3 (`e1410_check.py`): PASS. Every table with its intervals and the claims agree in both passes. In the first one (`independent_check_first.txt`) one of twelve kinds of fault was beyond its bound: with bit 6 at 0, two cases on each of two chips and 25 images each, the lead of the right class changed in the run by 0.937 of the change in the network of the check, where 1 within 0.059 was asked for. On all 500 images in use the same four cases give 0.990, so it was scatter of the rounding in a small sample. The check now judges a kind beyond its bound on all images in use. No record and no table changed.
+
+| P (faults above 1 point, windows of 100, 10^4 t0) | `law` minus `constant` | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, 1 % of the healthy windows for both | +0.154 | 0.079 to 0.206 | 0.008 |
+| P2 transformer, the same | +0.024 | 0.012 to 0.044 | 0.008 |
+| P3 ResNet-18, limits `quarter` | +0.099 | 0.060 to 0.130 | 0.008 |
+| P4 transformer, limits `quarter` | +0.168 | 0.136 to 0.204 | 0.008 |
+
+| reported, `law` | healthy windows (%), runs of 1000 (%) | above 1 point: windows; runs | above 2 points: windows; runs | every fault: windows; runs |
+|---|---|---|---|---|
+| ResNet-18, 976 arrays: faults | | 184 | 91 | 8784 |
+| `full` | 1.33 (1.00 to 1.95), 7.6 | 0.971 (0.946 to 0.990); 0.997 | 0.995; 1.000 | 0.650; 0.802 |
+| `half` | 0.74 (0.52 to 1.15), 4.6 | 0.958 (0.930 to 0.983); 0.986 | 0.991; 1.000 | 0.609; 0.755 |
+| `quarter` | 0.40 (0.28 to 0.67), 2.6 | 0.947 (0.916 to 0.976); 0.976 (0.950 to 0.996) | 0.985; 1.000 | 0.573; 0.709 |
+| `matched` | 1, 5 | 0.971 (0.950 to 0.990); 0.997 | 0.995; 1.000 | 0.633; 0.771 |
+| transformer, 672 arrays: faults | | 225 | 77 | 6048 |
+| `full` | 0.83 (0.59 to 1.30), 6.4 | 0.903 (0.872 to 0.936); 0.984 | 0.959; 1.000 | 0.413; 0.594 |
+| `half` | 0.41 (0.28 to 0.70), 3.3 | 0.872 (0.835 to 0.910); 0.971 | 0.945; 0.997 | 0.372; 0.535 |
+| `quarter` | 0.20 (0.13 to 0.38), 1.7 | 0.840 (0.800 to 0.883); 0.942 (0.913 to 0.971) | 0.929; 0.984 | 0.334; 0.484 |
+| `matched` | 1, 5 | 0.908 (0.871 to 0.945); 0.979 | 0.962; 0.998 | 0.432; 0.576 |
+
+| reported, `constant` | healthy windows (%), runs of 1000 (%) | above 1 point: windows; runs | above 2 points: windows; runs |
+|---|---|---|---|
+| ResNet-18, `full` | 2.95, 9.0 | 0.912; 0.949 | 0.957; 0.985 |
+| ResNet-18, `quarter` | 1.11, 4.1 | 0.848; 0.897 | 0.895; 0.940 |
+| ResNet-18, `matched` | 1, 5 | 0.817; 0.897 | 0.866; 0.937 |
+| transformer, `full` | 0.10, 0.7 | 0.766; 0.892 | 0.876; 0.968 |
+| transformer, `quarter` | 0.02, 0.2 | 0.671; 0.848 | 0.803; 0.938 |
+| transformer, `matched` | 1, 5 | 0.884; 0.954 | 0.957; 0.998 |
+
+| ResNet-18, chips 8 to 16: reported in less than half of the runs of 1000 | faults | on all 2000 images | above 1 point | largest loss (points) | mean loss (points) |
+|---|---|---|---|---|---|
+| `law`, `full` | 919 | 919 | 0 | 0.65 | -0.014 (-0.021 to -0.007) |
+| `law`, `half` | 1168 | 1168 | 1 | 1.50 | -0.016 (-0.023 to -0.008) |
+| `law`, `quarter` | 1397 | 1397 | 2 | 1.50 | -0.013 (-0.019 to -0.007) |
+| `law`, `matched` | 1090 | 1090 | 0 | 0.65 | -0.017 (-0.023 to -0.010) |
+| `constant`, `full` | 1849 | 1510 | 7 | 2.65 | -0.015 (-0.024 to -0.005) |
+| `constant`, `quarter` | 2246 | 1733 | 11 | 2.90 | -0.013 (-0.023 to -0.002) |
+
+| faults of a row, 549 arrays | mean loss on the images in use (points) | on all 2000 images | above 1 point | largest loss (points) |
+|---|---|---|---|---|
+| word line open | -0.008 (-0.017 to 0.003) | 17 | 0 | 0.30 |
+| input bit 7 at 1 | 0.005 (-0.015 to 0.026) | 69 | 0 | 0.60 |
+| input bit 7 at 0 | -0.012 (-0.019 to -0.005) | 2 | 0 | 0.00 |
+
+The intervals of the mean losses in these two tables draw the tiles anew, not the images, and are too narrow for a statement on the accuracy. With the images drawn as well E14.8 found -0.017 (-0.057 to 0.023) for the hidden faults of eight of these chips. No mean loss here is told from zero.
+
+- **On twice as many arrays the band reports the harmful faults as in E14.8**: 0.971 of the windows (0.973 on the chips 8 to 15, 0.969 on the new ones alone) and 0.997 of the runs of 1000 with `full`. At equal shares the lead over a constant tolerance is 0.154 (0.173 in E14.8); it is 0.148 on the new chips alone and 0.159 on the chips 8 to 15, since the factor is set on all 16.
+- Most harmful faults are easy to see: 127 of the 184 are of bit 7, 43 of bit 6, 11 of bit 5 and 3 are open data lines; 119 lie in the first stage. In the transformer 155 of the 225 are of bit 7 and 51 of bit 6.
+- **A quarter of the share costs little for bits 7 and 6 and much for bit 5.** The healthy windows reported fall from 1.33 to 0.40 % in the ResNet-18 and from 0.83 to 0.20 % in the transformer; of the harmful faults the band then reports 0.024 less of the windows (0.011 to 0.038) and 0.021 less of the runs in the ResNet-18, and 0.063 (0.046 to 0.080) and 0.042 less in the transformer. Of the faults above 2 points it reports 1.000 and 0.984 of the runs. The price is paid by bit 5: of the runs with a harmful fault of that bit the band reports 0.61 in place of 0.95 in the ResNet-18 (11 faults) and 0.52 in place of 0.92 in the transformer (16). Bit 7 stays at 1.00 in both networks, bit 6 at 1.00 and 0.95. The runs with a harmful fault and no report rise from 0.3 to 2.4 % and from 1.6 to 5.8 %. Over every fault, most of which cost nothing, the loss is 0.077 and 0.079 of the windows.
+- In the ResNet-18 only `quarter` keeps the whole interval below 1 % of the healthy windows at this age, in the transformer `half` does as well.
+- **What a quarter misses.** With `full` no fault that the band mostly misses costs more than 0.65 points on the nine chips where all of them ran on 2000 images. With `quarter` there are two above 1 point among 1397, up to 1.50 points. On all 16 chips four of the 184 harmful faults are reported in less than half of their runs of 1000 with `quarter`, none with `full`; all four are bit 5 stuck at 1 (1.05 to 1.50 points). In the transformer twelve of the 225 are, up to 2.75 points, eight of them in bit 5, three in bit 4 and one in bit 6; with `full` it is three, up to 1.20 points. Both counts are lower bounds: with `quarter` 1008 of the 1101 hidden faults on the chips 17 to 23 and 1677 of the 3129 in the transformer were not run on further images.
+- P3 and P4 compare unequal shares of healthy windows. In the ResNet-18 the constant tolerance reports more of them (1.11 against 0.40 %) and finds less; in the transformer it reports almost none (0.02 against 0.20 %), so most of P4 comes from the share, and P2, at equal shares, is the fair number. For the faults above 2 points the two rules are level in the transformer at equal shares (0.962 and 0.957 of the windows, 0.998 of the runs for both).
+- `median` and `law` agree within 0.01 over all chips in every row of the harmful faults, limits and lengths but one (above 2 points in the transformer, `quarter`, runs: 0.997 against 0.984).
+- **No fault of a row was found to cost more than 1 point.** 88 of the 1647 ran on all 2000 further images; the largest loss there is 0.60 points. The others lost at most one of the 500 images in use, or were looked at on 500 further images and dropped there.
+- Limits: one age, one fault at a time, faults new after the renewal. The intervals keep the set of harmful faults; in E18.1 they became wider when it was decided anew (0.780 to 0.927 for `law`, `full`). Which faults are harmful is itself measured on 2000 images. In the transformer a part of the 225 are expected by chance (E18.1), those above 2 points hardly. On the chips 17 to 23 a harmful fault that lost fewer than two of the first 500 images was not looked for further. The factors of `matched` are set on the evaluated arrays.

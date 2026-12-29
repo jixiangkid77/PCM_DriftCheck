@@ -117,6 +117,7 @@ git history.
 | [E14.7](experiments/E14.7) | [`E14_7_accuracy_cost.py`](experiments/E14.7/E14_7_accuracy_cost.py) | accuracy lost to one fault in the running network of E17.2 at 10^4 t0: 4392 faults of a column and 732 of a row; which of the faults that cost more than one point a constant tolerance and the band report, and what the faults without a report cost | `20261226_1658`: [tables](results/E14.7/20261226_1658), [log](logs/E14.7/E14.7_20261226_1658.log) |
 | [E14.8](experiments/E14.8) | [`E14_8_same_devices.py`](experiments/E14.8/E14_8_same_devices.py) | the faults of E14.7 with the check on the devices of the chip itself, every fault on further images: which faults cost more than one point, which of them a constant tolerance and the band report, and the largest loss among the faults that the band mostly misses | `20261227_0020`: [tables](results/E14.8/20261227_0020), [log](logs/E14.8/E14.8_20261227_0020.log) |
 | [E14.9](experiments/E14.9) | [`E14_9_transient_cost.py`](experiments/E14.9/E14_9_transient_cost.py) | accuracy lost when one bit of a data converter is inverted for 1, 10 or 100 inputs of a tile, or for a whole image, in the running network | `20261228_2123`: [tables](results/E14.9/20261228_2123), [log](logs/E14.9/E14.9_20261228_2123.log) |
+| [E14.10](experiments/E14.10) | [`E14_10_smaller_shares.py`](experiments/E14.10/E14_10_smaller_shares.py) | which of the faults that cost accuracy the band and a constant tolerance report with limits at the full, half and quarter share and at equal shares, on 976 arrays of the ResNet-18 and in the transformer; faults of a row on 549 arrays | `20261229_0444`: [tables](results/E14.10/20261229_0444), [log](logs/E14.10/E14.10_20261229_0444.log) |
 | [E15](experiments/E15) | [`E15_rule_design.py`](experiments/E15/E15_rule_design.py) | what the check should subtract from the residual (nothing, one probe, four probes, an offset learned from normal inferences, a checksum formed in digital), how it should follow the spread (constant, measured at the renewal, device model) and how it should decide (band, CUSUM, sums of a window), with limits from development arrays only, on tiles, images and a network that no earlier experiment used | `20261224_1304`: [tables](results/E15/20261224_1304), [log](logs/E15/E15_20261224_1304.log) |
 | [E15.1](experiments/E15.1) | [`E15_1_group_spread.py`](experiments/E15.1/E15_1_group_spread.py) | E15's rule with the spread of the statistic measured per group instead of for the whole array, on tiles, device draws and images that E15 did not use | `20261224_1428`: [tables](results/E15.1/20261224_1428), [log](logs/E15.1/E15.1_20261224_1428.log) |
 | [E16](experiments/E16) | [`E16_nonideal.py`](experiments/E16/E16_nonideal.py) | the rule of E15.1 with its limits on arrays and converters that depart from those of the limits: two other device models, cells that did not converge, shared deviations, read noise with other correlations, gain errors, compression and offsets of the converters, temperature changes of 5 to 20 K, and all together | `20261224_1448`: [tables](results/E16/20261224_1448), [log](logs/E16/E16_20261224_1448.log) |
@@ -191,7 +192,7 @@ The header of each later script (E1.1, E2.1, E3.1 and on) gives its commands,
 with `--smoke` for a short pipeline check where there is one. What a script
 reads from earlier runs is in the release `run-records`, whose text says where
 each archive unpacks: per-array records in `results/<id>/<run>/records/`, the
-network weights and the test set of E14 to E17.8 in `data/E14/`, those of E18 in `data/E18/`. A check reads the
+network weights and the test set of E14 to E17.12 in `data/E14/`, those of E18 to E18.4 in `data/E18/`. A check reads the
 tables and records of its run:
 
 ```bash
@@ -199,7 +200,7 @@ python experiments/E3.3/independent/e33_check.py --run results/E3.3/20261224_032
 ```
 
 The checks of the runs on the trained network from E14.1 on, of E6.5 to E6.8 and
-of E12.1 to E12.8 also read the 8-bit input codes of a run
+of E12.1 to E12.9 also read the 8-bit input codes of a run
 (`results/<id>/<run>/partial/*.npz`), which are in the release too: their own,
 or those of E17 for the runs on its arrays (E6.7, E6.8, E12.3 to E12.8, E14.5,
 E14.6, E16.2, E16.4, E17.5), of E17.2 for E17.3 and E17.4, and of E17 and E16.1 for E16.3,
@@ -212,11 +213,15 @@ inputs that E12.4 kept, that of E12.8 the records of E17, E17.2 and E12.7, that 
 `partial/` and `records/`, `partial/` of E14.7, E17 and E17.2 and the records of E17, E17.2 and E17.3. The check of E18 reads its own `records/` and `partial/`. The input codes in `partial/`
 (2.5 GB) are not in the release; the script writes them again within minutes. That of E18.2 reads
 these codes, those of E17.2 and its own `records/`. That of E18.1 reads its own `partial/`,
-the `records/` and `partial/` of E18 and `data/E18/`. Codes
+the `records/` and `partial/` of E18 and `data/E18/`. The checks of E12.9, E14.9, E14.10, E17.9, E17.10
+and E17.12 read their own `records/` or `partial/`, the codes and records of E17, E17.2 and E17.6, and those of the runs that
+they extend: E12.9 those of E12.3 to E12.8, E14.9 `partial/` of E14.7, E14.10 those of E14.7, E14.8, E18 and E18.1, E17.9 those of E14.6, E16.4, E16.5, E17.3,
+E17.4 and E17.8. That of E17.11 reads the records of E17, E17.2, E17.6 and E18; those of E18.3 and E18.4 read their own
+`records/` and the codes and records of E18. The script of E17.9 joins its new arrays with the records of the earlier runs again when it is started with `--resume`. Codes
 computed again can differ where an activation lies on a rounding limit, and the check then
 reports differences.
 
-E14.7 compiles one file, which E14.8 uses too, and E18 another one; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.8 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
+E14.7 compiles one file, which E14.8, E14.9 and E14.10 use too, and E18 another one, which E14.10 and E18.1 to E18.4 use; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.8 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
 yosys and OpenSTA; E6.8: Icarus Verilog; E8.2: Icarus Verilog and yosys, called directly). With yosys 0.33 the E6 netlist
 `synth/E6/out/drift_checker_8_4_c1.v` is reproduced byte for byte. The liberty file
 `sky130_fd_sc_hd__tt_025C_1v80.lib` is **not** included here; take it from the

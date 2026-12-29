@@ -1,0 +1,548 @@
+[2026-12-29 04:44:55 JST] INFO E14.10 run 20261229_0444 starting (smoke=False, 9 faults on 8 new chips, 3 shares, up to 2000 further images)
+[2026-12-29 04:46:04 JST] INFO network and law ready (70 s)
+[2026-12-29 04:57:47 JST] INFO job use_17_0 done (463 s); 10 of 138, 772 s since the start
+[2026-12-29 13:52:10 JST] INFO E14.10 run 20261229_0444 resumed
+[2026-12-29 13:53:17 JST] INFO network and law ready (67 s)
+[2026-12-29 13:53:18 JST] INFO job use_17_0 done (0 s); 10 of 138, 67 s since the start
+[2026-12-29 13:59:04 JST] INFO job use_19_1 done (170 s); 20 of 138, 414 s since the start
+[2026-12-29 14:18:32 JST] INFO job use_21_2 done (187 s); 30 of 138, 1581 s since the start
+[2026-12-29 14:33:53 JST] INFO job use_23_3 done (175 s); 40 of 138, 2503 s since the start
+[2026-12-29 14:48:13 JST] INFO job use_17_5 done (173 s); 50 of 138, 3363 s since the start
+[2026-12-29 15:02:31 JST] INFO job use_19_6 done (175 s); 60 of 138, 4221 s since the start
+[2026-12-29 15:16:46 JST] INFO job use_21_7 done (173 s); 70 of 138, 5076 s since the start
+[2026-12-29 15:31:28 JST] INFO job use_23_8 done (186 s); 80 of 138, 5958 s since the start
+[2026-12-29 15:44:43 JST] INFO job row_13_0 done (70 s); 90 of 138, 6753 s since the start
+[2026-12-29 15:50:15 JST] INFO job row_13_2 done (65 s); 100 of 138, 7085 s since the start
+[2026-12-29 15:50:30 JST] INFO E14.10 run 20261229_0444 resumed
+[2026-12-29 15:51:32 JST] INFO network and law ready (62 s)
+[2026-12-29 15:51:32 JST] INFO job use_17_0 done (0 s); 10 of 138, 62 s since the start
+[2026-12-29 15:51:32 JST] INFO job use_18_1 done (0 s); 20 of 138, 62 s since the start
+[2026-12-29 15:51:32 JST] INFO job use_21_2 done (0 s); 30 of 138, 62 s since the start
+[2026-12-29 15:51:32 JST] INFO job use_23_3 done (0 s); 40 of 138, 62 s since the start
+[2026-12-29 15:51:32 JST] INFO job use_17_5 done (0 s); 50 of 138, 62 s since the start
+[2026-12-29 15:51:32 JST] INFO job use_19_6 done (0 s); 60 of 138, 62 s since the start
+[2026-12-29 15:51:33 JST] INFO job use_21_7 done (0 s); 70 of 138, 62 s since the start
+[2026-12-29 15:51:33 JST] INFO job use_23_8 done (0 s); 80 of 138, 62 s since the start
+[2026-12-29 15:51:33 JST] INFO job row_13_0 done (0 s); 90 of 138, 62 s since the start
+[2026-12-29 15:51:33 JST] INFO job row_13_2 done (0 s); 100 of 138, 62 s since the start
+[2026-12-29 15:57:07 JST] INFO job row_13_4 done (64 s); 110 of 138, 396 s since the start
+[2026-12-29 16:02:50 JST] INFO job row_12_6 done (72 s); 120 of 138, 739 s since the start
+[2026-12-29 16:08:17 JST] INFO job row_12_8 done (68 s); 130 of 138, 1067 s since the start
+[2026-12-29 16:13:09 JST] INFO job row_16_9 done (70 s); 138 of 138, 1358 s since the start
+[2026-12-29 16:14:50 JST] INFO reports in the ResNet-18 ready (1459 s)
+[2026-12-29 16:29:01 JST] INFO job more_16_9 done (171 s); 10 of 10, 2311 s since the start
+[2026-12-29 16:29:01 JST] INFO cases for all further images: 588 for the first look, 3 more for the third, 1383 that the law mostly misses
+[2026-12-29 16:29:49 JST] INFO job more_8_19 done (10 s); 10 of 750, 2359 s since the start
+[2026-12-29 16:30:37 JST] INFO job more_8_29 done (9 s); 20 of 750, 2406 s since the start
+[2026-12-29 16:31:23 JST] INFO job more_8_38 done (9 s); 30 of 750, 2452 s since the start
+[2026-12-29 16:32:18 JST] INFO job more_9_19 done (11 s); 40 of 750, 2508 s since the start
+[2026-12-29 16:33:13 JST] INFO job more_9_29 done (10 s); 50 of 750, 2562 s since the start
+[2026-12-29 16:34:04 JST] INFO job more_9_39 done (10 s); 60 of 750, 2613 s since the start
+[2026-12-29 16:34:47 JST] INFO job more_10_19 done (9 s); 70 of 750, 2657 s since the start
+[2026-12-29 16:35:37 JST] INFO job more_10_29 done (10 s); 80 of 750, 2707 s since the start
+[2026-12-29 16:36:26 JST] INFO job more_10_39 done (10 s); 90 of 750, 2755 s since the start
+[2026-12-29 16:37:24 JST] INFO job more_11_19 done (11 s); 100 of 750, 2813 s since the start
+[2026-12-29 16:38:20 JST] INFO job more_11_29 done (11 s); 110 of 750, 2869 s since the start
+[2026-12-29 16:39:13 JST] INFO job more_11_39 done (10 s); 120 of 750, 2923 s since the start
+[2026-12-29 16:39:57 JST] INFO job more_12_19 done (8 s); 130 of 750, 2966 s since the start
+[2026-12-29 16:40:39 JST] INFO job more_12_29 done (8 s); 140 of 750, 3008 s since the start
+[2026-12-29 16:41:23 JST] INFO job more_12_39 done (9 s); 150 of 750, 3052 s since the start
+[2026-12-29 16:42:07 JST] INFO job rowmore_12_9 done (9 s); 160 of 750, 3096 s since the start
+[2026-12-29 16:42:53 JST] INFO job rowmore_12_20 done (10 s); 170 of 750, 3142 s since the start
+[2026-12-29 16:43:48 JST] INFO job rowmore_12_29 done (10 s); 180 of 750, 3197 s since the start
+[2026-12-29 16:44:41 JST] INFO job rowmore_12_39 done (10 s); 190 of 750, 3250 s since the start
+[2026-12-29 16:45:32 JST] INFO job more_13_19 done (10 s); 200 of 750, 3302 s since the start
+[2026-12-29 16:46:23 JST] INFO job more_13_29 done (10 s); 210 of 750, 3352 s since the start
+[2026-12-29 16:47:11 JST] INFO job rowmore_13_0 done (8 s); 220 of 750, 3401 s since the start
+[2026-12-29 16:47:51 JST] INFO job rowmore_13_9 done (7 s); 230 of 750, 3440 s since the start
+[2026-12-29 16:48:29 JST] INFO job rowmore_13_19 done (7 s); 240 of 750, 3478 s since the start
+[2026-12-29 16:49:06 JST] INFO job rowmore_13_29 done (7 s); 250 of 750, 3516 s since the start
+[2026-12-29 16:49:43 JST] INFO job rowmore_13_39 done (7 s); 260 of 750, 3553 s since the start
+[2026-12-29 16:50:32 JST] INFO job more_14_19 done (10 s); 270 of 750, 3601 s since the start
+[2026-12-29 16:51:22 JST] INFO job more_14_29 done (11 s); 280 of 750, 3651 s since the start
+[2026-12-29 16:52:15 JST] INFO job more_14_39 done (11 s); 290 of 750, 3704 s since the start
+[2026-12-29 16:53:06 JST] INFO job rowmore_14_10 done (11 s); 300 of 750, 3756 s since the start
+[2026-12-29 16:53:56 JST] INFO job rowmore_14_19 done (10 s); 310 of 750, 3805 s since the start
+[2026-12-29 16:54:45 JST] INFO job rowmore_14_29 done (9 s); 320 of 750, 3855 s since the start
+[2026-12-29 16:55:33 JST] INFO job rowmore_14_39 done (10 s); 330 of 750, 3903 s since the start
+[2026-12-29 16:56:16 JST] INFO job more_15_19 done (8 s); 340 of 750, 3945 s since the start
+[2026-12-29 16:56:59 JST] INFO job more_15_30 done (8 s); 350 of 750, 3989 s since the start
+[2026-12-29 16:57:42 JST] INFO job more_15_39 done (9 s); 360 of 750, 4031 s since the start
+[2026-12-29 16:58:39 JST] INFO job rowmore_15_9 done (12 s); 370 of 750, 4088 s since the start
+[2026-12-29 16:59:44 JST] INFO job rowmore_15_19 done (13 s); 380 of 750, 4154 s since the start
+[2026-12-29 17:00:50 JST] INFO job rowmore_15_29 done (13 s); 390 of 750, 4220 s since the start
+[2026-12-29 17:01:57 JST] INFO job rowmore_15_39 done (14 s); 400 of 750, 4287 s since the start
+[2026-12-29 17:11:05 JST] INFO job more_16_19 done (107 s); 410 of 750, 4835 s since the start
+[2026-12-29 17:20:27 JST] INFO job more_16_29 done (122 s); 420 of 750, 5397 s since the start
+[2026-12-29 17:29:25 JST] INFO job more_16_39 done (109 s); 430 of 750, 5935 s since the start
+[2026-12-29 17:30:53 JST] INFO job rowmore_16_9 done (17 s); 440 of 750, 6023 s since the start
+[2026-12-29 17:32:17 JST] INFO job rowmore_16_19 done (17 s); 450 of 750, 6107 s since the start
+[2026-12-29 17:33:38 JST] INFO job rowmore_16_29 done (16 s); 460 of 750, 6188 s since the start
+[2026-12-29 17:35:01 JST] INFO job rowmore_16_39 done (17 s); 470 of 750, 6271 s since the start
+[2026-12-29 17:41:44 JST] INFO job more_17_9 done (74 s); 480 of 750, 6673 s since the start
+[2026-12-29 17:48:32 JST] INFO job more_17_19 done (75 s); 490 of 750, 7081 s since the start
+[2026-12-29 17:48:51 JST] INFO E14.10 run 20261229_0444 resumed
+[2026-12-29 17:49:48 JST] INFO network and law ready (57 s)
+[2026-12-29 17:49:48 JST] INFO job use_17_0 done (0 s); 10 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job use_19_1 done (0 s); 20 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job use_21_2 done (0 s); 30 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job use_23_3 done (0 s); 40 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job use_17_5 done (0 s); 50 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job use_19_6 done (0 s); 60 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job use_21_7 done (0 s); 70 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job use_23_8 done (0 s); 80 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job row_13_0 done (0 s); 90 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job row_13_2 done (0 s); 100 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job row_13_4 done (0 s); 110 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job row_13_6 done (0 s); 120 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job row_13_8 done (0 s); 130 of 138, 57 s since the start
+[2026-12-29 17:49:48 JST] INFO job row_16_9 done (0 s); 138 of 138, 58 s since the start
+[2026-12-29 17:51:25 JST] INFO reports in the ResNet-18 ready (154 s)
+[2026-12-29 17:51:26 JST] INFO cases for all further images: 588 for the first look, 3 more for the third, 1383 that the law mostly misses
+[2026-12-29 17:57:56 JST] INFO job more_17_29 done (73 s); 10 of 260, 545 s since the start
+[2026-12-29 18:04:33 JST] INFO job more_17_38 done (78 s); 20 of 260, 942 s since the start
+[2026-12-29 18:06:11 JST] INFO job more_18_9 done (19 s); 30 of 260, 1040 s since the start
+[2026-12-29 18:08:10 JST] INFO job more_18_19 done (25 s); 40 of 260, 1160 s since the start
+[2026-12-29 18:09:59 JST] INFO job more_18_29 done (20 s); 50 of 260, 1268 s since the start
+[2026-12-29 18:11:50 JST] INFO job more_18_39 done (24 s); 60 of 260, 1379 s since the start
+[2026-12-29 18:16:30 JST] INFO job more_19_9 done (54 s); 70 of 260, 1659 s since the start
+[2026-12-29 18:21:02 JST] INFO job more_19_19 done (55 s); 80 of 260, 1931 s since the start
+[2026-12-29 18:25:51 JST] INFO job more_19_29 done (59 s); 90 of 260, 2220 s since the start
+[2026-12-29 18:30:55 JST] INFO job more_19_39 done (55 s); 100 of 260, 2524 s since the start
+[2026-12-29 18:32:15 JST] INFO job more_20_9 done (15 s); 110 of 260, 2604 s since the start
+[2026-12-29 18:33:30 JST] INFO job more_20_19 done (15 s); 120 of 260, 2679 s since the start
+[2026-12-29 18:34:50 JST] INFO job more_20_29 done (18 s); 130 of 260, 2759 s since the start
+[2026-12-29 18:36:22 JST] INFO job more_20_39 done (17 s); 140 of 260, 2852 s since the start
+[2026-12-29 18:38:14 JST] INFO job more_21_9 done (24 s); 150 of 260, 2963 s since the start
+[2026-12-29 18:40:02 JST] INFO job more_21_19 done (21 s); 160 of 260, 3071 s since the start
+[2026-12-29 18:41:42 JST] INFO job more_21_29 done (19 s); 170 of 260, 3171 s since the start
+[2026-12-29 18:43:27 JST] INFO job more_21_39 done (22 s); 180 of 260, 3276 s since the start
+[2026-12-29 18:45:36 JST] INFO job more_22_9 done (25 s); 190 of 260, 3405 s since the start
+[2026-12-29 18:47:47 JST] INFO job more_22_19 done (25 s); 200 of 260, 3536 s since the start
+[2026-12-29 18:49:44 JST] INFO job more_22_29 done (22 s); 210 of 260, 3653 s since the start
+[2026-12-29 18:51:42 JST] INFO job more_22_39 done (24 s); 220 of 260, 3772 s since the start
+[2026-12-29 18:56:30 JST] INFO job more_23_9 done (62 s); 230 of 260, 4059 s since the start
+[2026-12-29 19:01:41 JST] INFO job more_23_19 done (56 s); 240 of 260, 4370 s since the start
+[2026-12-29 19:06:13 JST] INFO job more_23_29 done (55 s); 250 of 260, 4642 s since the start
+[2026-12-29 19:10:37 JST] INFO job more_23_39 done (53 s); 260 of 260, 4906 s since the start
+[2026-12-29 19:12:41 JST] INFO R0: reports with the full share against cases.csv of E14.8, largest difference 2.4e-08; losses of its 100 harmful faults: 0 differ
+[2026-12-29 19:12:41 JST] INFO R0: transformer, reports with the full share against cases.csv of E18.1, largest difference 2.4e-08
+[2026-12-29 19:12:41 JST] INFO R1: whole pass with one fault equal to the pass resumed at its layer: 890 of 890 batches
+[2026-12-29 19:12:46 JST] INFO R2: three own tiles computed again, every record equal: True
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.9124, reported_lo 0.8683, reported_hi 0.9484, undefined 0, every_time 129, less_than_half 13
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.9569, reported_lo 0.9143, reported_hi 0.9802, undefined 0, every_time 73, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 100, chips all, faults every fault, cases 8784, reported 0.5077, reported_lo 0.485, reported_hi 0.5305, undefined 0, every_time 2828, less_than_half 4323
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9061, reported_lo 0.8372, reported_hi 0.9615, undefined 0, every_time 74, less_than_half 7
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.943, reported_lo 0.8804, reported_hi 0.985, undefined 0, every_time 39, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.5083, reported_lo 0.4859, reported_hi 0.5324, undefined 0, every_time 1425, less_than_half 2155
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9198, reported_lo 0.8574, reported_hi 0.9681, undefined 0, every_time 55, less_than_half 6
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9738, reported_lo 0.9255, reported_hi 0.9971, undefined 0, every_time 34, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.5072, reported_lo 0.4847, reported_hi 0.5306, undefined 0, every_time 1403, less_than_half 2168
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.8166, reported_lo 0.7586, reported_hi 0.9025, undefined 0, every_time 108, less_than_half 32
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.8665, reported_lo 0.8135, reported_hi 0.9451, undefined 0, every_time 59, less_than_half 12
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 100, chips all, faults every fault, cases 8784, reported 0.4386, reported_lo 0.4207, reported_hi 0.4702, undefined 0, every_time 2440, less_than_half 4941
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.814, reported_lo 0.7103, reported_hi 0.9319, undefined 0, every_time 62, less_than_half 19
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.8288, reported_lo 0.7423, reported_hi 0.9423, undefined 0, every_time 29, less_than_half 9
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.4391, reported_lo 0.4221, reported_hi 0.4696, undefined 0, every_time 1213, less_than_half 2479
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.8198, reported_lo 0.7461, reported_hi 0.9056, undefined 0, every_time 46, less_than_half 13
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9125, reported_lo 0.8249, reported_hi 0.9882, undefined 0, every_time 30, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.438, reported_lo 0.4189, reported_hi 0.4723, undefined 0, every_time 1227, less_than_half 2462
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.949, reported_lo 0.92, reported_hi 0.9744, undefined 0, every_time 172, less_than_half 9
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, chips all, faults more than 2 points, cases 91, reported 0.9849, reported_lo 0.9562, reported_hi 1, undefined 0, every_time 89, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, chips all, faults every fault, cases 8784, reported 0.6217, reported_lo 0.596, reported_hi 0.6492, undefined 0, every_time 4818, less_than_half 3271
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9387, reported_lo 0.8872, reported_hi 0.9846, undefined 0, every_time 93, less_than_half 6
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9725, reported_lo 0.9256, reported_hi 1, undefined 0, every_time 48, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.6205, reported_lo 0.5952, reported_hi 0.6469, undefined 0, every_time 2418, less_than_half 1649
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9613, reported_lo 0.9212, reported_hi 0.9923, undefined 0, every_time 79, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 1, reported_lo 0.9803, reported_hi 1, undefined 0, every_time 41, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.623, reported_lo 0.5981, reported_hi 0.651, undefined 0, every_time 2400, less_than_half 1622
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.8974, reported_lo 0.8423, reported_hi 0.9618, undefined 0, every_time 160, less_than_half 19
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, chips all, faults more than 2 points, cases 91, reported 0.9368, reported_lo 0.8895, reported_hi 0.9904, undefined 0, every_time 83, less_than_half 6
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, chips all, faults every fault, cases 8784, reported 0.5632, reported_lo 0.5425, reported_hi 0.5941, undefined 0, every_time 4374, less_than_half 3800
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.8888, reported_lo 0.7948, reported_hi 0.9794, undefined 0, every_time 86, less_than_half 11
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 0.92, reported_lo 0.8312, reported_hi 0.9925, undefined 0, every_time 44, less_than_half 4
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.5628, reported_lo 0.5442, reported_hi 0.5916, undefined 0, every_time 2195, less_than_half 1907
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9077, reported_lo 0.8397, reported_hi 0.9712, undefined 0, every_time 74, less_than_half 8
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9573, reported_lo 0.9007, reported_hi 1, undefined 0, every_time 39, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.5637, reported_lo 0.5395, reported_hi 0.5975, undefined 0, every_time 2179, less_than_half 1893
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.8779, reported_lo 0.8304, reported_hi 0.9313, undefined 0, every_time 120, less_than_half 20
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.9258, reported_lo 0.8729, reported_hi 0.9681, undefined 0, every_time 68, less_than_half 6
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 100, chips all, faults every fault, cases 8784, reported 0.4735, reported_lo 0.4512, reported_hi 0.4998, undefined 0, every_time 2622, less_than_half 4617
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.8703, reported_lo 0.7982, reported_hi 0.9436, undefined 0, every_time 71, less_than_half 12
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9078, reported_lo 0.8393, reported_hi 0.9675, undefined 0, every_time 36, less_than_half 4
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.4738, reported_lo 0.4531, reported_hi 0.5005, undefined 0, every_time 1320, less_than_half 2312
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.8869, reported_lo 0.8121, reported_hi 0.9546, undefined 0, every_time 49, less_than_half 8
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9479, reported_lo 0.8733, reported_hi 0.9949, undefined 0, every_time 32, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.4731, reported_lo 0.4504, reported_hi 0.5006, undefined 0, every_time 1302, less_than_half 2305
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.928, reported_lo 0.8807, reported_hi 0.9669, undefined 0, every_time 165, less_than_half 12
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, chips all, faults more than 2 points, cases 91, reported 0.9657, reported_lo 0.9209, reported_hi 0.9987, undefined 0, every_time 85, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, chips all, faults every fault, cases 8784, reported 0.5816, reported_lo 0.5557, reported_hi 0.6131, undefined 0, every_time 4519, less_than_half 3632
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9225, reported_lo 0.8581, reported_hi 0.9781, undefined 0, every_time 89, less_than_half 7
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 0.95, reported_lo 0.8884, reported_hi 1, undefined 0, every_time 46, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.5816, reported_lo 0.5549, reported_hi 0.6138, undefined 0, every_time 2271, less_than_half 1823
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9345, reported_lo 0.8702, reported_hi 0.9863, undefined 0, every_time 76, less_than_half 5
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9848, reported_lo 0.9308, reported_hi 1, undefined 0, every_time 39, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.5815, reported_lo 0.5555, reported_hi 0.6139, undefined 0, every_time 2248, less_than_half 1809
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.8476, reported_lo 0.7995, reported_hi 0.9064, undefined 0, every_time 111, less_than_half 23
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.8952, reported_lo 0.8427, reported_hi 0.9489, undefined 0, every_time 61, less_than_half 7
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 100, chips all, faults every fault, cases 8784, reported 0.4402, reported_lo 0.4201, reported_hi 0.4681, undefined 0, every_time 2417, less_than_half 4917
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.843, reported_lo 0.7635, reported_hi 0.9236, undefined 0, every_time 64, less_than_half 14
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.873, reported_lo 0.8042, reported_hi 0.9504, undefined 0, every_time 31, less_than_half 5
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.4407, reported_lo 0.4209, reported_hi 0.4682, undefined 0, every_time 1207, less_than_half 2458
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.853, reported_lo 0.7677, reported_hi 0.9339, undefined 0, every_time 47, less_than_half 9
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9223, reported_lo 0.8358, reported_hi 0.9929, undefined 0, every_time 30, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.4397, reported_lo 0.4194, reported_hi 0.4687, undefined 0, every_time 1210, less_than_half 2459
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.8974, reported_lo 0.8538, reported_hi 0.9499, undefined 0, every_time 160, less_than_half 18
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, chips all, faults more than 2 points, cases 91, reported 0.9396, reported_lo 0.8954, reported_hi 0.9853, undefined 0, every_time 83, less_than_half 5
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, chips all, faults every fault, cases 8784, reported 0.5425, reported_lo 0.5183, reported_hi 0.5763, undefined 0, every_time 4223, less_than_half 3992
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.8888, reported_lo 0.8257, reported_hi 0.9611, undefined 0, every_time 85, less_than_half 10
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9225, reported_lo 0.863, reported_hi 0.983, undefined 0, every_time 44, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.5433, reported_lo 0.5216, reported_hi 0.5775, undefined 0, every_time 2112, less_than_half 1989
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9077, reported_lo 0.8301, reported_hi 0.9743, undefined 0, every_time 75, less_than_half 8
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9604, reported_lo 0.8881, reported_hi 1, undefined 0, every_time 39, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.5417, reported_lo 0.5177, reported_hi 0.5762, undefined 0, every_time 2111, less_than_half 2003
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.9709, reported_lo 0.9463, reported_hi 0.9895, undefined 0, every_time 155, less_than_half 6
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.9953, reported_lo 0.99, reported_hi 0.9985, undefined 0, every_time 80, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 100, chips all, faults every fault, cases 8784, reported 0.6498, reported_lo 0.6296, reported_hi 0.6745, undefined 0, every_time 3657, less_than_half 3105
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9726, reported_lo 0.9445, reported_hi 0.9941, undefined 0, every_time 83, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9965, reported_lo 0.9889, reported_hi 0.9996, undefined 0, every_time 43, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.65, reported_lo 0.6299, reported_hi 0.6749, undefined 0, every_time 1818, less_than_half 1551
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9689, reported_lo 0.9376, reported_hi 0.993, undefined 0, every_time 72, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9939, reported_lo 0.9867, reported_hi 0.9996, undefined 0, every_time 37, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.6496, reported_lo 0.6283, reported_hi 0.6754, undefined 0, every_time 1839, less_than_half 1554
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.971, reported_lo 0.9499, reported_hi 0.9897, undefined 0, every_time 154, less_than_half 6
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.9955, reported_lo 0.9913, reported_hi 0.9985, undefined 0, every_time 81, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 100, chips all, faults every fault, cases 8784, reported 0.6334, reported_lo 0.6179, reported_hi 0.652, undefined 0, every_time 3549, less_than_half 3258
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9734, reported_lo 0.9461, reported_hi 0.9938, undefined 0, every_time 84, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9967, reported_lo 0.9929, reported_hi 0.9994, undefined 0, every_time 44, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.6334, reported_lo 0.6181, reported_hi 0.6514, undefined 0, every_time 1770, less_than_half 1620
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9682, reported_lo 0.941, reported_hi 0.9938, undefined 0, every_time 70, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9939, reported_lo 0.9866, reported_hi 1, undefined 0, every_time 37, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.6333, reported_lo 0.6159, reported_hi 0.654, undefined 0, every_time 1779, less_than_half 1638
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.9966, reported_lo 0.9796, reported_hi 1, undefined 0, every_time 179, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, chips all, faults more than 2 points, cases 91, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 91, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, chips all, faults every fault, cases 8784, reported 0.8022, reported_lo 0.7794, reported_hi 0.8296, undefined 0, every_time 6229, less_than_half 1648
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9962, reported_lo 0.9772, reported_hi 1, undefined 0, every_time 97, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 50, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.8029, reported_lo 0.7801, reported_hi 0.8305, undefined 0, every_time 3109, less_than_half 812
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.997, reported_lo 0.9802, reported_hi 1, undefined 0, every_time 82, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 41, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.8015, reported_lo 0.7783, reported_hi 0.8305, undefined 0, every_time 3120, less_than_half 836
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.9966, reported_lo 0.9876, reported_hi 1, undefined 0, every_time 181, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, chips all, faults more than 2 points, cases 91, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 91, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, chips all, faults every fault, cases 8784, reported 0.7714, reported_lo 0.7565, reported_hi 0.7909, undefined 0, every_time 5977, less_than_half 1940
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9988, reported_lo 0.9885, reported_hi 1, undefined 0, every_time 99, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 50, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.7712, reported_lo 0.757, reported_hi 0.7895, undefined 0, every_time 2988, less_than_half 967
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.994, reported_lo 0.9825, reported_hi 1, undefined 0, every_time 82, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 41, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.7716, reported_lo 0.7545, reported_hi 0.7925, undefined 0, every_time 2989, less_than_half 973
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.9582, reported_lo 0.93, reported_hi 0.9832, undefined 0, every_time 144, less_than_half 6
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.9912, reported_lo 0.9794, reported_hi 0.9972, undefined 0, every_time 78, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 100, chips all, faults every fault, cases 8784, reported 0.6088, reported_lo 0.587, reported_hi 0.6371, undefined 0, every_time 3438, less_than_half 3467
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9591, reported_lo 0.9258, reported_hi 0.9881, undefined 0, every_time 81, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9905, reported_lo 0.9738, reported_hi 0.9992, undefined 0, every_time 43, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.6091, reported_lo 0.5869, reported_hi 0.6367, undefined 0, every_time 1714, less_than_half 1737
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.957, reported_lo 0.921, reported_hi 0.989, undefined 0, every_time 63, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9921, reported_lo 0.9816, reported_hi 0.999, undefined 0, every_time 35, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.6085, reported_lo 0.5859, reported_hi 0.6376, undefined 0, every_time 1724, less_than_half 1730
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.9857, reported_lo 0.96, reported_hi 0.9992, undefined 0, every_time 178, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, chips all, faults more than 2 points, cases 91, reported 1, reported_lo 0.9957, reported_hi 1, undefined 0, every_time 91, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, chips all, faults every fault, cases 8784, reported 0.7545, reported_lo 0.7294, reported_hi 0.7871, undefined 0, every_time 5844, less_than_half 2091
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9862, reported_lo 0.958, reported_hi 1, undefined 0, every_time 97, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 1, reported_lo 0.9922, reported_hi 1, undefined 0, every_time 50, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.7552, reported_lo 0.7296, reported_hi 0.786, undefined 0, every_time 2911, less_than_half 1035
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9851, reported_lo 0.9552, reported_hi 1, undefined 0, every_time 81, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 41, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.7538, reported_lo 0.7284, reported_hi 0.7875, undefined 0, every_time 2933, less_than_half 1056
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.9469, reported_lo 0.9155, reported_hi 0.9762, undefined 0, every_time 137, less_than_half 8
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.9852, reported_lo 0.9629, reported_hi 0.9954, undefined 0, every_time 76, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 100, chips all, faults every fault, cases 8784, reported 0.573, reported_lo 0.5491, reported_hi 0.602, undefined 0, every_time 3233, less_than_half 3771
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9471, reported_lo 0.909, reported_hi 0.9816, undefined 0, every_time 78, less_than_half 4
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.982, reported_lo 0.9517, reported_hi 0.9984, undefined 0, every_time 41, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.5741, reported_lo 0.551, reported_hi 0.6027, undefined 0, every_time 1609, less_than_half 1878
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9467, reported_lo 0.9033, reported_hi 0.9832, undefined 0, every_time 59, less_than_half 4
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.989, reported_lo 0.9672, reported_hi 0.9982, undefined 0, every_time 35, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.5719, reported_lo 0.5478, reported_hi 0.6013, undefined 0, every_time 1624, less_than_half 1893
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.9755, reported_lo 0.9499, reported_hi 0.9959, undefined 0, every_time 177, less_than_half 4
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, chips all, faults more than 2 points, cases 91, reported 1, reported_lo 0.9911, reported_hi 1, undefined 0, every_time 91, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, chips all, faults every fault, cases 8784, reported 0.7093, reported_lo 0.6808, reported_hi 0.744, undefined 0, every_time 5479, less_than_half 2498
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9775, reported_lo 0.9485, reported_hi 0.9986, undefined 0, every_time 97, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 1, reported_lo 0.9849, reported_hi 1, undefined 0, every_time 50, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.7096, reported_lo 0.6805, reported_hi 0.744, undefined 0, every_time 2743, less_than_half 1246
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9732, reported_lo 0.9416, reported_hi 1, undefined 0, every_time 80, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 41, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.7089, reported_lo 0.6804, reported_hi 0.7457, undefined 0, every_time 2736, less_than_half 1252
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.9661, reported_lo 0.938, reported_hi 0.9873, undefined 0, every_time 152, less_than_half 6
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.9934, reported_lo 0.985, reported_hi 0.9984, undefined 0, every_time 78, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 100, chips all, faults every fault, cases 8784, reported 0.6462, reported_lo 0.6255, reported_hi 0.6704, undefined 0, every_time 3623, less_than_half 3142
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9665, reported_lo 0.931, reported_hi 0.9938, undefined 0, every_time 82, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.993, reported_lo 0.9793, reported_hi 0.9996, undefined 0, every_time 42, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.6451, reported_lo 0.6243, reported_hi 0.6694, undefined 0, every_time 1800, less_than_half 1579
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9656, reported_lo 0.9358, reported_hi 0.9914, undefined 0, every_time 70, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9939, reported_lo 0.9861, reported_hi 0.9996, undefined 0, every_time 36, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.6472, reported_lo 0.6256, reported_hi 0.6728, undefined 0, every_time 1823, less_than_half 1563
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.9698, reported_lo 0.9465, reported_hi 0.9897, undefined 0, every_time 154, less_than_half 5
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.9953, reported_lo 0.9909, reported_hi 0.9988, undefined 0, every_time 80, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 100, chips all, faults every fault, cases 8784, reported 0.6368, reported_lo 0.6219, reported_hi 0.6555, undefined 0, every_time 3562, less_than_half 3214
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9725, reported_lo 0.9421, reported_hi 0.9953, undefined 0, every_time 83, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9963, reported_lo 0.9912, reported_hi 0.9996, undefined 0, every_time 43, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.6354, reported_lo 0.621, reported_hi 0.6543, undefined 0, every_time 1777, less_than_half 1610
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9667, reported_lo 0.9408, reported_hi 0.9923, undefined 0, every_time 71, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9942, reported_lo 0.9875, reported_hi 1, undefined 0, every_time 37, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.6381, reported_lo 0.621, reported_hi 0.6583, undefined 0, every_time 1785, less_than_half 1604
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.9885, reported_lo 0.9653, reported_hi 0.9994, undefined 0, every_time 180, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, chips all, faults more than 2 points, cases 91, reported 1, reported_lo 0.9975, reported_hi 1, undefined 0, every_time 91, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, chips all, faults every fault, cases 8784, reported 0.7968, reported_lo 0.7742, reported_hi 0.8244, undefined 0, every_time 6192, less_than_half 1695
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9862, reported_lo 0.9632, reported_hi 1, undefined 0, every_time 98, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 1, reported_lo 0.9959, reported_hi 1, undefined 0, every_time 50, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.7984, reported_lo 0.7753, reported_hi 0.8255, undefined 0, every_time 3089, less_than_half 833
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9911, reported_lo 0.9637, reported_hi 1, undefined 0, every_time 82, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 41, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.7952, reported_lo 0.7731, reported_hi 0.8246, undefined 0, every_time 3103, less_than_half 862
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.9925, reported_lo 0.9786, reported_hi 0.9993, undefined 0, every_time 179, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, chips all, faults more than 2 points, cases 91, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 91, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, chips all, faults every fault, cases 8784, reported 0.7751, reported_lo 0.7597, reported_hi 0.7928, undefined 0, every_time 5982, less_than_half 1891
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.99, reported_lo 0.9719, reported_hi 1, undefined 0, every_time 98, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 50, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.774, reported_lo 0.7598, reported_hi 0.7925, undefined 0, every_time 2989, less_than_half 958
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9955, reported_lo 0.985, reported_hi 1, undefined 0, every_time 81, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 41, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.7762, reported_lo 0.7577, reported_hi 0.7939, undefined 0, every_time 2993, less_than_half 933
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.9553, reported_lo 0.9247, reported_hi 0.9814, undefined 0, every_time 146, less_than_half 7
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.9878, reported_lo 0.9695, reported_hi 0.9966, undefined 0, every_time 78, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 100, chips all, faults every fault, cases 8784, reported 0.605, reported_lo 0.5837, reported_hi 0.6333, undefined 0, every_time 3419, less_than_half 3484
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.952, reported_lo 0.9138, reported_hi 0.9863, undefined 0, every_time 80, less_than_half 4
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9838, reported_lo 0.9543, reported_hi 0.9987, undefined 0, every_time 42, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.6039, reported_lo 0.5819, reported_hi 0.6316, undefined 0, every_time 1703, less_than_half 1747
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9592, reported_lo 0.9277, reported_hi 0.9896, undefined 0, every_time 66, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9927, reported_lo 0.9839, reported_hi 0.9989, undefined 0, every_time 36, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.6061, reported_lo 0.5837, reported_hi 0.635, undefined 0, every_time 1716, less_than_half 1737
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.9796, reported_lo 0.9539, reported_hi 0.9982, undefined 0, every_time 176, less_than_half 4
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, chips all, faults more than 2 points, cases 91, reported 0.9986, reported_lo 0.9898, reported_hi 1, undefined 0, every_time 90, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, chips all, faults every fault, cases 8784, reported 0.7491, reported_lo 0.725, reported_hi 0.7835, undefined 0, every_time 5798, less_than_half 2115
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.98, reported_lo 0.953, reported_hi 1, undefined 0, every_time 95, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9975, reported_lo 0.9829, reported_hi 1, undefined 0, every_time 49, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.7482, reported_lo 0.723, reported_hi 0.7816, undefined 0, every_time 2886, less_than_half 1056
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9792, reported_lo 0.9503, reported_hi 1, undefined 0, every_time 81, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 41, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.75, reported_lo 0.7251, reported_hi 0.7832, undefined 0, every_time 2912, less_than_half 1059
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 100, chips all, faults more than 1 point, cases 184, reported 0.9444, reported_lo 0.9113, reported_hi 0.974, undefined 0, every_time 137, less_than_half 10
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 100, chips all, faults more than 2 points, cases 91, reported 0.9782, reported_lo 0.9533, reported_hi 0.994, undefined 0, every_time 75, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 100, chips all, faults every fault, cases 8784, reported 0.5696, reported_lo 0.5455, reported_hi 0.5993, undefined 0, every_time 3221, less_than_half 3793
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 100, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9357, reported_lo 0.8922, reported_hi 0.9784, undefined 0, every_time 78, less_than_half 7
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 100, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9677, reported_lo 0.9304, reported_hi 0.9971, undefined 0, every_time 41, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 100, chips 8 to 15, faults every fault, cases 4392, reported 0.5689, reported_lo 0.5453, reported_hi 0.5977, undefined 0, every_time 1593, less_than_half 1895
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 100, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9548, reported_lo 0.9161, reported_hi 0.9874, undefined 0, every_time 59, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 100, chips 16 to 23, faults more than 2 points, cases 41, reported 0.9909, reported_lo 0.975, reported_hi 0.9982, undefined 0, every_time 34, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 100, chips 16 to 23, faults every fault, cases 4392, reported 0.5704, reported_lo 0.5452, reported_hi 0.6004, undefined 0, every_time 1628, less_than_half 1898
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, chips all, faults more than 1 point, cases 184, reported 0.9742, reported_lo 0.9463, reported_hi 0.994, undefined 0, every_time 175, less_than_half 5
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, chips all, faults more than 2 points, cases 91, reported 0.9959, reported_lo 0.9792, reported_hi 1, undefined 0, every_time 89, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, chips all, faults every fault, cases 8784, reported 0.7049, reported_lo 0.6751, reported_hi 0.7394, undefined 0, every_time 5465, less_than_half 2557
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, chips 8 to 15, faults more than 1 point, cases 100, reported 0.9712, reported_lo 0.9368, reported_hi 0.9955, undefined 0, every_time 94, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, chips 8 to 15, faults more than 2 points, cases 50, reported 0.9925, reported_lo 0.9643, reported_hi 1, undefined 0, every_time 48, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, chips 8 to 15, faults every fault, cases 4392, reported 0.703, reported_lo 0.6742, reported_hi 0.7381, undefined 0, every_time 2725, less_than_half 1287
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, chips 16 to 23, faults more than 1 point, cases 84, reported 0.9777, reported_lo 0.9448, reported_hi 1, undefined 0, every_time 81, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, chips 16 to 23, faults more than 2 points, cases 41, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 41, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, chips 16 to 23, faults every fault, cases 4392, reported 0.7068, reported_lo 0.6769, reported_hi 0.7416, undefined 0, every_time 2740, less_than_half 1270
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits full, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.7663, reported_lo 0.7196, reported_hi 0.8131, undefined 0, every_time 85, less_than_half 43
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits full, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.8761, reported_lo 0.8116, reported_hi 0.9468, undefined 0, every_time 40, less_than_half 6
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits full, inferences 100, chips all, faults every fault, cases 6048, reported 0.2469, reported_lo 0.2292, reported_hi 0.2702, undefined 0, every_time 511, less_than_half 4554
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits matched, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.8837, reported_lo 0.8353, reported_hi 0.9251, undefined 0, every_time 130, less_than_half 22
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits matched, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.9575, reported_lo 0.8971, reported_hi 0.9939, undefined 0, every_time 51, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits matched, inferences 100, chips all, faults every fault, cases 6048, reported 0.3929, reported_lo 0.3759, reported_hi 0.4126, undefined 0, every_time 1103, less_than_half 3693
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits full, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.8917, reported_lo 0.8627, reported_hi 0.9265, undefined 0, every_time 192, less_than_half 23
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits full, inferences 1000, chips all, faults more than 2 points, cases 77, reported 0.9675, reported_lo 0.9279, reported_hi 1, undefined 0, every_time 72, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits full, inferences 1000, chips all, faults every fault, cases 6048, reported 0.3675, reported_lo 0.3449, reported_hi 0.4011, undefined 0, every_time 1782, less_than_half 3819
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits matched, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.9544, reported_lo 0.931, reported_hi 0.981, undefined 0, every_time 208, less_than_half 12
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits matched, inferences 1000, chips all, faults more than 2 points, cases 77, reported 0.9984, reported_lo 0.9792, reported_hi 1, undefined 0, every_time 76, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits matched, inferences 1000, chips all, faults every fault, cases 6048, reported 0.537, reported_lo 0.5204, reported_hi 0.5533, undefined 0, every_time 2672, less_than_half 2818
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.7215, reported_lo 0.6704, reported_hi 0.7746, undefined 0, every_time 69, less_than_half 53
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.8399, reported_lo 0.7761, reported_hi 0.9244, undefined 0, every_time 33, less_than_half 9
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half, inferences 100, chips all, faults every fault, cases 6048, reported 0.2182, reported_lo 0.2014, reported_hi 0.242, undefined 0, every_time 382, less_than_half 4703
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.8722, reported_lo 0.8401, reported_hi 0.9113, undefined 0, every_time 185, less_than_half 27
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half, inferences 1000, chips all, faults more than 2 points, cases 77, reported 0.9578, reported_lo 0.9167, reported_hi 0.9956, undefined 0, every_time 71, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half, inferences 1000, chips all, faults every fault, cases 6048, reported 0.3271, reported_lo 0.3049, reported_hi 0.3603, undefined 0, every_time 1605, less_than_half 4047
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.6713, reported_lo 0.621, reported_hi 0.7312, undefined 0, every_time 60, less_than_half 63
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.8029, reported_lo 0.739, reported_hi 0.8957, undefined 0, every_time 30, less_than_half 10
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter, inferences 100, chips all, faults every fault, cases 6048, reported 0.1927, reported_lo 0.1761, reported_hi 0.2164, undefined 0, every_time 293, less_than_half 4868
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.8478, reported_lo 0.8086, reported_hi 0.8945, undefined 0, every_time 180, less_than_half 32
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter, inferences 1000, chips all, faults more than 2 points, cases 77, reported 0.9383, reported_lo 0.8975, reported_hi 0.985, undefined 0, every_time 69, less_than_half 4
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter, inferences 1000, chips all, faults every fault, cases 6048, reported 0.2918, reported_lo 0.2751, reported_hi 0.3257, undefined 0, every_time 1464, less_than_half 4284
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits full, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.9026, reported_lo 0.872, reported_hi 0.9362, undefined 0, every_time 133, less_than_half 16
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits full, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.9586, reported_lo 0.9157, reported_hi 0.9936, undefined 0, every_time 52, less_than_half 2
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits full, inferences 100, chips all, faults every fault, cases 6048, reported 0.4133, reported_lo 0.3946, reported_hi 0.439, undefined 0, every_time 1154, less_than_half 3567
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits matched, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.9077, reported_lo 0.8714, reported_hi 0.9448, undefined 0, every_time 136, less_than_half 17
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits matched, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.9617, reported_lo 0.9151, reported_hi 0.9948, undefined 0, every_time 52, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits matched, inferences 100, chips all, faults every fault, cases 6048, reported 0.4322, reported_lo 0.4171, reported_hi 0.4483, undefined 0, every_time 1252, less_than_half 3478
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits full, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.9839, reported_lo 0.9709, reported_hi 0.9979, undefined 0, every_time 219, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits full, inferences 1000, chips all, faults more than 2 points, cases 77, reported 1, reported_lo 0.9976, reported_hi 1, undefined 0, every_time 77, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits full, inferences 1000, chips all, faults every fault, cases 6048, reported 0.5939, reported_lo 0.5644, reported_hi 0.6337, undefined 0, every_time 2903, less_than_half 2449
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits matched, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.9789, reported_lo 0.9612, reported_hi 0.9969, undefined 0, every_time 215, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits matched, inferences 1000, chips all, faults more than 2 points, cases 77, reported 0.9984, reported_lo 0.9916, reported_hi 1, undefined 0, every_time 76, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits matched, inferences 1000, chips all, faults every fault, cases 6048, reported 0.5764, reported_lo 0.5636, reported_hi 0.5921, undefined 0, every_time 2830, less_than_half 2568
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.8722, reported_lo 0.8353, reported_hi 0.9102, undefined 0, every_time 121, less_than_half 24
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.9446, reported_lo 0.8878, reported_hi 0.989, undefined 0, every_time 50, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half, inferences 100, chips all, faults every fault, cases 6048, reported 0.3721, reported_lo 0.353, reported_hi 0.3977, undefined 0, every_time 1009, less_than_half 3822
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.9711, reported_lo 0.9479, reported_hi 0.9907, undefined 0, every_time 212, less_than_half 5
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half, inferences 1000, chips all, faults more than 2 points, cases 77, reported 0.9968, reported_lo 0.9782, reported_hi 1, undefined 0, every_time 75, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half, inferences 1000, chips all, faults every fault, cases 6048, reported 0.5347, reported_lo 0.508, reported_hi 0.5721, undefined 0, every_time 2657, less_than_half 2811
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.8395, reported_lo 0.7996, reported_hi 0.8828, undefined 0, every_time 110, less_than_half 28
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.9291, reported_lo 0.8638, reported_hi 0.9822, undefined 0, every_time 49, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter, inferences 100, chips all, faults every fault, cases 6048, reported 0.334, reported_lo 0.316, reported_hi 0.3614, undefined 0, every_time 858, less_than_half 4057
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.9417, reported_lo 0.9133, reported_hi 0.9707, undefined 0, every_time 201, less_than_half 12
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter, inferences 1000, chips all, faults more than 2 points, cases 77, reported 0.9838, reported_lo 0.9547, reported_hi 1, undefined 0, every_time 74, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter, inferences 1000, chips all, faults every fault, cases 6048, reported 0.484, reported_lo 0.46, reported_hi 0.5215, undefined 0, every_time 2406, less_than_half 3129
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits full, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.8979, reported_lo 0.8671, reported_hi 0.9299, undefined 0, every_time 131, less_than_half 18
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits full, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.9622, reported_lo 0.9239, reported_hi 0.9924, undefined 0, every_time 52, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits full, inferences 100, chips all, faults every fault, cases 6048, reported 0.4063, reported_lo 0.3872, reported_hi 0.4319, undefined 0, every_time 1134, less_than_half 3624
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits matched, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.9096, reported_lo 0.8766, reported_hi 0.944, undefined 0, every_time 135, less_than_half 16
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits matched, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.9677, reported_lo 0.9309, reported_hi 0.9938, undefined 0, every_time 53, less_than_half 1
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits matched, inferences 100, chips all, faults every fault, cases 6048, reported 0.4322, reported_lo 0.4179, reported_hi 0.4483, undefined 0, every_time 1266, less_than_half 3487
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits full, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.9756, reported_lo 0.9604, reported_hi 0.9937, undefined 0, every_time 217, less_than_half 6
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits full, inferences 1000, chips all, faults more than 2 points, cases 77, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 77, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits full, inferences 1000, chips all, faults every fault, cases 6048, reported 0.584, reported_lo 0.5552, reported_hi 0.6245, undefined 0, every_time 2859, less_than_half 2521
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits matched, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.9717, reported_lo 0.9552, reported_hi 0.9907, undefined 0, every_time 215, less_than_half 7
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits matched, inferences 1000, chips all, faults more than 2 points, cases 77, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 77, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits matched, inferences 1000, chips all, faults every fault, cases 6048, reported 0.5793, reported_lo 0.5653, reported_hi 0.5927, undefined 0, every_time 2827, less_than_half 2554
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.8679, reported_lo 0.8315, reported_hi 0.9051, undefined 0, every_time 120, less_than_half 23
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.9474, reported_lo 0.8971, reported_hi 0.9885, undefined 0, every_time 49, less_than_half 3
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half, inferences 100, chips all, faults every fault, cases 6048, reported 0.3658, reported_lo 0.3467, reported_hi 0.3915, undefined 0, every_time 975, less_than_half 3854
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.9644, reported_lo 0.9462, reported_hi 0.9855, undefined 0, every_time 212, less_than_half 8
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half, inferences 1000, chips all, faults more than 2 points, cases 77, reported 1, reported_lo 1, reported_hi 1, undefined 0, every_time 77, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half, inferences 1000, chips all, faults every fault, cases 6048, reported 0.5264, reported_lo 0.5002, reported_hi 0.5632, undefined 0, every_time 2606, less_than_half 2868
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter, inferences 100, chips all, faults more than 1 point, cases 225, reported 0.8371, reported_lo 0.798, reported_hi 0.8789, undefined 0, every_time 104, less_than_half 33
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter, inferences 100, chips all, faults more than 2 points, cases 77, reported 0.931, reported_lo 0.8708, reported_hi 0.9806, undefined 0, every_time 43, less_than_half 4
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter, inferences 100, chips all, faults every fault, cases 6048, reported 0.3289, reported_lo 0.3104, reported_hi 0.3559, undefined 0, every_time 843, less_than_half 4089
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter, inferences 1000, chips all, faults more than 1 point, cases 225, reported 0.9428, reported_lo 0.9147, reported_hi 0.9686, undefined 0, every_time 204, less_than_half 12
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter, inferences 1000, chips all, faults more than 2 points, cases 77, reported 0.9968, reported_lo 0.9808, reported_hi 1, undefined 0, every_time 75, less_than_half 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter, inferences 1000, chips all, faults every fault, cases 6048, reported 0.4757, reported_lo 0.4518, reported_hi 0.5129, undefined 0, every_time 2370, less_than_half 3179
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 100, reported 0.0295, reported_lo 0.01664, reported_hi 0.04582
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 100, reported 0.009996, reported_lo 0.009984, reported_hi 0.009996
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, reported 0.09041, reported_lo 0.06132, reported_hi 0.125
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, reported 0.04996, reported_lo 0.04983, reported_hi 0.04996
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 100, reported 0.01836, reported_lo 0.01001, reported_hi 0.03214
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, reported 0.06213, reported_lo 0.04002, reported_hi 0.09417
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 100, reported 0.01107, reported_lo 0.006235, reported_hi 0.02094
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, reported 0.04088, reported_lo 0.02596, reported_hi 0.06738
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 100, reported 0.01333, reported_lo 0.009973, reported_hi 0.01946
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 100, reported 0.009996, reported_lo 0.009984, reported_hi 0.009996
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, reported 0.07553, reported_lo 0.05996, reported_hi 0.1004
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, reported 0.04996, reported_lo 0.04983, reported_hi 0.04996
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 100, reported 0.007422, reported_lo 0.005237, reported_hi 0.01154
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, reported 0.04552, reported_lo 0.03443, reported_hi 0.06474
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 100, reported 0.004022, reported_lo 0.002773, reported_hi 0.006737
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, reported 0.02639, reported_lo 0.01917, reported_hi 0.04059
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 100, reported 0.01239, reported_lo 0.009347, reported_hi 0.01739
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 100, reported 0.009996, reported_lo 0.009983, reported_hi 0.009996
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, reported 0.07236, reported_lo 0.05807, reported_hi 0.09439
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, reported 0.04996, reported_lo 0.04983, reported_hi 0.04996
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 100, reported 0.006904, reported_lo 0.004945, reported_hi 0.01051
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, reported 0.04305, reported_lo 0.03321, reported_hi 0.06164
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 100, reported 0.003783, reported_lo 0.00261, reported_hi 0.006196
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, reported 0.0251, reported_lo 0.01811, reported_hi 0.03809
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits full, inferences 100, reported 0.001003, reported_lo 0.0004431, reported_hi 0.002206
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits matched, inferences 100, reported 0.009993, reported_lo 0.009982, reported_hi 0.009993
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits full, inferences 1000, reported 0.007161, reported_lo 0.003713, reported_hi 0.01383
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits matched, inferences 1000, reported 0.04997, reported_lo 0.04985, reported_hi 0.04997
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half, inferences 100, reported 0.0004513, reported_lo 0.0001546, reported_hi 0.001175
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half, inferences 1000, reported 0.003218, reported_lo 0.001354, reported_hi 0.007858
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter, inferences 100, reported 0.0002212, reported_lo 7.173e-05, reported_hi 0.00064
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter, inferences 1000, reported 0.001554, reported_lo 0.0005771, reported_hi 0.004077
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits full, inferences 100, reported 0.00826, reported_lo 0.005937, reported_hi 0.01302
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits matched, inferences 100, reported 0.009993, reported_lo 0.009982, reported_hi 0.009993
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits full, inferences 1000, reported 0.06412, reported_lo 0.04728, reported_hi 0.09627
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits matched, inferences 1000, reported 0.04997, reported_lo 0.04985, reported_hi 0.04997
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half, inferences 100, reported 0.004113, reported_lo 0.002837, reported_hi 0.00699
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half, inferences 1000, reported 0.03343, reported_lo 0.02315, reported_hi 0.05461
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter, inferences 100, reported 0.002014, reported_lo 0.001303, reported_hi 0.003816
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter, inferences 1000, reported 0.01727, reported_lo 0.01129, reported_hi 0.03149
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits full, inferences 100, reported 0.007461, reported_lo 0.005246, reported_hi 0.01196
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits matched, inferences 100, reported 0.009993, reported_lo 0.009982, reported_hi 0.009993
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits full, inferences 1000, reported 0.05815, reported_lo 0.04191, reported_hi 0.08806
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits matched, inferences 1000, reported 0.04997, reported_lo 0.04985, reported_hi 0.04997
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half, inferences 100, reported 0.003522, reported_lo 0.002417, reported_hi 0.006144
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half, inferences 1000, reported 0.02897, reported_lo 0.02048, reported_hi 0.04916
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter, inferences 100, reported 0.001688, reported_lo 0.00107, reported_hi 0.00336
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter, inferences 1000, reported 0.01452, reported_lo 0.009587, reported_hi 0.02789
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits full, inferences 1000, chips 9, hidden 1849, hidden_measured 1849, hidden_on_all_images 1510, hidden_above_1 7, hidden_above_2 1, largest_loss 2.65, mean_loss -0.0146, mean_loss_lo -0.02361, mean_loss_hi -0.00484
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits matched, inferences 1000, chips 9, hidden 2149, hidden_measured 2149, hidden_on_all_images 1695, hidden_above_1 12, hidden_above_2 4, largest_loss 2.9, mean_loss -0.01096, mean_loss_lo -0.02211, mean_loss_hi 0.001168
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half, inferences 1000, chips 9, hidden 2048, hidden_measured 2048, hidden_on_all_images 1631, hidden_above_1 8, hidden_above_2 2, largest_loss 2.9, mean_loss -0.01272, mean_loss_lo -0.02246, mean_loss_hi -0.001956
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, chips 9, hidden 2246, hidden_measured 2246, hidden_on_all_images 1733, hidden_above_1 11, hidden_above_2 3, largest_loss 2.9, mean_loss -0.01282, mean_loss_lo -0.02306, mean_loss_hi -0.001516
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits full, inferences 1000, chips 9, hidden 919, hidden_measured 919, hidden_on_all_images 919, hidden_above_1 0, hidden_above_2 0, largest_loss 0.65, mean_loss -0.01398, mean_loss_lo -0.0212, mean_loss_hi -0.006699
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits matched, inferences 1000, chips 9, hidden 1090, hidden_measured 1090, hidden_on_all_images 1090, hidden_above_1 0, hidden_above_2 0, largest_loss 0.65, mean_loss -0.0167, mean_loss_lo -0.02292, mean_loss_hi -0.01048
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half, inferences 1000, chips 9, hidden 1168, hidden_measured 1168, hidden_on_all_images 1168, hidden_above_1 1, hidden_above_2 0, largest_loss 1.5, mean_loss -0.01562, mean_loss_lo -0.02314, mean_loss_hi -0.00783
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter, inferences 1000, chips 9, hidden 1397, hidden_measured 1397, hidden_on_all_images 1397, hidden_above_1 2, hidden_above_2 0, largest_loss 1.5, mean_loss -0.0131, mean_loss_lo -0.01917, mean_loss_hi -0.00678
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits full, inferences 1000, chips 9, hidden 940, hidden_measured 940, hidden_on_all_images 940, hidden_above_1 1, hidden_above_2 0, largest_loss 1.5, mean_loss -0.01282, mean_loss_lo -0.01965, mean_loss_hi -0.005902
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits matched, inferences 1000, chips 9, hidden 1071, hidden_measured 1071, hidden_on_all_images 1063, hidden_above_1 1, hidden_above_2 0, largest_loss 1.5, mean_loss -0.01438, mean_loss_lo -0.0203, mean_loss_hi -0.008269
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half, inferences 1000, chips 9, hidden 1191, hidden_measured 1191, hidden_on_all_images 1182, hidden_above_1 2, hidden_above_2 0, largest_loss 1.5, mean_loss -0.01608, mean_loss_lo -0.02356, mean_loss_hi -0.008638
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter, inferences 1000, chips 9, hidden 1442, hidden_measured 1442, hidden_on_all_images 1404, hidden_above_1 3, hidden_above_2 0, largest_loss 1.5, mean_loss -0.01252, mean_loss_lo -0.01973, mean_loss_hi -0.005211
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits full, inferences 1000, chips 8, hidden 3819, hidden_measured 1715, hidden_on_all_images 1715, hidden_above_1 23, hidden_above_2 2, largest_loss 2.75, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits matched, inferences 1000, chips 8, hidden 2818, hidden_measured 1323, hidden_on_all_images 1323, hidden_above_1 12, hidden_above_2 0, largest_loss 1.7, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half, inferences 1000, chips 8, hidden 4047, hidden_measured 1809, hidden_on_all_images 1809, hidden_above_1 27, hidden_above_2 3, largest_loss 4.9, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter, inferences 1000, chips 8, hidden 4284, hidden_measured 1910, hidden_on_all_images 1910, hidden_above_1 32, hidden_above_2 4, largest_loss 4.9, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits full, inferences 1000, chips 8, hidden 2449, hidden_measured 1211, hidden_on_all_images 1211, hidden_above_1 3, hidden_above_2 0, largest_loss 1.2, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits matched, inferences 1000, chips 8, hidden 2568, hidden_measured 1265, hidden_on_all_images 1265, hidden_above_1 3, hidden_above_2 0, largest_loss 1.2, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half, inferences 1000, chips 8, hidden 2811, hidden_measured 1347, hidden_on_all_images 1347, hidden_above_1 5, hidden_above_2 0, largest_loss 1.7, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter, inferences 1000, chips 8, hidden 3129, hidden_measured 1452, hidden_on_all_images 1452, hidden_above_1 12, hidden_above_2 1, largest_loss 2.75, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits full, inferences 1000, chips 8, hidden 2521, hidden_measured 1240, hidden_on_all_images 1240, hidden_above_1 6, hidden_above_2 0, largest_loss 1.2, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits matched, inferences 1000, chips 8, hidden 2554, hidden_measured 1251, hidden_on_all_images 1251, hidden_above_1 7, hidden_above_2 0, largest_loss 1.35, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half, inferences 1000, chips 8, hidden 2868, hidden_measured 1353, hidden_on_all_images 1353, hidden_above_1 8, hidden_above_2 0, largest_loss 1.7, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter, inferences 1000, chips 8, hidden 3179, hidden_measured 1469, hidden_on_all_images 1469, hidden_above_1 12, hidden_above_2 0, largest_loss 1.7, mean_loss , mean_loss_lo , mean_loss_hi 
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half minus full, inferences 100, faults more than 1 point, difference -0.03451, difference_lo -0.04904, difference_hi -0.008654
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half minus full, inferences 100, faults more than 2 points, difference -0.03104, difference_lo -0.05203, difference_hi -0.006758
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half minus full, inferences 1000, faults more than 1 point, difference -0.02106, difference_lo -0.05004, difference_hi -0.003289
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits half minus full, inferences 1000, faults more than 2 points, difference -0.01923, difference_lo -0.04703, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter minus full, inferences 100, faults more than 1 point, difference -0.06481, difference_lo -0.0882, difference_hi -0.0273
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter minus full, inferences 100, faults more than 2 points, difference -0.06168, difference_lo -0.09055, difference_hi -0.0217
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter minus full, inferences 1000, faults more than 1 point, difference -0.05163, difference_lo -0.08462, difference_hi -0.0136
+[2026-12-29 19:12:46 JST] INFO network resnet, rule constant, limits quarter minus full, inferences 1000, faults more than 2 points, difference -0.04533, difference_lo -0.08047, difference_hi -0.005784
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half minus full, inferences 100, faults more than 1 point, difference -0.01277, difference_lo -0.02094, difference_hi -0.004185
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half minus full, inferences 100, faults more than 2 points, difference -0.004121, difference_lo -0.01178, difference_hi -0.0006939
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half minus full, inferences 1000, faults more than 1 point, difference -0.01087, difference_lo -0.02487, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits half minus full, inferences 1000, faults more than 2 points, difference 0, difference_lo -0.004265, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter minus full, inferences 100, faults more than 1 point, difference -0.02398, difference_lo -0.03802, difference_hi -0.01055
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter minus full, inferences 100, faults more than 2 points, difference -0.01016, difference_lo -0.02863, difference_hi -0.002179
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter minus full, inferences 1000, faults more than 1 point, difference -0.02106, difference_lo -0.03981, difference_hi -0.00284
+[2026-12-29 19:12:46 JST] INFO network resnet, rule law, limits quarter minus full, inferences 1000, faults more than 2 points, difference 0, difference_lo -0.008929, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half minus full, inferences 100, faults more than 1 point, difference -0.0108, difference_lo -0.01765, difference_hi -0.003813
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half minus full, inferences 100, faults more than 2 points, difference -0.005632, difference_lo -0.01554, difference_hi -0.0009307
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half minus full, inferences 1000, faults more than 1 point, difference -0.008832, difference_lo -0.01619, difference_hi -0.0008376
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits half minus full, inferences 1000, faults more than 2 points, difference -0.001374, difference_lo -0.008931, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter minus full, inferences 100, faults more than 1 point, difference -0.02167, difference_lo -0.03415, difference_hi -0.009253
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter minus full, inferences 100, faults more than 2 points, difference -0.01525, difference_lo -0.03381, difference_hi -0.002869
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter minus full, inferences 1000, faults more than 1 point, difference -0.01427, difference_lo -0.02838, difference_hi -0.00393
+[2026-12-29 19:12:46 JST] INFO network resnet, rule median, limits quarter minus full, inferences 1000, faults more than 2 points, difference -0.004121, difference_lo -0.01989, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half minus full, inferences 100, faults more than 1 point, difference -0.04483, difference_lo -0.05634, difference_hi -0.03259
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half minus full, inferences 100, faults more than 2 points, difference -0.0362, difference_lo -0.04656, difference_hi -0.01941
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half minus full, inferences 1000, faults more than 1 point, difference -0.01944, difference_lo -0.03189, difference_hi -0.009027
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits half minus full, inferences 1000, faults more than 2 points, difference -0.00974, difference_lo -0.0194, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter minus full, inferences 100, faults more than 1 point, difference -0.09506, difference_lo -0.1106, difference_hi -0.07096
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter minus full, inferences 100, faults more than 2 points, difference -0.07321, difference_lo -0.09338, difference_hi -0.04375
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter minus full, inferences 1000, faults more than 1 point, difference -0.04389, difference_lo -0.06557, difference_hi -0.02499
+[2026-12-29 19:12:46 JST] INFO network vit, rule constant, limits quarter minus full, inferences 1000, faults more than 2 points, difference -0.02922, difference_lo -0.04966, difference_hi -0.003203
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half minus full, inferences 100, faults more than 1 point, difference -0.03039, difference_lo -0.04155, difference_hi -0.02106
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half minus full, inferences 100, faults more than 2 points, difference -0.01396, difference_lo -0.02639, difference_hi -0.003835
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half minus full, inferences 1000, faults more than 1 point, difference -0.01278, difference_lo -0.02791, difference_hi -0.00336
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits half minus full, inferences 1000, faults more than 2 points, difference -0.003247, difference_lo -0.02111, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter minus full, inferences 100, faults more than 1 point, difference -0.06311, difference_lo -0.08, difference_hi -0.04579
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter minus full, inferences 100, faults more than 2 points, difference -0.02955, difference_lo -0.0518, difference_hi -0.01014
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter minus full, inferences 1000, faults more than 1 point, difference -0.04222, difference_lo -0.0652, difference_hi -0.01967
+[2026-12-29 19:12:46 JST] INFO network vit, rule law, limits quarter minus full, inferences 1000, faults more than 2 points, difference -0.01623, difference_lo -0.04529, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half minus full, inferences 100, faults more than 1 point, difference -0.03006, difference_lo -0.03996, difference_hi -0.02127
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half minus full, inferences 100, faults more than 2 points, difference -0.01477, difference_lo -0.0296, difference_hi -0.003749
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half minus full, inferences 1000, faults more than 1 point, difference -0.01111, difference_lo -0.02183, difference_hi -0.004328
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits half minus full, inferences 1000, faults more than 2 points, difference 0, difference_lo -2.741e-05, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter minus full, inferences 100, faults more than 1 point, difference -0.06089, difference_lo -0.07607, difference_hi -0.04602
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter minus full, inferences 100, faults more than 2 points, difference -0.03117, difference_lo -0.05428, difference_hi -0.01084
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter minus full, inferences 1000, faults more than 1 point, difference -0.03278, difference_lo -0.05651, difference_hi -0.01709
+[2026-12-29 19:12:46 JST] INFO network vit, rule median, limits quarter minus full, inferences 1000, faults more than 2 points, difference -0.003247, difference_lo -0.01923, difference_hi 0
+[2026-12-29 19:12:46 JST] INFO fault word_line_open, arrays 549, mean_loss -0.00765, lo -0.01749, hi 0.00255, on_all_images 17, above_1 0, above_2 0, largest_loss 0.3
+[2026-12-29 19:12:46 JST] INFO fault dac_7_1, arrays 549, mean_loss 0.005464, lo -0.01494, hi 0.02587, on_all_images 69, above_1 0, above_2 0, largest_loss 0.6
+[2026-12-29 19:12:46 JST] INFO fault dac_7_0, arrays 549, mean_loss -0.01202, lo -0.01894, hi -0.005091, on_all_images 2, above_1 0, above_2 0, largest_loss 0
+[2026-12-29 19:12:46 JST] INFO id P1, claim ResNet-18, faults of more than 1 point, windows of 100, law minus constant, at 1 % of the healthy windows, estimate 0.1543, lo 0.07899, hi 0.2059, p_at_most 0.002, p_holm 0.008
+[2026-12-29 19:12:46 JST] INFO id P2, claim transformer, faults of more than 1 point, windows of 100, law minus constant, at 1 % of the healthy windows, estimate 0.024, lo 0.01164, hi 0.04368, p_at_most 0.002, p_holm 0.008
+[2026-12-29 19:12:46 JST] INFO id P3, claim ResNet-18, faults of more than 1 point, windows of 100, law minus constant, limits at a quarter of the share, estimate 0.09939, lo 0.06043, hi 0.1295, p_at_most 0.002, p_holm 0.008
+[2026-12-29 19:12:46 JST] INFO id P4, claim transformer, faults of more than 1 point, windows of 100, law minus constant, limits at a quarter of the share, estimate 0.1682, lo 0.1363, hi 0.2041, p_at_most 0.002, p_holm 0.008
+[2026-12-29 19:12:46 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-29 19:12:46 JST] INFO E14.10 run 20261229_0444 finished (5035 s)
