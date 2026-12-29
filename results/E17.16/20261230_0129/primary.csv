@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"resnet: healthy windows of the network, law, limits quarter, with all tiles minus with the full tiles",0.0005367330019912641,0.0001539491063399282,0.0012484957625417531,0.01,0.04
+P2,"vit: healthy windows of the network, law, limits quarter, with all tiles minus with the full tiles",0.00020550557659932637,-0.0007175453263099745,0.001575346153593223,0.8,0.8
+P3,"resnet: the same with all tiles, largest over the ages, minus 0.01",-0.003998031485525865,-0.0057023786105044535,-0.00042342504344738355,0.034,0.10200000000000001
+P4,"vit: the same with all tiles, largest over the ages, minus 0.01",-0.006552109638047138,-0.007821340849905304,-0.0037790995896464646,0.002,0.012
+P5,"resnet: nine faults, law, limits quarter, tiles that are not full minus the full ones of the same parts",-0.03461061507936508,-0.06060043953924154,5.260814835281238e-05,0.052,0.104
+P6,"vit: nine faults, law, limits quarter, tiles that are not full minus the full ones of the same parts",-0.0505245211510531,-0.07563481526870018,-0.027170904820261604,0.002,0.012

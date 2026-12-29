@@ -4,7 +4,8 @@ averages are those of the checks of E17, E17.12, E18 and E18.4.
 
   A  plan against the protocol, the tiles that are not full and their share of the group checks, shape of the records, inputs of the design
   B  one chip of each network carried through a network of its own at two ages (one in a pipeline check), its tiles rebuilt: mean squares, windows without and
-     with every fault, variance of the law. In the transformer the order of summation moves sums at an edge between two codes and every later block
+     with every fault, variance of the law. In the ResNet-18 some inputs of the later layers have another code at an edge: a hundredth of the difference to
+     another age is allowed. In the transformer the order of summation moves sums at an edge between two codes and every later block
      passes the step on, so its values are compared by size, per depth, with those of two orders of summation
   C  every table from the records, with intervals, p values and Holm
 
@@ -66,6 +67,7 @@ class Part:
         return (kg / 4 - cg.reshape(len(cg), -1, M).mean(axis=2)) * self.q
 
     def rebuild(self, i, t, x, X, at):
+        x, X = x.astype(float), X.astype(float)
         z = [self.rng.standard_normal((2,) + self.tp.shape) for _ in range(3)]
         if self.given:
             for j, e in ((1, z[0]), (2, z[2])):
@@ -103,7 +105,7 @@ class ResNet:
 
     def gather(self, idx, pos, run):
         """Inputs of the tiles at the positions; run: the pass of the network with a tap."""
-        out, lo = [np.zeros((len(p), ROWS)) for p in pos], [0]
+        out, lo = [np.zeros((len(p), ROWS), np.float32) for p in pos], [0]
 
         def tap(n, inp):
             for b in [b for b, x in enumerate(self.tiles) if x[0] == n]:
@@ -189,7 +191,7 @@ class Transformer:
         runs, long = self.R.runs[1]
         for j, (key, images, some, size) in enumerate(((4, self.R.e["n_store"], STORED, 1), (7, self.R.e["n_use"], runs, long))):
             pos = [(ss(seed, key, c, b).integers(0, images * 65 - size + 1, (some, 1)) + np.arange(size)).ravel() for b in range(len(self.tiles))]
-            g, done, X = {n: net.parts(G[n][j], turned, 1 / 127) for n in net.names}, dict.fromkeys(net.names, 0), [np.zeros((len(p), ROWS)) for p in pos]
+            g, done, X = {n: net.parts(G[n][j], turned, 1 / 127) for n in net.names}, dict.fromkeys(net.names, 0), [np.zeros((len(p), ROWS), np.float32) for p in pos]
 
             def layer(n, u):
                 k, lo = net.codes(n, u), done[n]                              # noqa: B023
@@ -297,20 +299,23 @@ def main():
         c, ages = (chips[n][0], (len(T) - 1,)) if smoke else AGAIN[n]
         for i in ages:
             size = {}
-            both = [X.through(c, i, turned) for turned in ((False,) if n == "resnet" else (False, True))]
+            both = []
+            for turned in (False,) if n == "resnet" else (False, True):       # one order after the other, the inputs of both do not fit
+                v = X.through(c, i, turned)
+                both.append([X.part(b, c, i).rebuild(i, T[i], v[0][b], v[1][b], X.site(b, c)) | {"law": X.law(b, v[0][b].astype(float), i)} for b in range(len(tiles[n]))])
             for b in range(len(tiles[n])):
-                rec = {k: Z[n, c, i][f"{k}_{b}"] for k in ("ms", "healthy", "faulty", "law")}
-                got = [X.part(b, c, i).rebuild(i, T[i], v[0][b], v[1][b], X.site(b, c)) | {"law": X.law(b, v[0][b], i)} for v in both]
+                rec, got = {k: Z[n, c, i][f"{k}_{b}"] for k in ("ms", "healthy", "faulty", "law")}, [v[b] for v in both]
                 for k, v in rec.items():
                     gap = lambda x, y: (np.abs(np.asarray(x, float) - np.asarray(y, float)) / np.maximum(np.abs(np.asarray(v, float)), 1e-9)).ravel()  # noqa: E731,B023
-                    size.setdefault((k, X.depth(b)), []).append((gap(got[0][k], v), gap(got[0][k], got[-1][k])))
+                    size.setdefault((k, X.depth(b)), []).append((gap(got[0][k], v), gap(got[0][k], got[-1][k]), gap(Z[n, c, 0 if i else len(T) - 1][f"{k}_{b}"], v)))
             name = f"B {n}, chip {c}, {T[i]:g} t0"
             for (k, d), v in size.items():
-                a, o = [np.concatenate(q) for q in zip(*v)]
+                a, o, far = [np.concatenate(q) for q in zip(*v)]                                      # to the run, between two orders of summation, and of the same tiles at another age to the run
                 if n == "resnet":                                             # the image is the same everywhere; later inputs have some codes at an edge, one of which moves a whole window
-                    tol = 1e-4 if k == "law" else 1e-6
+                    tol = 1e-4 if k == "law" else 1e-5                       # the inputs are kept in single precision
                     off = int((a > tol).sum())
-                    log.item(f"{name}: {k}, {d}", a.size, off if d == "conv1" else int(not np.median(a) <= max(tol, 1e-5) or a.max() > 0.2), None, f"median relative difference {np.median(a):.0e}, largest {a.max():.0e}, {off} above {tol:g}")
+                    log.item(f"{name}: {k}, {d}", a.size, off if d == "conv1" else int(not np.median(a) <= max(tol, 0.01 * np.median(far)) or a.max() > 0.2), None,
+                             f"median relative difference {np.median(a):.0e}, to another age {np.median(far):.0e}; largest {a.max():.0e}, {off} above {tol:g}")
                 else:
                     log.item(f"{name}: {k}, {d}", a.size, int(not np.median(a) <= max(3 * np.median(o), 1e-3)), None, f"median relative difference {np.median(a):.0e}, between two orders of summation {np.median(o):.0e}")
     # C

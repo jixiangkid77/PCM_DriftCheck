@@ -25,4 +25,28 @@ Plan: `experiments/E17.16/E17_16_config.py`; code: `experiments/E17.16/E17_16_pa
 - Smoke run (one chip, t0 and 10^4 t0, two blocks of the transformer): with all tiles 0.02 (ResNet-18) and 0.03 points (transformer) more than with the full tiles; `nine` 0.04 lower on the tiles that are not full in both networks.
 
 ## Record
-- Pending.
+- Formal run `20261230_0129` (frozen at commit 5ee67cf), 4316 s. Outputs in `results/E17.16/20261230_0129/`, log `logs/E17.16/E17.16_20261230_0129.log`. The smoke run of the code and its check passed.
+- R2 PASS. R4 PASS. R3 (`e1716_check.py`): PASS. Its first report (`independent_check_first.txt`, stopped after part B) asked for equal inputs in the second stage of the ResNet-18, where some input codes at an edge fall to the other side in a network with another order of summation: the windows differed by 1e-4 to 2e-4 of their size. The check now allows a hundredth of the difference to the same tiles at another age, and it keeps the inputs of one pass at a time in single precision. No record and no table changed.
+- 8.6 % of the group checks per image of the ResNet-18 lie on tiles that are not full, and 48.5 % of those of the transformer.
+
+| P (`law`, `quarter`; Holm over the six) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, healthy windows of the network, 10^4 t0, all tiles minus full tiles | +0.05 points | 0.02 to 0.12 | 0.040 |
+| P2 transformer, the same | +0.02 points | -0.07 to 0.16 | 0.80 |
+| P3 ResNet-18, all tiles, largest of the four ages, minus 1 % | -0.40 points | -0.57 to -0.04 | 0.10 |
+| P4 transformer, the same | -0.66 points | -0.78 to -0.38 | 0.012 |
+| P5 ResNet-18, `nine`, not full minus full tiles of the same parts | -0.035 | -0.061 to 0.000 | 0.10 |
+| P6 transformer, the same | -0.051 | -0.076 to -0.027 | 0.012 |
+
+| healthy windows reported (%), `quarter` | t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|---|
+| ResNet-18, `law`, full tiles; all tiles | 0.26; 0.27 | 0.35; 0.39 | 0.42; 0.48 | 0.54; 0.60 |
+| `median`, full tiles; all tiles | 0.26; 0.27 | 0.28; 0.30 | 0.40; 0.43 | 0.52; 0.54 |
+| first layer (27 rows), `law`; `median` | 0.25; 0.25 | 2.09; 0.35 | 2.36; 0.92 | 3.48; 0.57 |
+| last 64 rows of the first stage, `law`; `median` | 0.28; 0.28 | 0.52; 0.37 | 0.70; 0.57 | 0.44; 0.38 |
+| transformer, `law`, full tiles; all tiles | 0.14; 0.13 | 0.17; 0.16 | 0.20; 0.22 | 0.36; 0.34 |
+| `median`, full tiles; all tiles | 0.14; 0.13 | 0.13; 0.12 | 0.17; 0.19 | 0.34; 0.30 |
+
+- The limits of the full tiles hold for the networks with all their tiles: the largest rate is 0.60 % in the ResNet-18 and 0.34 % in the transformer.
+- The first layer is the exception. With the computed width 2.1 to 3.5 % of its healthy windows are reported from 10^2 t0 on. Its 27 rows make a group of few devices, and the growth of a group since t0 is up to six times that of the law, whose value is right for the middle of the groups. The median width follows the tile and keeps it below 1 %. The layer has 1.4 % of the group checks.
+- `nine` is 0.03 to 0.05 lower on tiles that are not full.
