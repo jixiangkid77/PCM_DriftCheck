@@ -21,3 +21,20 @@ Plan: `experiments/E9.6/E9_6_config.py`; code: `experiments/E9.6/E9_6_measured_v
 - Pipeline check with 20 000 devices per level: mean exponent 0.055 to 0.057 in the three models; spread after programming at the four levels 14 to 28 % of the target in `hermes1`; decrease after 14 h 30 to 33 %.
 
 ## Record
+- Formal run `20261229_2044` (frozen at commit 22566b2), 10 s. Outputs in `results/E9.6/20261229_2044/`, log `logs/E9.6/E9.6_20261229_2044.log`. The pipeline check of the code and its check passed.
+- R2 PASS. R4 PASS. R3 (`e96_check.py`): PASS after one amendment. The check took the read as normal, while a read of the models ends at zero (`src/pcm_drift/devices.py`). This matters for `pcmlike` at the target 0 only, where the relative read noise reaches about 1; its first report, `independent_check_first.txt`, has the six spreads after a read of this level and nothing else. The run is unchanged.
+
+| quantity | measured | `hermes1` (main model) | `hermes2` | `pcmlike` |
+|---|---|---|---|---|
+| Joshi 2020: standard deviation after programming, median over 11 levels (% of the largest conductance) | 3.8 | 8.4 | 4.6 | 3.8 |
+| largest over the levels | below 4.8 | 9.7 | 5.3 | 4.3 |
+| mean drift exponent | 0.06 | 0.057 | 0.057 | 0.055 |
+| Nandakumar 2018: mean drift exponent | 0.04 | 0.057 | 0.057 | 0.055 |
+| Antolini 2021: spread after programming at 1/6; 1/3; 1/2; 2/3 (% of the target) | 5.1; 5.2; 3.2; 2.4 | 28.3; 20.8; 16.7; 13.8 | 21.4; 14.1; 9.6; 6.7 | 13.4; 9.4; 7.6; 6.3 |
+| largest decrease of the mean after 14 h (%) | at most 15 | 31.8 | 30.1 | 33.0 |
+| largest spread after 14 h (% of the mean) | below 14 | 32.0 | 24.2 | 23.5 |
+
+- **Drift exponent.** The mean over the levels, 0.055 to 0.057, lies between the two measured means. It falls with the conductance, as Nandakumar et al. report: in `hermes1` from 0.070 at 1/6 to 0.017 at the largest conductance, in `pcmlike` only up to 0.2, constant above. The spread of the exponent is 0.19 to 0.35 of its mean from the target 0.05 on (`hermes1`).
+- **Spread and loss.** The main model programs less exactly than either chip, by a factor of 2.2 against Joshi et al. and of 4 to 6 against Antolini et al., and in 14 h it loses more than twice the largest share that the latter saw. `pcmlike` was fitted to devices of the same kind as those of Joshi et al. and agrees with them (3.8 and 3.8 %), which is no independent support.
+- **What this says.** The devices of the simulations are not better than those that others measured: larger spread and at least as much drift. It does not say that the residuals of a real array follow the law. The cells of Antolini et al. are of another alloy and were programmed by a procedure of their own. The time from programming to their first read may differ from t0, and their definition of the spread is taken over as stated.
+- The measured values cover at most about a day. 10^6 t0 (6.3 years in `hermes1`) is an extrapolation of the fitted power law in every model.

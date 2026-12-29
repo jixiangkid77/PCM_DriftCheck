@@ -1,0 +1,4 @@
+A hashed inputs of config.json equal the files or a version of them in the history: 5 compared, 0 differ, PASS
+B levels.csv against quadrature (largest deviation 0.23 of the allowed one): 807 compared, 0 differ, PASS
+C comparison.csv from levels.csv and the plan: 40 compared, 0 differ, PASS
+R3 independent check: PASS

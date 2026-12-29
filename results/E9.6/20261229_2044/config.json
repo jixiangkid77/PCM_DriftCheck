@@ -1,0 +1,163 @@
+{
+  "config": {
+    "seed": 20261312,
+    "devices": 400000,
+    "hours": [
+      1.0,
+      14.0,
+      24.0
+    ],
+    "t_rel": [
+      100.0,
+      10000.0,
+      1000000.0
+    ]
+  },
+  "cli_args": {
+    "smoke": false,
+    "out": "results/E9.6",
+    "resume": null
+  },
+  "generated_jst": "2026-12-29 20:44:02 JST",
+  "runstamp": "20261229_2044",
+  "plan": {
+    "e9_6": {
+      "seed": 20261312,
+      "devices": 400000,
+      "hours": [
+        1.0,
+        14.0,
+        24.0
+      ],
+      "t_rel": [
+        100.0,
+        10000.0,
+        1000000.0
+      ]
+    },
+    "models": [
+      "hermes1",
+      "hermes2",
+      "pcmlike"
+    ],
+    "levels": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0,
+      0.05,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.5,
+      0.6666666666666666
+    ],
+    "measured": [
+      [
+        "Joshi 2020",
+        "10.1038/s41467-020-16108-9",
+        "median over the levels of the standard deviation after programming",
+        "eleven",
+        3.76,
+        3.76,
+        "% of g_max"
+      ],
+      [
+        "Joshi 2020",
+        "10.1038/s41467-020-16108-9",
+        "largest standard deviation after programming",
+        "eleven",
+        "",
+        4.8,
+        "% of g_max"
+      ],
+      [
+        "Joshi 2020",
+        "10.1038/s41467-020-16108-9",
+        "mean drift exponent",
+        "eleven",
+        0.06,
+        0.06,
+        ""
+      ],
+      [
+        "Nandakumar 2018",
+        "10.1063/1.5042408",
+        "mean drift exponent",
+        "eleven",
+        0.04,
+        0.04,
+        ""
+      ],
+      [
+        "Antolini 2021",
+        "10.3390/ma14071624",
+        "spread after programming, g/g_max = 1/6",
+        "1/6",
+        5.08,
+        5.08,
+        "% of g"
+      ],
+      [
+        "Antolini 2021",
+        "10.3390/ma14071624",
+        "spread after programming, g/g_max = 1/3",
+        "1/3",
+        5.17,
+        5.17,
+        "% of g"
+      ],
+      [
+        "Antolini 2021",
+        "10.3390/ma14071624",
+        "spread after programming, g/g_max = 1/2",
+        "1/2",
+        3.16,
+        3.16,
+        "% of g"
+      ],
+      [
+        "Antolini 2021",
+        "10.3390/ma14071624",
+        "spread after programming, g/g_max = 2/3",
+        "2/3",
+        2.42,
+        2.42,
+        "% of g"
+      ],
+      [
+        "Antolini 2021",
+        "10.3390/ma14071624",
+        "largest decrease of the mean conductance after 14 h",
+        "four",
+        "",
+        15.0,
+        "%"
+      ],
+      [
+        "Antolini 2021",
+        "10.3390/ma14071624",
+        "largest spread after 14 h",
+        "four",
+        "",
+        14.0,
+        "% of the mean"
+      ]
+    ],
+    "smoke": false
+  },
+  "pcm_drift_version": "0.3.2",
+  "input_sha256": {
+    "experiments/E9.6/E9_6_measured_values.py": "b6cbf1164a633d312ef64a9c018f2e9d71775740b2595641c338dc2e75ee972f",
+    "experiments/E9.6/E9_6_config.py": "0830b5480d2c694cdcbe31d75880d14935828d0f4802ff22d7e5160c40f5645b",
+    "experiments/E9.6/E9_6_protocol.md": "8600415f7da8f6c19e1a83c561b1b089c97f1ce067b1b678219ea4ec10980ec2",
+    "experiments/E9.6/independent/e96_check.py": "00f0de8fefcf0e36dbe47e698482c6d515530e8edacdfdd96425c655abc4b382",
+    "src/pcm_drift/devices.py": "a6c43fd731b12f334d5d42ce5abaebba72024fe2c0e41491f157cf450b101936"
+  }
+}

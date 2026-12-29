@@ -15,13 +15,13 @@ import sys
 from pathlib import Path
 
 import numpy as np
+from scipy.special import erf
 
 REPO = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(REPO / "src"))
 from pcm_drift.provenance import same_version  # noqa: E402
 
 BAD = 0
-X, W = np.polynomial.hermite_e.hermegauss(200)
 Z = np.linspace(-9, 9, 20001)
 PDF = np.exp(-Z * Z / 2) / math.sqrt(2 * math.pi) * (Z[1] - Z[0])
 
@@ -88,8 +88,10 @@ def main():
         for k, t in [(f"{h:g}h", 1 + 3600 * h / t0) for h in P["e9_6"]["hours"]] + [(f"{t:g}t0", t) for t in P["e9_6"]["t_rel"]]:
             f = math.log((t0 * t + tr) / (2 * tr))
             d1, d2 = mean(lambda z: t ** -nu(z)), mean(lambda z: t ** (-2 * nu(z)))  # noqa: B023
-            q2 = mean(lambda z: prog(z) ** 2 * (1 + noise(name, prog(z)) ** 2 * f))  # noqa: B023
-            want[f"decrease_pct_{k}"], want[f"spread_pct_{k}"] = 100 * (1 - d1), 100 * math.sqrt(q2 * d2 / (m1 * d1) ** 2 - 1)
+            u = lambda z: noise(name, prog(z)) * math.sqrt(f)  # noqa: E731,B023  relative noise of the read, which ends at zero
+            low, d = lambda x: 0.5 * (1 + erf(1 / x / math.sqrt(2))), lambda x: x * np.exp(-0.5 / x ** 2) / math.sqrt(2 * math.pi)  # noqa: E731
+            q1, q2 = mean(lambda z: prog(z) * (low(u(z)) + d(u(z)))), mean(lambda z: prog(z) ** 2 * ((1 + u(z) ** 2) * low(u(z)) + d(u(z))))  # noqa: B023
+            want[f"decrease_pct_{k}"], want[f"spread_pct_{k}"] = 100 * (1 - d1), 100 * math.sqrt(q2 * d2 / (q1 * d1) ** 2 - 1)
         for k, v in want.items():
             got = float(r[k])
             if k.startswith("decrease"):                                      # its error: spread of the drift factor over the root of the number of devices

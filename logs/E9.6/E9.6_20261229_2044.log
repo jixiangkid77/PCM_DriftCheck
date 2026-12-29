@@ -1,0 +1,14 @@
+[2026-12-29 20:44:02 JST] INFO E9.6 run 20261229_2044 starting (smoke=False, 3 models, 16 levels, 400000 devices each)
+[2026-12-29 20:44:12 JST] INFO Joshi 2020, median over the levels of the standard deviation after programming: measured 3.76 % of g_max; hermes1 8.36, hermes2 4.55, pcmlike 3.82
+[2026-12-29 20:44:12 JST] INFO Joshi 2020, largest standard deviation after programming: measured up to 4.8 % of g_max; hermes1 9.73, hermes2 5.28, pcmlike 4.34
+[2026-12-29 20:44:12 JST] INFO Joshi 2020, mean drift exponent: measured 0.06 ; hermes1 0.0572, hermes2 0.0572, pcmlike 0.0547
+[2026-12-29 20:44:12 JST] INFO Nandakumar 2018, mean drift exponent: measured 0.04 ; hermes1 0.0572, hermes2 0.0572, pcmlike 0.0547
+[2026-12-29 20:44:12 JST] INFO Antolini 2021, spread after programming, g/g_max = 1/6: measured 5.08 % of g; hermes1 28.3, hermes2 21.4, pcmlike 13.4
+[2026-12-29 20:44:12 JST] INFO Antolini 2021, spread after programming, g/g_max = 1/3: measured 5.17 % of g; hermes1 20.8, hermes2 14.1, pcmlike 9.44
+[2026-12-29 20:44:12 JST] INFO Antolini 2021, spread after programming, g/g_max = 1/2: measured 3.16 % of g; hermes1 16.7, hermes2 9.56, pcmlike 7.63
+[2026-12-29 20:44:12 JST] INFO Antolini 2021, spread after programming, g/g_max = 2/3: measured 2.42 % of g; hermes1 13.8, hermes2 6.74, pcmlike 6.3
+[2026-12-29 20:44:12 JST] INFO Antolini 2021, largest decrease of the mean conductance after 14 h: measured up to 15.0 %; hermes1 31.8, hermes2 30.1, pcmlike 33
+[2026-12-29 20:44:12 JST] INFO Antolini 2021, largest spread after 14 h: measured up to 14.0 % of the mean; hermes1 32, hermes2 24.2, pcmlike 23.5
+[2026-12-29 20:44:13 JST] INFO R2: first level computed again, equal: True
+[2026-12-29 20:44:13 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-29 20:44:13 JST] INFO E9.6 run 20261229_2044 finished (10 s)
