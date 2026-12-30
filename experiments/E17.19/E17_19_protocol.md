@@ -60,12 +60,12 @@ Plan: `experiments/E17.19/E17_19_config.py`; code: `experiments/E17.19/E17_19_ch
 | checksum line open, `quarter` | 1.00; 0.44 | 0.99; 0.57 | 0.99; 0.64 | 0.99; 0.67 |
 | checksum device stuck, `quarter` | 0.65; 0.56 | 0.32; 0.18 | 0.11; 0.06 | 0.02; 0.02 |
 | one data device stuck, `matched` | 0.01; 0.01 | 0.01; 0.01 | 0.01; 0.01 | 0.01; 0.01 |
-| checksum values clipped (%), largest part | 0; 0 | 0.06; 0.02 | 1.3; 0.4 | 5.0; 2.4 |
+| checksum values clipped (%), largest part | 0; 0 | 0.06; 0.02 | 1.3; 0.4 | 5.0; 2.3 |
 | tiles with a wider range (%), largest part | 0; 0 | 0; 0 | 40; 0 | 85; 4 |
 
-- **A checksum column that stores twice the mean finds more faults of the data columns at every age and in both networks, and reports no more healthy windows.** It costs nothing in the array: with c = 2 at most 0.06 % of the checksum values of a part are clipped and no converter needs a wider range.
-- With c = 3 the gain is larger, and c = 4 adds little: 5 % of the values are clipped in the ResNet-18, and most of its tiles need a wider range.
-- The price is a stuck device of the checksum column, which is found less than half as often with c = 2. It does not change an output of the network. An open checksum line and stuck bits of its converter are found as before.
+- **A checksum column that stores twice the mean finds more faults of the data columns at every age and in both networks, and reports no more healthy windows with `law`.** It costs nothing in the array: with c = 2 at most 0.06 % of the checksum values of a part are clipped and no converter needs a wider range.
+- With c = 3 the gain is larger, and c = 4 adds little, with the limits `quarter` nothing in the ResNet-18: 5 % of the values are clipped in the ResNet-18, and most of its tiles need a wider range.
+- The price is a stuck device of the checksum column. From 10^4 t0 on it is found 0.50 to 0.59 times as often with c = 2 as with c = 1 in the ResNet-18 and 0.31 to 0.47 times in the transformer. It does not change an output of the network. An open checksum line and stuck bits of its converter are found as before or more often.
 - One data device stays hidden at every scale.
-- All other experiments with the networks have c = 1. Their shares of detected faults of the data columns are therefore on the low side of what the checksum column can do.
-- `median` behaves the same (`rates.csv`, `nine.csv`); its rates with c = 2 to 4 are at or below those with `law` in the ResNet-18.
+- All other experiments with the networks have c = 1. Their shares of detected faults of the data columns are therefore on the low side of what the checksum column can do, for the windows reported on these arrays. The time until a fault is found, tiles that are not full and the first layer were not run with a larger scale.
+- `median` behaves the same (`rates.csv`, `nine.csv`); its rates with c = 2 to 4 are at or below those with `law` in the ResNet-18. In the transformer they are 0.19 to 0.21 % at 10^4 t0 against 0.17 % with c = 1.

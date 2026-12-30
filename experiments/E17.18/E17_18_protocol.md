@@ -44,7 +44,7 @@ Plan: `experiments/E17.18/E17_18_config.py`; code: `experiments/E17.18/E17_18_sh
 
 | P (32 test inferences, 10^4 t0; Holm over the six) | estimate | 95 % interval | p (Holm) |
 |---|---|---|---|
-| P1 ResNet-18, converter of all checksum columns, there `before`, `first`, minus 0.9 | +0.027 | 0.000 to 0.050 | 0.18 |
+| P1 ResNet-18, converter of all checksum columns, there `before`, `first`, minus 0.9 | +0.027 | -0.000 to 0.050 | 0.18 |
 | P2 transformer, the same | +0.090 | 0.083 to 0.097 | 0.012 |
 | P3 ResNet-18, the same fault `since_t0`, `law`, minus 0.9 | +0.029 | 0.002 to 0.051 | 0.18 |
 | P4 transformer, the same | +0.090 | 0.083 to 0.097 | 0.012 |
@@ -53,12 +53,12 @@ Plan: `experiments/E17.18/E17_18_config.py`; code: `experiments/E17.18/E17_18_sh
 
 | groups found, stuck bits, 32 test inferences, 10^4 t0 (10^6 t0): ResNet-18; transformer | `tile` | `first` | `law` |
 |---|---|---|---|
-| all data columns, there `before` | 0.00 (0.00); 0.01 (0.01) | 1.00 (1.00); 1.00 (0.99) | 1.00 (1.00); 1.00 (1.00) |
-| all data columns, `since_t0` | 0.00 (0.00); 0.01 (0.01) | 0.01 (0.01); 0.00 (0.00) | 1.00 (1.00); 1.00 (1.00) |
+| all data columns, there `before` | 0.00 (0.00); 0.00 (0.00) | 1.00 (1.00); 1.00 (0.99) | 1.00 (1.00); 1.00 (1.00) |
+| all data columns, `since_t0` | 0.00 (0.00); 0.00 (0.00) | 0.01 (0.01); 0.00 (0.00) | 1.00 (1.00); 1.00 (1.00) |
 | all checksum columns, `before` | 0.03 (0.06); 0.01 (0.01) | 0.93 (0.93); 0.99 (0.99) | 0.93 (0.93); 0.99 (0.99) |
-| all checksum columns, `since_t0` | 0.03 (0.06); 0.01 (0.01) | 0.03 (0.05); 0.01 (0.02) | 0.93 (0.93); 0.99 (0.99) |
-| one column of every group, `before` | 1.00 (0.99); 0.99 (0.99) | 1.00 (0.99); 1.00 (0.99) | 1.00 (0.99); 1.00 (0.99) |
-| `nine` of one group, `before` | 1.00 (0.99); 0.98 (0.95) | 0.99 (0.99); 0.98 (0.94) | 1.00 (0.99); 0.98 (0.95) |
+| all checksum columns, `since_t0` | 0.03 (0.06); 0.01 (0.01) | 0.03 (0.04); 0.01 (0.02) | 0.93 (0.93); 0.99 (0.99) |
+| one column of every group, `before` | 0.99 (0.99); 0.99 (0.99) | 0.99 (0.99); 0.99 (0.99) | 1.00 (0.99); 1.00 (0.99) |
+| `nine` of one group, `before` | 0.99 (0.99); 0.98 (0.95) | 0.99 (0.99); 0.98 (0.94) | 1.00 (0.99); 0.98 (0.95) |
 | no fault, groups that fail (%) | 1.3 (2.5); 0.7 (1.3) | 0.8 (1.3); 0.5 (0.8) | 0.7 (1.1); 0.6 (0.9) |
 | no fault, tiles that fail (%) | 8.7 (14.9); 5.4 (8.7) | 5.5 (9.2); 4.0 (6.2) | 5.2 (8.4); 4.5 (6.7) |
 
@@ -71,10 +71,10 @@ Plan: `experiments/E17.18/E17_18_config.py`; code: `experiments/E17.18/E17_18_sh
 | all checksum columns, `law` | 1.00; 1.00 | 1.00; 1.00 | 0.63; 0.29 |
 | the same, `median` | 1.00; 1.00 | 0.63; 0.03 | 0.34; 0.01 |
 
-- **The comparison with the median of the tile (E17.15) does not see a shared converter that serves every data or every checksum column.** Divided by a computed size it finds the stuck bits of such a converter in 0.93 or more of the groups at every age, also if the fault is there since t0, and the faults of one group as often as before. It reports no more healthy groups than before (0.7 against 1.3 % and 0.6 against 0.7 %), since the law follows the growth of the errors.
-- The median of the tile fails when the converter serves the data columns of half of the groups: with 4 of 8 groups 0.80 of them are found in the ResNet-18 and 0.20 in the transformer, with 5 or more none (`groups.csv`). With the law the number of groups makes no difference.
-- The size kept from t0 (`first`) does the same for a fault that comes later, and is blind to one that was there at t0. It needs no more than two numbers per tile and the factor of the law.
-- **In the transformer the median width is blind to a shared converter that is there at a renewal**: 0.00 to 0.03 of the windows of a tile at 10^4 t0, with the law 0.55 to 1.00. In the ResNet-18 it is 0.46 to 0.82 against 0.80 to 1.00. New after the renewal both widths find it alike.
-- An error of 20 % in the gain of a converter that serves all data columns is found by no form (at most 0.06 of the groups), since the factor of the probe takes it out; so does the factor of the layer in the network.
-- One tile in twenty without a fault fails at 10^4 t0 and one in twelve to fifteen at 10^6 t0; the intervals reach 11.5 and 14.2 %, so a tile that fails needs a second look before it is given up. P5 and P6 are not told from 5 %.
+- **The comparison with the median of the tile (E17.15) does not see a shared converter that serves every data or every checksum column.** Divided by a computed size it finds the stuck bits of such a converter in 0.93 or more of the groups at every age, also if the fault is there since t0, and the faults of one group as often as before. An offset of 8 codes in one column of every group is harder in the transformer: 0.78 of the groups, 0.71 with the median. No more healthy groups are reported than before (0.7 against 1.3 % and 0.6 against 0.7 % at 10^4 t0). The law follows the growth of the errors in part: at t0 0.1 % of the groups were set to fail.
+- The median of the tile begins to fail before the converter serves half of the groups (`groups.csv`). Of 8 groups with 2, 3 and 4 on the converter 1.00, 1.00 and 0.80 are found in the ResNet-18 and 0.94, 0.77 and 0.20 in the transformer, with 5 or more at most 0.01. In tiles of 4 groups it is 0.98, 0.43 and 0.00 with 1, 2 and 3. With the law the number of groups makes no difference.
+- The size kept from t0 (`first`) does the same for a fault that comes later, and is blind to stuck bits and offsets that were there at t0. It needs no more than two numbers per tile and the factor of the law.
+- **In the transformer the median width is blind to a shared converter that is there at a renewal**: 0.00 to 0.03 of the windows of a tile at 10^4 t0, with the law 0.55 to 1.00. In the ResNet-18 it is 0.46 to 0.82 against 0.80 to 1.00. New after the renewal both widths find it alike. **If the converter is faulty since t0, the law misses it in the transformer as well**: 0.04 to 0.10 of the windows of a tile at 10^2 t0 and 0.10 to 0.48 at 10^4 t0 (ResNet-18 0.55 to 0.90). This case is left to the comparison with the products.
+- An error of 20 % in the gain of a converter that serves all data columns is found by no form (with 32 test inferences at most 0.06 of the groups, with 256 0.12), since the factor of the probe takes most of it out. Whole tiles fail more often with it: with the law 0.34 of those of the ResNet-18 at t0, 0.10 at 10^4 and 0.20 at 10^6 t0, at most 0.07 in the transformer.
+- With 32 test inferences and the law one tile in twenty without a fault fails at 10^4 t0 and one in twelve to fifteen at 10^6 t0, with 256 one in twelve to twenty and one in seven to ten; the intervals of P5 and P6 reach 11.5 and 14.2 %, so a tile that fails needs a second look before it is given up. P5 and P6 are not told from 5 %.
 - Limits: the devices are those of the model for which the law is computed. In the ResNet-18 P1 and P3 do not hold after the correction for six claims.

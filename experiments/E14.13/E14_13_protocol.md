@@ -47,7 +47,7 @@ Plan: `experiments/E14.13/E14_13_config.py`; code: `experiments/E14.13/E14_13_fe
 | P3 ResNet-18, windows of 100, `law` minus `fixed` at equal shares | +0.016 | -0.002 to 0.047 | 0.37 |
 | P4 transformer, the same | -0.012 | -0.025 to 0.005 | 0.42 |
 | P5 ResNet-18, windows of 100, `quarter` for both, `law` minus `fixed` | +0.028 | 0.013 to 0.042 | 0.012 |
-| P6 transformer, the same | +0.155 | 0.118 to 0.197 | 0.012 |
+| P6 transformer, the same | +0.155 | 0.118 to 0.196 | 0.012 |
 
 | 184 and 225 faults, runs of 1000 inferences with a report, t0; 10^2; 10^4; 10^6 t0 | ResNet-18 | transformer |
 |---|---|---|
@@ -65,7 +65,7 @@ Plan: `experiments/E14.13/E14_13_config.py`; code: `experiments/E14.13/E14_13_fe
 | `law`, 256; `law`, 32; `law_few`, 32 | 0.42; 0.44; 0.45, at 10^6 t0 0.54; 0.52; 0.57 | 0.20; 0.18; 0.18, at 10^6 t0 0.36; 0.33; 0.34 |
 | `fixed`, 256 | 0.14; 0.25 | 0.01; 0.01 |
 
-- **32 test inferences are enough for the harmful faults as well.** Runs with a report fall by 0.005 and 0.012, which is not told from zero, windows by 0.013 and 0.012. The variance law may take its inputs from the same 32: the widths differ by 1 to 4 % (root mean square) from those with all 768 stored inputs, and the shares by at most 0.004.
-- **The moving width keeps the limits right; it does not separate faults better.** At equal shares of healthy windows a width that stays at the one of t0 reports the harmful faults as often (P3, P4). With the limits in use it reports fewer (P5, P6), since it is too large after t0: 0.14 and 0.01 % of the healthy windows at 10^4 t0 in place of 0.42 and 0.20 %. E12.10 has the same result for the time until a fault is found.
-- The lead over `constant` at 10^4 t0 is mostly that of the centre in the ResNet-18 (`fixed` 0.919 and `constant` 0.848 of the windows with 256 test inferences) and that of the width in the transformer (0.685 and 0.671).
+- **32 test inferences are enough for the harmful faults as well.** Runs with a report fall by 0.005 and 0.012, which is not told from zero, windows by 0.013 and 0.012. The largest loss is at t0, 0.016 and 0.030 of the windows; there the transformer has 66 of 225 faults that are seen in less than half of the windows, 54 with 256. The variance law may take its inputs from the same 32: the widths differ by 1 to 4 % (root mean square) from those with all 768 stored inputs, and the shares by at most 0.004.
+- **The moving width keeps the reports from falling; that it separates faults better is not shown.** At equal shares of healthy windows the difference from a width that stays at the one of t0 is not told from zero at 10^4 t0 (P3, P4). It grows with the age in the ResNet-18, 0.006, 0.016 and 0.030 from 10^2 to 10^6 t0, and stays between -0.005 and -0.012 in the transformer, both without an interval but at 10^4 t0. With the limits in use the fixed width reports fewer faults (P5, P6), since it is too large after t0: 0.14 and 0.01 % of the healthy windows at 10^4 t0 in place of 0.42 and 0.20 %. With the law this share rises from 0.26 and 0.14 % at t0 to 0.54 and 0.36 % at 10^6 t0. E12.10 has the same result at 10^4 t0 for the time until a fault is found.
+- The lead over `constant` at 10^4 t0 is mostly that of the centre in the ResNet-18 (`fixed` 0.919 and `constant` 0.848 of the windows with 256 test inferences) and that of the width in the transformer (0.685 and 0.671). The limits are `quarter` for all three, at 0.42, 0.14 and 1.20 % of the healthy windows in the ResNet-18 and 0.20, 0.01 and 0.02 % in the transformer; there the lead of the width is that of P6 and is gone at equal shares (P4).
 - Limits: the faults were chosen by their loss at 10^4 t0. A report is not verified here (E14.11). `equal` takes its factor from the healthy windows of the same age, which nobody has in use.
