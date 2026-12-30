@@ -47,6 +47,8 @@ Plan: `experiments/E17.16/E17_16_config.py`; code: `experiments/E17.16/E17_16_pa
 | transformer, `law`, full tiles; all tiles | 0.14; 0.13 | 0.17; 0.16 | 0.20; 0.22 | 0.36; 0.34 |
 | `median`, full tiles; all tiles | 0.14; 0.13 | 0.13; 0.12 | 0.17; 0.19 | 0.34; 0.30 |
 
-- The limits of the full tiles hold for the networks with all their tiles: the largest rate is 0.60 % in the ResNet-18 and 0.34 % in the transformer.
-- The first layer is the exception. With the computed width 2.1 to 3.5 % of its healthy windows are reported from 10^2 t0 on. Its 27 rows make a group of few devices, and the growth of a group since t0 is up to six times that of the law, whose value is right for the middle of the groups. The median width follows the tile and keeps it below 1 %. The layer has 1.4 % of the group checks.
-- `nine` is 0.03 to 0.05 lower on tiles that are not full.
+- With the limits of the full tiles and all tiles of the networks the largest rate is 0.60 % in the ResNet-18 (0.43 to 0.95) and 0.34 % in the transformer (0.22 to 0.62). For the ResNet-18 the interval ends below 1 %, but the test (P3) does not hold after the correction for six claims.
+- The first layer is the exception. With the computed width 2.1 to 3.5 % of its healthy windows are reported from 10^2 t0 on. The growth of its groups since t0 is up to six times that of the law, whose value is right for the middle of the groups. The tile has 27 rows, so few devices in a group, and it is also the only one of this network with signed inputs; the two were not told apart. With the median width the estimates stay below 1 % (0.35, 0.92 and 0.57 %); the intervals reach 1.7 to 1.9 %, from one tile on 16 chips. The layer has 1.4 % of the group checks.
+- The tiles of `qkv` with 64 rows, 12 % of the checks of the transformer, have 0.59 % (0.08 to 1.86) and 0.73 % (0.19 to 1.96) at 10^4 and 10^6 t0 against 0.25 and 0.55 % on full tiles.
+- With the same limits `nine` is 0.04 to 0.05 lower on tiles that are not full (P5, P6), told from zero in the transformer only.
+- E17.13 multiplied the rates of the full tiles by all 2847 group windows of an image of the ResNet-18 and gave 7.3, 9.9, 12.1 and 15.5 false reports per image. With the rates of all tiles it is 7.6, 11.1, 13.6 and 17.1.

@@ -46,15 +46,19 @@ Plan: `experiments/E14.11/E14_11_config.py`; code: `experiments/E14.11/E14_11_ot
 |---|---|---|---|---|
 | ResNet-18, faults harmful at 10^4 t0 | 0.931; 0.965 | 0.947; 0.980 | 0.947; 0.976 | 0.933; 0.969 |
 | ResNet-18, faults harmful at the age | 0.993; 1.000 | | 0.947; 0.976 | 0.945; 0.982 |
-| transformer, faults harmful at 10^4 t0 | 0.697; 0.871 | 0.815; 0.923 | 0.839; 0.942 | 0.842; 0.945 |
-| transformer, faults harmful at the age | 0.928; 0.962 | | 0.839; 0.942 | 0.866; 0.958 |
+| transformer, faults harmful at 10^4 t0 | 0.697; 0.871 | 0.815; 0.923 | 0.840; 0.942 | 0.842; 0.945 |
+| transformer, faults harmful at the age | 0.928; 0.962 | | 0.840; 0.942 | 0.866; 0.958 |
 
 | within 1000 inferences, limits `quarter`, harmful at the age: t0; 10^4 t0; 10^6 t0 | `constant` | `law` | `median` |
 |---|---|---|---|
 | ResNet-18 | 0.969; 0.897; 0.913 | 1.000; 0.976; 0.982 | 1.000; 0.974; 0.978 |
 | transformer | 0.962; 0.848; 0.879 | 0.962; 0.942; 0.958 | 0.962; 0.943; 0.950 |
 
-- At every age the band reports more than 0.94 of the faults that cost more than one point at that age within 1000 inferences, and at least 0.959 of the images lost to them fall on runs with a report.
+- Of the faults that cost more than one point at 10^4 t0, those that also do so at t0 (97 and 26) or at 10^6 t0 (169 and 169) are reported within 1000 inferences in more than 0.94 (`law`, `quarter`), and at least 0.959 of the images lost to them fall on runs with a report. Faults that are harmful only at t0 or only at 10^6 t0 were not looked for, so these are not the shares of all faults harmful at those ages. The smallest share is that of 10^4 t0, known from E14.10; P1 and P3 say that the listed faults are not reported less at the other two ages. At 10^2 t0 no cost was measured.
+- P2 and P4 hold this choice and are too large, since the faults were taken for their loss at 10^4 t0. The pair that the choice does not touch is t0 against 10^6 t0: 1.61 against 4.16 points in the ResNet-18, 0.39 against 2.59 in the transformer; from 10^4 to 10^6 t0 the loss still grows by 1.15 and 0.48 points.
+- With `quarter` the constant tolerance reports 0.02 and 0.04 % of the healthy windows of the transformer at 10^4 and 10^6 t0, the band 0.20 and 0.36 % (E17.13); most of its lead there comes from the share. In the ResNet-18 the constant tolerance reports more (1.20 and 2.61 % against 0.42 and 0.54 %) and finds less.
+- The misses are those of E14.10: at 10^6 t0 0.69 of the runs with a harmful fault of bit 5 are reported in the ResNet-18 (9 faults) and 0.61 in the transformer (11), none for bit 4 (2 faults).
+- Accuracy without a fault at t0, 10^4 and 10^6 t0: 0.924, 0.905 and 0.875 (ResNet-18), 0.802, 0.708 and 0.507 (transformer). At 10^6 t0 the numbers of the transformer describe the check, not a network in use (E18).
 - As in E14.10 a report is not verified here, and some healthy runs of 1000 inferences are reported too: with `law`, `quarter` at 10^4 t0 2.6 % in the ResNet-18 and 1.7 % in the transformer (E14.10).
-- A stuck bit costs less at t0 than later: in the transformer the same faults cost 0.4 points at t0 and 2.1 points at 10^4 t0. The lower share of reports at t0 belongs to faults that do not yet cost accuracy.
+- A stuck bit costs less at t0 than later: in the transformer the same faults cost 0.4 points at t0 and 2.1 points at 10^4 t0. The lower share of reports at t0 belongs to faults that cost less than one point then, 0.23 points on average.
 - The faults were chosen by their loss at 10^4 t0; those that are harmful only at another age are not among them.

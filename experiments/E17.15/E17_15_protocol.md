@@ -23,7 +23,7 @@ Plan: `experiments/E17.15/E17_15_config.py`; code: `experiments/E17.15/E17_15_te
 - R0: the mean squares of 256 test inferences equal those of E17.2, E17.6 and E18, and with a fault those of E17.9. R2: one array of the transformer computed again. R3: the independent check rebuilds renewals of both networks with every fault, and every table with its intervals. R4: the input files are unchanged at the end of the run.
 
 ## Known before the run
-- E17.13, 10^4 t0, limits `quarter`: `nine` after the renewal 0.578 (ResNet-18, `law`), before it 0.504 on the chips 8 to 23. A trial on the transformer: 0.340 after and 0.315 before with `law`, 0.335 and 0.302 with `median`.
+- E17.13, 10^2 t0, limits `quarter`: `nine` after the renewal 0.578 (ResNet-18, `law`), before it 0.504 on the chips 8 to 23. A trial on the transformer: 0.340 after and 0.315 before with `law`, 0.335 and 0.302 with `median`.
 - Smoke run (every tenth tile, two chips), 10^4 t0: with 8 test inferences `nine` is lower by 0.04 to 0.08 with the limits `quarter`; a fault there since t0 leaves `nine` at 0.27 (ResNet-18) and 0.07 (transformer) with `law` and `quarter`; the check of the 256 test inferences finds 0.98 or more of the nine faults at t0 and at 10^4 t0. The factor of the tile was at first computed with the fault only for the columns of its group; it now holds for the whole tile.
 
 ## Record
@@ -64,7 +64,8 @@ Plan: `experiments/E17.15/E17_15_config.py`; code: `experiments/E17.15/E17_15_te
 | `nine` found | 0.997 | 0.998 | 0.991 | 0.969 |
 | data line open; checksum line open | 0.99; 0.44 | 0.98; 0.45 | 0.92; 0.34 | 0.73; 0.20 |
 
-- The width of the band does not need 256 test inferences. With 32 the false reports stay and `nine` loses 0.01 to 0.02; with 8 it loses 0.05 to 0.06 (`matched`).
-- A fault that is there since t0 widens the band of its own group, and the band then misses most of it. The comparison of the test inferences with their products finds 0.99 of the nine faults at t0 and at 10^4 t0 in both networks, among them the open data line that the band misses, and it needs no more reads than the renewal has. With 32 test inferences it finds 0.95 to 1.00 of the nine at every age.
-- Its tolerance is set at t0. The share of healthy groups that fail grows with age, since the errors of the columns spread more: 1 to 3 % from 10^4 t0 on.
+- The width of the band does not need 256 test inferences. With limits set for that number the false reports stay with 32, and `nine` loses 0.01 to 0.02 at equal shares and 0.030 and 0.014 with `quarter`; with 8 it loses 0.05 to 0.06 and 0.082 and 0.042. The variance law took all 768 stored inputs of the renewal in every case; only the mean squares of the groups used fewer.
+- A fault that is there since t0 widens the band of its own group, and the band then misses most of it: at 10^4 t0 (`law`, `quarter`) bit 7 is reported in 0.58 to 0.63 of the windows in the ResNet-18 and 0.17 to 0.21 in the transformer, against 0.95 to 0.99 when it comes after a renewal. The comparison of the test inferences with their products finds 0.99 of the nine faults at t0 and at 10^4 t0 in both networks, among them the open data line that the band misses, while 0.22 and 0.04 % (t0) and 1.70 and 0.96 % (10^4 t0) of the healthy groups fail it, and it needs no more reads than the renewal has. With 32 test inferences it finds 0.95 to 1.00 of the nine at every age.
+- Its tolerance is set at t0. The share of healthy groups that fail grows with age, to 1 to 3 % from 10^4 t0 on, ten times and more the 0.1 % of the tolerance. An open checksum line in the transformer is found in 0.44 at t0 only, and the band reports it in 0.2 to 0.5 % of the windows.
 - A single device at the end of its range (checksum device, eight cells of a group) is found in 0.10 to 0.61 of the arrays.
+- Limits: nominal arrays only. The products with the stored weights are a cost that is not counted.

@@ -39,12 +39,14 @@ Plan: `experiments/E18.5/E18_5_config.py`; code: `experiments/E18.5/E18_5_row_fa
 |---|---|---|---|---|
 | no fault | | | 0.107 | 0.000 |
 | word line open | 0 | 0.75 | 0.104 | 1.000 |
-| sign bit at 0 | 20 | 4.2 | 0.306 | 1.000 |
+| sign bit at 0 | 20 | 4.2 | 0.305 | 1.000 |
 | sign bit at 1 | 14 | 11.75 | 0.187 | 1.000 |
 | bit 6 at 0 | 2 | 1.4 | 0.156 | 1.000 |
 | bit 6 at 1 | 3 | 2.4 | 0.128 | 1.000 |
 | bit 0 at 1 (floor, 66 arrays) | 0 | 0.60 | | 0.001 |
 
-- A fault of a row or of its input register seldom costs accuracy in this network: 39 of 2520 cases lose more than one point, 30 of them in the first block. The largest losses are in one tile of the first matrix for query, key and value.
-- The checksum columns see the same wrong input as the data columns, so the band cannot see such a fault well: 0.32 to 0.44 of the runs of 1000 inferences report in the tiles where the stuck sign bit costs more than one point.
+- A fault of a row or of its input register seldom costs accuracy in this network: at least 39 of 2520 cases lose more than one point, 30 of them in the first block (1044 cases were measured on the 2000 images; about 8 would be expected without any cost, 27 are sure). The largest losses are in one tile of the first matrix for query, key and value.
+- The checksum columns see the same wrong input as the data columns, so the band cannot see such a fault well: 0.32 to 0.44 of the runs of 1000 inferences report in the tiles where the stuck sign bit costs more than one point. Of the 39, `law` with `quarter` reports 25 in fewer than half of the runs of 1000 and 13 in none of the eight. The largest loss that is never reported is 4.2 points (sign bit at 0, `qkv` of the first block).
 - One read of every row with an input of either sign at a renewal finds all of them, from 0.996 to 1.000 of the arrays at every age, and reports at most 0.25 % of the arrays without a fault. Reads with a positive input alone miss the sign bit stuck at 0 and bit 6 stuck at 1, so inputs with a sign need the second read.
+- P3 was known by construction. In P4 none of the 504 arrays is reported and the limits are fixed, so no replicate differs and its interval and p carry no information.
+- Limits: the reads have no noise of the conversions (with it bit 6 at 0 fell from 0.57 to 0.28 in E14.6); their limits were set per age, from 4032 development arrays of that age; a renewal takes 256 reads per tile.

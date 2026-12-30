@@ -42,7 +42,7 @@ Plan: `experiments/E18.6/E18_6_config.py`; code: `experiments/E18.6/E18_6_time_t
 | `costly` found within 100; 1000; 7000 inferences | 0.41; 0.77; 0.89 | 0.73; 0.98; 1.00 | 0.61; 0.94; 0.99 | 0.60; 0.93; 0.98 | 0.65; 0.94; 0.99 |
 | `nine` within 1000 | 0.36 | 0.57 | 0.48 | 0.46 | 0.48 |
 | data line open within 1000 | 0.00 | 0.04 | 0.01 | 0.00 | 0.01 |
-| checksum line open within 1000 | 0.29 | 0.41 | 0.37 | 0.36 | 0.69 |
+| checksum line open within 1000 | 0.29 | 0.41 | 0.37 | 0.35 | 0.69 |
 | bit 7 inverted for 1; 10; 100 inferences, caught | 0.00; 0.06; 1.00 | 0.00; 0.35; 1.00 | 0.00; 0.16; 1.00 | 0.00; 0.15; 1.00 | 0.33; 0.68; 1.00 |
 
 | median inferences until found, 10^4 t0 | `constant` | `law` | `quarter` |
@@ -60,8 +60,10 @@ Plan: `experiments/E18.6/E18_6_config.py`; code: `experiments/E18.6/E18_6_time_t
 | `median_quarter` | 0.014 | 0.013 | 0.017 (0.012 to 0.023) | 0.034 (0.025 to 0.046) |
 | `band_quarter` | 0.017 | 0.020 | 0.024 (0.017 to 0.031) | 0.043 (0.031 to 0.056) |
 
-- `quarter` finds the stuck bits that cost accuracy in 0.94 of the arrays within 1000 inferences, with one verification without a fault in 28 000 inferences of a group or fewer. One report is enough in nearly every case: 1.02 to 1.04 verifications up to the catch for the stuck bits 7 and 6.
-- With the same nominal limits the constant tolerance causes fewer verifications than the band from 10^2 t0 on, because its width is too large for the residual in this network (E18.2), and it finds less. At equal shares of reported healthy windows the band is ahead, by less than in the ResNet-18 (E12.9: +0.25).
+- `costly` is every array with bit 7 or 6 stuck. `quarter` finds it within 1000 inferences in 0.94 of the arrays at 10^4 and 10^6 t0, in 0.75 at t0 and 0.90 at 10^2 t0, with one verification without a fault in 28 000 inferences of a group or fewer. One report is enough in nearly every case: 1.02 to 1.05 verifications up to the catch for the stuck bits 7 and 6.
+- With the same nominal limits the constant tolerance causes fewer verifications than the band from 10^2 t0 on, because its width is too large for the residual in this network (E18.2), and it finds less. So P4 of E12.9, fewer verifications with the band than with a constant tolerance, has the other sign here (0.083 against 0.010 at 10^4 t0). At equal shares of reported healthy windows the band is ahead, by less than in the ResNet-18: +0.027 within 1000 inferences (E12.9: +0.138) and +0.068 within 100 (E12.9: +0.253, where `costly` is bit 7 at 0 and bit 6 at 1).
 - An open data line is hardly found. None of the 225 faults that cost more than one point in this network is one (E14.10).
 - An open checksum line is confirmed in 0.37 of the arrays within 1000 inferences with `quarter`. It does not change the outputs of the network.
-- Limits of this experiment: test reads as in E12.9 (`tests`) are not among the policies.
+- At 10^4 t0 `quarter` finds bits 5 and 4, 19 of the 225 faults that cost accuracy, within 1000 inferences in 0.22 to 0.24 and 0.03 to 0.04 of the arrays, and bit 6 inverted for 1, 10 and 100 inferences in 0.00, 0.01 and 0.81. An open checksum line takes 5.9 verifications up to the catch (5.2 to 7.4 over the ages).
+- A verification that fails counts a group as found here, and healthy groups fail some too (`cost.csv`): with `quarter` 0.0003 to 0.0006 per group and 1000 inferences, 1.8 to 3.5 % of its verifications, about one healthy group in 8 to 15 images; with `law` 1.0 to 2.1 %, with `band_quarter` 12 to 17 %. Its columns for single inferences and for the checksum line have to be read against this.
+- Limits of this experiment: test reads as in E12.9 (`tests`) are not among the policies. The intervals hold limits, factors and tolerances fixed, and the factors of the equal shares come from the evaluated arrays.
