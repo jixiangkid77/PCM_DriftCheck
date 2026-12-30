@@ -1,0 +1,9 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"resnet: largest rate of healthy windows of the network over all ages, recommended, limits quarter, minus 0.01",-0.004830362272681855,-0.006197106572554455,-6.053838569769365e-05,0.05,0.1
+P2,"vit: largest rate of healthy windows of the network over all ages, recommended, limits quarter, minus 0.01",-0.007084122474747475,-0.008057306463068181,-0.004106938525883838,0.002,0.016
+P3,"resnet: nine faults at 1 % of the healthy windows, 10^4 t0, recommended minus constant",0.1727899605747676,0.13833943241969196,0.20967985107836498,0.002,0.016
+P4,"vit: nine faults at 1 % of the healthy windows, 10^4 t0, recommended minus constant",0.030030153508771806,0.01684064898574556,0.04089850412707123,0.002,0.016
+P5,"resnet: nine faults present at the renewal at 5 x 10^3 t0 found by the comparison of its 32 test inferences, minus 0.9",0.09296049471661849,0.08853999992519683,0.09650495099333424,0.002,0.016
+P6,"vit: nine faults present at the renewal at 5 x 10^3 t0 found by the comparison of its 32 test inferences, minus 0.9",0.07307504873294324,0.06734664351851835,0.08699439571150092,0.002,0.016
+P7,"resnet: largest rate over all ages, constant, limits quarter, minus 0.01",0.009458173695418666,0.0010388951046194288,0.027368390346316693,0.032,0.096
+P8,"resnet: first layer, largest rate over all ages, recommended, limits quarter, minus 0.01",0.0023437500000000003,-0.005080078124999998,0.025710937499999992,0.536,0.536

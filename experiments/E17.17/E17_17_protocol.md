@@ -39,4 +39,51 @@ Plan: `experiments/E17.17/E17_17_config.py`; code: `experiments/E17.17/E17_17_wh
 - Smoke run (one chip per network, three of the first layer, the renewals at 1 and 5 x 10^3 t0, two blocks of the transformer): the code runs, R1, R2 and R4 hold; its rates say nothing about the networks.
 
 ## Record
-- Pending.
+- Formal run `20261230_2024` (frozen at commit 085a0f9), one segment, 2650 s: 77 tiles of the ResNet-18 and 180 of the transformer on eight new chips each, the first layer on 40. Outputs in `results/E17.17/20261230_2024/`, log `logs/E17.17/E17.17_20261230_2024.log`. The smoke run of the code and its check passed.
+- R1 PASS. R2 PASS. R4 PASS. R3 (`e1717_check.py`): PASS.
+
+| P (limits `quarter`; Holm over the eight) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, largest rate of healthy windows over the nine ages, `recommended`, minus 1 % | -0.48 points | -0.62 to -0.01 | 0.10 |
+| P2 transformer, the same | -0.71 points | -0.81 to -0.41 | 0.016 |
+| P3 ResNet-18, `nine`, `matched`, 10^4 t0, `recommended` minus `constant` | +0.173 | 0.138 to 0.210 | 0.016 |
+| P4 transformer, the same | +0.030 | 0.017 to 0.041 | 0.016 |
+| P5 ResNet-18, `nine` present at the renewal found by the comparison of 32 test inferences, minus 0.9 | +0.093 | 0.089 to 0.097 | 0.016 |
+| P6 transformer, the same | +0.073 | 0.067 to 0.087 | 0.016 |
+| P7 ResNet-18, largest rate, `constant`, minus 1 % | +0.95 points | 0.10 to 2.74 | 0.096 |
+| P8 first layer, largest rate, `recommended`, 40 chips, minus 1 % | +0.23 points | -0.51 to 2.57 | 0.54 |
+
+Healthy windows of the network reported (%), all tiles, `quarter`, two sums, just after the renewal / in the middle / just before the next one:
+
+| last renewal | 1 t0 | 5 x 10^3 t0 | 5 x 10^5 t0 | largest (95 % interval) |
+|---|---|---|---|---|
+| ResNet-18, `recommended` | 0.40 / 0.31 / 0.28 | 0.37 / 0.35 / 0.34 | 0.52 / 0.48 / 0.46 | 0.52 (0.38 to 0.99) |
+| `median` | 0.30 / 0.24 / 0.21 | 0.36 / 0.34 / 0.33 | 0.51 / 0.47 / 0.45 | 0.51 (0.38 to 0.90) |
+| `fixed` | 0.30 / 0.24 / 0.21 | 0.13 / 0.12 / 0.12 | 0.22 / 0.21 / 0.20 | 0.30 (0.16 to 0.77) |
+| `constant` | 0.24 / 0.18 / 0.15 | 0.75 / 0.78 / 0.80 | 1.95 / 1.91 / 1.90 | 1.95 (1.10 to 3.74) |
+| transformer, `recommended` | 0.22 / 0.15 / 0.11 | 0.21 / 0.18 / 0.17 | 0.29 / 0.29 / 0.28 | 0.29 (0.19 to 0.59) |
+| `median` | 0.14 / 0.10 / 0.07 | 0.24 / 0.22 / 0.21 | 0.33 / 0.32 / 0.31 | 0.33 (0.20 to 0.67) |
+| `fixed` | 0.14 / 0.10 / 0.07 | 0.01 / 0.01 / 0.01 | 0.03 / 0.02 / 0.02 | 0.14 (0.10 to 0.30) |
+| `constant` | 0.18 / 0.12 / 0.09 | 0.03 / 0.02 / 0.02 | 0.05 / 0.04 / 0.04 | 0.18 (0.12 to 0.36) |
+
+| `nine`, 10^4 t0 | `recommended` | `median` | `fixed` | `constant` |
+|---|---|---|---|---|
+| ResNet-18, `quarter`; `matched` | 0.568; 0.646 | 0.561; 0.636 | 0.455; 0.638 | 0.427; 0.473 |
+| transformer, `quarter`; `matched` | 0.323; 0.421 | 0.319; 0.414 | 0.182; 0.406 | 0.188; 0.391 |
+
+| comparison of the 32 test inferences with their products | t0 | 5 x 10^3 t0 | 5 x 10^5 t0 |
+|---|---|---|---|
+| ResNet-18, healthy groups that fail (%) | 0.12 (0.00 to 0.79) | 1.2 (0.7 to 3.3) | 2.8 (1.9 to 6.1) |
+| `nine`; on tiles that are not full | 0.994; 0.911 | 0.993; 0.889 | 0.984; 0.865 |
+| transformer, healthy groups that fail (%) | 0.22 (0.09 to 1.81) | 1.8 (1.0 to 4.8) | 2.6 (1.8 to 7.4) |
+| `nine`; on tiles that are not full | 0.976; 0.952 | 0.973; 0.958 | 0.945; 0.927 |
+| open data line; open checksum line | 0.94; 0.35 | 0.80; 0.27 | 0.57; 0.17 |
+
+- **As a whole and on new chips and images the setting does what its parts did.** The largest rate is 0.52 % in the ResNet-18 and 0.29 % in the transformer, below the 0.60 and 0.34 % found with one part changed at a time, and `nine` at 10^4 t0 is 0.57 and 0.32 (0.56 and 0.33 in E17.15). The intervals, which cover the draw of tiles and of chips here, end below 1 % in both networks. For the ResNet-18 the interval ends at 0.99 %, and the claim does not hold after the correction for eight claims.
+- With the third limit the rate of the ResNet-18 is 0.62 % (0.47 to 1.13), so 1 % stays open there; in the transformer it is 0.34 % (0.25 to 0.65).
+- A constant tolerance around zero reports 1.95 % of the healthy windows of the ResNet-18 at 5 x 10^5 t0 and finds less at equal rates in both networks (P3, P4). In the transformer it does not report too much, but too little.
+- **Centre and width have different parts in this.** `fixed` finds nearly as much as `recommended` at equal rates (0.638 against 0.646, 0.406 against 0.421): the lead over `constant` comes from the centre. With the limits in use it finds 0.11 and 0.14 less, because its width is too large for the residual after t0. The moving width keeps the limits right.
+- **The first layer does not keep 1 %.** On 40 chips the median width reports 1.0 to 1.2 % of its healthy windows from 5 x 10^3 t0 on, and the largest of the nine ages is 1.23 % (0.49 to 3.57). The 0.35 to 0.92 % of E17.16 were on the low side. The layer has 1.4 % of the group checks. Among the parts the third stage has most, 0.79 % (upper end 1.31).
+- The factor of the law from the inputs of 32 test inferences differs from that of all 768 stored inputs by 1 % in the middle and by at most 18 %.
+- Single chips lie between 0.18 and 0.82 % in the ResNet-18 and between 0.07 and 0.35 % in the transformer.
+- Limits: 26 of the 70 full tiles of the ResNet-18 and those of `qkv` and `proj` in the transformer were seen before. The classifiers and the patch embedding are not in it. At 10^6 t0 the transformer classifies 0.54 of the images right.

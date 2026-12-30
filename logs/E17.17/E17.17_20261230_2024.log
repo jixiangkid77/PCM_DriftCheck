@@ -1,0 +1,149 @@
+[2026-12-30 20:24:21 JST] INFO E17.17 run 20261230_2024 starting (smoke=False, 77 tiles x 8 chips of the resnet, 180 tiles x 8 chips of the vit)
+[2026-12-30 20:25:09 JST] INFO resnet: 128 images stored, 244 in use; laws ready (47 s)
+[2026-12-30 20:25:44 JST] INFO vit: 128 images stored, 500 in use; laws ready (83 s)
+[2026-12-30 20:32:51 JST] INFO job resnet_24_1 done (78 s); 10 of 144, 510 s since the start
+[2026-12-30 20:39:40 JST] INFO job resnet_26_2 done (70 s); 20 of 144, 919 s since the start
+[2026-12-30 20:45:35 JST] INFO job vit_13_0 done (68 s); 30 of 144, 1274 s since the start
+[2026-12-30 20:50:26 JST] INFO job vit_15_1 done (54 s); 40 of 144, 1565 s since the start
+[2026-12-30 20:53:31 JST] INFO job resnet_32_2 done (0 s); 50 of 144, 1750 s since the start
+[2026-12-30 20:53:33 JST] INFO job resnet_36_0 done (0 s); 60 of 144, 1752 s since the start
+[2026-12-30 20:53:35 JST] INFO job resnet_39_1 done (0 s); 70 of 144, 1754 s since the start
+[2026-12-30 20:53:37 JST] INFO job resnet_42_2 done (0 s); 80 of 144, 1756 s since the start
+[2026-12-30 20:53:38 JST] INFO job resnet_45_2 done (0 s); 90 of 144, 1757 s since the start
+[2026-12-30 20:53:39 JST] INFO job resnet_49_0 done (0 s); 100 of 144, 1758 s since the start
+[2026-12-30 20:53:40 JST] INFO job resnet_52_1 done (0 s); 110 of 144, 1759 s since the start
+[2026-12-30 20:53:41 JST] INFO job resnet_55_2 done (0 s); 120 of 144, 1760 s since the start
+[2026-12-30 20:53:42 JST] INFO job resnet_59_0 done (0 s); 130 of 144, 1761 s since the start
+[2026-12-30 20:53:43 JST] INFO job resnet_62_1 done (0 s); 140 of 144, 1762 s since the start
+[2026-12-30 20:53:44 JST] INFO job resnet_63_2 done (0 s); 144 of 144, 1762 s since the start
+[2026-12-30 20:54:28 JST] INFO R1: inputs of the first layer without a pass through the chip equal those of a pass: True
+[2026-12-30 20:55:17 JST] INFO R2: a further chip of the first layer and a chip of the transformer computed again, every record equal: True
+[2026-12-30 20:55:46 JST] INFO tables: resnet, age 1
+[2026-12-30 20:56:09 JST] INFO tables: resnet, age 1.5
+[2026-12-30 20:56:38 JST] INFO tables: resnet, age 2
+[2026-12-30 20:57:01 JST] INFO tables: resnet, age 5000
+[2026-12-30 20:57:29 JST] INFO tables: resnet, age 7500
+[2026-12-30 20:57:51 JST] INFO tables: resnet, age 10000
+[2026-12-30 20:58:14 JST] INFO tables: resnet, age 500000
+[2026-12-30 20:58:37 JST] INFO tables: resnet, age 750000
+[2026-12-30 20:58:59 JST] INFO tables: resnet, age 1e+06
+[2026-12-30 20:59:04 JST] INFO resnet: factor of the law from 32 test inferences against all stored inputs: median difference 0.0097, largest 0.16
+[2026-12-30 21:00:08 JST] INFO tables: vit, age 1
+[2026-12-30 21:01:14 JST] INFO tables: vit, age 1.5
+[2026-12-30 21:02:18 JST] INFO tables: vit, age 2
+[2026-12-30 21:03:22 JST] INFO tables: vit, age 5000
+[2026-12-30 21:04:14 JST] INFO tables: vit, age 7500
+[2026-12-30 21:05:08 JST] INFO tables: vit, age 10000
+[2026-12-30 21:06:18 JST] INFO tables: vit, age 500000
+[2026-12-30 21:07:25 JST] INFO tables: vit, age 750000
+[2026-12-30 21:08:27 JST] INFO tables: vit, age 1e+06
+[2026-12-30 21:08:31 JST] INFO vit: factor of the law from 32 test inferences against all stored inputs: median difference 0.0062, largest 0.18
+[2026-12-30 21:08:31 JST] INFO network resnet, part layer1, shape 27x64, tiles_measured 1, chips 8, share_of_the_group_checks 0.01439
+[2026-12-30 21:08:31 JST] INFO network resnet, part layer1, shape full, tiles_measured 16, chips 8, share_of_the_group_checks 0.2302
+[2026-12-30 21:08:31 JST] INFO network resnet, part layer1, shape 64x64, tiles_measured 4, chips 8, share_of_the_group_checks 0.05755
+[2026-12-30 21:08:31 JST] INFO network resnet, part layer2, shape full, tiles_measured 16, chips 8, share_of_the_group_checks 0.223
+[2026-12-30 21:08:31 JST] INFO network resnet, part layer2, shape 64x128, tiles_measured 2, chips 8, share_of_the_group_checks 0.01439
+[2026-12-30 21:08:31 JST] INFO network resnet, part layer3, shape full, tiles_measured 18, chips 8, share_of_the_group_checks 0.2302
+[2026-12-30 21:08:31 JST] INFO network resnet, part layer4, shape full, tiles_measured 20, chips 8, share_of_the_group_checks 0.2302
+[2026-12-30 21:08:31 JST] INFO network vit, part qkv, shape full, tiles_measured 24, chips 8, share_of_the_group_checks 0.1212
+[2026-12-30 21:08:31 JST] INFO network vit, part qkv, shape 128x64, tiles_measured 12, chips 8, share_of_the_group_checks 0.01515
+[2026-12-30 21:08:31 JST] INFO network vit, part qkv, shape 64x128, tiles_measured 12, chips 8, share_of_the_group_checks 0.1212
+[2026-12-30 21:08:31 JST] INFO network vit, part qkv, shape 64x64, tiles_measured 12, chips 8, share_of_the_group_checks 0.01515
+[2026-12-30 21:08:31 JST] INFO network vit, part proj, shape full, tiles_measured 12, chips 8, share_of_the_group_checks 0.0303
+[2026-12-30 21:08:31 JST] INFO network vit, part proj, shape 128x64, tiles_measured 12, chips 8, share_of_the_group_checks 0.01515
+[2026-12-30 21:08:31 JST] INFO network vit, part proj, shape 64x128, tiles_measured 12, chips 8, share_of_the_group_checks 0.0303
+[2026-12-30 21:08:31 JST] INFO network vit, part proj, shape 64x64, tiles_measured 12, chips 8, share_of_the_group_checks 0.01515
+[2026-12-30 21:08:31 JST] INFO network vit, part fc1, shape full, tiles_measured 24, chips 8, share_of_the_group_checks 0.1818
+[2026-12-30 21:08:31 JST] INFO network vit, part fc1, shape 64x128, tiles_measured 12, chips 8, share_of_the_group_checks 0.1818
+[2026-12-30 21:08:31 JST] INFO network vit, part fc2, shape full, tiles_measured 24, chips 8, share_of_the_group_checks 0.1818
+[2026-12-30 21:08:31 JST] INFO network vit, part fc2, shape 128x64, tiles_measured 12, chips 8, share_of_the_group_checks 0.09091
+[2026-12-30 21:08:31 JST] INFO network resnet, policy recommended, limits full, sums_and_single 2, ages 9, largest_rate 0.01629, lo 0.01254, hi 0.025, at_t_rel 5e+05, largest_is exceeded
+[2026-12-30 21:08:31 JST] INFO network resnet, policy recommended, limits full, sums_and_single 3, ages 9, largest_rate 0.01804, lo 0.01427, hi 0.02692, at_t_rel 5e+05, largest_is exceeded
+[2026-12-30 21:08:31 JST] INFO network resnet, policy recommended, limits quarter, sums_and_single 2, ages 9, largest_rate 0.00517, lo 0.003803, hi 0.009939, at_t_rel 5e+05, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network resnet, policy recommended, limits quarter, sums_and_single 3, ages 9, largest_rate 0.00616, lo 0.004691, hi 0.01135, at_t_rel 5e+05, largest_is open
+[2026-12-30 21:08:31 JST] INFO network resnet, policy median, limits full, sums_and_single 2, ages 9, largest_rate 0.01569, lo 0.01232, hi 0.02362, at_t_rel 5e+05, largest_is exceeded
+[2026-12-30 21:08:31 JST] INFO network resnet, policy median, limits full, sums_and_single 3, ages 9, largest_rate 0.0172, lo 0.01402, hi 0.02521, at_t_rel 5e+05, largest_is exceeded
+[2026-12-30 21:08:31 JST] INFO network resnet, policy median, limits quarter, sums_and_single 2, ages 9, largest_rate 0.005119, lo 0.003794, hi 0.009018, at_t_rel 5e+05, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network resnet, policy median, limits quarter, sums_and_single 3, ages 9, largest_rate 0.00597, lo 0.004573, hi 0.01039, at_t_rel 5e+05, largest_is open
+[2026-12-30 21:08:31 JST] INFO network resnet, policy fixed, limits full, sums_and_single 2, ages 9, largest_rate 0.0103, lo 0.006678, hi 0.01906, at_t_rel 1, largest_is open
+[2026-12-30 21:08:31 JST] INFO network resnet, policy fixed, limits full, sums_and_single 3, ages 9, largest_rate 0.01133, lo 0.007759, hi 0.0203, at_t_rel 1, largest_is open
+[2026-12-30 21:08:31 JST] INFO network resnet, policy fixed, limits quarter, sums_and_single 2, ages 9, largest_rate 0.003008, lo 0.001645, hi 0.007687, at_t_rel 1, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network resnet, policy fixed, limits quarter, sums_and_single 3, ages 9, largest_rate 0.003384, lo 0.002084, hi 0.008103, at_t_rel 1, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network resnet, policy constant, limits full, sums_and_single 2, ages 9, largest_rate 0.04224, lo 0.02701, hi 0.06617, at_t_rel 5e+05, largest_is exceeded
+[2026-12-30 21:08:31 JST] INFO network resnet, policy constant, limits quarter, sums_and_single 2, ages 9, largest_rate 0.01946, lo 0.01104, hi 0.03737, at_t_rel 5e+05, largest_is exceeded
+[2026-12-30 21:08:31 JST] INFO network vit, policy recommended, limits full, sums_and_single 2, ages 9, largest_rate 0.01311, lo 0.009747, hi 0.0208, at_t_rel 5e+05, largest_is open
+[2026-12-30 21:08:31 JST] INFO network vit, policy recommended, limits full, sums_and_single 3, ages 9, largest_rate 0.01436, lo 0.01121, hi 0.02233, at_t_rel 5e+05, largest_is exceeded
+[2026-12-30 21:08:31 JST] INFO network vit, policy recommended, limits quarter, sums_and_single 2, ages 9, largest_rate 0.002916, lo 0.001943, hi 0.005893, at_t_rel 5e+05, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network vit, policy recommended, limits quarter, sums_and_single 3, ages 9, largest_rate 0.003395, lo 0.002472, hi 0.00649, at_t_rel 5e+05, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network vit, policy median, limits full, sums_and_single 2, ages 9, largest_rate 0.0129, lo 0.009179, hi 0.0208, at_t_rel 5e+05, largest_is open
+[2026-12-30 21:08:31 JST] INFO network vit, policy median, limits full, sums_and_single 3, ages 9, largest_rate 0.01421, lo 0.01052, hi 0.02193, at_t_rel 5e+05, largest_is exceeded
+[2026-12-30 21:08:31 JST] INFO network vit, policy median, limits quarter, sums_and_single 2, ages 9, largest_rate 0.003318, lo 0.001959, hi 0.006685, at_t_rel 5e+05, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network vit, policy median, limits quarter, sums_and_single 3, ages 9, largest_rate 0.003858, lo 0.002533, hi 0.007292, at_t_rel 5e+05, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network vit, policy fixed, limits full, sums_and_single 2, ages 9, largest_rate 0.006819, lo 0.004879, hi 0.01131, at_t_rel 1, largest_is open
+[2026-12-30 21:08:31 JST] INFO network vit, policy fixed, limits full, sums_and_single 3, ages 9, largest_rate 0.00778, lo 0.00582, hi 0.01222, at_t_rel 1, largest_is open
+[2026-12-30 21:08:31 JST] INFO network vit, policy fixed, limits quarter, sums_and_single 2, ages 9, largest_rate 0.001415, lo 0.0009632, hi 0.002969, at_t_rel 1, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network vit, policy fixed, limits quarter, sums_and_single 3, ages 9, largest_rate 0.001692, lo 0.001248, hi 0.00333, at_t_rel 1, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network vit, policy constant, limits full, sums_and_single 2, ages 9, largest_rate 0.006762, lo 0.00484, hi 0.01143, at_t_rel 1, largest_is open
+[2026-12-30 21:08:31 JST] INFO network vit, policy constant, limits quarter, sums_and_single 2, ages 9, largest_rate 0.001801, lo 0.001247, hi 0.003607, at_t_rel 1, largest_is kept
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 1, groups healthy, tiles full, failed 0.001352, lo 0, hi 0.006562
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 1, groups healthy, tiles all, failed 0.001235, lo 0, hi 0.007898
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 1, groups nine, tiles all, failed 0.9939, lo 0.9894, hi 0.9974
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 1, groups nine, tiles not full, failed 0.9107, lo 0.871, hi 0.9782
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5000, groups healthy, tiles full, failed 0.00935, lo 0.004856, hi 0.03092
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5000, groups healthy, tiles all, failed 0.0118, lo 0.007016, hi 0.03255
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5000, groups nine, tiles all, failed 0.993, lo 0.9885, hi 0.9965
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5000, groups nine, tiles not full, failed 0.8889, lo 0.8313, hi 0.9583
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5e+05, groups healthy, tiles full, failed 0.02601, lo 0.01575, hi 0.05764
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5e+05, groups healthy, tiles all, failed 0.02838, lo 0.01876, hi 0.06052
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5e+05, groups nine, tiles all, failed 0.9844, lo 0.976, hi 0.9929
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5e+05, groups nine, tiles not full, failed 0.8651, lo 0.8036, hi 0.9485
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 1, groups healthy, tiles full, failed 0.001915, lo 0.0002298, hi 0.01733
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 1, groups healthy, tiles all, failed 0.002249, lo 0.0009075, hi 0.01812
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 1, groups nine, tiles all, failed 0.976, lo 0.9679, hi 0.9913
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 1, groups nine, tiles not full, failed 0.9517, lo 0.9429, hi 0.9913
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5000, groups healthy, tiles full, failed 0.01172, lo 0.004592, hi 0.04159
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5000, groups healthy, tiles all, failed 0.0178, lo 0.01033, hi 0.04842
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5000, groups nine, tiles all, failed 0.9731, lo 0.9673, hi 0.987
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5000, groups nine, tiles not full, failed 0.9585, lo 0.952, hi 0.9899
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5e+05, groups healthy, tiles full, failed 0.0154, lo 0.00689, hi 0.0648
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5e+05, groups healthy, tiles all, failed 0.02569, lo 0.01803, hi 0.07422
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5e+05, groups nine, tiles all, failed 0.9454, lo 0.9381, hi 0.9684
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5e+05, groups nine, tiles not full, failed 0.9265, lo 0.9191, hi 0.9735
+[2026-12-30 21:08:31 JST] INFO network resnet, policy recommended, limits full, sums_and_single 2, renewal , t_rel largest, chips 40, windows_reported 0.03211, lo 0.01531, hi 0.06516
+[2026-12-30 21:08:31 JST] INFO network resnet, policy recommended, limits full, sums_and_single 3, renewal , t_rel largest, chips 40, windows_reported 0.03211, lo 0.01539, hi 0.06516
+[2026-12-30 21:08:31 JST] INFO network resnet, policy recommended, limits quarter, sums_and_single 2, renewal , t_rel largest, chips 40, windows_reported 0.01234, lo 0.00492, hi 0.03571
+[2026-12-30 21:08:31 JST] INFO network resnet, policy recommended, limits quarter, sums_and_single 3, renewal , t_rel largest, chips 40, windows_reported 0.01242, lo 0.00492, hi 0.03571
+[2026-12-30 21:08:31 JST] INFO network resnet, policy fixed, limits full, sums_and_single 2, renewal , t_rel largest, chips 40, windows_reported 0.02445, lo 0.01007, hi 0.05609
+[2026-12-30 21:08:31 JST] INFO network resnet, policy fixed, limits full, sums_and_single 3, renewal , t_rel largest, chips 40, windows_reported 0.02445, lo 0.01007, hi 0.05609
+[2026-12-30 21:08:31 JST] INFO network resnet, policy fixed, limits quarter, sums_and_single 2, renewal , t_rel largest, chips 40, windows_reported 0.009844, lo 0.002734, hi 0.03188
+[2026-12-30 21:08:31 JST] INFO network resnet, policy fixed, limits quarter, sums_and_single 3, renewal , t_rel largest, chips 40, windows_reported 0.009844, lo 0.002734, hi 0.03188
+[2026-12-30 21:08:31 JST] INFO network resnet, policy constant, limits full, sums_and_single 2, renewal , t_rel largest, chips 40, windows_reported 0.03328, lo 0.01594, hi 0.06063
+[2026-12-30 21:08:31 JST] INFO network resnet, policy constant, limits quarter, sums_and_single 2, renewal , t_rel largest, chips 40, windows_reported 0.008984, lo 0.002812, hi 0.03164
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 1, t_rel 1, images 244, accuracy 0.918, lowest_chip 0.9057, highest_chip 0.9344
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 1, t_rel 1.5, images 244, accuracy 0.9144, lowest_chip 0.8975, highest_chip 0.9262
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 1, t_rel 2, images 244, accuracy 0.9139, lowest_chip 0.8975, highest_chip 0.9221
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5000, t_rel 5000, images 244, accuracy 0.8945, lowest_chip 0.8852, highest_chip 0.9057
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5000, t_rel 7500, images 244, accuracy 0.895, lowest_chip 0.8852, highest_chip 0.9057
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5000, t_rel 1e+04, images 244, accuracy 0.8914, lowest_chip 0.8811, highest_chip 0.9016
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5e+05, t_rel 5e+05, images 244, accuracy 0.8689, lowest_chip 0.8484, highest_chip 0.8852
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5e+05, t_rel 7.5e+05, images 244, accuracy 0.8714, lowest_chip 0.8484, highest_chip 0.8893
+[2026-12-30 21:08:31 JST] INFO network resnet, renewal 5e+05, t_rel 1e+06, images 244, accuracy 0.8714, lowest_chip 0.8525, highest_chip 0.8852
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 1, t_rel 1, images 500, accuracy 0.8088, lowest_chip 0.796, highest_chip 0.826
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 1, t_rel 1.5, images 500, accuracy 0.8008, lowest_chip 0.788, highest_chip 0.814
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 1, t_rel 2, images 500, accuracy 0.7968, lowest_chip 0.788, highest_chip 0.806
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5000, t_rel 5000, images 500, accuracy 0.7678, lowest_chip 0.758, highest_chip 0.782
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5000, t_rel 7500, images 500, accuracy 0.752, lowest_chip 0.73, highest_chip 0.77
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5000, t_rel 1e+04, images 500, accuracy 0.732, lowest_chip 0.708, highest_chip 0.746
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5e+05, t_rel 5e+05, images 500, accuracy 0.6138, lowest_chip 0.594, highest_chip 0.642
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5e+05, t_rel 7.5e+05, images 500, accuracy 0.5747, lowest_chip 0.556, highest_chip 0.586
+[2026-12-30 21:08:31 JST] INFO network vit, renewal 5e+05, t_rel 1e+06, images 500, accuracy 0.539, lowest_chip 0.516, highest_chip 0.558
+[2026-12-30 21:08:31 JST] INFO id P1, claim resnet: largest rate of healthy windows of the network over all ages, recommended, limits quarter, minus 0.01, estimate -0.00483, lo -0.006197, hi -6.054e-05, p_at_most 0.05, p_holm 0.1
+[2026-12-30 21:08:31 JST] INFO id P2, claim vit: largest rate of healthy windows of the network over all ages, recommended, limits quarter, minus 0.01, estimate -0.007084, lo -0.008057, hi -0.004107, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:08:31 JST] INFO id P3, claim resnet: nine faults at 1 % of the healthy windows, 10^4 t0, recommended minus constant, estimate 0.1728, lo 0.1383, hi 0.2097, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:08:31 JST] INFO id P4, claim vit: nine faults at 1 % of the healthy windows, 10^4 t0, recommended minus constant, estimate 0.03003, lo 0.01684, hi 0.0409, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:08:31 JST] INFO id P5, claim resnet: nine faults present at the renewal at 5 x 10^3 t0 found by the comparison of its 32 test inferences, minus 0.9, estimate 0.09296, lo 0.08854, hi 0.0965, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:08:31 JST] INFO id P6, claim vit: nine faults present at the renewal at 5 x 10^3 t0 found by the comparison of its 32 test inferences, minus 0.9, estimate 0.07308, lo 0.06735, hi 0.08699, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:08:31 JST] INFO id P7, claim resnet: largest rate over all ages, constant, limits quarter, minus 0.01, estimate 0.009458, lo 0.001039, hi 0.02737, p_at_most 0.032, p_holm 0.096
+[2026-12-30 21:08:31 JST] INFO id P8, claim resnet: first layer, largest rate over all ages, recommended, limits quarter, minus 0.01, estimate 0.002344, lo -0.00508, hi 0.02571, p_at_most 0.536, p_holm 0.536
+[2026-12-30 21:08:31 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-30 21:08:31 JST] INFO E17.17 run 20261230_2024 finished (2650 s)
