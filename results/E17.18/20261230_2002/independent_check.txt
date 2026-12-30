@@ -1,0 +1,63 @@
+A plan: seed, ages, shares, claims, replicates; numbers, forms, faults present, widths, share of the band, correlation, cases, runs        17 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               996 values, 0 differ PASS
+A records: tiles                                                                                                               4 values, 0 differ PASS
+A records: names, shapes, finite values                                                                                      299 values, 0 differ PASS
+A group with the fault of every array                                                                                       1648 values, 0 differ PASS
+A chips                                                                                                                        2 values, 0 differ PASS
+B resnet, development arrays: median of the errors                                                                           280 values, largest difference 1.1e-13, 0 differ [1e-09 allowed] PASS
+B resnet, development arrays: error of the law                                                                               280 values, largest difference 1.3e-15, 0 differ [1e-09 allowed] PASS
+B resnet, development arrays: levels, tile                                                                                   992 values, largest difference 2.6e-13, 0 differ [1e-09 allowed] PASS
+B resnet, development arrays: levels, first                                                                                  992 values, largest difference 2.6e-13, 0 differ [1e-09 allowed] PASS
+B resnet, development arrays: levels, law                                                                                    992 values, largest difference 3.4e-13, 0 differ [1e-09 allowed] PASS
+B resnet: median of the errors                                                                                               976 values, largest difference 1.3e-13, 0 differ [1e-09 allowed] PASS
+B resnet: error of the law                                                                                                   976 values, largest difference 1.3e-15, 0 differ [1e-09 allowed] PASS
+B resnet: levels without a fault, tile                                                                                      3392 values, largest difference 1.7e-13, 0 differ [1e-09 allowed] PASS
+B resnet: levels without a fault, first                                                                                     3392 values, largest difference 1.7e-13, 0 differ [1e-09 allowed] PASS
+B resnet: levels without a fault, law                                                                                       3392 values, largest difference 1.8e-13, 0 differ [1e-09 allowed] PASS
+B resnet: levels with every fault, tile                                                                                   132288 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: levels with every fault, first, the fault there before the renewal                                              132288 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: levels with every fault, first, the fault there since t0                                                        132288 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: levels with every fault, law                                                                                    132288 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: levels with a shared converter in some groups, tile                                                             100352 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: levels with a shared converter in some groups, first                                                            100352 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: levels with a shared converter in some groups, law                                                              100352 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: mean squares of the test inferences with a shared converter                                                      44096 values, largest difference 2.0e-15, 0 differ [1e-09 allowed] PASS
+B resnet: reported windows of the band with a shared converter                                                             57096 values, largest difference 0.0e+00, 0 differ [counts] PASS
+B vit, development arrays: median of the errors                                                                              336 values, largest difference 5.6e-14, 0 differ [1e-09 allowed] PASS
+B vit, development arrays: error of the law                                                                                  336 values, largest difference 8.8e-16, 0 differ [1e-09 allowed] PASS
+B vit, development arrays: levels, tile                                                                                     1344 values, largest difference 7.1e-14, 0 differ [1e-09 allowed] PASS
+B vit, development arrays: levels, first                                                                                    1344 values, largest difference 7.1e-14, 0 differ [1e-09 allowed] PASS
+B vit, development arrays: levels, law                                                                                      1344 values, largest difference 6.6e-14, 0 differ [1e-09 allowed] PASS
+B vit: median of the errors                                                                                                 1344 values, largest difference 4.0e-14, 0 differ [1e-09 allowed] PASS
+B vit: error of the law                                                                                                     1344 values, largest difference 1.1e-15, 0 differ [1e-09 allowed] PASS
+B vit: levels without a fault, tile                                                                                         5376 values, largest difference 1.1e-13, 0 differ [1e-09 allowed] PASS
+B vit: levels without a fault, first                                                                                        5376 values, largest difference 1.2e-13, 0 differ [1e-09 allowed] PASS
+B vit: levels without a fault, law                                                                                          5376 values, largest difference 1.1e-13, 0 differ [1e-09 allowed] PASS
+B vit: levels with every fault, tile                                                                                      209664 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit: levels with every fault, first, the fault there before the renewal                                                 209664 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit: levels with every fault, first, the fault there since t0                                                           209664 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit: levels with every fault, law                                                                                       209664 values, largest difference 6.0e-08, 0 differ [1e-06 allowed] PASS
+B vit: levels with a shared converter in some groups, tile                                                                172032 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit: levels with a shared converter in some groups, first                                                               172032 values, largest difference 6.0e-08, 0 differ [1e-06 allowed] PASS
+B vit: levels with a shared converter in some groups, law                                                                 172032 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit: mean squares of the test inferences with a shared converter                                                         69888 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+B vit: reported windows of the band with a shared converter                                                                78624 values, largest difference 0.0e+00, 0 differ [counts] PASS
+C resnet: levels of the form tile without a fault against E17.15                                                           62208 values, largest difference 6.6e-13, 0 differ [1e-09 allowed] PASS
+C resnet: levels of the form tile with a fault in one group against E17.15                                                101504 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+C vit: levels of the form tile without a fault against E17.15                                                              53760 values, largest difference 3.3e-13, 0 differ [1e-09 allowed] PASS
+C vit: levels of the form tile with a fault in one group against E17.15                                                    69888 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+C resnet, chips 8 to 15: mean squares with a shared converter against E17.8                                               264576 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+C resnet: reported windows, fault after and before the renewal, against E17.13                                            609024 values, 0 differ PASS
+D check.csv: every row once                                                                                                 3660 values, 0 differ PASS
+D check.csv with its intervals                                                                                             21960 values, largest difference 5.6e-17, 0 differ PASS
+D groups.csv: every row once                                                                                                 240 values, 0 differ PASS
+D groups.csv with its intervals                                                                                             1440 values, largest difference 3.3e-16, 0 differ PASS
+D band.csv: every row once                                                                                                  1044 values, 0 differ PASS
+D band.csv with its intervals                                                                                               6264 values, largest difference 5.6e-16, 0 differ PASS
+D size.csv: every row once                                                                                                    32 values, 0 differ PASS
+D size.csv                                                                                                                   288 values, largest difference 0.0e+00, 0 differ PASS
+D primary.csv: every claim once, in order                                                                                      6 values, 0 differ PASS
+D primary.csv: estimates and intervals                                                                                        18 values, largest difference 1.4e-17, 0 differ PASS
+D primary.csv: p values, Holm                                                                                                 12 values, largest difference 0.0e+00, 0 differ PASS
+(139 s)
+OVERALL PASS

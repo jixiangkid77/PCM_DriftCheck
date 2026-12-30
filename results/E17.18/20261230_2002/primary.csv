@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"resnet: groups found by the check, converter of all checksum columns, stuck bits, there at the last renewal but not at t0, size of t0, 32 test inferences, t/t0 = 10000, minus 0.9",0.026749283569868942,-0.00045805495023173125,0.05028480264393885,0.054,0.176
+P2,"vit: groups found by the check, converter of all checksum columns, stuck bits, there at the last renewal but not at t0, size of t0, 32 test inferences, t/t0 = 10000, minus 0.9",0.09044500612745099,0.08339843749999998,0.09670649509803919,0.002,0.012
+P3,"resnet: groups found by the check, converter of all checksum columns, stuck bits, there since t0, size of the law, 32 test inferences, t/t0 = 10000, minus 0.9",0.02892984670669574,0.002014435520034297,0.05140898945538299,0.044,0.176
+P4,"vit: groups found by the check, converter of all checksum columns, stuck bits, there since t0, size of the law, 32 test inferences, t/t0 = 10000, minus 0.9",0.08983226102941178,0.08287999770220578,0.09707031249999998,0.002,0.012
+P5,"resnet: tiles without a fault that fail the check, size of the law, 32 test inferences, t/t0 = 10000, minus 0.05",0.0016079599932822541,-0.009689432055813048,0.06523141406635595,0.282,0.564
+P6,"vit: tiles without a fault that fail the check, size of the law, 32 test inferences, t/t0 = 10000, minus 0.05",-0.004545454545454547,-0.024431818181818186,0.09158380681818178,0.614,0.614
