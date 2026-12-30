@@ -1,0 +1,79 @@
+A plan: seeds, chips, ages, sites, arrays, images, replicates, matrices, rules, shares, spans, faults, numbers, runs          32 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               200 values, 0 differ PASS
+A records: names, shapes, finite values, development chips                                                                    56 values, 0 differ PASS
+A cases.csv: every case once, in order; column, polarity and weight from the generator of the tile                         17856 values, 0 differ PASS
+A weights of a chip add up to the columns of its matrix times its rows of tiles                                               32 values, 0 differ PASS
+A rows of the first layer with a fault                                                                                        16 values, 0 differ PASS
+B first layer, 1 t0: both reads of the array without a fault are equal (the opposite input turns every output)                 1 values, 0 differ PASS
+B first layer, 10000 t0: both reads of the array without a fault are equal (the opposite input turns every output)             1 values, 0 differ PASS
+C classifier of the ResNet-18, 1 t0: classes without a fault and of every case on every image, last product from the stored inputs    902500 values, 0 differ [0 differ, up to one in a thousand allowed (a sum at an edge)] PASS
+C classifier of the ResNet-18, 10000 t0: classes without a fault and of every case on every image, last product from the stored inputs    902500 values, 0 differ [0 differ, up to one in a thousand allowed (a sum at an edge)] PASS
+C ResNet-18: labels of the first batch of images in use                                                                       50 values, 0 differ PASS
+C ResNet-18: input codes of the classifier against those stored; allowed: twice the mean difference between two orders of summation     25600 values, 0 differ [mean difference 0.275 codes, two orders 0.164] PASS
+C ResNet-18, first layer, a column and a row: size of the change of the lead by a fault over that here                       100 values, 0 differ [1.003, 1 within 0.031, less by up to 0.001 for rounding] PASS
+C ResNet-18, first layer, a column and a row: lead without a fault                                                            50 values, 0 differ [median difference 0.041, change by a fault 2.52 (root mean square); scatter 0.059, between two orders of summation here 0.052] PASS
+C ResNet-18: classes without a fault and with the two                                                                        150 values, 0 differ [1 other, up to 10 % allowed] PASS
+C classifier of the transformer, 1 t0: classes without a fault and of every case on every image, last product from the stored inputs   4502500 values, 0 differ [0 differ, up to one in a thousand allowed (a sum at an edge)] PASS
+C classifier of the transformer, 10000 t0: classes without a fault and of every case on every image, last product from the stored inputs   4502500 values, 0 differ [0 differ, up to one in a thousand allowed (a sum at an edge)] PASS
+C transformer: labels of the first batch of images in use                                                                     50 values, 0 differ PASS
+C transformer, patch embedding, a column: size of the change of the lead by a fault over that here                            50 values, 0 differ [1.018, 1 within 0.027, less by up to 0.019 for rounding] PASS
+C transformer, patch embedding, a column: lead without a fault                                                                50 values, 0 differ [median difference 0.103, change by a fault 1.69 (root mean square); scatter 0.235, between two orders of summation here 0.053] PASS
+C transformer: classes without a fault and with it                                                                           100 values, 0 differ [4 other, up to 10 % allowed] PASS
+B first layer: mean squares                                                                                                   16 values, largest difference 2.6e-09, 0 differ [within 1e-05] PASS
+B first layer: healthy windows                                                                                              2560 values, largest difference 1.3e-07, 0 differ [within 1e-05] PASS
+B first layer: windows with the nine faults and the checksum faults                                                        28160 values, largest difference 1.0e-03, 0 differ [within 1e-05; 4 others, up to one in a thousand allowed (a sum that a fault changes, at an edge)] PASS
+B first layer: levels of the test inferences                                                                                  16 values, largest difference 2.6e-08, 0 differ [within 1e-05] PASS
+B first layer: levels with a fault                                                                                           176 values, largest difference 3.6e-08, 0 differ [within 1e-05] PASS
+B first layer: windows with the faults of a row                                                                            25600 values, largest difference 1.1e-07, 0 differ [within 1e-05] PASS
+B first layer and classifiers: variance of the law                                                                            16 values, largest difference 1.8e-05, 0 differ [within 2e-04] PASS
+B first layer: reads of every row without and with every fault of a row                                                      544 values, largest difference 1.7e-15, 0 differ [within 1e-06] PASS
+B first layer: reads of arrays without a fault, for the limits                                                                32 values, largest difference 1.1e-15, 0 differ [within 1e-06] PASS
+B classifier of the ResNet-18: mean squares                                                                                   16 values, largest difference 0.0e+00, 0 differ [within 1e-05] PASS
+B classifier of the ResNet-18: healthy windows                                                                              2560 values, largest difference 5.9e-08, 0 differ [within 1e-05] PASS
+B classifier of the ResNet-18: windows with the nine faults and the checksum faults                                       281600 values, largest difference 5.9e-08, 0 differ [within 1e-05] PASS
+B classifier of the ResNet-18: levels of the test inferences                                                                  16 values, largest difference 6.8e-14, 0 differ [within 1e-05] PASS
+B classifier of the ResNet-18: levels with a fault                                                                          1760 values, largest difference 6.3e-14, 0 differ [within 1e-05] PASS
+B classifier of the ResNet-18: windows of development arrays                                                                1280 values, largest difference 5.7e-08, 0 differ [within 1e-05] PASS
+B patch embedding: mean squares                                                                                               32 values, largest difference 0.0e+00, 0 differ [within 1e-05] PASS
+B patch embedding: healthy windows                                                                                          5120 values, largest difference 2.3e-02, 0 differ [within 1e-05; 14 from a sum at an edge] PASS
+B patch embedding: windows with the nine faults and the checksum faults                                                     7040 values, largest difference 7.2e-06, 0 differ [within 1e-05] PASS
+B patch embedding: levels of the test inferences                                                                              32 values, largest difference 3.1e-13, 0 differ [within 1e-05] PASS
+B patch embedding: levels with a fault                                                                                        44 values, largest difference 4.6e-13, 0 differ [within 1e-05] PASS
+B classifier of the transformer: mean squares                                                                                 56 values, largest difference 0.0e+00, 0 differ [within 1e-05] PASS
+B classifier of the transformer: healthy windows                                                                            8960 values, largest difference 5.9e-08, 0 differ [within 1e-05] PASS
+B classifier of the transformer: windows with the nine faults and the checksum faults                                    1408000 values, largest difference 6.0e-08, 0 differ [within 1e-05] PASS
+B classifier of the transformer: levels of the test inferences                                                                56 values, largest difference 2.5e-14, 0 differ [within 1e-05] PASS
+B classifier of the transformer: levels with a fault                                                                        8800 values, largest difference 6.0e-14, 0 differ [within 1e-05] PASS
+B classifier of the transformer: windows of development arrays                                                              4480 values, largest difference 5.9e-08, 0 differ [within 1e-05] PASS
+D coverage.csv: every row once                                                                                               664 values, 0 differ PASS
+D coverage.csv with its intervals                                                                                           1956 values, largest difference 1.0e-08, 0 differ PASS
+D coverage.csv: rows without an interval                                                                                      12 values, 0 differ PASS
+D coverage.csv: replicates without a case                                                                                    664 values, 0 differ PASS
+D coverage.csv: cases; a single matrix: reported every time and in less than half                                           1672 values, 0 differ PASS
+D coverage.csv: the two matrices together have no counts                                                                     160 values, 0 differ PASS
+D coverage.csv: share of the loss only where the loss was measured                                                           504 values, 0 differ PASS
+D coverage.csv: share of the loss                                                                                            216 values, largest difference 3.5e-09, 0 differ PASS
+D healthy.csv: every row once                                                                                                112 values, 0 differ PASS
+D healthy.csv with its intervals                                                                                             336 values, largest difference 5.6e-17, 0 differ PASS
+D check.csv: every row once                                                                                                  220 values, 0 differ PASS
+D check.csv with its intervals                                                                                               660 values, largest difference 3.5e-18, 0 differ PASS
+D check.csv: cases                                                                                                           220 values, 0 differ PASS
+D cost.csv: every row once                                                                                                    60 values, 0 differ PASS
+D cost.csv: mean loss with its intervals                                                                                     180 values, largest difference 1.6e-14, 0 differ PASS
+D cost.csv: share above 1 point with its intervals                                                                           180 values, largest difference 0.0e+00, 0 differ PASS
+D cost.csv: cases, those on further images, above 0.5, 1 and 2 points, by chance, largest loss                               420 values, largest difference 1.4e-14, 0 differ PASS
+D rows.csv: every row once                                                                                                    12 values, 0 differ PASS
+D rows.csv: found_positive with its intervals                                                                                 30 values, largest difference 0.0e+00, 0 differ PASS
+D rows.csv: found_both with its intervals                                                                                     30 values, largest difference 0.0e+00, 0 differ PASS
+D rows.csv: runs of 1000 inferences in which a group reports; rows read                                                       84 values, largest difference 0.0e+00, 0 differ PASS
+D rows.csv: mean loss of the faults of a row with its intervals                                                               15 values, largest difference 2.2e-16, 0 differ PASS
+D rows.csv: cases, those on further images, above 0.5, 1 and 2 points, largest loss                                           30 values, largest difference 0.0e+00, 0 differ PASS
+D rows.csv: no loss at t0 and without a fault                                                                                  7 values, 0 differ PASS
+D cases.csv: images lost in use, further images, lost and changed there                                                    71424 values, 0 differ PASS
+D cases.csv: reports with the limits quarter                                                                              107136 values, largest difference 2.4e-08, 0 differ PASS
+D first matrices: on the further images the cases that lose at least two images in use                                       576 values, 0 differ PASS
+D primary.csv: every claim once, in order                                                                                      5 values, 0 differ PASS
+D primary.csv: estimates and intervals                                                                                        15 values, largest difference 1.7e-18, 0 differ PASS
+D primary.csv: p values, Holm                                                                                                 10 values, largest difference 0.0e+00, 0 differ PASS
+(171 s)
+OVERALL PASS

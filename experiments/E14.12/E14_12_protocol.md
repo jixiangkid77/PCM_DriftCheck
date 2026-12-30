@@ -44,4 +44,43 @@ Plan: `experiments/E14.12/E14_12_config.py`; code: `experiments/E14.12/E14_12_fi
 - E18.5: the row reads of both signs found 0.996 to 1.000 of the faults of a row. P5 is expected.
 
 ## Record
-- Pending.
+- Formal run `20261230_2304` (frozen at commit 987922a), one segment, 12 631 s. Outputs in `results/E14.12/20261230_2304/`, log `logs/E14.12/E14.12_20261230_2304.log`. The smoke run of the code and its check passed.
+- R0: none of 38 000 classes without a fault differs from E14.7, E14.8 and E18.1, and no window of the first layer from E17.16. Of the codes on the arrays 345 of 186 368 000 differ from those of the matrix in the network. R2 PASS. R4 PASS. R3 (`e1412_check.py`): PASS. Its first start stopped before any item failed: it compared a batch of 50 images with a stored part of 250, which are the same in the smoke run. Only this was corrected.
+
+| P (10^4 t0; Holm over the five) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, harmful faults of both matrices reported within 1000 inferences, `recommended`, `quarter`, minus 0.9 | -0.004 | -0.058 to 0.041 | 1 |
+| P2 transformer, the same | +0.067 | 0.039 to 0.090 | 0.010 |
+| P3 ResNet-18, healthy windows reported, `larger of the two`, `quarter`, minus 1 % | +0.25 points | -0.73 to 3.30 | 1 |
+| P4 transformer, the same | +2.15 points | 0.04 to 5.53 | 0.14 |
+| P5 first layer, sign bit stuck found by the row reads of both signs, minus 0.9 | +0.100 | 0.100 to 0.100 | 0.010 |
+
+| `nine`, one fault | first layer | classifier, ResNet-18 | patch embedding | classifier, transformer |
+|---|---|---|---|---|
+| 10^4 t0: mean loss (points) | 2.09 (1.50 to 2.71) | 0.73 (0.65 to 0.80) | 2.51 (2.17 to 2.73) | 3.06 (3.01 to 3.11) |
+| share of the faults that lose more than 1 point | 0.25 (0.20 to 0.30) | 0.26 (0.26 to 0.27) | 0.49 (0.41 to 0.57) | 0.18 (0.18 to 0.19) |
+| of these by chance (cases) | 5.7 of 73 | 5.7 of 760 | 8.1 of 142 | 232 of 2637 |
+| largest loss (points) | 31.0 | 7.7 | 19.2 | 57.7 |
+| t0: mean loss; share above 1 point | not measured | 0.20; 0.07 | not measured | 1.04; 0.08 |
+
+| 10^4 t0, limits `quarter`; width | first layer, `median` | classifier, ResNet-18, `law` | patch embedding, `law` | classifier, transformer, `law` |
+|---|---|---|---|---|
+| harmful faults reported, windows of 100 | 0.63 (0.53 to 0.74) | 1.00 (1.00 to 1.00) | 0.86 (0.79 to 0.94) | 0.99 (0.98 to 1.00) |
+| runs of 1000 inferences | 0.83 (0.74 to 0.90) | 1.00 (1.00 to 1.00) | 0.96 (0.94 to 0.99) | 1.00 (1.00 to 1.00) |
+| share of the lost images in runs with a report | 0.94 | 1.00 | 0.99 | 1.00 |
+| the same runs with `constant` | 0.51 (0.39 to 0.67) | 0.98 (0.97 to 0.99) | 0.74 (0.62 to 0.86) | 0.80 (0.77 to 0.84) |
+| healthy windows reported (%) | 1.25 (0.23 to 4.30) | 0.12 (0.00 to 1.48) | 0.08 (0.02 to 0.34) | 3.15 (1.04 to 6.53) |
+| the same with `constant` | 0.08 (0.00 to 0.86) | 73.0 (62.4 to 83.2) | 0.25 (0.05 to 0.76) | 0.00 |
+| healthy windows at t0 | 0.47 (0.08 to 3.13) | 0.00 | 0.19 (0.07 to 0.70) | 0.58 (0.09 to 1.37) |
+| harmful, there at the renewal, found by the 32 test inferences | 1.00 | 0.87 (0.84 to 0.95) | 1.00 | 1.00 |
+| healthy groups that fail this comparison (%) | 9.4 (0.0 to 53.1) | 0.0 | 1.7 (0.9 to 2.6) | 0.0 |
+
+- **A fault in the first or the last matrix is harmful far more often than one in the inner tiles, and most of these are reported.** 18 to 49 % of the nine faults lose more than one point. In the full tiles of the inner matrices it was 93 of 4392 (2 %) in the ResNet-18 (E14.7) and 225 of 6048 (4 %) in the transformer (E18.1). The mean loss is 0.7 to 3.1 points, the largest 58 in the classifier of the transformer. Within 1000 inferences the band reports 0.90 (0.84 to 0.94) of the harmful faults in the ResNet-18 and 0.97 (0.94 to 0.99) in the transformer. The share of 0.9 is not shown for the ResNet-18.
+- **The weak place is the first layer**: 0.83 of its harmful faults are reported, and 9 of 73 in less than half of the runs. These lose 1.5 to 6.5 points, and half of the 73 lose 6.4 or more; 0.94 of the lost images fall into runs with a report. 1000 inferences are one image there.
+- In the classifiers an inference is an image, so 100 images pass before a window ends. A harmful fault is then reported in 0.99 to 1.00 of the windows at 10^4 t0 and 0.95 to 1.00 at t0.
+- **The classifier of the transformer reports 3.2 % of its healthy windows at 10^4 t0**, with either width. It has 14 of the 210 542 group checks of an image and the ResNet-18 classifier 4 of 284 676, so the rates of the networks do not change. The interval is wide, since it has 14 groups on eight chips. Why it is above the other matrices was not examined.
+- In the first layer the median width is needed: with `law` 4.0 % of the healthy windows are reported at 10^4 t0. 1.25 % agrees with the 1.23 % of E17.17.
+- **A constant tolerance fails in the classifier of the ResNet-18**: 73 % of the healthy windows at 10^4 t0. The drift moves the residual of its four groups by more than the tolerance, and the centre of the probe takes this out.
+- Faults that are there at a renewal are found by the comparison with the products, except in the classifier of the ResNet-18 (0.87), where a tile has one checksum column and nothing to compare it with. In the first layer 3 of 32 healthy groups fail it at 10^4 t0.
+- **Row reads of both signs find all five faults of a row of the first layer in every case at both ages.** With positive reads alone a sign bit stuck at 0 is never found and bit 6 stuck at 1 in 0.01 to 0.04. One such fault costs up to 9.2 points, and the band reports it hardly more often than no fault (runs of 1000: 0.20 to 0.30 against 0.19).
+- Limits: four columns per chip in the first matrices, all of them in the classifiers. The losses of the first matrices at t0 were not measured. The columns of a chip are one draw of devices, and the intervals draw the eight chips again.

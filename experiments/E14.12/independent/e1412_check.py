@@ -683,6 +683,7 @@ def resnet_parts(log, run, e, X, seen):
     k, nb = T.index(e["t_loss"]), e["batch"]
     chip = Chip(net, R, (sb, 9, 1, c), T[k], 1 + 4 * k)
     f, idx = np.load(run / "partial" / f"loss_resnet_use_{c}_0.npz"), used[:nb]
+    f = {name: v if name == "cases" else v[..., :nb] for name, v in f.items()}     # a part holds several batches
     y, x = net.y[idx].astype(int), net.x(idx)
     log.item("C ResNet-18: labels of the first batch of images in use", nb, int((y != f["label"]).sum()))
     got = []
@@ -787,6 +788,7 @@ def vit_parts(log, run, e, X, seen):
     k, nb, x = R18.T.index(e["t_loss"]), e["batch"], X[2]
     chip = Chip18(SimpleNamespace(net=net, e18=R18, age=k, e={"t": e["t_loss"]}, tiles=net.tiles[1]), {m: D[m + ".step"].astype(float) for m in net.names}, c)
     f, idx = np.load(run / "partial" / f"loss_vit_use_{c}_0.npz"), net.images[3][:nb]
+    f = {name: v if name == "cases" else v[..., :nb] for name, v in f.items()}     # a part holds several batches
     y = net.y[idx]
     log.item("C transformer: labels of the first batch of images in use", nb, int((y != f["label"]).sum()))
     s0, s1 = chip.scores(idx, 0), chip.scores(idx, 1)
