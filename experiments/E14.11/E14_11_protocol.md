@@ -54,6 +54,6 @@ Plan: `experiments/E14.11/E14_11_config.py`; code: `experiments/E14.11/E14_11_ot
 | ResNet-18 | 0.969; 0.897; 0.913 | 1.000; 0.976; 0.982 | 1.000; 0.974; 0.978 |
 | transformer | 0.962; 0.848; 0.879 | 0.962; 0.942; 0.958 | 0.962; 0.943; 0.950 |
 
-- At every age the band reports more than 0.94 of the faults that cost more than one point at that age within 1000 inferences, and 0.96 or more of the images lost to them fall on runs with a report.
+- At every age the band reports more than 0.94 of the faults that cost more than one point at that age within 1000 inferences, and at least 0.959 of the images lost to them fall on runs with a report.
 - A stuck bit costs less at t0 than later: in the transformer the same faults cost 0.4 points at t0 and 2.1 points at 10^4 t0. The lower share of reports at t0 belongs to faults that do not yet cost accuracy.
 - The faults were chosen by their loss at 10^4 t0; those that are harmful only at another age are not among them.
