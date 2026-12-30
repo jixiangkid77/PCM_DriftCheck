@@ -13,7 +13,7 @@ holds the experiments that quantify the failure, derive the replacement rule
 
 ## Repository layout
 
-Every experiment has an id (E1, E1.1, ..., E18.4), and each top-level directory
+Every experiment has an id (E1, E1.1, ..., E18.6), and each top-level directory
 holds one folder per id, so everything about an experiment is found under the
 same folder name.
 
@@ -201,7 +201,8 @@ The header of each later script (E1.1, E2.1, E3.1 and on) gives its commands,
 with `--smoke` for a short pipeline check where there is one. What a script
 reads from earlier runs is in the release `run-records`, whose text says where
 each archive unpacks: per-array records in `results/<id>/<run>/records/`, the
-network weights and the test set of E14 to E17.13 in `data/E14/`, those of E18 to E18.4 in `data/E18/`. A check reads the
+network weights and the test set of E14 to E17.16 in `data/E14/`, those of E18 to E18.6 in `data/E18/`
+(the second also for E14.10, E14.11 and E17.13 to E17.16). A check reads the
 tables and records of its run:
 
 ```bash
@@ -227,11 +228,14 @@ and E17.12 read their own `records/` or `partial/`, the codes and records of E17
 they extend: E12.9 those of E12.3 to E12.8, E14.9 `partial/` of E14.7, E14.10 those of E14.7, E14.8, E18 and E18.1, E17.9 those of E14.6, E16.4, E16.5, E17.3,
 E17.4 and E17.8. That of E17.11 reads the records of E17, E17.2, E17.6 and E18; those of E18.3 and E18.4 read their own
 `records/` and the codes and records of E18. The check of E6.9 reads its own `records/` and the codes and records of E17.2, E17.6 and E18,
-that of E17.13 its own `records/`, the records of E17, E17.2, E17.6, E17.9 and E18 and the codes of E17.2 and E17.6, that of E9.6 only tables. The script of E17.9 joins its new arrays with the records of the earlier runs again when it is started with `--resume`. Codes
+that of E17.13 its own `records/`, the records of E17, E17.2, E17.6, E17.9 and E18 and the codes of E17.2 and E17.6, that of E9.6 only tables. Those of E17.14 and E17.15 read their own `records/`, the codes and records of E17, E17.2, E17.6 and E18, and
+E17.15 the records of E17.9; that of E17.16 its own `records/`, the records of E17, E17.2, E17.6 and E18 and the design of E18. That of E14.11 reads its own `partial/` and `records/`,
+`partial/` of E14.7, E14.8, E14.10 and E18.1, the records of E14.8 and E14.10 and the codes and records of E17, E17.2, E17.6 and E18. That of E18.5 reads its own `partial/` and `records/` and the records of E18, that of E18.6 its own
+`records/`, and both the codes of E18. The script of E17.9 joins its new arrays with the records of the earlier runs again when it is started with `--resume`. Codes
 computed again can differ where an activation lies on a rounding limit, and the check then
 reports differences.
 
-E14.7 compiles one file, which E14.8, E14.9 and E14.10 use too, and E18 another one, which E14.10, E17.13 and E18.1 to E18.4 use; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.9 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
+E14.7 compiles one file, which E14.8 to E14.11 use too, and E18 another one, which E14.10, E14.11, E17.13 to E17.16 and E18.1 to E18.6 use; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.9 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
 yosys and OpenSTA; E6.8: Icarus Verilog; E8.2: Icarus Verilog and yosys, called directly). With yosys 0.33 the E6 netlist
 `synth/E6/out/drift_checker_8_4_c1.v` is reproduced byte for byte. The liberty file
 `sky130_fd_sc_hd__tt_025C_1v80.lib` is **not** included here; take it from the
