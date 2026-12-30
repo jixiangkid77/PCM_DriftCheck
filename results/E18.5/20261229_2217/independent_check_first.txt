@@ -1,0 +1,21 @@
+A hashed inputs of config.json equal the files or a version of them in the history                             216 values, 0 differ  ok
+A plan against the protocol                                                                                     16 values, 0 differ  ok
+A cases of both looks, classes without a fault, whole passes                                                 17466 values, 0 differ  ok
+B   chip 0: change of the lead [1.11 0.67 0.64 0.6 ], recorded over here 0.958; with the fault in the next row 0.715
+B   chip 3: change of the lead [1.87 0.89 0.66 0.6 ], recorded over here 0.969; with the fault in the next row 0.166
+B   chip 5: change of the lead [0.98 0.66 0.6  0.56], recorded over here 0.914; with the fault in the next row 0.059
+B recorded change of the lead has the size of the fault of the protocol, and the next row does not give it         6 values, 1 differ  FAIL
+B classes without a fault (as many may differ as between two orders of summation, twice)                       450 values, 12 differ [12 differ, 0 between the orders] FAIL
+C windows of every group without and with every fault                                                       368640 values, 0 differ  ok
+C row reads                                                                                                    432 values, 0 differ  ok
+D faults.csv, kinds.csv                                                                                        286 values, 0 differ  ok
+D rows of faults.csv and kinds.csv                                                                              22 values, 0 differ  ok
+D reports.csv with its intervals                                                                              1584 values, 0 differ  ok
+D reports.csv: every row once                                                                                  144 values, 0 differ  ok
+D cases.csv                                                                                                  15516 values, 0 differ  ok
+D read_limits.csv                                                                                               64 values, 0 differ  ok
+D reads.csv with its intervals                                                                                 168 values, 0 differ  ok
+D reads.csv: every row once                                                                                     56 values, 0 differ  ok
+D primary.csv                                                                                                   20 values, 0 differ  ok
+D accuracy.csv, first look                                                                                       6 values, 0 differ  ok
+R3 independent check: FAIL (735 s)

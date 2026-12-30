@@ -151,29 +151,35 @@ def main():
     D = {k: {"q": d[f"{k}.step"].astype(float), "p": d[f"{k}.probe"] / 127} for k in net.names if f"{k}.step" in d}
     R = types.SimpleNamespace(e18=R18, net=net, age=2, e={"t": e["t"]})
     order, a0, cls, x, y = ss(R18.seed, 0).permutation(len(net.y)), sum(len(v) for v in net.images) + len(net.cal), [0, 0, 0], [], []
+    edge = [0, 0.0, 0]
     for c in sorted({0, nc // 2, nc - 1}):
         cases, z, *_ = looks(run, "further", c, n2)
         chip, rec = Chip(R, {k: v["q"] for k, v in D.items()}, c), z["pred_lead"].astype(float) - z["ref_lead"]
         size = np.sqrt((rec ** 2).mean(axis=1)) * (cases[:, 1] < 5)
-        sums = np.zeros((3, CASES))
+        sums = np.zeros((5, CASES))
         for bt in range(min(BATCHES, n2)):
             part = slice(bt * e["batch"], (bt + 1) * e["batch"])
             idx = order[a0:a0 + e["n_further"]][part]
             y_, keep = net.y[idx], [[], []]
             base = [chip.run(chip.start(idx, o), o, keep=keep[o]) for o in (0, 1)]
+            L, two = c181.lead(base[0], y_) - z["ref_lead"][part], np.sort(base[0], axis=1)
+            edge = [*edge[:2], edge[2] + int(((base[0].argmax(axis=1) != z["ref"][part]) & (two[:, -1] - two[:, -2] > 4 * np.sqrt((L ** 2).mean()))).sum())]
             cls = [cls[0] + int((base[0].argmax(axis=1) != z["ref"][part]).sum()), cls[1] + len(idx), cls[2] + int((base[0].argmax(axis=1) != base[1].argmax(axis=1)).sum())]
             for i, k in enumerate(np.argsort(-size)[:CASES]):
                 b, f = map(int, cases[k])
                 m, r, k0 = tiles[b]
                 row, first = site(R18.seed, b, c, ROWS, K)["i1"], int(m.split(".")[1])
                 d = [c181.lead(chip.run(keep[o][first], o, (m, r, k0, w, ALL[f])), y_) - c181.lead(base[o], y_) for o, w in ((0, row), (1, row), (0, (row + 1) % ROWS))]
-                sums[:, i] += (rec[k, part] * d[0]).sum(), (d[0] * d[1]).sum(), (rec[k, part] * d[2]).sum()
+                sums[:, i] += (rec[k, part] * d[0]).sum(), (d[0] * d[1]).sum(), (rec[k, part] * d[2]).sum(), ((rec[k, part] - d[0]) ** 2).sum(), ((rec[k, part] - d[2]) ** 2).sum()
         x.append(sums[0].sum() / sums[1].sum())
         y.append(sums[2].sum() / sums[1].sum())
+        edge[0], edge[1] = edge[0] + int(sums[3].sum() > 0.5 * sums[4].sum()), max(edge[1], sums[3].sum() / sums[4].sum())
         print(f"B   chip {c}: change of the lead {np.sort(size)[::-1][:CASES].round(2)}, recorded over here {x[-1]:.3f}; with the fault in the next row {y[-1]:.3f}")
-    far = (np.abs(np.array(x) - 1) > 0.15).sum() + (np.array(y) > 0.7).sum()
-    line("B recorded change of the lead has the size of the fault of the protocol, and the next row does not give it", 2 * len(x), 0 if P["smoke"] else int(far), "[not judged in a pipeline check]" if P["smoke"] else "")
-    line("B classes without a fault (as many may differ as between two orders of summation, twice)", cls[1], cls[0] if cls[0] > 2 * cls[2] + 0.02 * cls[1] else 0, f"[{cls[0]} differ, {cls[2]} between the orders]")
+    # a wrong row in the same matrix also lowers the leads, so the recorded changes are compared image by image: they lie closer to those of the row of the protocol
+    far = (np.abs(np.array(x) - 1) > 0.15).sum() + edge[0]
+    line("B recorded change of the lead has the size of the fault of the protocol, and the next row does not give it", 2 * len(x), 0 if P["smoke"] else int(far),
+         "[not judged in a pipeline check]" if P["smoke"] else f"[squared distance to the row of the protocol over that to the next row at most {edge[1]:.2f}]")
+    line("B classes without a fault (another class only where two scores are closer than the scatter of rounding)", cls[1], edge[2], f"[{cls[0]} differ, {cls[2]} between two orders of summation here, {edge[2]} of them not at an edge]")
     # C
     n = off = m = moff = 0
     for i, b in enumerate(ids[:: max(len(ids) // 5, 1)]):

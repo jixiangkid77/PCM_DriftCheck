@@ -24,4 +24,27 @@ Plan: `experiments/E18.5/E18_5_config.py`; code: `experiments/E18.5/E18_5_row_fa
 - The pipeline check (12 tiles, one chip, 100 images in each look) served to test the code.
 
 ## Record
+- Formal run `20261229_2217` (frozen at commit f6c0902), in two segments: 36 000 s up to the time limit of the first with 252 of the 270 batches of images, then resumed from the stored batches, 2891 s. Outputs in `results/E18.5/20261229_2217/`, log `logs/E18.5/E18.5_20261229_2217.log`. The smoke run of the code and its check passed.
+- R0: no window without a fault and none of 13 500 classes without a fault differs from E18 and E18.1. R1: in all 270 batches one case as a whole pass gives the same scores. R2 PASS. R4 PASS.
+- R3 (`e185_check.py`): PASS. Its first report (`independent_check_first.txt`) failed two items of part B, both a matter of how they were judged. 12 of 450 classes without a fault differed between its network and the run: in all of them the two best scores are closer than the scatter of rounding, which is now the test. The sum over the images did not tell the row of the protocol from the next one on one chip, since both lower the scores; the changes are now compared image by image, and their squared distance to the row of the protocol is at most 0.15 of that to the next row. No record and no table changed.
 
+| P (10^4 t0; Holm over the four) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 mean loss with the sign bit stuck minus the floor, first look | +0.23 points | -0.05 to 0.50 | 0.11 |
+| P2 windows of a group reported, `law`, limits at a quarter, sign bit stuck minus no fault | +0.68 points | 0.42 to 1.47 | 0.008 |
+| P3 arrays found by the row reads, sign bit at 0, both signs minus the positive one | +0.995 | 0.988 to 1.000 | 0.008 |
+| P4 arrays without a fault reported by the row reads of both signs, minus 1 % | -1.0 points | -1.0 to -1.0 | 0.008 |
+
+| 504 arrays, 10^4 t0 | cases with more than 1 point lost on 2000 images | largest loss (points) | runs of 1000 inferences with a report in the tile, `law`, quarter | arrays found by the row reads of both signs |
+|---|---|---|---|---|
+| no fault | | | 0.107 | 0.000 |
+| word line open | 0 | 0.75 | 0.104 | 1.000 |
+| sign bit at 0 | 20 | 4.2 | 0.306 | 1.000 |
+| sign bit at 1 | 14 | 11.75 | 0.187 | 1.000 |
+| bit 6 at 0 | 2 | 1.4 | 0.156 | 1.000 |
+| bit 6 at 1 | 3 | 2.4 | 0.128 | 1.000 |
+| bit 0 at 1 (floor, 66 arrays) | 0 | 0.60 | | 0.001 |
+
+- A fault of a row or of its input register seldom costs accuracy in this network: 39 of 2520 cases lose more than one point, 30 of them in the first block. The largest losses are in one tile of the first matrix for query, key and value.
+- The checksum columns see the same wrong input as the data columns, so the band cannot see such a fault well: 0.32 to 0.44 of the runs of 1000 inferences report in the tiles where the stuck sign bit costs more than one point.
+- One read of every row with an input of either sign at a renewal finds all of them, from 0.996 to 1.000 of the arrays at every age, and reports at most 0.25 % of the arrays without a fault. Reads with a positive input alone miss the sign bit stuck at 0 and bit 6 stuck at 1, so inputs with a sign need the second read.

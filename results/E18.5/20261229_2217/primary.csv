@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"mean loss of the sign bit stuck minus that of the floor, points, t/t0 = 10000",0.23048340940974327,-0.052452385340565816,0.49852454535586516,0.114,0.114
+P2,"windows of a group reported, law, limits quarter, sign bit stuck minus no fault, t/t0 = 10000",0.006832107843137255,0.004237275965073529,0.014736088771446079,0.002,0.008
+P3,"arrays found by the row reads, sign bit at 0, both signs minus the positive one, t/t0 = 10000",0.9950980392156863,0.9877450980392157,1.0,0.002,0.008
+P4,"arrays without a fault reported by the row reads of both signs, minus 0.01, t/t0 = 10000",-0.01,-0.01,-0.01,0.002,0.008
