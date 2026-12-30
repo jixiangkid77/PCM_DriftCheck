@@ -39,4 +39,39 @@ Plan: `experiments/E12.10/E12_10_config.py`; code: `experiments/E12.10/E12_10_fi
 - Smoke run (one tile per stage on the chips 0 to 8, every tenth tile of the transformer on two chips, t0 and 10^4 t0): R0 and R2 hold; the healthy windows reported by `fixed_equal` and by `quarter` differ by one in one stage, where two levels are equal. At t0 the three bands report the same windows. At 10^4 t0 `quarter` minus `fixed_equal` is -0.005 and +0.011 for `costly` and -0.002 and +0.005 for `nine` within 1000 inferences; `quarter` minus `fixed_quarter` is +0.02 and +0.23 for `costly`. `tests_quarter` finds `costly` within 100 inferences more often than `quarter`, by 0.06 and 0.39.
 
 ## Record
-- Pending.
+- Formal run `20261230_1555` (frozen at commit ba2bffb), in two segments: the machine stopped after 50 of 145 parts (4405 s), then resumed from the stored parts, 1033 s. Outputs in `results/E12.10/20261230_1555/`, log `logs/E12.10/E12.10_20261230_1555.log`. The smoke run of the code and its check passed.
+- R0: `quarter` and `tests` of the ResNet-18 equal E12.9 in all 1 303 552 values, `quarter` of the transformer E18.6 in all 432 768. R2 PASS. R4 PASS. R3 (`e1210_check.py`): PASS.
+
+| P (10^4 t0; Holm over the eight) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, `costly` found within 1000 inferences, `quarter` minus `fixed_equal` | -0.006 | -0.018 to 0.004 | 1 |
+| P2 transformer, the same | +0.001 | -0.006 to 0.007 | 1 |
+| P3 ResNet-18, `costly` within 100, `quarter` minus `tests_quarter` | -0.131 | -0.174 to -0.090 | 0.016 |
+| P4 transformer, the same | -0.370 | -0.399 to -0.337 | 0.016 |
+| P5 ResNet-18, `nine` within 1000, `quarter` minus `fixed_equal` | -0.007 | -0.020 to 0.006 | 1 |
+| P6 transformer, the same | -0.000 | -0.007 to 0.006 | 1 |
+| P7 ResNet-18, `costly` within 1000, `quarter` minus `fixed_quarter` | +0.048 | 0.032 to 0.065 | 0.016 |
+| P8 transformer, the same | +0.268 | 0.241 to 0.292 | 0.016 |
+
+| 10^4 t0: ResNet-18; transformer | `quarter` | `fixed_quarter` | `fixed_equal` | `tests` | `tests_quarter` |
+|---|---|---|---|---|---|
+| `costly` within 100 | 0.83; 0.61 | 0.72; 0.30 | 0.83; 0.62 | 0.96; 0.98 | 0.96; 0.98 |
+| `costly` within 1000 | 0.97; 0.94 | 0.92; 0.67 | 0.98; 0.94 | 1.00; 1.00 | 1.00; 1.00 |
+| `nine` within 1000 | 0.72; 0.48 | 0.60; 0.31 | 0.72; 0.48 | 1.00; 0.94 | 1.00; 0.93 |
+| data line open within 1000 | 0.55; 0.01 | 0.31; 0.00 | 0.56; 0.01 | 0.99; 0.53 | 0.99; 0.48 |
+| checksum line open within 1000 | 0.91; 0.37 | 0.89; 0.25 | 0.91; 0.36 | 0.01; 0.00 | 0.00; 0.00 |
+| bit 7 inverted for 5; 10 inferences, caught, ResNet-18 | 0.34; 0.89 | 0.06; 0.54 | 0.34; 0.87 | 0.25; 0.57 | 0.25; 0.57 |
+| the same, transformer | 0.03; 0.16 | 0.00; 0.03 | 0.04; 0.17 | 0.25; 0.57 | 0.25; 0.57 |
+
+| verifications without a fault per group and 1000 inferences, t0; 10^2; 10^4; 10^6 t0 | ResNet-18 | transformer |
+|---|---|---|
+| `quarter` and `fixed_equal` | 0.025; 0.037; 0.037; 0.051 | 0.014; 0.017; 0.020; 0.036 |
+| `fixed_quarter` | 0.025; 0.010; 0.012; 0.024 | 0.014; 0.002; 0.001; 0.001 |
+| `tests` | 0.117; 0.129; 0.145; 0.109 | 0.141; 0.148; 0.147; 0.178 |
+| `tests_quarter` | 0.019; 0.031; 0.049; 0.057 | 0.043; 0.070; 0.040; 0.059 |
+
+- **What the moving width does.** Around the renewed centre the residual gets narrower than at t0. A width that stays at the one of t0 then reports fewer healthy windows and fewer faults: at 10^4 t0 it finds `costly` within 1000 inferences in 0.67 of the arrays of the transformer in place of 0.94 and in 0.92 of the ResNet-18 in place of 0.97. The moving width keeps the share of reports at its level without a new calibration.
+- **What it does not do.** At the same number of healthy windows reported the two widths find the same faults (P1, P2, P5, P6; every interval within 0.02 of zero). The moving width does not tell faults from drift better; the factor of `fixed_equal`, however, has to be known, and it was taken from the evaluated arrays. At 10^6 t0 `quarter` is ahead by 0.006 (0.001 to 0.011) in the ResNet-18 and 0.023 (0.013 to 0.035) in the transformer.
+- **Test reads find a lasting fault of a data column sooner in both networks**, at about as many verifications without a fault: `costly` within 100 inferences in 0.96 and 0.98 against 0.83 and 0.61. They need 62.5 reads per 1000 inferences, which are not counted here, and they do not see the checksum column (0.00 to 0.02 at every age), whose open line the band finds in 0.91 and 0.37. For errors that end the band leads for bit 7 inverted for 5 to 10 inferences in the ResNet-18 only; in the transformer the test reads lead for every error.
+- A quarter of their share costs the test reads nothing in the ResNet-18. In the transformer the open data line falls from 0.53 to 0.48 within 1000 inferences.
+- Limits: one fault that is new after the renewal; limits, factors and tolerances fixed in the intervals, which do not cover the draw of chips; the arrays of E12.9 and E18.6.

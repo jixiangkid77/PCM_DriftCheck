@@ -1,0 +1,62 @@
+A plan: numbers, policies, faults, errors, source runs, plan of E18                                                           20 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               244 values, 0 differ PASS
+A records: tiles of both networks, windows, development tiles, shapes                                                       1076 values, 0 differ PASS
+A widths of the law that the run has put together for the chips of the ResNet-18: those of E17 and E17.2                    3904 values, largest difference 0.0e+00, 0 differ PASS
+A R0: limits of the probe reads of `tests` in the ResNet-18 against limits.csv of E12.6                                       16 values, largest difference 0.0e+00, 0 differ PASS
+A limits.csv: every row once                                                                                                  32 values, 0 differ PASS
+A limits.csv: limits of the window sums, tolerance                                                                            96 values, largest difference 0.0e+00, 0 differ PASS
+A limits.csv: windows, windows reported by `quarter`                                                                          64 values, largest difference 0.0e+00, 0 differ PASS
+A limits.csv: factor of `fixed_equal`                                                                                         32 values, largest difference 0.0e+00, 0 differ PASS
+A limits.csv: limits of the probe reads                                                                                       64 values, largest difference 0.0e+00, 0 differ PASS
+    0 parts and ages in which the two levels around the factor are equal
+  7 s
+B 28 development tiles of the transformer, every chip and age: largest change of the probe per group                       28672 values, largest difference 0.0e+00, 0 differ PASS
+  35 s
+  256 s
+B resnet, 61 arrays of 61 tiles rebuilt, every policy and age: reports                                                      8480 values, largest difference 0.0e+00, 0 differ PASS
+B resnet, 61 arrays of 61 tiles rebuilt, every policy and age: failed                                                       8480 values, largest difference 0.0e+00, 0 differ PASS
+B resnet, 61 arrays of 61 tiles rebuilt, every policy and age: first                                                       19520 values, largest difference 0.0e+00, 0 differ PASS
+B resnet, 61 arrays of 61 tiles rebuilt, every policy and age: caught                                                      19520 values, largest difference 0.0e+00, 0 differ PASS
+B resnet, 61 arrays of 61 tiles rebuilt, every policy and age: verified                                                    19520 values, largest difference 0.0e+00, 0 differ PASS
+B resnet, 61 arrays of 61 tiles rebuilt, every policy and age: burst                                                      136640 values, largest difference 0.0e+00, 0 differ PASS
+B resnet, 61 arrays of 61 tiles rebuilt, every policy and age: windows reported by `quarter`                              135680 values, largest difference 0.0e+00, 0 differ PASS
+B resnet, 61 arrays of 61 tiles rebuilt, every policy and age: levels of the windows                                      135680 values, largest difference 2.4e-08, 0 differ PASS
+B vit, 42 arrays of 42 tiles rebuilt, every policy and age: reports                                                         6720 values, largest difference 0.0e+00, 0 differ PASS
+B vit, 42 arrays of 42 tiles rebuilt, every policy and age: failed                                                          6720 values, largest difference 0.0e+00, 0 differ PASS
+B vit, 42 arrays of 42 tiles rebuilt, every policy and age: first                                                           9240 values, largest difference 0.0e+00, 0 differ PASS
+B vit, 42 arrays of 42 tiles rebuilt, every policy and age: caught                                                          9240 values, largest difference 0.0e+00, 0 differ PASS
+B vit, 42 arrays of 42 tiles rebuilt, every policy and age: verified                                                        9240 values, largest difference 0.0e+00, 0 differ PASS
+B vit, 42 arrays of 42 tiles rebuilt, every policy and age: burst                                                          94080 values, largest difference 0.0e+00, 0 differ PASS
+  285 s
+C R0, ResNet-18, `quarter` and `tests` against E12.9: reports                                                              54272 values, 0 differ PASS
+C R0, ResNet-18, `quarter` and `tests` against E12.9: first                                                               124928 values, 0 differ PASS
+C R0, ResNet-18, `quarter` and `tests` against E12.9: caught                                                              124928 values, 0 differ PASS
+C R0, ResNet-18, `quarter` and `tests` against E12.9: verified                                                            124928 values, 0 differ PASS
+C R0, ResNet-18, `quarter` and `tests` against E12.9: burst                                                               874496 values, 0 differ PASS
+C windows of the ResNet-18 reported by `quarter` against its reports                                                       27136 values, 0 differ PASS
+C windows of the ResNet-18 above the factor against the reports of `fixed_equal`                                           27136 values, 0 differ PASS
+C R0, transformer, `quarter` against E18.6: reports                                                                        21504 values, 0 differ PASS
+C R0, transformer, `quarter` against E18.6: failed                                                                         21504 values, 0 differ PASS
+C R0, transformer, `quarter` against E18.6: first                                                                          29568 values, 0 differ PASS
+C R0, transformer, `quarter` against E18.6: caught                                                                         29568 values, 0 differ PASS
+C R0, transformer, `quarter` against E18.6: verified                                                                       29568 values, 0 differ PASS
+C R0, transformer, `quarter` against E18.6: burst                                                                         301056 values, 0 differ PASS
+C first report, catch and number of verifications fit together; no more verifications fail than there are                 460160 values, 0 differ PASS
+C windows of E18 against the reports of `quarter` and `fixed_equal` in the transformer                                     43008 values, 0 differ [0 groups with a window at its limit] PASS
+D found.csv: every row once                                                                                                 1860 values, 0 differ PASS
+D found.csv: shares found, with intervals                                                                                   5580 values, largest difference 3.3e-16, 0 differ PASS
+D cost.csv: every row once                                                                                                   200 values, 0 differ PASS
+D cost.csv: verifications without a fault, with intervals                                                                    600 values, largest difference 2.8e-17, 0 differ PASS
+D cost.csv: verifications that fail, with intervals                                                                          600 values, largest difference 8.7e-19, 0 differ PASS
+D bursts.csv: every row once                                                                                                 560 values, 0 differ PASS
+D bursts.csv: errors caught, with intervals                                                                                 1680 values, largest difference 0.0e+00, 0 differ PASS
+D differences.csv: every row once                                                                                            128 values, 0 differ PASS
+D differences.csv: differences, with intervals                                                                               384 values, largest difference 3.3e-16, 0 differ PASS
+D times.csv: every row once                                                                                                  540 values, 0 differ PASS
+D times.csv: quantiles of the inferences until a fault is found, with intervals                                             3240 values, largest difference 0.0e+00, 0 differ PASS
+D times.csv: verifications up to the catch                                                                                   540 values, largest difference 0.0e+00, 0 differ [2 without an array in which the fault is found] PASS
+D primary.csv: the eight claims, in order                                                                                      8 values, 0 differ PASS
+D primary.csv: estimates and intervals                                                                                        24 values, largest difference 1.1e-16, 0 differ PASS
+D primary.csv: p values, Holm                                                                                                 16 values, largest difference 0.0e+00, 0 differ PASS
+(291 s)
+OVERALL PASS

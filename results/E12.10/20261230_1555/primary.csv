@@ -1,0 +1,9 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"resnet: costly found within 1000 inferences, quarter minus fixed_equal",-0.006140829694323169,-0.018071300067736086,0.0035006036600557194,0.294,1.0
+P2,"vit: costly found within 1000 inferences, quarter minus fixed_equal",0.001225490196078427,-0.005667892156862697,0.007360600490196152,0.742,1.0
+P3,"resnet: costly found within 100 inferences, quarter minus tests_quarter",-0.1313000363901019,-0.17408862182935037,-0.09047822515186424,0.002,0.016
+P4,"vit: costly found within 100 inferences, quarter minus tests_quarter",-0.3694852941176471,-0.3992110906862745,-0.3371629901960784,0.002,0.016
+P5,"resnet: nine faults found within 1000 inferences, quarter minus fixed_equal",-0.0067624939349830715,-0.020014290600030578,0.006020508342130991,0.356,1.0
+P6,"vit: nine faults found within 1000 inferences, quarter minus fixed_equal",-6.808278867098672e-05,-0.006878063725490315,0.006333401416122035,0.934,1.0
+P7,"resnet: costly found within 1000 inferences, quarter minus fixed_quarter",0.0478074963609898,0.03191876268083973,0.06455016132100055,0.002,0.016
+P8,"vit: costly found within 1000 inferences, quarter minus fixed_quarter",0.2679227941176471,0.241421568627451,0.2915173100490196,0.002,0.016
