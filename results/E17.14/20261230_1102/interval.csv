@@ -1,0 +1,421 @@
+network,width,limits,renewal,quantity,value,estimate,lo,hi
+resnet,law_held,full,1.0,healthy windows,mean over the interval,0.011602103716394575,0.008510706737433623,0.01797076957056474
+resnet,law_held,full,1.0,healthy windows,just after the renewal minus just before the next,0.004045853983685356,0.002809394015950027,0.005344575290386126
+resnet,law_held,full,1.0,nine faults,mean over the interval,0.6221922060039176,0.5957318950197499,0.6540447297408983
+resnet,law_held,full,1.0,nine faults,just after the renewal minus just before the next,0.016733269538339868,0.01369885805199257,0.02074973097679366
+resnet,law_held,quarter,1.0,healthy windows,mean over the interval,0.002785514796495774,0.0018424237282281689,0.005562430376073746
+resnet,law_held,quarter,1.0,healthy windows,just after the renewal minus just before the next,0.0009383079979931029,0.0005029833572900684,0.0017617416250840735
+resnet,law_held,quarter,1.0,nine faults,mean over the interval,0.5447179879418478,0.4973007389124147,0.5841106557894788
+resnet,law_held,quarter,1.0,nine faults,just after the renewal minus just before the next,0.011629108487429929,0.009173776426878189,0.016937436321775735
+resnet,law_held,matched,1.0,nine faults,mean over the interval,0.6068999676532427,0.5845647059167134,0.6292160242216853
+resnet,law_held,matched,1.0,nine faults,just after the renewal minus just before the next,-0.0010357701223785432,-0.006910362123976982,0.005648309248784988
+resnet,law,full,1.0,healthy windows,mean over the interval,0.00998212737776193,0.0071717116151110705,0.01596660613646409
+resnet,law,full,1.0,healthy windows,just after the renewal minus just before the next,0.00010787356151947466,-0.0009293929466165381,0.000857370549062174
+resnet,law,full,1.0,nine faults,mean over the interval,0.6107033229554154,0.5839208759925496,0.6427877878725952
+resnet,law,full,1.0,nine faults,just after the renewal minus just before the next,-0.009380447283770743,-0.01175866329130843,-0.006822848264062503
+resnet,law,quarter,1.0,healthy windows,mean over the interval,0.002367311229145604,0.0015264482125221875,0.004898411369511809
+resnet,law,quarter,1.0,healthy windows,just after the renewal minus just before the next,-4.559361931134268e-05,-0.0005635810795400392,0.00043760541069556966
+resnet,law,quarter,1.0,nine faults,mean over the interval,0.5339612310636692,0.4865340129138386,0.5735248870997468
+resnet,law,quarter,1.0,nine faults,just after the renewal minus just before the next,-0.013146261253975777,-0.014951288094924261,-0.010167582713281753
+resnet,law,matched,1.0,nine faults,mean over the interval,0.6066233074110015,0.5843698162069638,0.6289850408007476
+resnet,law,matched,1.0,nine faults,just after the renewal minus just before the next,-0.0015662344780490445,-0.007250776395538891,0.005158585936849232
+resnet,median,full,1.0,healthy windows,mean over the interval,0.008566493859654347,0.006005383064370738,0.014119629763241624
+resnet,median,full,1.0,healthy windows,just after the renewal minus just before the next,0.002498732293230761,0.0016684884253443362,0.0036657216907646666
+resnet,median,full,1.0,nine faults,mean over the interval,0.5976555059122685,0.5704308683693179,0.6302049443838684
+resnet,median,full,1.0,nine faults,just after the renewal minus just before the next,0.013641458659047312,0.01157966658466895,0.017279238396059243
+resnet,median,quarter,1.0,healthy windows,mean over the interval,0.001979908633324582,0.0012246100082812827,0.004287852608438285
+resnet,median,quarter,1.0,healthy windows,just after the renewal minus just before the next,0.0006675818663448899,0.00032038563411427895,0.0013768225424382785
+resnet,median,quarter,1.0,nine faults,mean over the interval,0.521062484275882,0.47359771238186343,0.5615599760609826
+resnet,median,quarter,1.0,nine faults,just after the renewal minus just before the next,0.009828809279925355,0.007803656049008162,0.014269660334381297
+resnet,median,matched,1.0,nine faults,mean over the interval,0.6063973293708556,0.5842326552870264,0.6287500531492541
+resnet,median,matched,1.0,nine faults,just after the renewal minus just before the next,-0.0012528752673101051,-0.0067921739135490865,0.005786268960779634
+resnet,law_held,full,50.0,healthy windows,mean over the interval,0.012152519705006914,0.008294780502310676,0.01950324378004802
+resnet,law_held,full,50.0,healthy windows,just after the renewal minus just before the next,0.001519714318143862,0.0006217992139743698,0.0024164548467104025
+resnet,law_held,full,50.0,nine faults,mean over the interval,0.6570446576185598,0.6308390302565929,0.6881420422038551
+resnet,law_held,full,50.0,nine faults,just after the renewal minus just before the next,0.010564024116304749,0.00783094833728592,0.013805694818356274
+resnet,law_held,quarter,50.0,healthy windows,mean over the interval,0.0036893971346386657,0.002149673633215358,0.007298153853178065
+resnet,law_held,quarter,50.0,healthy windows,just after the renewal minus just before the next,0.0004639494665125421,-3.180903345659352e-05,0.0007617054754872725
+resnet,law_held,quarter,50.0,nine faults,mean over the interval,0.583112774498176,0.5397434859147663,0.6194751023447412
+resnet,law_held,quarter,50.0,nine faults,just after the renewal minus just before the next,0.008074446960303128,0.006181828114054608,0.011046195052997806
+resnet,law_held,matched,50.0,nine faults,mean over the interval,0.6478670233795174,0.6270950217690688,0.6705757586664555
+resnet,law_held,matched,50.0,nine faults,just after the renewal minus just before the next,0.002834159972684991,-0.0021719759625404645,0.008267197690363493
+resnet,law,full,50.0,healthy windows,mean over the interval,0.011461809625999554,0.007714183137589225,0.018688540087657423
+resnet,law,full,50.0,healthy windows,just after the renewal minus just before the next,-0.00014260779111104765,-0.0010599632541217288,0.0005246025667518821
+resnet,law,full,50.0,nine faults,mean over the interval,0.6515214207414596,0.6252390444043902,0.6825938323103115
+resnet,law,full,50.0,nine faults,just after the renewal minus just before the next,-0.0020668230093264794,-0.003946679190276797,0.0005878573962774854
+resnet,law,quarter,50.0,healthy windows,mean over the interval,0.0034864869242504726,0.0019934540842849427,0.00690499740847737
+resnet,law,quarter,50.0,healthy windows,just after the renewal minus just before the next,-1.9857917917539582e-05,-0.0006299099526250932,0.00014817624494713186
+resnet,law,quarter,50.0,nine faults,mean over the interval,0.5780338843513577,0.534287627955809,0.6140247661005153
+resnet,law,quarter,50.0,nine faults,just after the renewal minus just before the next,-0.0034450419609324268,-0.0054315193786278245,-0.00135752904362197
+resnet,law,matched,50.0,nine faults,mean over the interval,0.6477024817150969,0.6270618312340895,0.6703578094548018
+resnet,law,matched,50.0,nine faults,just after the renewal minus just before the next,0.002441506280661976,-0.002474963378661405,0.007748547111602405
+resnet,median,full,50.0,healthy windows,mean over the interval,0.009757191449313224,0.007114536245416558,0.014622230486308212
+resnet,median,full,50.0,healthy windows,just after the renewal minus just before the next,0.0012650468329687883,0.0005931304848896508,0.001973490917295535
+resnet,median,full,50.0,nine faults,mean over the interval,0.6464124862975542,0.620877607561504,0.678268817364289
+resnet,median,full,50.0,nine faults,just after the renewal minus just before the next,0.009903049580390677,0.007608071925616758,0.013197577083397999
+resnet,median,quarter,50.0,healthy windows,mean over the interval,0.0026617875675792246,0.0017169169030390506,0.00458864456583614
+resnet,median,quarter,50.0,healthy windows,just after the renewal minus just before the next,0.00020920461686162574,-0.00010313095603853413,0.0005200450109114728
+resnet,median,quarter,50.0,nine faults,mean over the interval,0.5733291439790106,0.529900466641875,0.6096050488638156
+resnet,median,quarter,50.0,nine faults,just after the renewal minus just before the next,0.008153629126458006,0.0061757247686640565,0.01067217191675512
+resnet,median,matched,50.0,nine faults,mean over the interval,0.6478353785918378,0.6283316210939222,0.6690623103452841
+resnet,median,matched,50.0,nine faults,just after the renewal minus just before the next,0.0038727379732959033,-0.0019495284430980284,0.008295253650109006
+resnet,law_held,full,5000.0,healthy windows,mean over the interval,0.014726209826118454,0.010853871487564611,0.022169339250448297
+resnet,law_held,full,5000.0,healthy windows,just after the renewal minus just before the next,0.0010599704801786698,0.00042823980441955567,0.0019192157497200527
+resnet,law_held,full,5000.0,nine faults,mean over the interval,0.6635097130123816,0.6371164724809113,0.6940058986378029
+resnet,law_held,full,5000.0,nine faults,just after the renewal minus just before the next,0.006352319082789659,0.004042578124318461,0.009294853652766196
+resnet,law_held,quarter,5000.0,healthy windows,mean over the interval,0.004397337929024042,0.0030457833331091785,0.007748216288766428
+resnet,law_held,quarter,5000.0,healthy windows,just after the renewal minus just before the next,0.0002928304363148263,2.4019455393027678e-05,0.0006605752705989433
+resnet,law_held,quarter,5000.0,nine faults,mean over the interval,0.590128875995112,0.547531069806693,0.626951565872919
+resnet,law_held,quarter,5000.0,nine faults,just after the renewal minus just before the next,0.005258482038564716,0.0034636764578544342,0.0076672033486164136
+resnet,law_held,matched,5000.0,nine faults,mean over the interval,0.6457195300285731,0.6270583715775895,0.6672564560456513
+resnet,law_held,matched,5000.0,nine faults,just after the renewal minus just before the next,0.003118878825453586,-0.0005663975542565385,0.006596147084237566
+resnet,law,full,5000.0,healthy windows,mean over the interval,0.014674595751117741,0.010710247792624427,0.022183346307632783
+resnet,law,full,5000.0,healthy windows,just after the renewal minus just before the next,0.0008896817435021798,0.0002323909884043292,0.0015992384692581655
+resnet,law,full,5000.0,nine faults,mean over the interval,0.6617105931137348,0.635268437593375,0.6921956321548511
+resnet,law,full,5000.0,nine faults,just after the renewal minus just before the next,0.0022741567380092365,0.0003752351111923348,0.004935203155495907
+resnet,law,quarter,5000.0,healthy windows,mean over the interval,0.0043762453739721935,0.0029937749742004966,0.007747621642046712
+resnet,law,quarter,5000.0,healthy windows,just after the renewal minus just before the next,0.00020727860732630728,-6.111179428434888e-05,0.0005711928986356165
+resnet,law,quarter,5000.0,nine faults,mean over the interval,0.5884927253490755,0.5459562154888925,0.6252885666402214
+resnet,law,quarter,5000.0,nine faults,just after the renewal minus just before the next,0.0016486737829534137,0.00021152726349560094,0.0037530965587031537
+resnet,law,matched,5000.0,nine faults,mean over the interval,0.6453937599960465,0.6270254303950401,0.667149363722147
+resnet,law,matched,5000.0,nine faults,just after the renewal minus just before the next,0.002483399823890009,-0.0013572588408127108,0.006123066135885668
+resnet,median,full,5000.0,healthy windows,mean over the interval,0.013807554641123715,0.010760233160455657,0.01921713465482841
+resnet,median,full,5000.0,healthy windows,just after the renewal minus just before the next,0.0011410476570777976,0.0004383219570439804,0.0019663323534022783
+resnet,median,full,5000.0,nine faults,mean over the interval,0.6615202751271408,0.6346541979050871,0.6931953359383661
+resnet,median,full,5000.0,nine faults,just after the renewal minus just before the next,0.00758014807626628,0.004367159541991988,0.009947755216855364
+resnet,median,quarter,5000.0,healthy windows,mean over the interval,0.004049315284080311,0.002939098032389557,0.0067517598488013465
+resnet,median,quarter,5000.0,healthy windows,just after the renewal minus just before the next,0.00023011898774095724,-5.8182757030251243e-05,0.000583196760590873
+resnet,median,quarter,5000.0,nine faults,mean over the interval,0.5874999719212177,0.5444348585179088,0.6258982529029998
+resnet,median,quarter,5000.0,nine faults,just after the renewal minus just before the next,0.005302060308732037,0.0037828597774443922,0.007728939826730566
+resnet,median,matched,5000.0,nine faults,mean over the interval,0.6445997481894802,0.6253636367976685,0.6656842250841583
+resnet,median,matched,5000.0,nine faults,just after the renewal minus just before the next,0.002858981616259637,-9.033198804372038e-05,0.008522938964825626
+resnet,law_held,full,500000.0,healthy windows,mean over the interval,0.01675993998242855,0.01241181042287931,0.023148865111412384
+resnet,law_held,full,500000.0,healthy windows,just after the renewal minus just before the next,0.001632457427451852,0.0008744959843310536,0.0022093209824424775
+resnet,law_held,full,500000.0,nine faults,mean over the interval,0.6566440576311391,0.6279149347791022,0.6919731845777316
+resnet,law_held,full,500000.0,nine faults,just after the renewal minus just before the next,0.005563866875123558,0.0033218242026749473,0.00731738627460035
+resnet,law_held,quarter,500000.0,healthy windows,mean over the interval,0.005732555212799951,0.0038805890629696467,0.00892419025807299
+resnet,law_held,quarter,500000.0,healthy windows,just after the renewal minus just before the next,0.00048794656781199746,0.00019274073449930976,0.0008075633788952941
+resnet,law_held,quarter,500000.0,nine faults,mean over the interval,0.5865321243732816,0.5445818069347568,0.6251915702448952
+resnet,law_held,quarter,500000.0,nine faults,just after the renewal minus just before the next,0.005179973763185686,0.0030890213760165573,0.006923378730615995
+resnet,law_held,matched,500000.0,nine faults,mean over the interval,0.618317249806818,0.5994664330983659,0.6418475573245843
+resnet,law_held,matched,500000.0,nine faults,just after the renewal minus just before the next,0.001098217334267737,-0.00394239129546991,0.004376657872091114
+resnet,law,full,500000.0,healthy windows,mean over the interval,0.016702685996482204,0.01233953183015758,0.023151320066186396
+resnet,law,full,500000.0,healthy windows,just after the renewal minus just before the next,0.0014441574818693584,0.0007772670026878504,0.0020231744640250324
+resnet,law,full,500000.0,nine faults,mean over the interval,0.6557768163602711,0.6268871893922235,0.6911956520144251
+resnet,law,full,500000.0,nine faults,just after the renewal minus just before the next,0.003658777651984968,0.0015329066806129173,0.005215671311481984
+resnet,law,quarter,500000.0,healthy windows,mean over the interval,0.005728555816919704,0.0038530914216975136,0.008920229001187711
+resnet,law,quarter,500000.0,healthy windows,just after the renewal minus just before the next,0.00046480769720559645,0.00016880216017120373,0.0007535343631174667
+resnet,law,quarter,500000.0,nine faults,mean over the interval,0.5856567402555394,0.5437405065708116,0.6243306049851061
+resnet,law,quarter,500000.0,nine faults,just after the renewal minus just before the next,0.0032056984203999717,0.001494865270989021,0.004989495702899184
+resnet,law,matched,500000.0,nine faults,mean over the interval,0.6181368717091668,0.5993315636079319,0.641610865736693
+resnet,law,matched,500000.0,nine faults,just after the renewal minus just before the next,0.0006388484554422647,-0.004261394732982576,0.003942903138680495
+resnet,median,full,500000.0,healthy windows,mean over the interval,0.015530910410124065,0.011930485557403335,0.020919095093445545
+resnet,median,full,500000.0,healthy windows,just after the renewal minus just before the next,0.001178576901004546,0.0006991902734452151,0.0019883439293585776
+resnet,median,full,500000.0,nine faults,mean over the interval,0.6562125429043795,0.626251542206965,0.693072754422131
+resnet,median,full,500000.0,nine faults,just after the renewal minus just before the next,0.005017341455963553,0.0031545868900871164,0.007011016247311172
+resnet,median,quarter,500000.0,healthy windows,mean over the interval,0.0053012448283551615,0.0036528414183236596,0.007966352045623534
+resnet,median,quarter,500000.0,healthy windows,just after the renewal minus just before the next,0.00032432135966980503,0.0001236870815743476,0.0007354124592182334
+resnet,median,quarter,500000.0,nine faults,mean over the interval,0.58528949786152,0.5426688065841201,0.6250188686143758
+resnet,median,quarter,500000.0,nine faults,just after the renewal minus just before the next,0.0047685634445703284,0.0029457850210195735,0.006984827790262437
+resnet,median,matched,500000.0,nine faults,mean over the interval,0.6170688952234622,0.5984364529408152,0.6389486582388187
+resnet,median,matched,500000.0,nine faults,just after the renewal minus just before the next,0.001731337718116066,-0.0027441804448891855,0.004680699428193934
+resnet,law_held,full,5.0,healthy windows,mean over the interval,0.011427378760600435,0.007882237115602096,0.017953159597612366
+resnet,law_held,full,5.0,healthy windows,just after the renewal minus just before the next,0.0024426586915152135,0.001749668312732963,0.003746212678327522
+resnet,law_held,full,5.0,nine faults,mean over the interval,0.6419250757003971,0.6162018080417988,0.6728262907226917
+resnet,law_held,full,5.0,nine faults,just after the renewal minus just before the next,0.013825430840835873,0.011164582052361626,0.018247449103248763
+resnet,law_held,quarter,5.0,healthy windows,mean over the interval,0.0029525073558863838,0.0017827118351556959,0.005930458747301814
+resnet,law_held,quarter,5.0,healthy windows,just after the renewal minus just before the next,0.0004328441264660728,0.00028769087203367704,0.0011326307583393853
+resnet,law_held,quarter,5.0,nine faults,mean over the interval,0.5670879326378782,0.5212811620901472,0.6049374638837498
+resnet,law_held,quarter,5.0,nine faults,just after the renewal minus just before the next,0.009406279763509384,0.007160178279374172,0.014096672780149307
+resnet,law_held,matched,5.0,nine faults,mean over the interval,0.6343397049706184,0.61307824925755,0.6572461005164565
+resnet,law_held,matched,5.0,nine faults,just after the renewal minus just before the next,8.030531744740443e-05,-0.004498469522745959,0.0042738077376869655
+resnet,law,full,5.0,healthy windows,mean over the interval,0.01031427545083091,0.006927229999794852,0.016601509826246093
+resnet,law,full,5.0,healthy windows,just after the renewal minus just before the next,-0.00023599258935366046,-0.0009034800907857179,0.000677534486229593
+resnet,law,full,5.0,nine faults,mean over the interval,0.6332238822398333,0.6071086779981181,0.6642178143972955
+resnet,law,full,5.0,nine faults,just after the renewal minus just before the next,-0.006196201053066508,-0.00820428157686562,-0.002925618031463695
+resnet,law,quarter,5.0,healthy windows,mean over the interval,0.0026461824766378485,0.001523469608266123,0.005496475826423864
+resnet,law,quarter,5.0,healthy windows,just after the renewal minus just before the next,-0.00032034311027322616,-0.00045728117215422314,0.0001640197064674693
+resnet,law,quarter,5.0,nine faults,mean over the interval,0.5590734057990548,0.5129728322130409,0.5969263260546418
+resnet,law,quarter,5.0,nine faults,just after the renewal minus just before the next,-0.008284925512606178,-0.010794261894952611,-0.006296406702814547
+resnet,law,matched,5.0,nine faults,mean over the interval,0.6340474329254048,0.6129358572442999,0.6568366816550864
+resnet,law,matched,5.0,nine faults,just after the renewal minus just before the next,-0.0004986791740796415,-0.004899765335859861,0.003702771996549986
+resnet,median,full,5.0,healthy windows,mean over the interval,0.009400380843166165,0.006172745675911748,0.015372924355993262
+resnet,median,full,5.0,healthy windows,just after the renewal minus just before the next,0.0015841879769167566,0.0010340443440269818,0.0027502084197236648
+resnet,median,full,5.0,nine faults,mean over the interval,0.6242367344600788,0.5985482959892663,0.6549352366516912
+resnet,median,full,5.0,nine faults,just after the renewal minus just before the next,0.012496742861250354,0.009898655188930329,0.016419248924168968
+resnet,median,quarter,5.0,healthy windows,mean over the interval,0.0024679231201185105,0.0013336663641087417,0.005546380223708458
+resnet,median,quarter,5.0,healthy windows,just after the renewal minus just before the next,0.00039219136926925847,0.00012690739966166698,0.0007900558222136338
+resnet,median,quarter,5.0,nine faults,mean over the interval,0.5507339512911748,0.5051396008872324,0.5879517857970222
+resnet,median,quarter,5.0,nine faults,just after the renewal minus just before the next,0.008867167142882937,0.006216700149540136,0.011932949011898586
+resnet,median,matched,5.0,nine faults,mean over the interval,0.6342190504429709,0.6128591608888942,0.6575378072887648
+resnet,median,matched,5.0,nine faults,just after the renewal minus just before the next,0.0015991428109330963,-0.0029824542416443246,0.005482557043175267
+resnet,law_held,full,500.0,healthy windows,mean over the interval,0.013331561673768307,0.009545626572384088,0.019962943174036112
+resnet,law_held,full,500.0,healthy windows,just after the renewal minus just before the next,0.000981016818745864,0.0003202656867479278,0.0017979069041158698
+resnet,law_held,full,500.0,nine faults,mean over the interval,0.663874259843298,0.6363726000390832,0.695564320473647
+resnet,law_held,full,500.0,nine faults,just after the renewal minus just before the next,0.008361524430787082,0.005718959421455434,0.010477617450289259
+resnet,law_held,quarter,500.0,healthy windows,mean over the interval,0.004075106068458178,0.0027087065089945817,0.00672865777042656
+resnet,law_held,quarter,500.0,healthy windows,just after the renewal minus just before the next,0.000327616067979309,-3.2710184154510025e-05,0.0006495382637266944
+resnet,law_held,quarter,500.0,nine faults,mean over the interval,0.5903230126961022,0.546179201424985,0.6278078159283624
+resnet,law_held,quarter,500.0,nine faults,just after the renewal minus just before the next,0.006824154940966998,0.0045021289547375,0.009250085145971929
+resnet,law_held,matched,500.0,nine faults,mean over the interval,0.6471321454885258,0.6255717154384666,0.6704116994920822
+resnet,law_held,matched,500.0,nine faults,just after the renewal minus just before the next,0.003143700469027788,-0.0004685246853273177,0.007474528755512598
+resnet,law,full,500.0,healthy windows,mean over the interval,0.013016236978850123,0.009254789172189411,0.01960805821804547
+resnet,law,full,500.0,healthy windows,just after the renewal minus just before the next,0.0002106085904293488,-0.00040898661301334074,0.0009126323578886441
+resnet,law,full,500.0,nine faults,mean over the interval,0.660849360702284,0.6330575218255903,0.6926395237582784
+resnet,law,full,500.0,nine faults,just after the renewal minus just before the next,0.0013601362157887875,-0.0009628937152595827,0.0029898801277022068
+resnet,law,quarter,500.0,healthy windows,mean over the interval,0.003969968077341826,0.0026294750837917874,0.006565714673842045
+resnet,law,quarter,500.0,healthy windows,just after the renewal minus just before the next,6.714032280963345e-05,-0.000267508499827416,0.00040594312023489027
+resnet,law,quarter,500.0,nine faults,mean over the interval,0.5875976580049239,0.5432274818134387,0.6247465668900566
+resnet,law,quarter,500.0,nine faults,just after the renewal minus just before the next,0.00029112081513826826,-0.0016370019900719718,0.00244182821188674
+resnet,law,matched,500.0,nine faults,mean over the interval,0.6467554686236455,0.6255188495661724,0.6701144880035903
+resnet,law,matched,500.0,nine faults,just after the renewal minus just before the next,0.002810910740920325,-0.0009745412619373807,0.006937813202328869
+resnet,median,full,500.0,healthy windows,mean over the interval,0.012100790156846649,0.008681457891780332,0.01799651705051123
+resnet,median,full,500.0,healthy windows,just after the renewal minus just before the next,0.0009668945396645486,0.00018094435033198862,0.0016224428477407877
+resnet,median,full,500.0,nine faults,mean over the interval,0.6581995940931227,0.6295294366804769,0.6909888775582423
+resnet,median,full,500.0,nine faults,just after the renewal minus just before the next,0.0083446771613922,0.005487163408127158,0.010615562147410912
+resnet,median,quarter,500.0,healthy windows,mean over the interval,0.0036944281899667216,0.0024037917790647044,0.006105066872222276
+resnet,median,quarter,500.0,healthy windows,just after the renewal minus just before the next,0.0003664543223221347,-1.6182078967792576e-05,0.0006611107018402565
+resnet,median,quarter,500.0,nine faults,mean over the interval,0.5846477292127159,0.539978091252075,0.6225066638017428
+resnet,median,quarter,500.0,nine faults,just after the renewal minus just before the next,0.006667587650727058,0.004448752395412657,0.009389406773311914
+resnet,median,matched,500.0,nine faults,mean over the interval,0.647841022427085,0.6283056091904133,0.6706511050224593
+resnet,median,matched,500.0,nine faults,just after the renewal minus just before the next,0.003921595054540483,-0.0006894921963436687,0.007765721185608656
+resnet,law_held,full,50000.0,healthy windows,mean over the interval,0.014428890394019026,0.010775755738848708,0.020513959678316002
+resnet,law_held,full,50000.0,healthy windows,just after the renewal minus just before the next,0.0012795742010416472,0.0007370494540644513,0.0020331264099230427
+resnet,law_held,full,50000.0,nine faults,mean over the interval,0.6590987609394936,0.6318411836000501,0.6908900694813559
+resnet,law_held,full,50000.0,nine faults,just after the renewal minus just before the next,0.006765638758603476,0.004438565052154695,0.008407536523901417
+resnet,law_held,quarter,50000.0,healthy windows,mean over the interval,0.004418921821583275,0.002968186031230489,0.007343225726444993
+resnet,law_held,quarter,50000.0,healthy windows,just after the renewal minus just before the next,0.00038747614386235116,0.00011183551302245664,0.0007104859808518704
+resnet,law_held,quarter,50000.0,nine faults,mean over the interval,0.586125655920355,0.5434250581426336,0.6237956219293274
+resnet,law_held,quarter,50000.0,nine faults,just after the renewal minus just before the next,0.005163351124049975,0.0030410459533861908,0.006675123298024263
+resnet,law_held,matched,50000.0,nine faults,mean over the interval,0.6291159283070068,0.6101308002174766,0.6515357901147008
+resnet,law_held,matched,50000.0,nine faults,just after the renewal minus just before the next,0.0005044072456735771,-0.003581122490370084,0.004426398554979443
+resnet,law,full,50000.0,healthy windows,mean over the interval,0.01438988134636671,0.010694970775110892,0.020602615054233143
+resnet,law,full,50000.0,healthy windows,just after the renewal minus just before the next,0.0011920322502901488,0.0006404565713794645,0.0019357953525720479
+resnet,law,full,50000.0,nine faults,mean over the interval,0.6579646870001976,0.6304932769617614,0.689813779590882
+resnet,law,full,50000.0,nine faults,just after the renewal minus just before the next,0.004076252987582629,0.0021894334924354914,0.005597203993464744
+resnet,law,quarter,50000.0,healthy windows,mean over the interval,0.0043998473351464775,0.002942186461627306,0.007307949457154459
+resnet,law,quarter,50000.0,healthy windows,just after the renewal minus just before the next,0.0003413279823384352,9.6418440167123e-05,0.000634925187537375
+resnet,law,quarter,50000.0,nine faults,mean over the interval,0.5851504236526677,0.5423292872386896,0.6228771147365642
+resnet,law,quarter,50000.0,nine faults,just after the renewal minus just before the next,0.0030457616762809003,0.0009411787340126881,0.004229415888916585
+resnet,law,matched,50000.0,nine faults,mean over the interval,0.628927800465434,0.6098751775195391,0.6513820350672083
+resnet,law,matched,50000.0,nine faults,just after the renewal minus just before the next,0.00011355059571938053,-0.003899087623330084,0.003723668149413186
+resnet,median,full,50000.0,healthy windows,mean over the interval,0.013768331681954134,0.010580044396031843,0.018829998509057706
+resnet,median,full,50000.0,healthy windows,just after the renewal minus just before the next,0.0013406965898643576,0.0006338325474194505,0.001968963276541937
+resnet,median,full,50000.0,nine faults,mean over the interval,0.6567094811939548,0.6269886157907574,0.6909545141855814
+resnet,median,full,50000.0,nine faults,just after the renewal minus just before the next,0.006271901450212947,0.004361200269807039,0.008812599330734788
+resnet,median,quarter,50000.0,healthy windows,mean over the interval,0.0041525235653897125,0.0028221950783169965,0.006699366326767062
+resnet,median,quarter,50000.0,healthy windows,just after the renewal minus just before the next,0.0003331711606645218,0.00013952110800703805,0.0006931941117694536
+resnet,median,quarter,50000.0,nine faults,mean over the interval,0.5834122347116646,0.5396597290894969,0.6233849798148666
+resnet,median,quarter,50000.0,nine faults,just after the renewal minus just before the next,0.004727343792118033,0.0027072508524490445,0.006577951487993479
+resnet,median,matched,50000.0,nine faults,mean over the interval,0.628317227343792,0.6075398004134872,0.6514405151312312
+resnet,median,matched,50000.0,nine faults,just after the renewal minus just before the next,0.001408656351645332,-0.002623130190997813,0.005503119065125578
+vit,law_held,full,1.0,healthy windows,mean over the interval,0.007239879261363635,0.0051464350536616155,0.011447236032196969
+vit,law_held,full,1.0,healthy windows,just after the renewal minus just before the next,0.0032177241161616167,0.0024797289299242423,0.004936079545454544
+vit,law_held,full,1.0,nine faults,mean over the interval,0.31829185956790124,0.2930238332312092,0.34941013355573713
+vit,law_held,full,1.0,nine faults,just after the renewal minus just before the next,0.012959558823529449,0.01151251588598402,0.014886812363834415
+vit,law_held,quarter,1.0,healthy windows,mean over the interval,0.0017020793876262627,0.0011137621330492423,0.0032821501144255053
+vit,law_held,quarter,1.0,healthy windows,just after the renewal minus just before the next,0.0008502998737373734,0.0005937795928030303,0.0015310083254419194
+vit,law_held,quarter,1.0,nine faults,mean over the interval,0.2434249046840959,0.2214174198325163,0.2729475663239833
+vit,law_held,quarter,1.0,nine faults,just after the renewal minus just before the next,0.007709241103849018,0.006817328204429929,0.009440075798838028
+vit,law_held,matched,1.0,nine faults,mean over the interval,0.3467130196986202,0.3267214945874183,0.369336540316358
+vit,law_held,matched,1.0,nine faults,just after the renewal minus just before the next,-0.02017633442265787,-0.02371130628177208,-0.017685809277414626
+vit,law,full,1.0,healthy windows,mean over the interval,0.00606652462121212,0.004247855754813763,0.009674744268860478
+vit,law,full,1.0,healthy windows,just after the renewal minus just before the next,0.0003274936868686868,4.02708727904033e-05,0.001019003511679293
+vit,law,full,1.0,nine faults,mean over the interval,0.30746527777777777,0.28293832550381265,0.338261257772785
+vit,law,full,1.0,nine faults,just after the renewal minus just before the next,-0.01158088235294119,-0.01243651279956426,-0.010060310003631005
+vit,law,quarter,1.0,healthy windows,mean over the interval,0.0013883956755050505,0.0008931477864583334,0.002686299025410353
+vit,law,quarter,1.0,healthy windows,just after the renewal minus just before the next,6.70770202020202e-05,-4.7397806186868084e-05,0.0003541272095959596
+vit,law,quarter,1.0,nine faults,mean over the interval,0.2346901665758896,0.21259737257171388,0.26407540027006177
+vit,law,quarter,1.0,nine faults,just after the renewal minus just before the next,-0.011756762890341221,-0.012914198665577279,-0.010765817901234499
+vit,law,matched,1.0,nine faults,mean over the interval,0.3465845134350036,0.3265246785925018,0.3692890171114742
+vit,law,matched,1.0,nine faults,just after the renewal minus just before the next,-0.02062000726216412,-0.02390026438816272,-0.018000380128903423
+vit,median,full,1.0,healthy windows,mean over the interval,0.004960986821338383,0.0034669694996843437,0.008195887093592171
+vit,median,full,1.0,healthy windows,just after the renewal minus just before the next,0.00225793087121212,0.0016431897095959592,0.003345984256628787
+vit,median,full,1.0,nine faults,mean over the interval,0.29524044571532315,0.2714534186070262,0.32539517803649237
+vit,median,full,1.0,nine faults,just after the renewal minus just before the next,0.010584604212055204,0.00939315541031227,0.012329963235294167
+vit,median,quarter,1.0,healthy windows,mean over the interval,0.0010838364109848485,0.0007005849510732322,0.0022180484039614895
+vit,median,quarter,1.0,healthy windows,just after the renewal minus just before the next,0.0005770596590909092,0.0004024621212121212,0.0010625542534722224
+vit,median,quarter,1.0,nine faults,mean over the interval,0.22452682461873638,0.20256106175108932,0.2536019483024691
+vit,median,quarter,1.0,nine faults,just after the renewal minus just before the next,0.00659722222222231,0.005714387027959346,0.008004323257080639
+vit,median,matched,1.0,nine faults,mean over the interval,0.3464182779593319,0.3263316000590051,0.3691484828885258
+vit,median,matched,1.0,nine faults,just after the renewal minus just before the next,-0.020302287581699385,-0.023738198983296935,-0.01764135688997818
+vit,law_held,full,50.0,healthy windows,mean over the interval,0.007411270912247475,0.005234701753866793,0.011602579752604167
+vit,law_held,full,50.0,healthy windows,just after the renewal minus just before the next,0.0019028172348484838,0.0013550544507575767,0.0029852233270201978
+vit,law_held,full,50.0,nine faults,mean over the interval,0.3830885189724038,0.35887173344453516,0.41365682586692076
+vit,law_held,full,50.0,nine faults,just after the renewal minus just before the next,0.008393473129992834,0.0072711567265794416,0.009692833151779262
+vit,law_held,quarter,50.0,healthy windows,mean over the interval,0.0019703874684343435,0.0012640257556029042,0.0035568021523832063
+vit,law_held,quarter,50.0,healthy windows,just after the renewal minus just before the next,0.0005425347222222225,0.0003333875868055558,0.0009343187736742426
+vit,law_held,quarter,50.0,nine faults,mean over the interval,0.30290571668482213,0.28017767480255984,0.3345652913943355
+vit,law_held,quarter,50.0,nine faults,just after the renewal minus just before the next,0.004771468772694076,0.004012090368554802,0.00622858228939734
+vit,law_held,matched,50.0,nine faults,mean over the interval,0.4118231436092956,0.39220058466094765,0.4334384361383442
+vit,law_held,matched,50.0,nine faults,just after the renewal minus just before the next,-0.013541666666666619,-0.01738335148874368,-0.010457204293754475
+vit,law,full,50.0,healthy windows,mean over the interval,0.006689453125,0.004737659801136364,0.010583255652225378
+vit,law,full,50.0,healthy windows,just after the renewal minus just before the next,0.0002505523989898978,-0.00011363636363636319,0.0009205334595959585
+vit,law,full,50.0,nine faults,mean over the interval,0.3764181077523602,0.35229937562409225,0.40717313169480757
+vit,law,full,50.0,nine faults,just after the renewal minus just before the next,-0.0065438907044299555,-0.007448342184095819,-0.005583724809368228
+vit,law,quarter,50.0,healthy windows,mean over the interval,0.0017568260732323234,0.001114156703756313,0.003236645014599116
+vit,law,quarter,50.0,healthy windows,just after the renewal minus just before the next,8.483270202020235e-05,-0.00013020833333333311,0.0002871241714015151
+vit,law,quarter,50.0,nine faults,mean over the interval,0.2976293005628177,0.2751186129833878,0.32879290634077707
+vit,law,quarter,50.0,nine faults,just after the renewal minus just before the next,-0.0072111020334060805,-0.007987330927741423,-0.0061160754811183425
+vit,law,matched,50.0,nine faults,mean over the interval,0.4118784608750908,0.392291539011438,0.43342269199346406
+vit,law,matched,50.0,nine faults,just after the renewal minus just before the next,-0.013277278503994183,-0.01717558551198253,-0.010357548111837315
+vit,median,full,50.0,healthy windows,mean over the interval,0.00596911497790404,0.004198867335464015,0.009393335207544191
+vit,median,full,50.0,healthy windows,just after the renewal minus just before the next,0.001492463699494951,0.0009772776594065655,0.002319138652146466
+vit,median,full,50.0,nine faults,mean over the interval,0.3699681145606391,0.3454039933392339,0.4007285780342229
+vit,median,full,50.0,nine faults,just after the renewal minus just before the next,0.007734204793028332,0.006746862518155298,0.0091732196350763
+vit,median,quarter,50.0,healthy windows,mean over the interval,0.0015410452178030304,0.0009591459023832071,0.0028109772036773984
+vit,median,quarter,50.0,healthy windows,just after the renewal minus just before the next,0.00042317708333333335,0.00029688979640151504,0.000767489346590909
+vit,median,quarter,50.0,nine faults,mean over the interval,0.2923009713144517,0.27002736786265435,0.3221873581608569
+vit,median,quarter,50.0,nine faults,just after the renewal minus just before the next,0.004593318809005098,0.00359474287400144,0.005649935321350793
+vit,median,matched,50.0,nine faults,mean over the interval,0.4133981254538852,0.3944333455314996,0.4350458140432099
+vit,median,matched,50.0,nine faults,just after the renewal minus just before the next,-0.013185366739288329,-0.016451496686637493,-0.010253012663398713
+vit,law_held,full,5000.0,healthy windows,mean over the interval,0.008650469539141413,0.00616156067511048,0.013372032088462752
+vit,law_held,full,5000.0,healthy windows,just after the renewal minus just before the next,0.0009292140151515148,0.000453485045770203,0.0015585789535984857
+vit,law_held,full,5000.0,nine faults,mean over the interval,0.42368259803921576,0.4007824485407589,0.45303096774010526
+vit,law_held,full,5000.0,nine faults,just after the renewal minus just before the next,0.0058142701525054075,0.004994837055192551,0.006960500635439293
+vit,law_held,quarter,5000.0,healthy windows,mean over the interval,0.00218197601010101,0.0014196037523674242,0.004075946229876893
+vit,law_held,quarter,5000.0,healthy windows,just after the renewal minus just before the next,0.0002505523989898991,7.985124684343499e-05,0.0005672200520833334
+vit,law_held,quarter,5000.0,nine faults,mean over the interval,0.3421245234204793,0.3190556208015614,0.37333626231163763
+vit,law_held,quarter,5000.0,nine faults,just after the renewal minus just before the next,0.004069081336238178,0.002969515931372432,0.00510847857661584
+vit,law_held,matched,5000.0,nine faults,mean over the interval,0.44069052968409583,0.42431841327387443,0.45803139325753445
+vit,law_held,matched,5000.0,nine faults,just after the renewal minus just before the next,-0.004687500000000067,-0.007070766385257846,-0.002154451479665959
+vit,law,full,5000.0,healthy windows,mean over the interval,0.008285984848484848,0.005902512675583965,0.012812783597695705
+vit,law,full,5000.0,healthy windows,just after the renewal minus just before the next,6.904987373737223e-05,-0.00048041449652777514,0.0005061602351641391
+vit,law,full,5000.0,nine faults,mean over the interval,0.42076837100580977,0.3978268186614924,0.450006205462509
+vit,law,full,5000.0,nine faults,just after the renewal minus just before the next,-0.0007364288307915579,-0.0015535641339870176,0.00032838598402332956
+vit,law,quarter,5000.0,healthy windows,mean over the interval,0.002071496212121212,0.0013352642637310607,0.0039005718809185597
+vit,law,quarter,5000.0,healthy windows,just after the renewal minus just before the next,-3.3538510101010534e-05,-0.000210133562184344,0.0002535363399621216
+vit,law,quarter,5000.0,nine faults,mean over the interval,0.3393759645061729,0.3163523653095498,0.3705524847381082
+vit,law,quarter,5000.0,nine faults,just after the renewal minus just before the next,-0.0019210693536673151,-0.0029378574346406116,-0.0011403016067538534
+vit,law,matched,5000.0,nine faults,mean over the interval,0.44079435593681915,0.4244459195715323,0.457955282373366
+vit,law,matched,5000.0,nine faults,just after the renewal minus just before the next,-0.004528640159767672,-0.006839540214233919,-0.002029037309368216
+vit,median,full,5000.0,healthy windows,mean over the interval,0.007939009232954545,0.005519637290877524,0.012353953351878156
+vit,median,full,5000.0,healthy windows,just after the renewal minus just before the next,0.0008611505681818191,0.00047328756313131287,0.0014897263652146485
+vit,median,full,5000.0,nine faults,mean over the interval,0.41683885938634707,0.39352792245370377,0.44617078993055553
+vit,median,full,5000.0,nine faults,just after the renewal minus just before the next,0.006096813725490258,0.004833651053013763,0.006720934322803266
+vit,median,quarter,5000.0,healthy windows,mean over the interval,0.001904543481691919,0.0012120287346117425,0.003652633512863005
+vit,median,quarter,5000.0,healthy windows,just after the renewal minus just before the next,0.0003738557449494953,8.086233428030294e-05,0.0005899571890782833
+vit,median,quarter,5000.0,nine faults,mean over the interval,0.3375414170297749,0.3146256226738381,0.36797950849900146
+vit,median,quarter,5000.0,nine faults,just after the renewal minus just before the next,0.0036583151779229772,0.002762998139070412,0.004858359431735688
+vit,median,matched,5000.0,nine faults,mean over the interval,0.44042500680827884,0.4248464378517611,0.45818566460148874
+vit,median,matched,5000.0,nine faults,just after the renewal minus just before the next,-0.0056315813362382006,-0.008206897921205497,-0.0027629697712417997
+vit,law_held,full,500000.0,healthy windows,mean over the interval,0.013418609927398989,0.009980191317471592,0.02039296776357323
+vit,law_held,full,500000.0,healthy windows,just after the renewal minus just before the next,-0.0004705255681818187,-0.0009894353693181794,0.00047965001578282576
+vit,law_held,full,500000.0,nine faults,mean over the interval,0.4449661288126362,0.4219487918141794,0.4730809376702069
+vit,law_held,full,500000.0,nine faults,just after the renewal minus just before the next,0.004353894335512032,0.0034540668119100145,0.005423191267247645
+vit,law_held,quarter,500000.0,healthy windows,mean over the interval,0.0033469460227272727,0.0021795037780145206,0.006140802556818182
+vit,law_held,quarter,500000.0,healthy windows,just after the renewal minus just before the next,-0.00013809974747474793,-0.0006018189709595948,0.0001106524226641409
+vit,law_held,quarter,500000.0,nine faults,mean over the interval,0.36401143790849677,0.3407432654774873,0.3949669302037944
+vit,law_held,quarter,500000.0,nine faults,just after the renewal minus just before the next,0.0034359114015977132,0.0024821850036310855,0.004407282588961553
+vit,law_held,matched,500000.0,nine faults,mean over the interval,0.4372364628721859,0.42379975007942994,0.4516069098356935
+vit,law_held,matched,500000.0,nine faults,just after the renewal minus just before the next,0.0011925835148873798,-0.001967819535221453,0.0046627348856209325
+vit,law,full,500000.0,healthy windows,mean over the interval,0.013126874210858586,0.009745131983901516,0.019903589113794192
+vit,law,full,500000.0,healthy windows,just after the renewal minus just before the next,-0.001138336489898988,-0.00174533420138889,-0.00031950363005050586
+vit,law,full,500000.0,nine faults,mean over the interval,0.443177253540305,0.41994532101034865,0.4712574607389252
+vit,law,full,500000.0,nine faults,just after the renewal minus just before the next,0.0003370098039215952,-0.0003597891702977445,0.0014560071713869871
+vit,law,quarter,500000.0,healthy windows,mean over the interval,0.0032490431660353535,0.0020958424577809344,0.005945206459122475
+vit,law,quarter,500000.0,healthy windows,just after the renewal minus just before the next,-0.0003758285984848484,-0.0008829012784090916,-6.399443655303008e-05
+vit,law,quarter,500000.0,nine faults,mean over the interval,0.362379153050109,0.3390502876497821,0.3932952069716776
+vit,law,quarter,500000.0,nine faults,just after the renewal minus just before the next,-0.0002950254175743683,-0.0010850410766157432,0.000726216412490821
+vit,law,matched,500000.0,nine faults,mean over the interval,0.4371845497458243,0.42384155007489105,0.4515026509735839
+vit,law,matched,500000.0,nine faults,just after the renewal minus just before the next,0.0009418119099491862,-0.001988981935366695,0.004616098175381193
+vit,median,full,500000.0,healthy windows,mean over the interval,0.012561898279671718,0.009472798048847856,0.018830011541193178
+vit,median,full,500000.0,healthy windows,just after the renewal minus just before the next,-0.00016670612373737362,-0.0007615707859848486,0.0005810546875000012
+vit,median,full,500000.0,nine faults,mean over the interval,0.44293470860566453,0.4204807070397603,0.4720003290668119
+vit,median,full,500000.0,nine faults,just after the renewal minus just before the next,0.004223402323892511,0.0035584320533768865,0.0054739696804648125
+vit,median,quarter,500000.0,healthy windows,mean over the interval,0.003111190025252525,0.0020253252742266415,0.0058700715652619945
+vit,median,quarter,500000.0,healthy windows,just after the renewal minus just before the next,-0.0001380997474747475,-0.0005476888020833335,0.00016581833964646433
+vit,median,quarter,500000.0,nine faults,mean over the interval,0.3624917733297022,0.3392679894585149,0.3938718823756354
+vit,median,quarter,500000.0,nine faults,just after the renewal minus just before the next,0.003446123819898339,0.0024473776779230585,0.0043837372912127635
+vit,median,matched,500000.0,nine faults,mean over the interval,0.43854932598039215,0.4236881581336238,0.4532132523148148
+vit,median,matched,500000.0,nine faults,just after the renewal minus just before the next,0.000881672113289711,-0.003002621187363823,0.0036356492828612795
+vit,law_held,full,5.0,healthy windows,mean over the interval,0.007333589804292929,0.005240398368450127,0.011605107471196337
+vit,law_held,full,5.0,healthy windows,just after the renewal minus just before the next,0.0027462121212121215,0.0020970693260732327,0.004268095999053029
+vit,law_held,full,5.0,nine faults,mean over the interval,0.3480616262708787,0.3240013247775962,0.37855518393700066
+vit,law_held,full,5.0,nine faults,just after the renewal minus just before the next,0.01056985294117646,0.009404502541757507,0.012309850444807544
+vit,law_held,quarter,5.0,healthy windows,mean over the interval,0.0017750749684343433,0.0011265548551925508,0.003491309580176768
+vit,law_held,quarter,5.0,healthy windows,just after the renewal minus just before the next,0.0008798926767676768,0.0005809067234848482,0.0014047456991792928
+vit,law_held,quarter,5.0,nine faults,mean over the interval,0.27074198892519974,0.2488352453249818,0.30097063362381987
+vit,law_held,quarter,5.0,nine faults,just after the renewal minus just before the next,0.0063838961510530035,0.00549314633260714,0.007741353485838864
+vit,law_held,matched,5.0,nine faults,mean over the interval,0.3764104484386347,0.35614334405637255,0.3981913523511257
+vit,law_held,matched,5.0,nine faults,just after the renewal minus just before the next,-0.019153957879447958,-0.021758691902686866,-0.017043164488017452
+vit,law,full,5.0,healthy windows,mean over the interval,0.0063511087436868684,0.00449350068063447,0.010081244574652775
+vit,law,full,5.0,healthy windows,just after the renewal minus just before the next,0.00043797348484848463,0.0001232293639520195,0.001168126578282827
+vit,law,full,5.0,nine faults,mean over the interval,0.33891839143064634,0.3152055178263435,0.3692109630310457
+vit,law,full,5.0,nine faults,just after the renewal minus just before the next,-0.010073983297022526,-0.010837673611111069,-0.008888151325344932
+vit,law,quarter,5.0,healthy windows,mean over the interval,0.001496902619949495,0.0009298243667140153,0.0029860802852746207
+vit,law,quarter,5.0,healthy windows,just after the renewal minus just before the next,0.00018347537878787889,1.7731021148989932e-05,0.00040347320864898996
+vit,law,quarter,5.0,nine faults,mean over the interval,0.2636426561365287,0.2419073676924474,0.2933187522694263
+vit,law,quarter,5.0,nine faults,just after the renewal minus just before the next,-0.009422657952069702,-0.010589171432461936,-0.008565892792302186
+vit,law,matched,5.0,nine faults,mean over the interval,0.3763701661220043,0.35619822162082426,0.3982316772194989
+vit,law,matched,5.0,nine faults,just after the renewal minus just before the next,-0.019045025417574246,-0.021662837009803954,-0.0169671387073348
+vit,median,full,5.0,healthy windows,mean over the interval,0.005664309106691919,0.003998203470249369,0.009138405539772727
+vit,median,full,5.0,healthy windows,just after the renewal minus just before the next,0.0020172427398989917,0.0015828943734217166,0.0033194493765782798
+vit,median,full,5.0,nine faults,mean over the interval,0.32973742737835876,0.30587368656953523,0.3604655160675381
+vit,median,full,5.0,nine faults,just after the renewal minus just before the next,0.009429466230936712,0.008205082380174285,0.010884367057007927
+vit,median,quarter,5.0,healthy windows,mean over the interval,0.001368667140151515,0.0008357007575757575,0.0027783141473327016
+vit,median,quarter,5.0,healthy windows,just after the renewal minus just before the next,0.0006056660353535351,0.000421154908459596,0.0011048719618055552
+vit,median,quarter,5.0,nine faults,mean over the interval,0.25656913807189546,0.23462951615831515,0.28653591225263253
+vit,median,quarter,5.0,nine faults,just after the renewal minus just before the next,0.005536265432098675,0.00501146060275961,0.006669872231299914
+vit,median,matched,5.0,nine faults,mean over the interval,0.3745730641793754,0.3547381436660313,0.3963789246890886
+vit,median,matched,5.0,nine faults,just after the renewal minus just before the next,-0.020580292302106118,-0.022190053104575107,-0.016555237835875043
+vit,law_held,full,500.0,healthy windows,mean over the interval,0.008061079545454545,0.005668914486663511,0.012674400252525251
+vit,law_held,full,500.0,healthy windows,just after the renewal minus just before the next,0.0013178661616161588,0.0008029267282196968,0.002242172703598485
+vit,law_held,full,500.0,nine faults,mean over the interval,0.407173940177923,0.3828519738335149,0.4370147824754902
+vit,law_held,full,500.0,nine faults,just after the renewal minus just before the next,0.006720905954974654,0.005410737790486603,0.008027187726942709
+vit,law_held,quarter,500.0,healthy windows,mean over the interval,0.0019713738952020204,0.0012987294823232326,0.003814284199416035
+vit,law_held,quarter,500.0,healthy windows,just after the renewal minus just before the next,0.0004261363636363638,0.00017358645044191946,0.000757625078914141
+vit,law_held,quarter,500.0,nine faults,mean over the interval,0.3266586669389978,0.30408125822667026,0.3580250672317538
+vit,law_held,quarter,500.0,nine faults,just after the renewal minus just before the next,0.004104257443718284,0.0030078408678285806,0.005074862699709538
+vit,law_held,matched,500.0,nine faults,mean over the interval,0.42855959513435,0.41012854172340235,0.44876377967274866
+vit,law_held,matched,500.0,nine faults,just after the renewal minus just before the next,-0.008090504720406733,-0.010626815541031278,-0.005262062000726184
+vit,law,full,500.0,healthy windows,mean over the interval,0.0075476444128787885,0.005291680230034722,0.011874180032749367
+vit,law,full,500.0,healthy windows,just after the renewal minus just before the next,0.00012428977272727158,-0.0003423887310606063,0.0007044073547979776
+vit,law,full,500.0,nine faults,mean over the interval,0.4026160811546841,0.3785229509917393,0.4324652848697349
+vit,law,full,500.0,nine faults,just after the renewal minus just before the next,-0.0032021604938271553,-0.004346036446986193,-0.002089006899055998
+vit,law,quarter,500.0,healthy windows,mean over the interval,0.0018251361268939394,0.0012036749329229796,0.003551062381628787
+vit,law,quarter,500.0,healthy windows,just after the renewal minus just before the next,0.00010357481060606073,-0.00020320391414141393,0.0003039180871212118
+vit,law,quarter,500.0,nine faults,mean over the interval,0.3228176629448075,0.30042084382942985,0.3541129309073166
+vit,law,quarter,500.0,nine faults,just after the renewal minus just before the next,-0.004553603848946874,-0.005367221541394322,-0.003700214460784257
+vit,law,matched,500.0,nine faults,mean over the interval,0.42852583741830064,0.4101792846768337,0.44893473839188447
+vit,law,matched,500.0,nine faults,just after the renewal minus just before the next,-0.00794639615105297,-0.010477317084241135,-0.005165100762527246
+vit,median,full,500.0,healthy windows,mean over the interval,0.007084763652146464,0.004951591106376263,0.011273199524542298
+vit,median,full,500.0,healthy windows,just after the renewal minus just before the next,0.0011412957702020207,0.0006796233822601016,0.0020167495265151496
+vit,median,full,500.0,nine faults,mean over the interval,0.39824942129629626,0.3743303135779775,0.427679298860748
+vit,median,full,500.0,nine faults,just after the renewal minus just before the next,0.005917529048656389,0.004792687908496751,0.0074177616648512185
+vit,median,quarter,500.0,healthy windows,mean over the interval,0.0017770478219696969,0.0011296867601799242,0.0033214283952809343
+vit,median,quarter,500.0,healthy windows,just after the renewal minus just before the next,0.0003373579545454539,0.00011829723011363654,0.0006788342408459595
+vit,median,quarter,500.0,nine faults,mean over the interval,0.31922544480755266,0.29725117159132175,0.3502780472721496
+vit,median,quarter,500.0,nine faults,just after the renewal minus just before the next,0.0039215686274509665,0.002942140976760942,0.004903776325344973
+vit,median,matched,500.0,nine faults,mean over the interval,0.42876526189179376,0.41046549479166666,0.4482087205541939
+vit,median,matched,500.0,nine faults,just after the renewal minus just before the next,-0.008232343863471325,-0.011176186909949187,-0.005705167483660236
+vit,law_held,full,50000.0,healthy windows,mean over the interval,0.010703470249368687,0.007675294201783459,0.016423697423453284
+vit,law_held,full,50000.0,healthy windows,just after the renewal minus just before the next,0.0004073942550505052,-0.00010456123737373657,0.0012311099273989874
+vit,law_held,full,50000.0,nine faults,mean over the interval,0.4340972789578795,0.41110313975127094,0.4630911359045933
+vit,law_held,full,50000.0,nine faults,just after the renewal minus just before the next,0.00521173747276682,0.004169985702614428,0.006051793981481493
+vit,law_held,quarter,50000.0,healthy windows,mean over the interval,0.0026271010890151513,0.0016528813525883838,0.004941301442155935
+vit,law_held,quarter,50000.0,healthy windows,just after the renewal minus just before the next,6.806344696969665e-05,-0.00015883937026515136,0.0003384430239898984
+vit,law_held,quarter,50000.0,nine faults,mean over the interval,0.35457771650326797,0.33168559510030865,0.385478749659586
+vit,law_held,quarter,50000.0,nine faults,just after the renewal minus just before the next,0.003441584967320277,0.0025744939179375773,0.004620892338416772
+vit,law_held,matched,50000.0,nine faults,mean over the interval,0.4389314406318082,0.4240731521196442,0.45565258062136893
+vit,law_held,matched,50000.0,nine faults,just after the renewal minus just before the next,-0.002934368191721104,-0.005665651098402306,-5.548747276685067e-05
+vit,law,full,50000.0,healthy windows,mean over the interval,0.01033923216540404,0.0074382620146780315,0.01588843143347538
+vit,law,full,50000.0,healthy windows,just after the renewal minus just before the next,-0.0004458648989898988,-0.0009317294034090911,0.0003641887626262627
+vit,law,full,50000.0,nine faults,mean over the interval,0.4319523874364561,0.40883446520969496,0.46089963604075884
+vit,law,full,50000.0,nine faults,just after the renewal minus just before the next,0.00028367828612918533,-0.0006129436728395594,0.0010905444353667387
+vit,law,quarter,50000.0,healthy windows,mean over the interval,0.002516621291035354,0.0016007302024147732,0.004772862906407828
+vit,law,quarter,50000.0,healthy windows,just after the renewal minus just before the next,-0.00019235321969696996,-0.0004400696417297979,9.173768939393902e-05
+vit,law,quarter,50000.0,nine faults,mean over the interval,0.35256416802832247,0.32977873802877633,0.383506646582244
+vit,law,quarter,50000.0,nine faults,just after the renewal minus just before the next,-0.0010178376906317954,-0.0018019812091503134,0.0001464630991284923
+vit,law,matched,50000.0,nine faults,mean over the interval,0.439005480664488,0.42417965204021424,0.45587365820170656
+vit,law,matched,50000.0,nine faults,just after the renewal minus just before the next,-0.002694943718228038,-0.005488607480029051,0.00018044775780692436
+vit,median,full,50000.0,healthy windows,mean over the interval,0.010282266019570708,0.007473175357086492,0.015898406674163507
+vit,median,full,50000.0,healthy windows,just after the renewal minus just before the next,0.0005967881944444441,5.410550820706896e-05,0.0012937233664772705
+vit,median,full,50000.0,nine faults,mean over the interval,0.4327154820261438,0.41047645895742557,0.46170233211919026
+vit,median,full,50000.0,nine faults,just after the renewal minus just before the next,0.005242374727668975,0.003956687999273792,0.006079963235294352
+vit,median,quarter,50000.0,healthy windows,mean over the interval,0.0026951645359848484,0.0016574559067234853,0.004968865905145201
+vit,median,quarter,50000.0,healthy windows,just after the renewal minus just before the next,0.00018248895202020244,-0.0001125019728535358,0.0003285787563131309
+vit,median,quarter,50000.0,nine faults,mean over the interval,0.35363590459331884,0.3311779244394517,0.38344549972766884
+vit,median,quarter,50000.0,nine faults,just after the renewal minus just before the next,0.0033462690631807512,0.0024951491013072424,0.004589063634713221
+vit,median,matched,50000.0,nine faults,mean over the interval,0.44053961283587506,0.42449788234159397,0.4565284515137073
+vit,median,matched,50000.0,nine faults,just after the renewal minus just before the next,-0.004197303921568529,-0.0067664930555555655,-0.0012223129992738095

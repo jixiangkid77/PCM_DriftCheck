@@ -1,0 +1,56 @@
+A plan: seed, chips, replicates, renewals, positions, weights, widths, shares, faults, runs                                   15 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                                50 values, 0 differ PASS
+A records: tiles of every chip and renewal                                                                                   105 values, 0 differ PASS
+A records: shapes, finite values, group with the fault                                                                      7371 values, 0 differ PASS
+B resnet: mean squares of the test inferences at t0                                                                          424 values, largest difference 9.3e-16, 0 differ PASS
+B resnet: mean squares of the test inferences at the renewal                                                                 424 values, largest difference 1.5e-15, 0 differ PASS
+B resnet: healthy windows                                                                                                  67840 values, largest difference 5.9e-08, 0 differ PASS
+B resnet: group with a fault, every fault                                                                                 126880 values, largest difference 6.0e-08, 0 differ PASS
+B resnet: factor of the law at the three positions                                                                           183 values, largest difference 3.8e-05, 0 differ PASS
+B resnet: drift and noise of the probe since the renewal                                                                     183 values, largest difference 5.2e-16, 0 differ PASS
+B vit: mean squares of the test inferences at t0                                                                             672 values, largest difference 2.0e-15, 0 differ PASS
+B vit: mean squares of the test inferences at the renewal                                                                    672 values, largest difference 2.2e-15, 0 differ PASS
+B vit: healthy windows                                                                                                    107520 values, largest difference 5.9e-08, 0 differ PASS
+B vit: group with a fault, every fault                                                                                    174720 values, largest difference 5.9e-08, 0 differ PASS
+B vit: factor of the law at the three positions                                                                              252 values, largest difference 3.4e-05, 0 differ PASS
+B vit: drift and noise of the probe since the renewal                                                                        252 values, largest difference 3.6e-16, 0 differ PASS
+C resnet, chip 9, renewal at 50000 t0, in use at 50000 t0: classes of the images in use                                      500 values, 0 differ [0 other, 0 between two orders of summation; twice as many and 2 % allowed] PASS
+C resnet, chip 9, renewal at 50000 t0, in use at 50000 t0: mean squares of the test inferences from the inputs computed here        21 values, 0 differ [median relative difference 3e-03, to the same arrays at t0 5e-01] PASS
+C resnet, chip 9, renewal at 50000 t0, in use at 50000 t0: healthy windows from the inputs computed here                      21 values, 0 differ [median relative difference 4e-03, to the same arrays at t0 6e-01] PASS
+C resnet, chip 9, renewal at 50000 t0, in use at 50000 t0: group with a fault, every fault from the inputs computed here        21 values, 0 differ [median relative difference 5e-04, to the same arrays at t0 4e-01] PASS
+C resnet, chip 9, renewal at 50000 t0, in use at 50000 t0: factor of the law from the inputs computed here                    21 values, 0 differ [median relative difference 4e-05, to the same arrays at t0 2e-01] PASS
+C resnet, chip 12, renewal at 500 t0, in use at 750 t0: classes of the images in use                                         500 values, 0 differ [1 other, 0 between two orders of summation; twice as many and 2 % allowed] PASS
+C resnet, chip 12, renewal at 500 t0, in use at 750 t0: mean squares of the test inferences from the inputs computed here        21 values, 0 differ [median relative difference 3e-03, to the same arrays at t0 4e-01] PASS
+C resnet, chip 12, renewal at 500 t0, in use at 750 t0: healthy windows from the inputs computed here                         21 values, 0 differ [median relative difference 4e-03, to the same arrays at t0 6e-01] PASS
+C resnet, chip 12, renewal at 500 t0, in use at 750 t0: group with a fault, every fault from the inputs computed here         21 values, 0 differ [median relative difference 7e-04, to the same arrays at t0 3e-01] PASS
+C resnet, chip 12, renewal at 500 t0, in use at 750 t0: factor of the law from the inputs computed here                       21 values, 0 differ [median relative difference 2e-05, to the same arrays at t0 2e-01] PASS
+C vit, chip 1, renewal at 50000 t0, in use at 50000 t0: classes of the images in use                                         500 values, 0 differ [17 other, 17 between two orders of summation; twice as many and 2 % allowed] PASS
+C vit, chip 1, renewal at 50000 t0, in use at 50000 t0: mean squares of the test inferences from the inputs computed here        28 values, 0 differ [median relative difference 9e-03, to the same arrays at t0 1e+00] PASS
+C vit, chip 1, renewal at 50000 t0, in use at 50000 t0: healthy windows from the inputs computed here                         28 values, 0 differ [median relative difference 2e-02, to the same arrays at t0 8e-01] PASS
+C vit, chip 1, renewal at 50000 t0, in use at 50000 t0: group with a fault, every fault from the inputs computed here         28 values, 0 differ [median relative difference 1e-02, to the same arrays at t0 5e-01] PASS
+C vit, chip 1, renewal at 50000 t0, in use at 50000 t0: factor of the law from the inputs computed here                       28 values, 0 differ [median relative difference 3e-04, to the same arrays at t0 5e-01] PASS
+C vit, chip 3, renewal at 500 t0, in use at 750 t0: classes of the images in use                                             500 values, 0 differ [8 other, 10 between two orders of summation; twice as many and 2 % allowed] PASS
+C vit, chip 3, renewal at 500 t0, in use at 750 t0: mean squares of the test inferences from the inputs computed here         28 values, 0 differ [median relative difference 8e-03, to the same arrays at t0 8e-01] PASS
+C vit, chip 3, renewal at 500 t0, in use at 750 t0: healthy windows from the inputs computed here                             28 values, 0 differ [median relative difference 1e-02, to the same arrays at t0 7e-01] PASS
+C vit, chip 3, renewal at 500 t0, in use at 750 t0: group with a fault, every fault from the inputs computed here             28 values, 0 differ [median relative difference 1e-02, to the same arrays at t0 4e-01] PASS
+C vit, chip 3, renewal at 500 t0, in use at 750 t0: factor of the law from the inputs computed here                           28 values, 0 differ [median relative difference 1e-04, to the same arrays at t0 4e-01] PASS
+C rates.csv: every row once                                                                                                 1260 values, 0 differ PASS
+C rates.csv with its intervals                                                                                              3780 values, largest difference 3.5e-18, 0 differ PASS
+C detection.csv: every row once                                                                                             4914 values, 0 differ PASS
+C detection.csv with its intervals                                                                                         14742 values, largest difference 7.3e-05, 0 differ [14 from a window at its limit] PASS
+C nine.csv: every row once                                                                                                   378 values, 0 differ PASS
+C nine.csv with its intervals                                                                                               1134 values, largest difference 6.6e-06, 0 differ [8 from a window at its limit] PASS
+C interval.csv: every row once                                                                                               420 values, 0 differ PASS
+C interval.csv with its intervals                                                                                           1260 values, largest difference 9.8e-06, 0 differ [19 from a window at its limit] PASS
+C kept.csv: every row once                                                                                                    12 values, 0 differ PASS
+C kept.csv with its intervals                                                                                                 36 values, largest difference 3.5e-18, 0 differ PASS
+D kept.csv: number of ages, where the largest rate is, verdict                                                                36 values, 0 differ PASS
+D kept.csv: largest mean over an interval                                                                                     12 values, largest difference 8.7e-19, 0 differ PASS
+D accuracy.csv, widths.csv: every row once                                                                                   168 values, 0 differ PASS
+D accuracy.csv                                                                                                               126 values, largest difference 0.0e+00, 0 differ PASS
+D widths.csv                                                                                                                 126 values, largest difference 3.3e-16, 0 differ PASS
+C primary.csv: every claim once, in order                                                                                      6 values, 0 differ PASS
+C primary.csv: estimates and intervals                                                                                        18 values, largest difference 7.5e-08, 0 differ [1 from a window at its limit] PASS
+C primary.csv: p values, Holm                                                                                                 12 values, largest difference 0.0e+00, 0 differ PASS
+(550 s)
+OVERALL PASS

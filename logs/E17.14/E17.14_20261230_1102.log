@@ -1,0 +1,305 @@
+[2026-12-30 11:02:13 JST] INFO E17.14 run 20261230_1102 starting (smoke=False, 7 renewals, 3 positions, 9 and 6 chips)
+[2026-12-30 11:05:09 JST] INFO networks and laws ready: 61 and 84 tiles (175 s)
+[2026-12-30 11:05:18 JST] INFO job law_resnet_9 done (2 s); 10 of 145, 185 s since the start
+[2026-12-30 11:05:31 JST] INFO job law_resnet_18 done (4 s); 20 of 145, 198 s since the start
+[2026-12-30 11:05:49 JST] INFO job law_resnet_29 done (4 s); 30 of 145, 216 s since the start
+[2026-12-30 11:06:07 JST] INFO job law_resnet_39 done (3 s); 40 of 145, 234 s since the start
+[2026-12-30 11:06:24 JST] INFO job law_resnet_49 done (3 s); 50 of 145, 251 s since the start
+[2026-12-30 11:06:42 JST] INFO job law_resnet_59 done (4 s); 60 of 145, 269 s since the start
+[2026-12-30 11:07:01 JST] INFO job law_vit_8 done (4 s); 70 of 145, 287 s since the start
+[2026-12-30 11:07:20 JST] INFO job law_vit_18 done (4 s); 80 of 145, 307 s since the start
+[2026-12-30 11:07:39 JST] INFO job law_vit_28 done (4 s); 90 of 145, 326 s since the start
+[2026-12-30 11:07:57 JST] INFO job law_vit_38 done (4 s); 100 of 145, 344 s since the start
+[2026-12-30 11:08:16 JST] INFO job law_vit_48 done (4 s); 110 of 145, 362 s since the start
+[2026-12-30 11:08:35 JST] INFO job law_vit_58 done (3 s); 120 of 145, 381 s since the start
+[2026-12-30 11:08:53 JST] INFO job law_vit_68 done (4 s); 130 of 145, 399 s since the start
+[2026-12-30 11:09:11 JST] INFO job law_vit_78 done (4 s); 140 of 145, 418 s since the start
+[2026-12-30 11:09:21 JST] INFO job law_vit_83 done (2 s); 145 of 145, 427 s since the start
+[2026-12-30 11:31:55 JST] INFO job resnet_9_5000 done (283 s); 10 of 105, 1782 s since the start
+[2026-12-30 11:54:20 JST] INFO job resnet_10_500 done (282 s); 20 of 105, 3127 s since the start
+[2026-12-30 12:15:45 JST] INFO job resnet_12_50 done (287 s); 30 of 105, 4412 s since the start
+[2026-12-30 12:29:10 JST] INFO job resnet_13_5 done (138 s); 40 of 105, 5217 s since the start
+[2026-12-30 12:39:57 JST] INFO job resnet_15_1 done (140 s); 50 of 105, 5863 s since the start
+[2026-12-30 12:51:04 JST] INFO job resnet_16_500000 done (117 s); 60 of 105, 6530 s since the start
+[2026-12-30 12:57:53 JST] INFO job vit_0_50000 done (50 s); 70 of 105, 6940 s since the start
+[2026-12-30 13:02:42 JST] INFO job vit_2_5000 done (64 s); 80 of 105, 7229 s since the start
+[2026-12-30 13:07:03 JST] INFO job vit_3_500 done (53 s); 90 of 105, 7490 s since the start
+[2026-12-30 13:11:42 JST] INFO job vit_5_50 done (56 s); 100 of 105, 7768 s since the start
+[2026-12-30 13:13:33 JST] INFO job vit_5_50000 done (55 s); 105 of 105, 7879 s since the start
+[2026-12-30 13:13:46 JST] INFO R0: resnet: windows at the end of the intervals of E17.2, E17.6 and E18 and at t0: largest difference 0.0e+00 on the chips below 16; 217 of 2196 records differ; factor of the law by at most 1.3e-03
+[2026-12-30 13:14:01 JST] INFO R0: vit: windows at the end of the intervals of E17.2, E17.6 and E18 and at t0: largest difference 0.0e+00 on the chips below 16; 0 of 2016 records differ; factor of the law by at most 0.0e+00
+[2026-12-30 13:20:57 JST] INFO tables: resnet
+[2026-12-30 13:27:57 JST] INFO tables: vit
+[2026-12-30 13:28:52 JST] INFO R2: one chip and renewal of the transformer computed again, every record equal: True
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 1, limits full, part network, windows_reported 0.01411, lo 0.01045, hi 0.02097
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 1, limits quarter, part network, windows_reported 0.003379, lo 0.002341, hi 0.006556
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 1.5, limits full, part network, windows_reported 0.01112, lo 0.008128, hi 0.01732
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 1.5, limits quarter, part network, windows_reported 0.002662, lo 0.001748, hi 0.00541
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 2, limits full, part network, windows_reported 0.01006, lo 0.007212, hi 0.01625
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 2, limits quarter, part network, windows_reported 0.00244, lo 0.001497, hi 0.005033
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 50, limits full, part network, windows_reported 0.01315, lo 0.0092, hi 0.02082
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 50, limits quarter, part network, windows_reported 0.003931, lo 0.00244, hi 0.007591
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 75, limits full, part network, windows_reported 0.01191, lo 0.00805, hi 0.01922
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 75, limits quarter, part network, windows_reported 0.00368, lo 0.002106, hi 0.007233
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 100, limits full, part network, windows_reported 0.01163, lo 0.007924, hi 0.019
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 100, limits quarter, part network, windows_reported 0.003467, lo 0.001995, hi 0.00709
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 5000, limits full, part network, windows_reported 0.01535, lo 0.01153, hi 0.02302
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 5000, limits quarter, part network, windows_reported 0.004561, lo 0.003212, hi 0.007988
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 7500, limits full, part network, windows_reported 0.01463, lo 0.01078, hi 0.02202
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 7500, limits quarter, part network, windows_reported 0.00438, lo 0.002999, hi 0.007721
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 1e+04, limits full, part network, windows_reported 0.01429, lo 0.0103, hi 0.02184
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 1e+04, limits quarter, part network, windows_reported 0.004268, lo 0.002859, hi 0.007569
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 5e+05, limits full, part network, windows_reported 0.01773, lo 0.01344, hi 0.02425
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 5e+05, limits quarter, part network, windows_reported 0.006015, lo 0.004155, hi 0.009325
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 7.5e+05, limits full, part network, windows_reported 0.0166, lo 0.0123, hi 0.02299
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 7.5e+05, limits quarter, part network, windows_reported 0.005694, lo 0.003833, hi 0.00889
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 1e+06, limits full, part network, windows_reported 0.0161, lo 0.01177, hi 0.02259
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 1e+06, limits quarter, part network, windows_reported 0.005527, lo 0.003672, hi 0.008627
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 5, limits full, part network, windows_reported 0.01298, lo 0.009422, hi 0.02001
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 5, limits quarter, part network, windows_reported 0.003248, lo 0.002096, hi 0.006409
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 7.5, limits full, part network, windows_reported 0.0111, lo 0.007594, hi 0.01757
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 7.5, limits quarter, part network, windows_reported 0.002874, lo 0.001694, hi 0.005745
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 10, limits full, part network, windows_reported 0.01053, lo 0.006926, hi 0.01696
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 10, limits quarter, part network, windows_reported 0.002815, lo 0.001558, hi 0.005643
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 500, limits full, part network, windows_reported 0.01392, lo 0.01026, hi 0.02071
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 500, limits quarter, part network, windows_reported 0.004291, lo 0.002904, hi 0.006922
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 750, limits full, part network, windows_reported 0.01324, lo 0.009443, hi 0.01987
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 750, limits quarter, part network, windows_reported 0.004023, lo 0.002649, hi 0.006677
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 1000, limits full, part network, windows_reported 0.01293, lo 0.009071, hi 0.01949
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 1000, limits quarter, part network, windows_reported 0.003963, lo 0.002637, hi 0.00654
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 5e+04, limits full, part network, windows_reported 0.0152, lo 0.01153, hi 0.02143
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 5e+04, limits quarter, part network, windows_reported 0.004655, lo 0.003189, hi 0.007665
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 7.5e+04, limits full, part network, windows_reported 0.01429, lo 0.01068, hi 0.02031
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 7.5e+04, limits quarter, part network, windows_reported 0.004377, lo 0.002932, hi 0.007286
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 1e+05, limits full, part network, windows_reported 0.01392, lo 0.01022, hi 0.01985
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 1e+05, limits quarter, part network, windows_reported 0.004268, lo 0.002806, hi 0.007092
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 1, limits full, part network, windows_reported 0.009138, lo 0.006669, hi 0.01407
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 1, limits quarter, part network, windows_reported 0.002193, lo 0.001467, hi 0.004149
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 1.5, limits full, part network, windows_reported 0.00695, lo 0.004938, hi 0.01112
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 1.5, limits quarter, part network, windows_reported 0.001636, lo 0.001055, hi 0.003138
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 2, limits full, part network, windows_reported 0.005921, lo 0.004104, hi 0.009549
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 2, limits quarter, part network, windows_reported 0.001343, lo 0.0008375, hi 0.002641
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 50, limits full, part network, windows_reported 0.008507, lo 0.006092, hi 0.01317
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 50, limits quarter, part network, windows_reported 0.002282, lo 0.001487, hi 0.004114
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 75, limits full, part network, windows_reported 0.007267, lo 0.005118, hi 0.01139
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 75, limits quarter, part network, windows_reported 0.00193, lo 0.00124, hi 0.003492
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 100, limits full, part network, windows_reported 0.006604, lo 0.004639, hi 0.01045
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 100, limits quarter, part network, windows_reported 0.001739, lo 0.001095, hi 0.003229
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 5000, limits full, part network, windows_reported 0.009256, lo 0.006553, hi 0.01405
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 5000, limits quarter, part network, windows_reported 0.002342, lo 0.001549, hi 0.004319
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 7500, limits full, part network, windows_reported 0.00851, lo 0.006094, hi 0.01331
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 7500, limits quarter, part network, windows_reported 0.002147, lo 0.001392, hi 0.004035
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 1e+04, limits full, part network, windows_reported 0.008326, lo 0.005848, hi 0.01292
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 1e+04, limits quarter, part network, windows_reported 0.002091, lo 0.001311, hi 0.003891
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 5e+05, limits full, part network, windows_reported 0.01323, lo 0.009893, hi 0.02024
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 5e+05, limits quarter, part network, windows_reported 0.003292, lo 0.002134, hi 0.005955
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 7.5e+05, limits full, part network, windows_reported 0.01337, lo 0.009923, hi 0.02033
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 7.5e+05, limits quarter, part network, windows_reported 0.003333, lo 0.002157, hi 0.006133
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 1e+06, limits full, part network, windows_reported 0.0137, lo 0.01012, hi 0.02045
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 1e+06, limits quarter, part network, windows_reported 0.00343, lo 0.002202, hi 0.006324
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 5, limits full, part network, windows_reported 0.008946, lo 0.00653, hi 0.0139
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 5, limits quarter, part network, windows_reported 0.002298, lo 0.001484, hi 0.004226
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 7.5, limits full, part network, windows_reported 0.007094, lo 0.005074, hi 0.01123
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 7.5, limits quarter, part network, windows_reported 0.001692, lo 0.001072, hi 0.003414
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 10, limits full, part network, windows_reported 0.0062, lo 0.004325, hi 0.009817
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 10, limits quarter, part network, windows_reported 0.001418, lo 0.0008838, hi 0.002868
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 500, limits full, part network, windows_reported 0.008831, lo 0.006262, hi 0.01369
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 500, limits quarter, part network, windows_reported 0.002218, lo 0.001485, hi 0.00422
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 750, limits full, part network, windows_reported 0.00795, lo 0.005576, hi 0.01252
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 750, limits quarter, part network, windows_reported 0.001937, lo 0.001266, hi 0.003749
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 1000, limits full, part network, windows_reported 0.007514, lo 0.005265, hi 0.01185
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 1000, limits quarter, part network, windows_reported 0.001792, lo 0.001175, hi 0.003522
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 5e+04, limits full, part network, windows_reported 0.01097, lo 0.007902, hi 0.0167
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 5e+04, limits quarter, part network, windows_reported 0.002675, lo 0.001697, hi 0.004948
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 7.5e+04, limits full, part network, windows_reported 0.01064, lo 0.00762, hi 0.01637
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 7.5e+04, limits quarter, part network, windows_reported 0.002613, lo 0.00163, hi 0.004924
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 1e+05, limits full, part network, windows_reported 0.01057, lo 0.007529, hi 0.01618
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 1e+05, limits quarter, part network, windows_reported 0.002607, lo 0.001578, hi 0.004939
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 1, limits full, nine_tiles 0.6315, lo 0.6044, hi 0.6631
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 1, limits quarter, nine_tiles 0.5512, lo 0.5046, hi 0.5907
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 1, limits matched, nine_tiles 0.6052, lo 0.5837, hi 0.6282
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 1.5, limits full, nine_tiles 0.6213, lo 0.5949, hi 0.6528
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 1.5, limits quarter, nine_tiles 0.544, lo 0.4961, hi 0.5831
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 1.5, limits matched, nine_tiles 0.6081, lo 0.5865, hi 0.63
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 2, limits full, nine_tiles 0.6147, lo 0.5875, hi 0.6465
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 2, limits quarter, nine_tiles 0.5396, lo 0.4922, hi 0.5788
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 1, t_rel 2, limits matched, nine_tiles 0.6062, lo 0.5827, hi 0.6298
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 50, limits full, nine_tiles 0.6632, lo 0.6373, hi 0.6938
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 50, limits quarter, nine_tiles 0.5875, lo 0.5441, hi 0.6242
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 50, limits matched, nine_tiles 0.6487, lo 0.628, hi 0.6712
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 75, limits full, nine_tiles 0.6562, lo 0.6301, hi 0.6876
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 75, limits quarter, nine_tiles 0.5827, lo 0.5394, hi 0.6189
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 75, limits matched, nine_tiles 0.6485, lo 0.6278, hi 0.6711
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 100, limits full, nine_tiles 0.6526, lo 0.6253, hi 0.6838
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 100, limits quarter, nine_tiles 0.5795, lo 0.536, hi 0.6155
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 50, t_rel 100, limits matched, nine_tiles 0.6458, lo 0.6251, hi 0.6686
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 5000, limits full, nine_tiles 0.6671, lo 0.6413, hi 0.6972
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 5000, limits quarter, nine_tiles 0.5931, lo 0.5501, hi 0.6302
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 5000, limits matched, nine_tiles 0.6474, lo 0.6276, hi 0.6692
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 7500, limits full, nine_tiles 0.6631, lo 0.6368, hi 0.6935
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 7500, limits quarter, nine_tiles 0.5898, lo 0.5472, hi 0.6267
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 7500, limits matched, nine_tiles 0.6456, lo 0.6274, hi 0.6675
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 1e+04, limits full, nine_tiles 0.6608, lo 0.634, hi 0.6911
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 1e+04, limits quarter, nine_tiles 0.5878, lo 0.545, hi 0.6246
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5000, t_rel 1e+04, limits matched, nine_tiles 0.6443, lo 0.626, hi 0.6657
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 5e+05, limits full, nine_tiles 0.6596, lo 0.6311, hi 0.6945
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 5e+05, limits quarter, nine_tiles 0.5893, lo 0.5474, hi 0.6272
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 5e+05, limits matched, nine_tiles 0.6186, lo 0.5991, hi 0.6415
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 7.5e+05, limits full, nine_tiles 0.6564, lo 0.6276, hi 0.6918
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 7.5e+05, limits quarter, nine_tiles 0.5863, lo 0.5442, hi 0.6248
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 7.5e+05, limits matched, nine_tiles 0.6186, lo 0.5996, hi 0.6421
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 1e+06, limits full, nine_tiles 0.6541, lo 0.6254, hi 0.6897
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 1e+06, limits quarter, nine_tiles 0.5841, lo 0.5421, hi 0.6235
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+05, t_rel 1e+06, limits matched, nine_tiles 0.6175, lo 0.5983, hi 0.6407
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 5, limits full, nine_tiles 0.6497, lo 0.6237, hi 0.6815
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 5, limits quarter, nine_tiles 0.5722, lo 0.5267, hi 0.611
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 5, limits matched, nine_tiles 0.6333, lo 0.6124, hi 0.6555
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 7.5, limits full, nine_tiles 0.6411, lo 0.6151, hi 0.6722
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 7.5, limits quarter, nine_tiles 0.5666, lo 0.5205, hi 0.6041
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 7.5, limits matched, nine_tiles 0.6354, lo 0.6139, hi 0.6581
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 10, limits full, nine_tiles 0.6359, lo 0.6097, hi 0.6664
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 10, limits quarter, nine_tiles 0.5628, lo 0.5175, hi 0.6006
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5, t_rel 10, limits matched, nine_tiles 0.6332, lo 0.6115, hi 0.6568
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 500, limits full, nine_tiles 0.6684, lo 0.6412, hi 0.6997
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 500, limits quarter, nine_tiles 0.5941, lo 0.5495, hi 0.6321
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 500, limits matched, nine_tiles 0.648, lo 0.6267, hi 0.6721
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 750, limits full, nine_tiles 0.6635, lo 0.636, hi 0.6951
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 750, limits quarter, nine_tiles 0.5899, lo 0.5458, hi 0.6275
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 750, limits matched, nine_tiles 0.6478, lo 0.6264, hi 0.6712
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 1000, limits full, nine_tiles 0.6601, lo 0.6323, hi 0.6922
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 1000, limits quarter, nine_tiles 0.5873, lo 0.5436, hi 0.6247
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 500, t_rel 1000, limits matched, nine_tiles 0.6449, lo 0.6244, hi 0.6682
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 5e+04, limits full, nine_tiles 0.6627, lo 0.6357, hi 0.694
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 5e+04, limits quarter, nine_tiles 0.5888, lo 0.5464, hi 0.6263
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 5e+04, limits matched, nine_tiles 0.6289, lo 0.6097, hi 0.6517
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 7.5e+04, limits full, nine_tiles 0.6588, lo 0.6315, hi 0.6905
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 7.5e+04, limits quarter, nine_tiles 0.586, lo 0.5431, hi 0.6234
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 7.5e+04, limits matched, nine_tiles 0.6296, lo 0.6103, hi 0.6524
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 1e+05, limits full, nine_tiles 0.656, lo 0.6285, hi 0.6884
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 1e+05, limits quarter, nine_tiles 0.5837, lo 0.5414, hi 0.6218
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, renewal 5e+04, t_rel 1e+05, limits matched, nine_tiles 0.6284, lo 0.6098, hi 0.6514
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 1, limits full, nine_tiles 0.3256, lo 0.3003, hi 0.3574
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 1, limits quarter, nine_tiles 0.2477, lo 0.2253, hi 0.2783
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 1, limits matched, nine_tiles 0.3356, lo 0.3155, hi 0.3578
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 1.5, limits full, nine_tiles 0.3174, lo 0.2923, hi 0.3484
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 1.5, limits quarter, nine_tiles 0.243, lo 0.221, hi 0.2723
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 1.5, limits matched, nine_tiles 0.3478, lo 0.3275, hi 0.3705
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 2, limits full, nine_tiles 0.3127, lo 0.2879, hi 0.3433
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 2, limits quarter, nine_tiles 0.24, lo 0.2182, hi 0.2692
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 1, t_rel 2, limits matched, nine_tiles 0.3557, lo 0.3355, hi 0.3796
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 50, limits full, nine_tiles 0.3877, lo 0.363, hi 0.4191
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 50, limits quarter, nine_tiles 0.3056, lo 0.2828, hi 0.3375
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 50, limits matched, nine_tiles 0.404, lo 0.3839, hi 0.4262
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 75, limits full, nine_tiles 0.3827, lo 0.3586, hi 0.4134
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 75, limits quarter, nine_tiles 0.3026, lo 0.2799, hi 0.3343
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 75, limits matched, nine_tiles 0.4128, lo 0.3932, hi 0.4342
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 100, limits full, nine_tiles 0.3793, lo 0.3556, hi 0.4101
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 100, limits quarter, nine_tiles 0.3008, lo 0.2783, hi 0.3319
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 50, t_rel 100, limits matched, nine_tiles 0.4176, lo 0.3985, hi 0.4396
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 5000, limits full, nine_tiles 0.4268, lo 0.4041, hi 0.4566
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 5000, limits quarter, nine_tiles 0.3443, lo 0.3212, hi 0.3759
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 5000, limits matched, nine_tiles 0.4379, lo 0.421, hi 0.4555
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 7500, limits full, nine_tiles 0.4235, lo 0.4004, hi 0.4526
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 7500, limits quarter, nine_tiles 0.342, lo 0.3187, hi 0.3732
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 7500, limits matched, nine_tiles 0.4412, lo 0.4249, hi 0.4584
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 1e+04, limits full, nine_tiles 0.421, lo 0.3978, hi 0.4497
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 1e+04, limits quarter, nine_tiles 0.3403, lo 0.3176, hi 0.3713
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5000, t_rel 1e+04, limits matched, nine_tiles 0.4426, lo 0.4265, hi 0.46
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 5e+05, limits full, nine_tiles 0.4474, lo 0.4244, hi 0.476
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 5e+05, limits quarter, nine_tiles 0.3659, lo 0.3425, hi 0.3972
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 5e+05, limits matched, nine_tiles 0.4381, lo 0.4248, hi 0.4522
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 7.5e+05, limits full, nine_tiles 0.4447, lo 0.4215, hi 0.4727
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 7.5e+05, limits quarter, nine_tiles 0.3638, lo 0.3405, hi 0.3949
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 7.5e+05, limits matched, nine_tiles 0.4369, lo 0.4236, hi 0.4514
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 1e+06, limits full, nine_tiles 0.4431, lo 0.42, hi 0.471
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 1e+06, limits quarter, nine_tiles 0.3625, lo 0.3392, hi 0.3934
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+05, t_rel 1e+06, limits matched, nine_tiles 0.4369, lo 0.4228, hi 0.4508
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 5, limits full, nine_tiles 0.3541, lo 0.3295, hi 0.3852
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 5, limits quarter, nine_tiles 0.2743, lo 0.2522, hi 0.305
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 5, limits matched, nine_tiles 0.3658, lo 0.345, hi 0.3878
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 7.5, limits full, nine_tiles 0.3473, lo 0.3232, hi 0.378
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 7.5, limits quarter, nine_tiles 0.2704, lo 0.2486, hi 0.3006
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 7.5, limits matched, nine_tiles 0.3774, lo 0.3575, hi 0.3994
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 10, limits full, nine_tiles 0.3435, lo 0.3199, hi 0.3736
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 10, limits quarter, nine_tiles 0.2679, lo 0.246, hi 0.2976
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5, t_rel 10, limits matched, nine_tiles 0.385, lo 0.3646, hi 0.407
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 500, limits full, nine_tiles 0.4108, lo 0.3864, hi 0.441
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 500, limits quarter, nine_tiles 0.3289, lo 0.306, hi 0.3604
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 500, limits matched, nine_tiles 0.4239, lo 0.405, hi 0.4446
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 750, limits full, nine_tiles 0.4069, lo 0.3826, hi 0.4365
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 750, limits quarter, nine_tiles 0.3265, lo 0.304, hi 0.3579
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 750, limits matched, nine_tiles 0.4292, lo 0.4109, hi 0.4493
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 1000, limits full, nine_tiles 0.404, lo 0.3801, hi 0.434
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 1000, limits quarter, nine_tiles 0.3248, lo 0.3024, hi 0.3559
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 500, t_rel 1000, limits matched, nine_tiles 0.432, lo 0.414, hi 0.4524
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 5e+04, limits full, nine_tiles 0.437, lo 0.4139, hi 0.466
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 5e+04, limits quarter, nine_tiles 0.3564, lo 0.3335, hi 0.3875
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 5e+04, limits matched, nine_tiles 0.4373, lo 0.4225, hi 0.4542
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 7.5e+04, limits full, nine_tiles 0.4338, lo 0.4109, hi 0.463
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 7.5e+04, limits quarter, nine_tiles 0.3545, lo 0.3316, hi 0.3854
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 7.5e+04, limits matched, nine_tiles 0.4391, lo 0.4243, hi 0.4562
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 1e+05, limits full, nine_tiles 0.4318, lo 0.4088, hi 0.4607
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 1e+05, limits quarter, nine_tiles 0.353, lo 0.3301, hi 0.3837
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, renewal 5e+04, t_rel 1e+05, limits matched, nine_tiles 0.4402, lo 0.4245, hi 0.4574
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, limits full, ages 21, largest_rate 0.01773, lo 0.01351, hi 0.02425, at_renewal 5e+05, at_t_rel 5e+05, largest_mean_over_an_interval 0.01676, every_age exceeded
+[2026-12-30 13:28:52 JST] INFO network resnet, width law_held, limits quarter, ages 21, largest_rate 0.006015, lo 0.004155, hi 0.009325, at_renewal 5e+05, at_t_rel 5e+05, largest_mean_over_an_interval 0.005733, every_age kept
+[2026-12-30 13:28:52 JST] INFO network resnet, width law, limits full, ages 21, largest_rate 0.01754, lo 0.01317, hi 0.02422, at_renewal 5e+05, at_t_rel 5e+05, largest_mean_over_an_interval 0.0167, every_age exceeded
+[2026-12-30 13:28:52 JST] INFO network resnet, width law, limits quarter, ages 21, largest_rate 0.005992, lo 0.004095, hi 0.009251, at_renewal 5e+05, at_t_rel 5e+05, largest_mean_over_an_interval 0.005729, every_age kept
+[2026-12-30 13:28:52 JST] INFO network resnet, width median, limits full, ages 21, largest_rate 0.01619, lo 0.01273, hi 0.02188, at_renewal 5e+05, at_t_rel 5e+05, largest_mean_over_an_interval 0.01553, every_age exceeded
+[2026-12-30 13:28:52 JST] INFO network resnet, width median, limits quarter, ages 21, largest_rate 0.005491, lo 0.003904, hi 0.008232, at_renewal 5e+05, at_t_rel 5e+05, largest_mean_over_an_interval 0.005301, every_age kept
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, limits full, ages 21, largest_rate 0.0137, lo 0.01013, hi 0.02052, at_renewal 5e+05, at_t_rel 1e+06, largest_mean_over_an_interval 0.01342, every_age exceeded
+[2026-12-30 13:28:52 JST] INFO network vit, width law_held, limits quarter, ages 21, largest_rate 0.00343, lo 0.002257, hi 0.006324, at_renewal 5e+05, at_t_rel 1e+06, largest_mean_over_an_interval 0.003347, every_age kept
+[2026-12-30 13:28:52 JST] INFO network vit, width law, limits full, ages 21, largest_rate 0.0137, lo 0.01012, hi 0.02045, at_renewal 5e+05, at_t_rel 1e+06, largest_mean_over_an_interval 0.01313, every_age exceeded
+[2026-12-30 13:28:52 JST] INFO network vit, width law, limits quarter, ages 21, largest_rate 0.00343, lo 0.002207, hi 0.006324, at_renewal 5e+05, at_t_rel 1e+06, largest_mean_over_an_interval 0.003249, every_age kept
+[2026-12-30 13:28:52 JST] INFO network vit, width median, limits full, ages 21, largest_rate 0.01269, lo 0.009679, hi 0.01915, at_renewal 5e+05, at_t_rel 1e+06, largest_mean_over_an_interval 0.01256, every_age open
+[2026-12-30 13:28:52 JST] INFO network vit, width median, limits quarter, ages 21, largest_rate 0.003204, lo 0.002082, hi 0.005948, at_renewal 5e+05, at_t_rel 1e+06, largest_mean_over_an_interval 0.003111, every_age kept
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 1, t_rel 1, accuracy 0.9247, lowest_chip 0.918, highest_chip 0.932
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 1, t_rel 1.5, accuracy 0.9273, lowest_chip 0.922, highest_chip 0.936
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 1, t_rel 2, accuracy 0.9276, lowest_chip 0.922, highest_chip 0.942
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 50, t_rel 50, accuracy 0.916, lowest_chip 0.902, highest_chip 0.928
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 50, t_rel 75, accuracy 0.9209, lowest_chip 0.906, highest_chip 0.932
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 50, t_rel 100, accuracy 0.9211, lowest_chip 0.908, highest_chip 0.93
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5000, t_rel 5000, accuracy 0.9009, lowest_chip 0.888, highest_chip 0.91
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5000, t_rel 7500, accuracy 0.9009, lowest_chip 0.884, highest_chip 0.916
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5000, t_rel 1e+04, accuracy 0.8996, lowest_chip 0.88, highest_chip 0.92
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5e+05, t_rel 5e+05, accuracy 0.8656, lowest_chip 0.846, highest_chip 0.886
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5e+05, t_rel 7.5e+05, accuracy 0.8656, lowest_chip 0.85, highest_chip 0.882
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5e+05, t_rel 1e+06, accuracy 0.8664, lowest_chip 0.85, highest_chip 0.878
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5, t_rel 5, accuracy 0.9211, lowest_chip 0.912, highest_chip 0.93
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5, t_rel 7.5, accuracy 0.9238, lowest_chip 0.908, highest_chip 0.934
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5, t_rel 10, accuracy 0.9249, lowest_chip 0.914, highest_chip 0.936
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 500, t_rel 500, accuracy 0.9116, lowest_chip 0.898, highest_chip 0.924
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 500, t_rel 750, accuracy 0.9098, lowest_chip 0.898, highest_chip 0.92
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 500, t_rel 1000, accuracy 0.9091, lowest_chip 0.902, highest_chip 0.918
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5e+04, t_rel 5e+04, accuracy 0.8853, lowest_chip 0.878, highest_chip 0.892
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5e+04, t_rel 7.5e+04, accuracy 0.886, lowest_chip 0.876, highest_chip 0.896
+[2026-12-30 13:28:52 JST] INFO network resnet, renewal 5e+04, t_rel 1e+05, accuracy 0.8842, lowest_chip 0.872, highest_chip 0.898
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 1, t_rel 1, accuracy 0.8233, lowest_chip 0.81, highest_chip 0.846
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 1, t_rel 1.5, accuracy 0.818, lowest_chip 0.806, highest_chip 0.838
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 1, t_rel 2, accuracy 0.8093, lowest_chip 0.8, highest_chip 0.826
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 50, t_rel 50, accuracy 0.8277, lowest_chip 0.804, highest_chip 0.844
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 50, t_rel 75, accuracy 0.814, lowest_chip 0.794, highest_chip 0.84
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 50, t_rel 100, accuracy 0.8063, lowest_chip 0.784, highest_chip 0.824
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5000, t_rel 5000, accuracy 0.7703, lowest_chip 0.762, highest_chip 0.79
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5000, t_rel 7500, accuracy 0.7513, lowest_chip 0.742, highest_chip 0.778
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5000, t_rel 1e+04, accuracy 0.7343, lowest_chip 0.72, highest_chip 0.762
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5e+05, t_rel 5e+05, accuracy 0.5953, lowest_chip 0.544, highest_chip 0.638
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5e+05, t_rel 7.5e+05, accuracy 0.563, lowest_chip 0.522, highest_chip 0.598
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5e+05, t_rel 1e+06, accuracy 0.5307, lowest_chip 0.494, highest_chip 0.56
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5, t_rel 5, accuracy 0.831, lowest_chip 0.818, highest_chip 0.838
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5, t_rel 7.5, accuracy 0.8197, lowest_chip 0.806, highest_chip 0.848
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5, t_rel 10, accuracy 0.814, lowest_chip 0.798, highest_chip 0.848
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 500, t_rel 500, accuracy 0.8097, lowest_chip 0.794, highest_chip 0.822
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 500, t_rel 750, accuracy 0.799, lowest_chip 0.786, highest_chip 0.82
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 500, t_rel 1000, accuracy 0.7847, lowest_chip 0.772, highest_chip 0.812
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5e+04, t_rel 5e+04, accuracy 0.706, lowest_chip 0.676, highest_chip 0.746
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5e+04, t_rel 7.5e+04, accuracy 0.676, lowest_chip 0.646, highest_chip 0.706
+[2026-12-30 13:28:52 JST] INFO network vit, renewal 5e+04, t_rel 1e+05, accuracy 0.647, lowest_chip 0.616, highest_chip 0.688
+[2026-12-30 13:28:52 JST] INFO id P1, claim resnet: largest rate of healthy windows over all ages, law_held, limits quarter, minus 0.01, estimate -0.003985, lo -0.005845, hi -0.0006755, p_at_most 0.022, p_holm 0.088
+[2026-12-30 13:28:52 JST] INFO id P2, claim vit: largest rate of healthy windows over all ages, law_held, limits quarter, minus 0.01, estimate -0.00657, lo -0.007743, hi -0.003676, p_at_most 0.002, p_holm 0.012
+[2026-12-30 13:28:52 JST] INFO id P3, claim resnet: healthy windows, law_held, limits full, just after a renewal minus just before the next, mean of the renewals from 5000 t0 on, estimate 0.001324, lo 0.0007662, hi 0.001996, p_at_most 0.002, p_holm 0.012
+[2026-12-30 13:28:52 JST] INFO id P4, claim vit: healthy windows, law_held, limits full, just after a renewal minus just before the next, mean of the renewals from 5000 t0 on, estimate 0.0002887, lo -0.0001399, hi 0.001034, p_at_most 0.162, p_holm 0.324
+[2026-12-30 13:28:52 JST] INFO id P5, claim resnet: nine faults at 1 % of the healthy windows, law_held, the same, estimate 0.001574, lo -0.002205, hi 0.004675, p_at_most 0.436, p_holm 0.436
+[2026-12-30 13:28:52 JST] INFO id P6, claim vit: nine faults at 1 % of the healthy windows, law_held, the same, estimate -0.002143, lo -0.004241, hi 0.0002574, p_at_most 0.076, p_holm 0.228
+[2026-12-30 13:28:52 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-30 13:28:52 JST] INFO E17.14 run 20261230_1102 finished (8799 s)

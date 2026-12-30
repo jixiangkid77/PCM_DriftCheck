@@ -30,4 +30,39 @@ Plan: `experiments/E17.14/E17_14_config.py`; code: `experiments/E17.14/E17_14_be
 - Smoke run (one chip and eight tiles per network, renewals at 1, 5 x 10^3 and 5 x 10^4 t0): the code runs, R0 and R2 hold; its rates say nothing about the network.
 
 ## Record
-- Pending.
+- Formal run `20261230_1102` (frozen at commit ce2fa8b), one segment, 8799 s: 15 chips and seven renewals, 105 parts, each at three ages. Outputs in `results/E17.14/20261230_1102/`, log `logs/E17.14/E17.14_20261230_1102.log`. The smoke run of the code and its check passed.
+- R0: the windows at t0 and at the end of the intervals of 50, 5 x 10^3 and 5 x 10^5 t0 equal the records of E17.2 and E18; on chip 16 217 of 2196 records differ from those of E17.6, the factor of the law by at most 1.3 x 10^-3 (other code path, see Checks). R2: every record of the repeated chip equal. R4 PASS.
+- R3 (`e1714_check.py`): PASS.
+
+| P (Holm over the six) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, largest rate of healthy windows over the 21 ages (`quarter`) minus 1 % | -0.40 points | -0.58 to -0.07 | 0.088 |
+| P2 transformer, as P1 | -0.66 points | -0.77 to -0.37 | 0.012 |
+| P3 ResNet-18, healthy windows (`full`), just after a renewal minus just before the next one | +0.13 points | +0.08 to +0.20 | 0.012 |
+| P4 transformer, as P3 | +0.03 points | -0.01 to +0.10 | 0.32 |
+| P5 ResNet-18, `nine` (`matched`), as P3 | +0.002 | -0.002 to +0.005 | 0.44 |
+| P6 transformer, as P5 | -0.002 | -0.004 to 0.000 | 0.23 |
+
+Just after the renewal / in the middle / just before the next one, `law_held`, limits `quarter`:
+
+| last renewal | healthy windows, ResNet-18 (%) | transformer (%) | `nine`, ResNet-18 | transformer |
+|---|---|---|---|---|
+| 1 t0 | 0.34 / 0.27 / 0.24 | 0.22 / 0.16 / 0.13 | 0.551 / 0.544 / 0.540 | 0.248 / 0.243 / 0.240 |
+| 5 t0 | 0.32 / 0.29 / 0.28 | 0.23 / 0.17 / 0.14 | 0.572 / 0.567 / 0.563 | 0.274 / 0.270 / 0.268 |
+| 50 t0 | 0.39 / 0.37 / 0.35 | 0.23 / 0.19 / 0.17 | 0.588 / 0.583 / 0.579 | 0.306 / 0.303 / 0.301 |
+| 500 t0 | 0.43 / 0.40 / 0.40 | 0.22 / 0.19 / 0.18 | 0.594 / 0.590 / 0.587 | 0.329 / 0.326 / 0.325 |
+| 5 x 10^3 t0 | 0.46 / 0.44 / 0.43 | 0.23 / 0.21 / 0.21 | 0.593 / 0.590 / 0.588 | 0.344 / 0.342 / 0.340 |
+| 5 x 10^4 t0 | 0.47 / 0.44 / 0.43 | 0.27 / 0.26 / 0.26 | 0.589 / 0.586 / 0.584 | 0.356 / 0.354 / 0.353 |
+| 5 x 10^5 t0 | 0.60 / 0.57 / 0.55 | 0.33 / 0.33 / 0.34 | 0.589 / 0.586 / 0.584 | 0.366 / 0.364 / 0.362 |
+
+| largest rate over the 21 ages (95 % interval), % | `law_held` | `law` | `median` |
+|---|---|---|---|
+| ResNet-18, `quarter` | 0.60 (0.42 to 0.93) | 0.60 (0.41 to 0.93) | 0.55 (0.39 to 0.82) |
+| ResNet-18, `full` | 1.77 (1.35 to 2.43) | 1.75 (1.32 to 2.42) | 1.62 (1.27 to 2.19) |
+| transformer, `quarter` | 0.34 (0.23 to 0.63) | 0.34 (0.22 to 0.63) | 0.32 (0.21 to 0.59) |
+| transformer, `full` | 1.37 (1.01 to 2.05) | 1.37 (1.01 to 2.04) | 1.27 (0.97 to 1.92) |
+
+- The end of the interval, where the earlier experiments read, is not the age with most false reports. With a width that is held from one renewal to the next the rate is highest just after the renewal, by up to 0.09 points with the limits `quarter`. The difference shrinks with age, and in the transformer from 5 x 10^4 t0 on its interval includes zero.
+- With the limits `quarter` the rate stays at or below 1 % at all 21 ages with each of the three widths. For the ResNet-18 the interval of the largest rate ends below 1 %, but the test does not hold after the correction for six claims.
+- At equal rate of healthy windows the detection just after a renewal and just before the next one differs by at most 0.003 in the ResNet-18. In the transformer it grows within the interval while the array is young (0.020 at t0, 0.005 at 5 x 10^3 t0) and no longer at 5 x 10^5 t0.
+- The width can be set once at the renewal: held or following the age, the largest rates agree to 0.02 points.

@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"resnet: largest rate of healthy windows over all ages, law_held, limits quarter, minus 0.01",-0.003984611741878629,-0.005844768860428457,-0.000675495942455503,0.022,0.088
+P2,"vit: largest rate of healthy windows over all ages, law_held, limits quarter, minus 0.01",-0.006570194128787879,-0.007743154198232323,-0.003676313920454547,0.002,0.012
+P3,"resnet: healthy windows, law_held, limits full, just after a renewal minus just before the next, mean of the renewals from 5000 t0 on",0.001324000702890723,0.0007662000536241125,0.0019959050978905235,0.002,0.012
+P4,"vit: healthy windows, law_held, limits full, just after a renewal minus just before the next, mean of the renewals from 5000 t0 on",0.0002886942340067338,-0.00013985887521043754,0.00103412050189394,0.162,0.324
+P5,"resnet: nine faults at 1 % of the healthy windows, law_held, the same",0.0015738344684649668,-0.0022050647367462934,0.004675023632233443,0.436,0.436
+P6,"vit: nine faults at 1 % of the healthy windows, law_held, the same",-0.0021430948922779303,-0.004240962009803898,0.00025741913277651927,0.076,0.22799999999999998
