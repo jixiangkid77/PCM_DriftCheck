@@ -181,7 +181,7 @@ class Matrix:
         """Per chip and case (site x nine): images lost in use, further images, lost and changed there (right with the fault and wrong without, or the reverse); the
         same of the faults of a row. Age: that of the losses of the
         first matrices; a classifier has both ages."""
-        self.cost, self.rows, nf, nu, nb = {}, {}, e["n_further"], e["n_first"], e["batch"]
+        self.cost, self.rows, nf, nu = {}, {}, e["n_further"], e["n_first"]
         for j, c in enumerate(self.chips):
             n = len(self.sites[j]) * len(COLUMN)
             if self.i in LAST:
@@ -254,7 +254,7 @@ def main():
     Wc = {n: draws(["chip"] * e["chips"], B, seed, 11, k, 1) for k, n in enumerate(NETS)}
     val = {k: {} for k in ("coverage", "healthy", "check", "cost", "rows")}
     case_rows, num = {}, [[256, 128, 64, 32, 16, 8].index(n) for n in NUMBERS]                      # numbers of test inferences in the records of E17.15
-    both, larger = {}, {}
+    both = {}
     for x in X:
         W, Wd = Wc[x.net].astype(float), draws(["chip"] * len(x.dev), B, seed, 11, NETS.index(x.net), 0) if x.i else None
         # limits and tolerance of the test inferences
@@ -337,7 +337,6 @@ def main():
                     val["cost"][x.net, x.name, t, name] = [np.repeat(loss[None], 3, axis=0), np.repeat(share[None], 3, axis=0), [sum(int(a.sum()) for a in on), len(fu), *[int((fu[:, 2] > h * nf).sum()) for h in HARM],
                                                                                                                          sum(chance(int(n), HARMFUL * nf) for n in fu[:, 3]), 100 * max(float(fu[:, 2].max()), 0.0) / nf if len(fu) else 0.0]]
     # the two matrices of a network together, each with the weights of its cases; the larger share of healthy windows of the two
-    best = {x.name: x.best for x in X}
     for n in NETS:
         two = [x for x in X if x.net == n]
         W = Wc[n].astype(float)
@@ -735,7 +734,7 @@ def vit_parts(log, run, e, X, seen):
     patches = lambda idx: np.concatenate([np.einsum("oi,ncij,pj->ncop", net.up, net.x[idx[i:i + 50]] / 127.5 - 1.0, net.up, optimize=True).astype(np.float32).reshape(-1, 3, 8, 16, 8, 16).transpose(0, 2, 4, 1, 3, 5).reshape(-1, 768) for i in range(0, len(idx), 50)])  # noqa: E731
     for i, name in ((2, "patch embedding"), (3, "classifier of the transformer")):
         x, n = X[i], MATRICES[i][1]
-        z, dev, nets = x.Z[0], net.devices(1, c, n), {}
+        z, dev = x.Z[0], net.devices(1, c, n)
         for b in sorted({v[0] for v in x.sites[0]})[:1 if i == 2 else None]:
             r0, c0, nr, nc = tiles_of(i)[b]
             cut, on = (slice(r0, r0 + nr), slice(c0, c0 + nc)), [j for j, v in enumerate(x.sites[0]) if v[0] == b]
