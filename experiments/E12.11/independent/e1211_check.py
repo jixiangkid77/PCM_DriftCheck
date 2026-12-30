@@ -498,7 +498,7 @@ def main():
                 ws[t] = s_.stands * (s_.images * s_.pos / (x[0, :, 0, 0])) * 1000 / (s_.images * s_.chips) * 1000 / s_.all
             for name, on in [(t, [t]) for t in ages if (net, t) in St or p == "band_quarter"] + [("mean of the ages", ages)]:
                 y, lo, hi, pv_ = gamma(np.concatenate([xs[t] for t in on]), np.concatenate([ws[t] for t in on]) / len(on), level, e["declared_bound"])
-                decl[net, p, name] = [len(on), s_.k.sum() * s_.chips, sum(xs[t].sum() for t in on), y, lo, hi, *(v * s_.all / 1000 for v in (y, lo, hi))]
+                decl[net, p, name] = [len(on), s_.k.sum() * s_.chips * len(on), sum(xs[t].sum() for t in on), y, lo, hi, *(v * s_.all / 1000 for v in (y, lo, hi))]
             y, lo, hi, pv_ = decl[net, p, "mean of the ages"][3:6] + [pv_]
             if p == "quarter":
                 k = "P1" if net == "resnet" else "P2"

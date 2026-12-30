@@ -34,4 +34,30 @@ Plan: `experiments/E12.11/E12_11_config.py`; code: `experiments/E12.11/E12_11_wh
 - Smoke run (one chip, 120 images, 10^6 t0, one tile per stage and every tenth tile of the transformer): R0 and R2 hold. ResNet-18: 35 reports of `quarter`, 4 fail the first verification; transformer: 12 reports, none fails; no group declared faulty. The largest error on the stored inferences stayed below its tolerance in every group.
 
 ## Record
-- Pending.
+- Formal run `20261230_2225` (frozen at commit ba2bffb), 2350 s. Outputs in `results/E12.11/20261230_2225/`, log `logs/E12.11/E12.11_20261230_2225.log`. The smoke run of the code and its check passed.
+- R0: none of 1952 counts of the ResNet-18 differs from E12.9 and none of 2688 of the transformer from E18.6. R2 PASS. R4 PASS. R3 (`e1211_check.py`): PASS. Its first report (`independent_check_first.txt`) differs in one column of the four rows for the mean of the ages in `declared.csv`: the table counts a group once for each age there, as it does with the groups declared, and the check counted it once. The check was corrected and run again; no table changed.
+
+| P (Holm over the four) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, groups declared faulty per 1000 groups and 1000 images, mean of the ages, minus 1 | -1.00 | -1.00 to -0.36 | 0.006 |
+| P2 transformer, the same | -0.97 | -1.00 to -0.73 | < 0.001 |
+| P3 ResNet-18, share of the reports whose first verification fails, 10^6 t0, minus 0.1 | -0.048 | -0.068 to -0.026 | 0.006 |
+| P4 transformer, the same | -0.083 | -0.089 to -0.075 | 0.006 |
+
+| per image, all tiles of the network | t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|---|
+| ResNet-18, `band_quarter`: reports; first verification fails | 9.0; 1.4 | 10.8; 2.2 | 17.3; 4.1 | 23.7; 5.4 |
+| ResNet-18, `quarter` | - | - | - | 14.1; 0.74 |
+| transformer, `band_quarter` | 3.7; 0.66 | 3.8; 0.60 | 5.0; 0.77 | 7.6; 1.1 |
+| transformer, `quarter` | 3.1; 0.13 | 3.2; 0.10 | 4.2; 0.11 | 6.4; 0.11 |
+
+| groups declared faulty in 1000 images of every chip | t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 | mean of the ages per 1000 groups |
+|---|---|---|---|---|---|
+| ResNet-18, `band_quarter`, of 3816 watched groups | 0 | 0 | 0 | 0 | 0 (0 to 0.64) |
+| transformer, both policies, of 5376 | 0 | 0 | 0 | 1 | 0.03 (0.00 to 0.27) |
+
+- **Healthy groups are reported on every image, and almost none is declared faulty.** At 10^6 t0 the two window sums report 14 groups per image in the ResNet-18, 0.05 per group and 1000 inferences, and 6.4 in the transformer, 0.03. The first verification fails for 5.2 % (3.2 to 7.4 %) and 1.7 % (1.1 to 2.5 %) of them. After the two further checks one group was declared faulty, in 36 768 group and age pairs of 1000 images each.
+- **That one group** is in the tile of `proj` in the first block of chip 3 at 10^6 t0, in one part of 250 images. In this read state it fails on the stored inferences. Of its 64 reports 16 fail the first verification and one of these fails 1000 inferences later as well. In the read states of the other three parts it passes on the stored inferences, and none of its reports fails a verification. Over all groups and read states of the transformer 62 of 86 016 fail on the stored inferences, 0.07 %.
+- **The third limit costs more verifications**: reports per image rise from 14.1 to 23.7 in the ResNet-18 and from 6.4 to 7.6 in the transformer at 10^6 t0, those with a first verification that fails from 0.74 to 5.4 and from 0.11 to 1.1. No further group is declared faulty.
+- **Few groups cause most of the reports.** In the ResNet-18 half of them come from 1.2 % of the groups with the window sums and from 0.2 % with the third limit; in the transformer from 2.6 to 5.5 %. The intervals for the reports per image are therefore wide: 10.8 to 18.7 and 5.0 to 8.0 at 10^6 t0 with `quarter`.
+- Limits: 10^6 t0 alone ends at 2.6 declared groups per 1000 in the ResNet-18, above the bound of 1; the claim holds for the mean of the four ages. The transformer classifies 0.51 of the images at 10^6 t0. The images of the chips 4 to 7 of the transformer repeat those of the chips 0 to 3.

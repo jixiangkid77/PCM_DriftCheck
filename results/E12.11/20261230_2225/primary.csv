@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"resnet: healthy groups declared faulty per 1000 groups and 1000 images, quarter, mean of the ages, minus 1",-1.0,-1.0,-0.3586302466559862,0.006355610959562441,0.006355610959562441
+P2,"vit: healthy groups declared faulty per 1000 groups and 1000 images, quarter, mean of the ages, minus 1",-0.9684501345464884,-0.9992012265645178,-0.7254978951773761,1.2994050045890445e-07,5.197620018356178e-07
+P3,"resnet: share of the reports whose first verification fails, quarter, t/t0 = 1e+06, minus 0.1",-0.04760399731465671,-0.06785620391902399,-0.026185957645805974,0.002,0.006
+P4,"vit: share of the reports whose first verification fails, quarter, t/t0 = 1e+06, minus 0.1",-0.08288690476190477,-0.08918051695191545,-0.07545616410708093,0.002,0.006

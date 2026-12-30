@@ -1,0 +1,37 @@
+A plan: numbers, policies, counts, source runs, plans of E18 and E12.4                                                        24 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               282 values, 0 differ PASS
+A records: one of every chip, age and part, one of every development tile, shapes                                            152 values, 0 differ PASS
+A tolerances.csv: every part once                                                                                              8 values, 0 differ PASS
+A tolerances.csv: limits, tolerances of the three checks, group checks per image                                              56 values, largest difference 0.0e+00, 0 differ PASS
+A 14 development tiles of the transformer rebuilt: largest error of a group on the stored inferences                        3584 values, largest difference 1.1e-15, 0 differ PASS
+  12 s
+B resnet: the run keeps the inputs of 1 tiles in the first part of chip 0 at t/t0 1e+06                                        1 values, 0 differ PASS
+B resnet, tile 60 from the kept inputs: counts of both policies; groups that fail on the stored inferences                   104 values, largest difference 0.0e+00, 0 differ PASS
+B vit: the run keeps the inputs of 2 tiles in the first part of chip 0 at t/t0 1e+06                                           2 values, 0 differ PASS
+B vit, tile 0 from the kept inputs: counts of both policies; groups that fail on the stored inferences                       104 values, largest difference 0.0e+00, 0 differ PASS
+B vit, tile 83 from the kept inputs: counts of both policies; groups that fail on the stored inferences                      104 values, largest difference 0.0e+00, 0 differ PASS
+  12 s
+C resnet, chip 0, part 0, tile 60: input codes through a network of its own                                               512000 values, 0 differ [9.4e-02 of them changed by rounding] PASS
+C resnet, chip 8, part 3, 21 tiles: counts of both policies through a network of its own                                    2016 values, largest difference 1.0e+00, 0 differ [2 changed by rounding of the inputs] PASS
+C resnet, chip 8, part 3: groups that fail on the stored inferences (no input of the images in them)                         168 values, 0 differ PASS
+  85 s
+C vit, chip 0, part 0, tile 0: input codes through a network of its own                                                  2080000 values, 0 differ [root mean square difference 0.012 codes, two orders of summation 0.0082, up to twice that allowed] PASS
+C vit, chip 0, part 0, tile 83: input codes through a network of its own                                                 2080000 values, 0 differ [root mean square difference 1.2 codes, two orders of summation 1.2, up to twice that allowed] PASS
+C vit, chip 0, part 0: right predictions, up to one image in a hundred may change                                            250 values, largest difference 1.0e+00, 0 differ PASS
+C vit, chip 0, part 0, 22 tiles: counts of both policies through a network of its own                                       2112 values, largest difference 1.0e+00, 0 differ [8 changed by rounding of the inputs] PASS
+C vit, chip 0, part 0: groups that fail on the stored inferences (no input of the images in them)                            176 values, 0 differ PASS
+  113 s
+D counted inferences; no more events of a later check than of an earlier one; every report of `quarter` is one of `band_quarter`    310752 values, 0 differ PASS
+D images.csv: every row once                                                                                                 195 values, 0 differ PASS
+D images.csv: groups, group inferences, events, groups concerned                                                             780 values, largest difference 0.0e+00, 0 differ PASS
+D images.csv: events per image, with intervals                                                                               585 values, largest difference 0.0e+00, 0 differ PASS
+D images.csv: events per group and 1000, with intervals                                                                      585 values, largest difference 3.6e-16, 0 differ PASS
+D shares.csv: every row once                                                                                                  25 values, 0 differ PASS
+D shares.csv: the three shares, with intervals                                                                                93 values, largest difference 1.1e-19, 0 differ PASS
+D declared.csv: every row once                                                                                                14 values, 0 differ PASS
+D declared.csv: ages, groups, groups declared, rates with intervals                                                          153 values, largest difference 0.0e+00, 0 differ PASS
+D primary.csv: the four claims, in order                                                                                       4 values, 0 differ PASS
+D primary.csv: estimates and intervals                                                                                        12 values, largest difference 1.8e-11, 0 differ PASS
+D primary.csv: p values, Holm                                                                                                  8 values, largest difference 7.6e-10, 0 differ PASS
+(114 s)
+OVERALL PASS
