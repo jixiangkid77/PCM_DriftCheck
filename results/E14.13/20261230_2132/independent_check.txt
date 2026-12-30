@@ -1,0 +1,33 @@
+A plan: seed, ages, images, correlation, replicates, numbers, rules, shares, spans, runs                                      14 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               805 values, 0 differ PASS
+A faults of E14.11: every one at every age, harmful at 1e4 t0, their number                                                 1636 values, 0 differ PASS
+A records: a law for every tile with healthy windows, an own tile for every tile of the ResNet-18 with a fault               176 values, 0 differ PASS
+B own tiles of the runs before on the chips 8 and 23: steps, groups, mean squares, law, probe, codes (check of E14.8)         56 values, 0 differ [window sums not counted: 0 of 76800 differ] PASS
+B own tiles: mean squares of 256 and 32 test inferences, t0 and renewal                                                      384 values, largest difference 1.9e-07, 0 differ [within 1e-05; 0 above it, up to one in a thousand allowed (a sum at an edge between two codes)] PASS
+B own tiles: factor of the law with the inputs of the 32 test inferences                                                      16 values, largest difference 1.2e-05, 0 differ [within 2e-04] PASS
+B every tile of both networks                                                                                                  2 values, 0 differ PASS
+B records: shapes, chips, finite values, factor 1 at t0                                                                      176 values, 0 differ PASS
+B arrays with the healthy windows: mean squares of 256 test inferences of E17.15 against E17.2, E17.6 and E18              48640 values, largest difference 0.0e+00, 0 differ [within 1e-09] PASS
+B arrays with the healthy windows: factor of the law against E17.2, E17.6 and E18                                           6592 values, largest difference 4.4e-16, 0 differ [within 1e-09] PASS
+B own tiles: mean squares of 256 test inferences at t0 and at the renewal against E14.8, E14.10 and E14.11                  6272 values, largest difference 0.0e+00, 0 differ [within 1e-09] PASS
+B own tiles: factor of the law against E14.8, E14.10 and E14.11                                                              552 values, largest difference 0.0e+00, 0 differ [within 1e-09] PASS
+B ResNet-18, arrays with the healthy windows: factor of the law, all stored inputs                                          1024 values, largest difference 2.3e-05, 0 differ [within 1e-04] PASS
+B ResNet-18, arrays with the healthy windows: factor of the law, inputs of the 32 test inferences                           1024 values, largest difference 4.9e-05, 0 differ [within 1e-04] PASS
+B transformer: factor of the law, all stored inputs                                                                          448 values, largest difference 4.1e-05, 0 differ [within 1e-04] PASS
+B transformer: factor of the law, inputs of the 32 test inferences                                                           448 values, largest difference 4.5e-05, 0 differ [within 1e-04] PASS
+D coverage.csv: every row once                                                                                               504 values, 0 differ PASS
+D coverage.csv with its intervals                                                                                           1512 values, largest difference 7.8e-09, 0 differ PASS
+D coverage.csv: numbers of faults, of those reported every time and in less than half                                       1512 values, 0 differ PASS
+D coverage.csv: share of the loss only where the loss was measured                                                           504 values, 0 differ PASS
+D coverage.csv: share of the loss                                                                                            432 values, largest difference 5.2e-09, 0 differ PASS
+D healthy.csv: every row once                                                                                               1440 values, 0 differ PASS
+D healthy.csv with its intervals                                                                                            4320 values, largest difference 2.4e-06, 0 differ [1 from a window at its limit] PASS
+D widths.csv: every row once                                                                                                  32 values, 0 differ PASS
+D widths.csv                                                                                                                 160 values, largest difference 1.1e-16, 0 differ PASS
+D faults with 256 test inferences: shares of E14.11                                                                          168 values, largest difference 0.0e+00, 0 differ PASS
+D healthy windows with 256 and 32 test inferences: shares of E17.15                                                          320 values, largest difference 1.7e-18, 0 differ PASS
+D primary.csv: every claim once, in order                                                                                      6 values, 0 differ PASS
+D primary.csv: estimates and intervals                                                                                        18 values, largest difference 2.3e-09, 0 differ PASS
+D primary.csv: p values, Holm                                                                                                 12 values, largest difference 0.0e+00, 0 differ PASS
+(156 s)
+OVERALL PASS

@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"ResNet-18: law, limits quarter, runs of 1000 inferences, 32 test inferences minus 256",-0.005434782608695565,-0.022227953074433683,0.0028121208524556156,0.234,0.452
+P2,"transformer: law, limits quarter, runs of 1000 inferences, 32 test inferences minus 256",-0.011666666666666603,-0.0237430363264768,0.0032922708557107942,0.226,0.452
+P3,"ResNet-18: windows of 100, law with limits quarter minus the fixed width at the same share of healthy windows",0.01596467367008969,-0.0015488947580954465,0.0468437668650113,0.092,0.368
+P4,"transformer: windows of 100, law with limits quarter minus the fixed width at the same share of healthy windows",-0.012166667096316752,-0.025096534389303635,0.005001768209160513,0.14,0.42000000000000004
+P5,"ResNet-18: windows of 100, limits quarter, law minus the fixed width",0.028124999659864702,0.013473323299398328,0.0422436502375166,0.002,0.012
+P6,"transformer: windows of 100, limits quarter, law minus the fixed width",0.15466666672378782,0.11844024722912569,0.1964566904679427,0.002,0.012

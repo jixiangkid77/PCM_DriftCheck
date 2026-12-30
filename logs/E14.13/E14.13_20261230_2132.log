@@ -1,0 +1,154 @@
+[2026-12-30 21:32:54 JST] INFO E14.13 run 20261230_2132 starting (smoke=False, 2 numbers of test inferences, 4 ages, both networks)
+[2026-12-30 21:33:59 JST] INFO ready: 184 harmful faults in 31 tiles of the resnet, healthy windows of 61 tiles, 225 harmful faults in 47 tiles of the vit, healthy windows of 84 tiles (65 s)
+[2026-12-30 21:34:03 JST] INFO job own_9 done (1 s); 10 of 176, 69 s since the start
+[2026-12-30 21:34:06 JST] INFO job own_20 done (0 s); 20 of 176, 72 s since the start
+[2026-12-30 21:34:11 JST] INFO job own_52 done (1 s); 30 of 176, 77 s since the start
+[2026-12-30 21:34:15 JST] INFO job law_resnet_9 done (1 s); 40 of 176, 80 s since the start
+[2026-12-30 21:34:18 JST] INFO job law_resnet_18 done (1 s); 50 of 176, 84 s since the start
+[2026-12-30 21:34:23 JST] INFO job law_resnet_28 done (1 s); 60 of 176, 88 s since the start
+[2026-12-30 21:34:26 JST] INFO job law_resnet_38 done (1 s); 70 of 176, 92 s since the start
+[2026-12-30 21:34:30 JST] INFO job law_resnet_47 done (1 s); 80 of 176, 96 s since the start
+[2026-12-30 21:34:35 JST] INFO job law_resnet_58 done (1 s); 90 of 176, 101 s since the start
+[2026-12-30 21:34:38 JST] INFO job law_vit_7 done (1 s); 100 of 176, 104 s since the start
+[2026-12-30 21:34:40 JST] INFO job law_vit_17 done (0 s); 110 of 176, 106 s since the start
+[2026-12-30 21:34:44 JST] INFO job law_vit_28 done (1 s); 120 of 176, 110 s since the start
+[2026-12-30 21:34:48 JST] INFO job law_vit_38 done (1 s); 130 of 176, 114 s since the start
+[2026-12-30 21:34:51 JST] INFO job law_vit_48 done (0 s); 140 of 176, 117 s since the start
+[2026-12-30 21:34:53 JST] INFO job law_vit_57 done (1 s); 150 of 176, 119 s since the start
+[2026-12-30 21:34:56 JST] INFO job law_vit_66 done (1 s); 160 of 176, 122 s since the start
+[2026-12-30 21:35:00 JST] INFO job law_vit_77 done (1 s); 170 of 176, 125 s since the start
+[2026-12-30 21:35:01 JST] INFO job law_vit_82 done (0 s); 176 of 176, 127 s since the start
+[2026-12-30 21:35:01 JST] INFO R2: one tile computed again, every record equal: True
+[2026-12-30 21:36:06 JST] INFO tables: resnet, 1 t0
+[2026-12-30 21:36:44 JST] INFO tables: resnet, 100 t0
+[2026-12-30 21:37:25 JST] INFO tables: resnet, 10000 t0
+[2026-12-30 21:38:09 JST] INFO tables: resnet, 1e+06 t0
+[2026-12-30 21:39:01 JST] INFO tables: vit, 1 t0
+[2026-12-30 21:39:47 JST] INFO tables: vit, 100 t0
+[2026-12-30 21:40:36 JST] INFO tables: vit, 10000 t0
+[2026-12-30 21:41:11 JST] INFO tables: vit, 1e+06 t0
+[2026-12-30 21:41:12 JST] INFO R0: largest relative difference from the earlier runs: mean squares of 256 test inferences on the own tiles 0.0e+00, factor of the law there 0.0e+00, on the arrays with the healthy windows 4.4e-16
+[2026-12-30 21:41:12 JST] INFO R0: reports of the single faults at 10^4 t0 against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 21:41:12 JST] INFO R0: runs of 1000 inferences with a report at every age (law, quarter) against cases.csv of E14.11, largest difference 0.0e+00
+[2026-12-30 21:41:12 JST] INFO R0: 168 of 168 shares of coverage.csv of E14.11, largest difference 5.0e-09
+[2026-12-30 21:41:12 JST] INFO R0: 320 shares of healthy windows with 256 and 32 test inferences against rates.csv of E17.15, largest difference 7.3e-10
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule constant, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 184, reported 0.8476, lo 0.7972, hi 0.9119, every_time 111, less_than_half 23, loss_reported 0.9018
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule constant, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 184, reported 0.8974, lo 0.8544, hi 0.9528, every_time 160, less_than_half 18, loss_reported 0.941
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule law, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 184, reported 0.9469, lo 0.9153, hi 0.9756, every_time 137, less_than_half 8, loss_reported 0.974
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule law, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 184, reported 0.9755, lo 0.9494, hi 0.9962, every_time 177, less_than_half 4, loss_reported 0.9902
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule law, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 184, reported 0.9338, lo 0.8976, hi 0.9703, every_time 134, less_than_half 11, loss_reported 0.9652
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule law, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 184, reported 0.9701, lo 0.937, hi 0.9944, every_time 174, less_than_half 4, loss_reported 0.9864
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule law_few, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 184, reported 0.933, lo 0.8968, hi 0.97, every_time 134, less_than_half 11, loss_reported 0.9643
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule law_few, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 184, reported 0.9694, lo 0.9371, hi 0.9939, every_time 174, less_than_half 5, loss_reported 0.9862
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule median, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 184, reported 0.9444, lo 0.9115, hi 0.9745, every_time 137, less_than_half 10, loss_reported 0.9706
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule median, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 184, reported 0.9742, lo 0.9433, hi 0.9952, every_time 175, less_than_half 5, loss_reported 0.9884
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule median, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 184, reported 0.9323, lo 0.8848, hi 0.9708, every_time 128, less_than_half 9, loss_reported 0.962
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule median, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 184, reported 0.966, lo 0.9338, hi 0.9912, every_time 175, less_than_half 7, loss_reported 0.9844
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule fixed, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 184, reported 0.9188, lo 0.8824, hi 0.9572, every_time 128, less_than_half 12, loss_reported 0.957
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule fixed, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 184, reported 0.962, lo 0.931, hi 0.9909, every_time 174, less_than_half 6, loss_reported 0.9826
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule fixed, test_inferences 256, limits equal, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 184, reported 0.931, lo 0.8867, hi 0.9686, every_time 131, less_than_half 10, loss_reported 0.964
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule fixed, test_inferences 256, limits equal, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 184, reported 0.9681, lo 0.9322, hi 0.9939, every_time 174, less_than_half 5, loss_reported 0.9848
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule fixed, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 184, reported 0.9019, lo 0.8571, hi 0.9475, every_time 124, less_than_half 15, loss_reported 0.9448
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule fixed, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 184, reported 0.949, lo 0.9133, hi 0.9856, every_time 172, less_than_half 9, loss_reported 0.9742
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule fixed, test_inferences 32, limits equal, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 184, reported 0.9144, lo 0.8569, hi 0.9619, every_time 128, less_than_half 13, loss_reported 0.9525
+[2026-12-30 21:41:12 JST] INFO coverage: network resnet, rule fixed, test_inferences 32, limits equal, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 184, reported 0.9531, lo 0.9104, hi 0.9892, every_time 172, less_than_half 8, loss_reported 0.9769
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule constant, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 225, reported 0.6713, lo 0.6203, hi 0.7302, every_time 60, less_than_half 63, loss_reported 0.7342
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule constant, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 225, reported 0.8478, lo 0.8086, hi 0.8924, every_time 180, less_than_half 32, loss_reported 0.8891
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule law, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 225, reported 0.8395, lo 0.7994, hi 0.8809, every_time 110, less_than_half 28, loss_reported 0.8812
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule law, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 225, reported 0.9417, lo 0.9104, hi 0.9732, every_time 201, less_than_half 12, loss_reported 0.9599
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule law, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 225, reported 0.8283, lo 0.7866, hi 0.8729, every_time 102, less_than_half 32, loss_reported 0.8739
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule law, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 225, reported 0.93, lo 0.901, hi 0.9661, every_time 199, less_than_half 16, loss_reported 0.9539
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule law_few, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 225, reported 0.8289, lo 0.7871, hi 0.873, every_time 103, less_than_half 34, loss_reported 0.8746
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule law_few, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 225, reported 0.9339, lo 0.8994, hi 0.966, every_time 201, less_than_half 13, loss_reported 0.9561
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule median, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 225, reported 0.8371, lo 0.7984, hi 0.878, every_time 104, less_than_half 33, loss_reported 0.8816
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule median, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 225, reported 0.9428, lo 0.9127, hi 0.9688, every_time 204, less_than_half 12, loss_reported 0.9649
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule median, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 225, reported 0.8287, lo 0.792, hi 0.8713, every_time 99, less_than_half 32, loss_reported 0.8777
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule median, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 225, reported 0.9289, lo 0.9047, hi 0.9636, every_time 200, less_than_half 16, loss_reported 0.9565
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule fixed, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 225, reported 0.6848, lo 0.6341, hi 0.7409, every_time 62, less_than_half 59, loss_reported 0.7506
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule fixed, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 225, reported 0.8611, lo 0.8269, hi 0.9013, every_time 183, less_than_half 30, loss_reported 0.9032
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule fixed, test_inferences 256, limits equal, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 225, reported 0.8517, lo 0.8056, hi 0.8959, every_time 114, less_than_half 26, loss_reported 0.8936
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule fixed, test_inferences 256, limits equal, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 225, reported 0.9511, lo 0.924, hi 0.9787, every_time 206, less_than_half 11, loss_reported 0.9699
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule fixed, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 225, reported 0.653, lo 0.6023, hi 0.7093, every_time 55, less_than_half 73, loss_reported 0.7218
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule fixed, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 225, reported 0.8533, lo 0.8127, hi 0.8943, every_time 181, less_than_half 30, loss_reported 0.8961
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule fixed, test_inferences 32, limits equal, t_rel 1e+04, inferences 100, harmful at 1e4 t0, cases 225, reported 0.8414, lo 0.7881, hi 0.8895, every_time 106, less_than_half 29, loss_reported 0.8874
+[2026-12-30 21:41:12 JST] INFO coverage: network vit, rule fixed, test_inferences 32, limits equal, t_rel 1e+04, inferences 1000, harmful at 1e4 t0, cases 225, reported 0.9406, lo 0.9097, hi 0.9703, every_time 204, less_than_half 14, loss_reported 0.965
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule constant, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.01203, lo 0.007056, hi 0.02353
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule constant, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.04315, lo 0.02882, hi 0.07155
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule law, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.004238, lo 0.002848, hi 0.007244
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule law, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.02788, lo 0.02015, hi 0.04316
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule law, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.004367, lo 0.003142, hi 0.007397
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule law, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.02754, lo 0.02104, hi 0.04235
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule law_few, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.004541, lo 0.003216, hi 0.007609
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule law_few, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.02818, lo 0.02113, hi 0.04334
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule median, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.003964, lo 0.002808, hi 0.006407
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule median, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.02586, lo 0.01941, hi 0.03906
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule median, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.004394, lo 0.003299, hi 0.006938
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule median, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.02628, lo 0.0205, hi 0.03913
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule fixed, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.001372, lo 0.0006208, hi 0.003644
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule fixed, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.009732, lo 0.004988, hi 0.01964
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule fixed, test_inferences 256, limits equal, t_rel 1e+04, inferences 100, part network, reported 0.004238, lo 0.002847, hi 0.00724
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule fixed, test_inferences 256, limits equal, t_rel 1e+04, inferences 1000, part network, reported 0.02836, lo 0.02001, hi 0.04337
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule fixed, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.001384, lo 0.0006613, hi 0.003407
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule fixed, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.009444, lo 0.005217, hi 0.01897
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule fixed, test_inferences 32, limits equal, t_rel 1e+04, inferences 100, part network, reported 0.004367, lo 0.00314, hi 0.007394
+[2026-12-30 21:41:12 JST] INFO healthy: network resnet, rule fixed, test_inferences 32, limits equal, t_rel 1e+04, inferences 1000, part network, reported 0.02727, lo 0.02046, hi 0.04192
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule constant, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.0002212, lo 7.028e-05, hi 0.0006483
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule constant, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.001554, lo 0.0005917, hi 0.004197
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule law, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.002014, lo 0.001222, hi 0.0038
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule law, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.01727, lo 0.01073, hi 0.0308
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule law, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.001756, lo 0.001075, hi 0.00358
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule law, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.01472, lo 0.009364, hi 0.02897
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule law_few, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.001775, lo 0.001105, hi 0.003661
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule law_few, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.01495, lo 0.009714, hi 0.02941
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule median, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.001688, lo 0.001024, hi 0.003333
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule median, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.01452, lo 0.009107, hi 0.02742
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule median, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, part network, reported 0.001576, lo 0.000955, hi 0.003299
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule median, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.01265, lo 0.00816, hi 0.02649
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule fixed, test_inferences 256, limits quarter, t_rel 1e+04, inferences 100, part network, reported 8.508e-05, lo 3.253e-05, hi 0.0001953
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule fixed, test_inferences 256, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.0007916, lo 0.000303, hi 0.001746
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule fixed, test_inferences 256, limits equal, t_rel 1e+04, inferences 100, part network, reported 0.002014, lo 0.00122, hi 0.0038
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule fixed, test_inferences 256, limits equal, t_rel 1e+04, inferences 1000, part network, reported 0.01612, lo 0.0104, hi 0.03007
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule fixed, test_inferences 32, limits quarter, t_rel 1e+04, inferences 100, part network, reported 5.993e-05, lo 2.292e-05, hi 0.0001806
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule fixed, test_inferences 32, limits quarter, t_rel 1e+04, inferences 1000, part network, reported 0.0005401, lo 0.0002218, hi 0.001679
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule fixed, test_inferences 32, limits equal, t_rel 1e+04, inferences 100, part network, reported 0.001756, lo 0.001072, hi 0.00358
+[2026-12-30 21:41:12 JST] INFO healthy: network vit, rule fixed, test_inferences 32, limits equal, t_rel 1e+04, inferences 1000, part network, reported 0.0138, lo 0.008833, hi 0.02757
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1, width law, arrays 976, over_t0 1, lowest 1, highest 1, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1, width law_few, arrays 976, over_t0 1, lowest 1, highest 1, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1, width median_256, arrays 976, over_t0 1, lowest 1, highest 1, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1, width median_32, arrays 976, over_t0 1, lowest 1, highest 1, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 100, width law, arrays 976, over_t0 0.8483, lowest 0.7635, highest 1.044, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 100, width law_few, arrays 976, over_t0 0.8483, lowest 0.7449, highest 1.055, difference_to_law 0.01487
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 100, width median_256, arrays 976, over_t0 0.8658, lowest 0.6607, highest 1.441, difference_to_law 0.07749
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 100, width median_32, arrays 976, over_t0 0.8686, lowest 0.6621, highest 1.863, difference_to_law 0.1011
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1e+04, width law, arrays 976, over_t0 0.8268, lowest 0.6789, highest 1.28, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1e+04, width law_few, arrays 976, over_t0 0.827, lowest 0.631, highest 1.366, difference_to_law 0.02924
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1e+04, width median_256, arrays 976, over_t0 0.8388, lowest 0.5826, highest 1.649, difference_to_law 0.08612
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1e+04, width median_32, arrays 976, over_t0 0.8425, lowest 0.5608, highest 2.235, difference_to_law 0.1209
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1e+06, width law, arrays 976, over_t0 0.84, lowest 0.6153, highest 1.673, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1e+06, width law_few, arrays 976, over_t0 0.8398, lowest 0.5625, highest 1.732, difference_to_law 0.04212
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1e+06, width median_256, arrays 976, over_t0 0.8543, lowest 0.546, highest 2.272, difference_to_law 0.09809
+[2026-12-30 21:41:12 JST] INFO widths: network resnet, t_rel 1e+06, width median_32, arrays 976, over_t0 0.8584, lowest 0.487, highest 2.708, difference_to_law 0.1318
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1, width law, arrays 672, over_t0 1, lowest 1, highest 1, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1, width law_few, arrays 672, over_t0 1, lowest 1, highest 1, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1, width median_256, arrays 672, over_t0 1, lowest 1, highest 1, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1, width median_32, arrays 672, over_t0 1, lowest 1, highest 1, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 100, width law, arrays 672, over_t0 0.7839, lowest 0.736, highest 0.8716, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 100, width law_few, arrays 672, over_t0 0.7835, lowest 0.7275, highest 0.8632, difference_to_law 0.01234
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 100, width median_256, arrays 672, over_t0 0.8053, lowest 0.6776, highest 0.982, difference_to_law 0.05327
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 100, width median_32, arrays 672, over_t0 0.8061, lowest 0.6757, highest 1.033, difference_to_law 0.07311
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1e+04, width law, arrays 672, over_t0 0.7015, lowest 0.6003, highest 0.8761, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1e+04, width law_few, arrays 672, over_t0 0.7006, lowest 0.581, highest 0.8937, difference_to_law 0.02087
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1e+04, width median_256, arrays 672, over_t0 0.711, lowest 0.5745, highest 1.141, difference_to_law 0.05972
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1e+04, width median_32, arrays 672, over_t0 0.7111, lowest 0.5102, highest 1.248, difference_to_law 0.08854
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1e+06, width law, arrays 672, over_t0 0.6663, lowest 0.5407, highest 0.9552, difference_to_law 0
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1e+06, width law_few, arrays 672, over_t0 0.6668, lowest 0.4954, highest 1.011, difference_to_law 0.02906
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1e+06, width median_256, arrays 672, over_t0 0.6684, lowest 0.4958, highest 1.231, difference_to_law 0.06692
+[2026-12-30 21:41:12 JST] INFO widths: network vit, t_rel 1e+06, width median_32, arrays 672, over_t0 0.671, lowest 0.4436, highest 1.275, difference_to_law 0.0995
+[2026-12-30 21:41:12 JST] INFO primary: id P1, claim ResNet-18: law, limits quarter, runs of 1000 inferences, 32 test inferences minus 256, estimate -0.005435, lo -0.02223, hi 0.002812, p_at_most 0.234, p_holm 0.452
+[2026-12-30 21:41:12 JST] INFO primary: id P2, claim transformer: law, limits quarter, runs of 1000 inferences, 32 test inferences minus 256, estimate -0.01167, lo -0.02374, hi 0.003292, p_at_most 0.226, p_holm 0.452
+[2026-12-30 21:41:12 JST] INFO primary: id P3, claim ResNet-18: windows of 100, law with limits quarter minus the fixed width at the same share of healthy windows, estimate 0.01596, lo -0.001549, hi 0.04684, p_at_most 0.092, p_holm 0.368
+[2026-12-30 21:41:12 JST] INFO primary: id P4, claim transformer: windows of 100, law with limits quarter minus the fixed width at the same share of healthy windows, estimate -0.01217, lo -0.0251, hi 0.005002, p_at_most 0.14, p_holm 0.42
+[2026-12-30 21:41:12 JST] INFO primary: id P5, claim ResNet-18: windows of 100, limits quarter, law minus the fixed width, estimate 0.02812, lo 0.01347, hi 0.04224, p_at_most 0.002, p_holm 0.012
+[2026-12-30 21:41:12 JST] INFO primary: id P6, claim transformer: windows of 100, limits quarter, law minus the fixed width, estimate 0.1547, lo 0.1184, hi 0.1965, p_at_most 0.002, p_holm 0.012
+[2026-12-30 21:41:16 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-30 21:41:16 JST] INFO E14.13 run 20261230_2132 finished (502 s)

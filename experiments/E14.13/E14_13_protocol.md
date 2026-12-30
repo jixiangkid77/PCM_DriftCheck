@@ -37,4 +37,35 @@ Plan: `experiments/E14.13/E14_13_config.py`; code: `experiments/E14.13/E14_13_fe
 - The faults were chosen by their loss at 10^4 t0; what holds for them need not hold for faults that are harmful only at another age.
 
 ## Record
-- Pending.
+- Formal run `20261230_2132` (frozen at commit d0a0784), one segment, 502 s. Outputs in `results/E14.13/20261230_2132/`, log `logs/E14.13/E14.13_20261230_2132.log`. The smoke run of the code and its check passed.
+- R0: mean squares and factors of the law equal the records (4.4e-16), the reports of the single faults equal E14.10 and E14.11, 168 shares of `coverage.csv` of E14.11 to 5e-9 and 320 shares of healthy windows of E17.15 to 7e-10. R2 PASS. R4 PASS. R3 (`e1413_check.py`): PASS.
+
+| P (faults harmful at 10^4 t0, at that age; Holm over the six) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, `law`, `quarter`, runs of 1000 inferences, 32 test inferences minus 256 | -0.005 | -0.022 to 0.003 | 0.45 |
+| P2 transformer, the same | -0.012 | -0.024 to 0.003 | 0.45 |
+| P3 ResNet-18, windows of 100, `law` minus `fixed` at equal shares | +0.016 | -0.002 to 0.047 | 0.37 |
+| P4 transformer, the same | -0.012 | -0.025 to 0.005 | 0.42 |
+| P5 ResNet-18, windows of 100, `quarter` for both, `law` minus `fixed` | +0.028 | 0.013 to 0.042 | 0.012 |
+| P6 transformer, the same | +0.155 | 0.118 to 0.197 | 0.012 |
+
+| 184 and 225 faults, runs of 1000 inferences with a report, t0; 10^2; 10^4; 10^6 t0 | ResNet-18 | transformer |
+|---|---|---|
+| `law`, 256 test inferences, `quarter` | 0.965; 0.980; 0.976; 0.969 | 0.871; 0.923; 0.942; 0.945 |
+| `law`, 32 | 0.961; 0.974; 0.970; 0.959 | 0.859; 0.912; 0.930; 0.935 |
+| `law_few` (inputs of the 32 only) | 0.961; 0.974; 0.969; 0.961 | 0.859; 0.913; 0.934; 0.935 |
+| `median`, 32 | 0.961; 0.967; 0.966; 0.957 | 0.859; 0.899; 0.929; 0.940 |
+| `fixed`, 32 | 0.961; 0.948; 0.949; 0.942 | 0.859; 0.844; 0.853; 0.852 |
+| `fixed`, 256, `equal` | 0.965; 0.980; 0.968; 0.947 | 0.872; 0.929; 0.951; 0.946 |
+| `constant`, 256 | 0.926; 0.910; 0.897; 0.904 | 0.869; 0.843; 0.848; 0.846 |
+| harmful at the age, `law_few`, 32 | 1.000; ; 0.969; 0.973 | 0.962; ; 0.934; 0.949 |
+
+| healthy windows reported (%), `quarter`, 10^4; 10^6 t0 | ResNet-18 | transformer |
+|---|---|---|
+| `law`, 256; `law`, 32; `law_few`, 32 | 0.42; 0.44; 0.45, at 10^6 t0 0.54; 0.52; 0.57 | 0.20; 0.18; 0.18, at 10^6 t0 0.36; 0.33; 0.34 |
+| `fixed`, 256 | 0.14; 0.25 | 0.01; 0.01 |
+
+- **32 test inferences are enough for the harmful faults as well.** Runs with a report fall by 0.005 and 0.012, which is not told from zero, windows by 0.013 and 0.012. The variance law may take its inputs from the same 32: the widths differ by 1 to 4 % (root mean square) from those with all 768 stored inputs, and the shares by at most 0.004.
+- **The moving width keeps the limits right; it does not separate faults better.** At equal shares of healthy windows a width that stays at the one of t0 reports the harmful faults as often (P3, P4). With the limits in use it reports fewer (P5, P6), since it is too large after t0: 0.14 and 0.01 % of the healthy windows at 10^4 t0 in place of 0.42 and 0.20 %. E12.10 has the same result for the time until a fault is found.
+- The lead over `constant` at 10^4 t0 is mostly that of the centre in the ResNet-18 (`fixed` 0.919 and `constant` 0.848 of the windows with 256 test inferences) and that of the width in the transformer (0.685 and 0.671).
+- Limits: the faults were chosen by their loss at 10^4 t0. A report is not verified here (E14.11). `equal` takes its factor from the healthy windows of the same age, which nobody has in use.
