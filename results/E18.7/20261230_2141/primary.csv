@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"largest over the ages of the healthy windows reported over the network, minus 0.01: hermes2 of E16.1, width median, limits quarter",-0.006071555397727272,-0.007553119081439394,-0.0031207645300662893,0.002,0.012
+P2,"largest over the ages of the healthy windows reported over the network, minus 0.01: shared of E16.1, width median, limits quarter",-0.00597759824810606,-0.007381998697916667,-0.002847179066051137,0.002,0.012
+P3,"largest over the ages of the healthy windows reported over the network, minus 0.01: warm_20_renewed of E16.1, width median, limits quarter",-0.006357125946969697,-0.0076547333688446965,-0.0036180160984848504,0.002,0.012
+P4,"largest over the ages of the healthy windows reported over the network, minus 0.01: cold_20_renewed of E16.1, width median, limits quarter",-0.005814098011363636,-0.007230169122869317,-0.002711607037168562,0.002,0.012
+P5,"largest over the ages of the healthy windows reported over the network, minus 0.01: noise_05 of E16.2, width median, limits quarter",-0.007688802083333333,-0.008640451142282197,-0.005617305871212122,0.002,0.012
+P6,"largest over the ages of the healthy windows reported over the network, minus 0.01: offset_05_zero of E16.1, width median, limits quarter",-0.006308297821969697,-0.007748746004971591,-0.003557794744318184,0.002,0.012

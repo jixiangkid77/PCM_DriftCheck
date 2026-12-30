@@ -1,0 +1,107 @@
+A plan: numbers, conditions, images, widths, shares, own devices, claims, faults, runs, plans of E18 and E16                  20 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               234 values, 0 differ PASS
+A records: the files of the tiles, development arrays, images, cases and limits, and no others; every tile                   296 values, 0 differ PASS
+A records: shapes, finite values, group with the fault                                                                       276 values, 0 differ PASS
+A `base`, every tile and chip: windows of the healthy groups, those of E18 within the rounding to 16 bits                6881280 values, largest difference 4.9e-04, 0 differ PASS
+A `base`, every tile and chip: windows of the group with every fault, those of E18 within the rounding to 16 bits       11182080 values, largest difference 4.9e-04, 0 differ PASS
+A `base`, every tile and chip: mean squares at the renewals and at t0, those of E18                                        53760 values, largest difference 0.0e+00, 0 differ PASS
+A every tile and chip: mean squares of t0 at t0 without a second renewal, and those of `base` where only the temperature changes    182784 values, largest difference 0.0e+00, 0 differ PASS
+  (9 s, processor 10 s)
+B development arrays of hermes2, every tile, chips in turn: windows at t0, both centres                                   215040 values, largest difference 6.0e-08, 0 differ PASS
+B development arrays of pcmlike, every tile, chips in turn: windows at t0, both centres                                   215040 values, largest difference 6.0e-08, 0 differ PASS
+  (18 s, processor 19 s)
+B base of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                    2560 values, largest difference 2.6e-15, 0 differ PASS
+B base of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                               327680 values, largest difference 4.9e-04, 0 differ PASS
+B base of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                                       532480 values, largest difference 4.9e-04, 0 differ PASS
+B hermes2 of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                 2560 values, largest difference 2.4e-15, 0 differ PASS
+B hermes2 of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                            327680 values, largest difference 4.9e-04, 0 differ PASS
+B hermes2 of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                                    532480 values, largest difference 4.9e-04, 0 differ PASS
+B pcmlike of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                 2560 values, largest difference 2.6e-15, 0 differ PASS
+B pcmlike of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                            327680 values, largest difference 4.9e-04, 0 differ PASS
+B pcmlike of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                                    532480 values, largest difference 4.9e-04, 0 differ PASS
+B shared of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                  2560 values, largest difference 2.3e-15, 0 differ PASS
+B shared of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                             327680 values, largest difference 4.9e-04, 0 differ PASS
+B shared of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                                     532480 values, largest difference 4.9e-04, 0 differ PASS
+B gain of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                    2560 values, largest difference 2.2e-15, 0 differ PASS
+B gain of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                               327680 values, largest difference 4.9e-04, 0 differ PASS
+B gain of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                                       532480 values, largest difference 4.9e-04, 0 differ PASS
+B offset_05 of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                               2560 values, largest difference 2.3e-15, 0 differ PASS
+B offset_05 of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                          327680 values, largest difference 4.9e-04, 0 differ PASS
+B offset_05 of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                                  532480 values, largest difference 4.9e-04, 0 differ PASS
+B offset_05_zero of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                          2560 values, largest difference 2.2e-15, 0 differ PASS
+B offset_05_zero of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                     327680 values, largest difference 4.9e-04, 0 differ PASS
+B offset_05_zero of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                             532480 values, largest difference 4.9e-04, 0 differ PASS
+B warm_10_rescaled of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                        2560 values, largest difference 2.6e-15, 0 differ PASS
+B warm_10_rescaled of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                   327680 values, largest difference 4.9e-04, 0 differ PASS
+B warm_10_rescaled of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                           532480 values, largest difference 4.9e-04, 0 differ PASS
+B warm_20_renewed of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                         2560 values, largest difference 2.4e-15, 0 differ PASS
+B warm_20_renewed of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                    327680 values, largest difference 4.9e-04, 0 differ PASS
+B warm_20_renewed of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                            532480 values, largest difference 4.9e-04, 0 differ PASS
+B cold_20_renewed of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                         2560 values, largest difference 2.4e-15, 0 differ PASS
+B cold_20_renewed of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                    327680 values, largest difference 4.9e-04, 0 differ PASS
+B cold_20_renewed of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                            532480 values, largest difference 4.9e-04, 0 differ PASS
+B together of E16.1, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                2560 values, largest difference 2.5e-15, 0 differ PASS
+B together of E16.1, 32 of 672 arrays, every age: windows of the healthy groups                                           327680 values, largest difference 4.9e-04, 0 differ PASS
+B together of E16.1, 32 of 672 arrays, every age: windows of the group with every fault                                   532480 values, largest difference 4.9e-04, 0 differ PASS
+B noise_05 of E16.2, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                2560 values, largest difference 2.3e-15, 0 differ PASS
+B noise_05 of E16.2, 32 of 672 arrays, every age: windows of the healthy groups                                           327680 values, largest difference 4.9e-04, 0 differ PASS
+B noise_05 of E16.2, 32 of 672 arrays, every age: windows of the group with every fault                                   532480 values, largest difference 4.9e-04, 0 differ PASS
+B noise_1 of E16.2, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                 2560 values, largest difference 2.3e-15, 0 differ PASS
+B noise_1 of E16.2, 32 of 672 arrays, every age: windows of the healthy groups                                            327680 values, largest difference 4.9e-04, 0 differ PASS
+B noise_1 of E16.2, 32 of 672 arrays, every age: windows of the group with every fault                                    532480 values, largest difference 4.9e-04, 0 differ PASS
+B line_5 of E16.2, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                  2560 values, largest difference 2.3e-15, 0 differ PASS
+B line_5 of E16.2, 32 of 672 arrays, every age: windows of the healthy groups                                             327680 values, largest difference 4.9e-04, 0 differ PASS
+B line_5 of E16.2, 32 of 672 arrays, every age: windows of the group with every fault                                     532480 values, largest difference 4.9e-04, 0 differ PASS
+B line_10 of E16.2, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                 2560 values, largest difference 2.5e-15, 0 differ PASS
+B line_10 of E16.2, 32 of 672 arrays, every age: windows of the healthy groups                                            327680 values, largest difference 4.9e-04, 0 differ PASS
+B line_10 of E16.2, 32 of 672 arrays, every age: windows of the group with every fault                                    532480 values, largest difference 4.9e-04, 0 differ PASS
+B together of E16.2, 32 of 672 arrays, every age: mean squares at the last renewal and at t0                                2560 values, largest difference 2.4e-15, 0 differ PASS
+B together of E16.2, 32 of 672 arrays, every age: windows of the healthy groups                                           327680 values, largest difference 4.9e-04, 0 differ PASS
+B together of E16.2, 32 of 672 arrays, every age: windows of the group with every fault                                   532480 values, largest difference 4.9e-04, 0 differ PASS
+  (150 s, processor 146 s)
+B width of the law of hermes2 and pcmlike, 21 tiles, every chip and age                                                     1344 values, largest difference 5.3e-05, 0 differ PASS
+  (192 s, processor 188 s)
+C chip 4, 10000 t0, unchanged images: 15 of 500 classes differ from E18, the input codes of a tile by at most 1.66 of 127 steps in the mean
+C chip 4, 10000 t0, dim: classes of the images in use                                                                        500 values, 0 differ [12 differ, unchanged images 15; the record differs from that of the unchanged images in 94; right 0.654, record 0.650] PASS
+C chip 4, 10000 t0, bright: classes of the images in use                                                                     500 values, 0 differ [8 differ, unchanged images 15; the record differs from that of the unchanged images in 71; right 0.696, record 0.700] PASS
+C chip 4, 10000 t0, noisy: classes of the images in use                                                                      500 values, 0 differ [18 differ, unchanged images 15; the record differs from that of the unchanged images in 448; right 0.068, record 0.072] PASS
+C chip 4, 10000 t0, dim: windows of the healthy groups from the inputs computed here, blocks 0 to 3                           10 values, 0 differ [median relative difference 5e-03, of the unchanged images to E18 4e-03, of the record to `base` 2e-01] PASS
+C chip 4, 10000 t0, bright: windows of the healthy groups from the inputs computed here, blocks 0 to 3                        10 values, 0 differ [median relative difference 5e-03, of the unchanged images to E18 3e-03, of the record to `base` 1e-01] PASS
+C chip 4, 10000 t0, noisy: windows of the healthy groups from the inputs computed here, blocks 0 to 3                         10 values, 0 differ [median relative difference 4e-03, of the unchanged images to E18 2e-03, of the record to `base` 4e-01] PASS
+C chip 4, 10000 t0, dim: windows of the group with every fault from the inputs computed here, blocks 0 to 3                   10 values, 0 differ [median relative difference 3e-03, of the unchanged images to E18 2e-03, of the record to `base` 2e-01] PASS
+C chip 4, 10000 t0, bright: windows of the group with every fault from the inputs computed here, blocks 0 to 3                10 values, 0 differ [median relative difference 3e-03, of the unchanged images to E18 2e-03, of the record to `base` 1e-01] PASS
+C chip 4, 10000 t0, noisy: windows of the group with every fault from the inputs computed here, blocks 0 to 3                 10 values, 0 differ [median relative difference 3e-03, of the unchanged images to E18 2e-03, of the record to `base` 3e-01] PASS
+C chip 4, 10000 t0, dim: windows of the healthy groups from the inputs computed here, blocks 4 to 7                            9 values, 0 differ [median relative difference 2e-02, of the unchanged images to E18 2e-02, of the record to `base` 1e-01] PASS
+C chip 4, 10000 t0, bright: windows of the healthy groups from the inputs computed here, blocks 4 to 7                         9 values, 0 differ [median relative difference 2e-02, of the unchanged images to E18 2e-02, of the record to `base` 1e-01] PASS
+C chip 4, 10000 t0, noisy: windows of the healthy groups from the inputs computed here, blocks 4 to 7                          9 values, 0 differ [median relative difference 1e-02, of the unchanged images to E18 1e-02, of the record to `base` 5e-01] PASS
+C chip 4, 10000 t0, dim: windows of the group with every fault from the inputs computed here, blocks 4 to 7                    9 values, 0 differ [median relative difference 2e-02, of the unchanged images to E18 2e-02, of the record to `base` 1e-01] PASS
+C chip 4, 10000 t0, bright: windows of the group with every fault from the inputs computed here, blocks 4 to 7                 9 values, 0 differ [median relative difference 2e-02, of the unchanged images to E18 2e-02, of the record to `base` 1e-01] PASS
+C chip 4, 10000 t0, noisy: windows of the group with every fault from the inputs computed here, blocks 4 to 7                  9 values, 0 differ [median relative difference 2e-02, of the unchanged images to E18 2e-02, of the record to `base` 4e-01] PASS
+C chip 4, 10000 t0, dim: windows of the healthy groups from the inputs computed here, blocks 8 to 11                           9 values, 0 differ [median relative difference 2e-02, of the unchanged images to E18 2e-02, of the record to `base` 2e-01] PASS
+C chip 4, 10000 t0, bright: windows of the healthy groups from the inputs computed here, blocks 8 to 11                        9 values, 0 differ [median relative difference 2e-02, of the unchanged images to E18 2e-02, of the record to `base` 1e-01] PASS
+C chip 4, 10000 t0, noisy: windows of the healthy groups from the inputs computed here, blocks 8 to 11                         9 values, 0 differ [median relative difference 2e-02, of the unchanged images to E18 2e-02, of the record to `base` 5e-01] PASS
+C chip 4, 10000 t0, dim: windows of the group with every fault from the inputs computed here, blocks 8 to 11                   9 values, 0 differ [median relative difference 2e-02, of the unchanged images to E18 2e-02, of the record to `base` 1e-01] PASS
+C chip 4, 10000 t0, bright: windows of the group with every fault from the inputs computed here, blocks 8 to 11                9 values, 0 differ [median relative difference 2e-02, of the unchanged images to E18 2e-02, of the record to `base` 1e-01] PASS
+C chip 4, 10000 t0, noisy: windows of the group with every fault from the inputs computed here, blocks 8 to 11                 9 values, 0 differ [median relative difference 3e-02, of the unchanged images to E18 2e-02, of the record to `base` 5e-01] PASS
+  (282 s, processor 275 s)
+D limits.csv: every row once                                                                                                  96 values, 0 differ PASS
+D limits.csv with its intervals                                                                                              288 values, largest difference 0.0e+00, 0 differ PASS
+D limits of every replicate that the run keeps                                                                           2018016 values, largest difference 0.0e+00, 0 differ PASS
+D limits of the devices of E18: those of E18                                                                                  32 values, largest difference 0.0e+00, 0 differ PASS
+D rates.csv: every row once                                                                                                 2640 values, 0 differ PASS
+D rates.csv with its intervals                                                                                              7920 values, largest difference 1.4e-17, 0 differ PASS
+D detection.csv: every row once                                                                                            10296 values, 0 differ PASS
+D detection.csv with its intervals                                                                                         30888 values, largest difference 0.0e+00, 0 differ PASS
+D nine.csv: every row once                                                                                                   792 values, 0 differ PASS
+D nine.csv with its intervals                                                                                               2376 values, largest difference 0.0e+00, 0 differ PASS
+D kept.csv: every row once                                                                                                   660 values, 0 differ PASS
+D kept.csv with its intervals, age of the largest rate                                                                      2640 values, largest difference 1.4e-17, 0 differ PASS
+D kept.csv: what holds over every age and at each of them                                                                   3300 values, 0 differ PASS
+D replicates that the run keeps: largest rate over the network, nine faults                                               924924 values, largest difference 2.8e-17, 0 differ PASS
+D accuracy.csv: every row once                                                                                                16 values, 0 differ PASS
+D accuracy.csv                                                                                                                48 values, largest difference 0.0e+00, 0 differ PASS
+D primary.csv: every claim once, in order, with its condition, width and limits                                                6 values, 0 differ PASS
+D primary.csv: estimates and intervals                                                                                        18 values, largest difference 8.7e-19, 0 differ PASS
+D primary.csv: p values, Holm                                                                                                 12 values, largest difference 0.0e+00, 0 differ PASS
+(349 s)
+OVERALL PASS

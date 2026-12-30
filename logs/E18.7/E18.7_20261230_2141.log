@@ -1,0 +1,175 @@
+[2026-12-30 21:41:22 JST] INFO E18.7 run 20261230_2141 starting (smoke=False, 19 conditions, 4 ages, 8 chips)
+[2026-12-30 21:42:03 JST] INFO network and laws ready: 84 tiles (42 s)
+[2026-12-30 21:42:07 JST] INFO job hermes2_9 done (0 s); 10 of 168, 45 s since the start
+[2026-12-30 21:42:10 JST] INFO job hermes2_19 done (1 s); 20 of 168, 49 s since the start
+[2026-12-30 21:42:14 JST] INFO job hermes2_29 done (1 s); 30 of 168, 52 s since the start
+[2026-12-30 21:42:17 JST] INFO job hermes2_39 done (1 s); 40 of 168, 55 s since the start
+[2026-12-30 21:42:20 JST] INFO job hermes2_49 done (1 s); 50 of 168, 58 s since the start
+[2026-12-30 21:42:23 JST] INFO job hermes2_59 done (1 s); 60 of 168, 61 s since the start
+[2026-12-30 21:42:26 JST] INFO job hermes2_69 done (1 s); 70 of 168, 64 s since the start
+[2026-12-30 21:42:29 JST] INFO job hermes2_79 done (0 s); 80 of 168, 67 s since the start
+[2026-12-30 21:42:32 JST] INFO job pcmlike_5 done (1 s); 90 of 168, 70 s since the start
+[2026-12-30 21:42:35 JST] INFO job pcmlike_15 done (0 s); 100 of 168, 74 s since the start
+[2026-12-30 21:42:38 JST] INFO job pcmlike_25 done (1 s); 110 of 168, 77 s since the start
+[2026-12-30 21:42:42 JST] INFO job pcmlike_35 done (1 s); 120 of 168, 81 s since the start
+[2026-12-30 21:42:46 JST] INFO job pcmlike_45 done (1 s); 130 of 168, 84 s since the start
+[2026-12-30 21:42:49 JST] INFO job pcmlike_55 done (1 s); 140 of 168, 88 s since the start
+[2026-12-30 21:42:54 JST] INFO job pcmlike_65 done (1 s); 150 of 168, 93 s since the start
+[2026-12-30 21:42:58 JST] INFO job pcmlike_75 done (1 s); 160 of 168, 96 s since the start
+[2026-12-30 21:43:01 JST] INFO job pcmlike_82 done (1 s); 168 of 168, 99 s since the start
+[2026-12-30 21:43:01 JST] INFO R0: development arrays of the first tile with the devices of the limits against E18, largest difference 0.0e+00
+[2026-12-30 21:46:02 JST] INFO job tile_9 done (28 s); 10 of 108, 281 s since the start
+[2026-12-30 21:48:36 JST] INFO job tile_19 done (33 s); 20 of 108, 434 s since the start
+[2026-12-30 21:51:12 JST] INFO job tile_29 done (29 s); 30 of 108, 591 s since the start
+[2026-12-30 21:53:50 JST] INFO job tile_39 done (33 s); 40 of 108, 748 s since the start
+[2026-12-30 21:56:30 JST] INFO job tile_49 done (31 s); 50 of 108, 909 s since the start
+[2026-12-30 21:59:43 JST] INFO job tile_59 done (38 s); 60 of 108, 1101 s since the start
+[2026-12-30 22:02:46 JST] INFO job tile_69 done (29 s); 70 of 108, 1284 s since the start
+[2026-12-30 22:05:28 JST] INFO job tile_79 done (34 s); 80 of 108, 1447 s since the start
+[2026-12-30 22:09:53 JST] INFO job dim_5 done (59 s); 90 of 108, 1711 s since the start
+[2026-12-30 22:14:55 JST] INFO job bright_7 done (64 s); 100 of 108, 2013 s since the start
+[2026-12-30 22:19:21 JST] INFO job noisy_7 done (72 s); 108 of 108, 2279 s since the start
+[2026-12-30 22:19:25 JST] INFO R0: condition base against E18, largest relative difference: windows 4.9e-04, with a fault 4.9e-04 (rounding to 16 bits 4.9e-04), mean squares 0.0e+00
+[2026-12-30 22:19:58 JST] INFO R2: first tile computed again, every record equal: True
+[2026-12-30 22:23:12 JST] INFO job case_9 done (35 s); 10 of 19, 2510 s since the start
+[2026-12-30 22:25:34 JST] INFO job case_18 done (27 s); 19 of 19, 2652 s since the start
+[2026-12-30 22:25:34 JST] INFO E16.1 base, law, quarter: largest rate 0.0036 (0.0023 to 0.0063) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 base, median, quarter: largest rate 0.0034 (0.0021 to 0.0061) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 base, constant, quarter: largest rate 0.0016 (0.0011 to 0.0028) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 hermes2, law, quarter: largest rate 0.0108 (0.0076 to 0.0170) at 1e+06 t0, 1 % open
+[2026-12-30 22:25:34 JST] INFO E16.1 hermes2, median, quarter: largest rate 0.0039 (0.0024 to 0.0069) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 hermes2, constant, quarter: largest rate 0.0020 (0.0012 to 0.0040) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 hermes2, law_own, quarter_own: largest rate 0.0037 (0.0023 to 0.0064) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 hermes2, median, quarter_own: largest rate 0.0038 (0.0024 to 0.0066) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 hermes2, constant, quarter_own: largest rate 0.0018 (0.0011 to 0.0041) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 pcmlike, law, quarter: largest rate 0.0228 (0.0165 to 0.0334) at 1e+06 t0, 1 % exceeded
+[2026-12-30 22:25:34 JST] INFO E16.1 pcmlike, median, quarter: largest rate 0.0047 (0.0031 to 0.0082) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 pcmlike, constant, quarter: largest rate 0.0023 (0.0016 to 0.0040) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 pcmlike, law_own, quarter_own: largest rate 0.0020 (0.0014 to 0.0039) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 pcmlike, median, quarter_own: largest rate 0.0018 (0.0013 to 0.0037) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 pcmlike, constant, quarter_own: largest rate 0.0013 (0.0009 to 0.0029) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 shared, law, quarter: largest rate 0.0049 (0.0032 to 0.0082) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 shared, median, quarter: largest rate 0.0040 (0.0026 to 0.0072) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 shared, constant, quarter: largest rate 0.0015 (0.0011 to 0.0030) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 gain, law, quarter: largest rate 0.0036 (0.0023 to 0.0063) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 gain, median, quarter: largest rate 0.0034 (0.0021 to 0.0061) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 gain, constant, quarter: largest rate 0.0016 (0.0011 to 0.0028) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 offset_05, law, quarter: largest rate 0.0128 (0.0087 to 0.0213) at 1e+06 t0, 1 % open
+[2026-12-30 22:25:34 JST] INFO E16.1 offset_05, median, quarter: largest rate 0.0111 (0.0075 to 0.0190) at 1e+06 t0, 1 % open
+[2026-12-30 22:25:34 JST] INFO E16.1 offset_05, constant, quarter: largest rate 0.0023 (0.0015 to 0.0045) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 offset_05_zero, law, quarter: largest rate 0.0037 (0.0024 to 0.0067) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 offset_05_zero, median, quarter: largest rate 0.0037 (0.0023 to 0.0064) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 offset_05_zero, constant, quarter: largest rate 0.0016 (0.0011 to 0.0029) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 warm_10_rescaled, law, quarter: largest rate 0.0045 (0.0030 to 0.0077) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 warm_10_rescaled, median, quarter: largest rate 0.0043 (0.0029 to 0.0075) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 warm_10_rescaled, constant, quarter: largest rate 0.0043 (0.0030 to 0.0069) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 warm_20_renewed, law, quarter: largest rate 0.0094 (0.0064 to 0.0153) at 1 t0, 1 % open
+[2026-12-30 22:25:34 JST] INFO E16.1 warm_20_renewed, median, quarter: largest rate 0.0036 (0.0023 to 0.0064) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 warm_20_renewed, constant, quarter: largest rate 0.0131 (0.0094 to 0.0200) at 1 t0, 1 % open
+[2026-12-30 22:25:34 JST] INFO E16.1 cold_20_renewed, law, quarter: largest rate 0.0083 (0.0054 to 0.0135) at 1e+06 t0, 1 % open
+[2026-12-30 22:25:34 JST] INFO E16.1 cold_20_renewed, median, quarter: largest rate 0.0042 (0.0028 to 0.0073) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 cold_20_renewed, constant, quarter: largest rate 0.0016 (0.0009 to 0.0034) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 together, law, quarter: largest rate 0.0141 (0.0104 to 0.0208) at 1 t0, 1 % exceeded
+[2026-12-30 22:25:34 JST] INFO E16.1 together, median, quarter: largest rate 0.0038 (0.0026 to 0.0063) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 together, constant, quarter: largest rate 0.0185 (0.0140 to 0.0254) at 1 t0, 1 % exceeded
+[2026-12-30 22:25:34 JST] INFO E16.1 together, law_own, quarter_own: largest rate 0.0140 (0.0102 to 0.0200) at 1 t0, 1 % exceeded
+[2026-12-30 22:25:34 JST] INFO E16.1 together, median, quarter_own: largest rate 0.0037 (0.0025 to 0.0061) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.1 together, constant, quarter_own: largest rate 0.0172 (0.0131 to 0.0250) at 1 t0, 1 % exceeded
+[2026-12-30 22:25:34 JST] INFO E16.2 noise_05, law, quarter: largest rate 0.0033 (0.0021 to 0.0060) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 noise_05, median, quarter: largest rate 0.0023 (0.0014 to 0.0044) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 noise_05, constant, quarter: largest rate 0.0013 (0.0009 to 0.0023) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 noise_1, law, quarter: largest rate 0.0033 (0.0020 to 0.0059) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 noise_1, median, quarter: largest rate 0.0013 (0.0007 to 0.0025) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 noise_1, constant, quarter: largest rate 0.0008 (0.0005 to 0.0015) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 line_5, law, quarter: largest rate 0.0036 (0.0023 to 0.0064) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 line_5, median, quarter: largest rate 0.0035 (0.0021 to 0.0062) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 line_5, constant, quarter: largest rate 0.0016 (0.0011 to 0.0028) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 line_10, law, quarter: largest rate 0.0036 (0.0022 to 0.0063) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 line_10, median, quarter: largest rate 0.0035 (0.0022 to 0.0063) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 line_10, constant, quarter: largest rate 0.0016 (0.0011 to 0.0029) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 together, law, quarter: largest rate 0.0027 (0.0016 to 0.0050) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 together, median, quarter: largest rate 0.0018 (0.0010 to 0.0037) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO E16.2 together, constant, quarter: largest rate 0.0010 (0.0006 to 0.0018) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO images dim, law, quarter: largest rate 0.0050 (0.0032 to 0.0085) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO images dim, median, quarter: largest rate 0.0047 (0.0030 to 0.0081) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO images dim, constant, quarter: largest rate 0.0016 (0.0011 to 0.0029) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO images bright, law, quarter: largest rate 0.0040 (0.0024 to 0.0073) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO images bright, median, quarter: largest rate 0.0039 (0.0023 to 0.0071) at 1e+06 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO images bright, constant, quarter: largest rate 0.0018 (0.0012 to 0.0032) at 1 t0, 1 % kept
+[2026-12-30 22:25:34 JST] INFO images noisy, law, quarter: largest rate 0.0382 (0.0291 to 0.0538) at 1e+06 t0, 1 % exceeded
+[2026-12-30 22:25:34 JST] INFO images noisy, median, quarter: largest rate 0.0367 (0.0279 to 0.0521) at 1e+06 t0, 1 % exceeded
+[2026-12-30 22:25:34 JST] INFO images noisy, constant, quarter: largest rate 0.0134 (0.0101 to 0.0208) at 1 t0, 1 % exceeded
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 base, law, matched, t/t0 10000: 0.4449 (0.4297 to 0.4624)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 base, median, matched, t/t0 10000: 0.4447 (0.4304 to 0.4627)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 base, constant, matched, t/t0 10000: 0.4027 (0.3860 to 0.4228)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 hermes2, law, matched, t/t0 10000: 0.5122 (0.4977 to 0.5288)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 hermes2, median, matched, t/t0 10000: 0.5120 (0.4973 to 0.5295)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 hermes2, constant, matched, t/t0 10000: 0.4594 (0.4433 to 0.4825)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 hermes2, law_own, matched_own, t/t0 10000: 0.5124 (0.4987 to 0.5297)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 hermes2, median, matched_own, t/t0 10000: 0.5126 (0.4984 to 0.5301)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 hermes2, constant, matched_own, t/t0 10000: 0.4592 (0.4425 to 0.4816)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 pcmlike, law, matched, t/t0 10000: 0.4914 (0.4740 to 0.5131)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 pcmlike, median, matched, t/t0 10000: 0.4920 (0.4747 to 0.5136)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 pcmlike, constant, matched, t/t0 10000: 0.4896 (0.4742 to 0.5075)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 pcmlike, law_own, matched_own, t/t0 10000: 0.4984 (0.4819 to 0.5193)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 pcmlike, median, matched_own, t/t0 10000: 0.4975 (0.4805 to 0.5167)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 pcmlike, constant, matched_own, t/t0 10000: 0.4883 (0.4727 to 0.5061)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 shared, law, matched, t/t0 10000: 0.4332 (0.4172 to 0.4517)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 shared, median, matched, t/t0 10000: 0.4339 (0.4170 to 0.4528)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 shared, constant, matched, t/t0 10000: 0.3575 (0.3379 to 0.3833)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 gain, law, matched, t/t0 10000: 0.4449 (0.4294 to 0.4624)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 gain, median, matched, t/t0 10000: 0.4440 (0.4300 to 0.4625)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 gain, constant, matched, t/t0 10000: 0.4024 (0.3857 to 0.4233)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 offset_05, law, matched, t/t0 10000: 0.3379 (0.3177 to 0.3708)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 offset_05, median, matched, t/t0 10000: 0.3433 (0.3220 to 0.3728)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 offset_05, constant, matched, t/t0 10000: 0.3331 (0.3150 to 0.3557)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 offset_05_zero, law, matched, t/t0 10000: 0.4408 (0.4268 to 0.4580)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 offset_05_zero, median, matched, t/t0 10000: 0.4413 (0.4278 to 0.4593)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 offset_05_zero, constant, matched, t/t0 10000: 0.4005 (0.3840 to 0.4209)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 warm_10_rescaled, law, matched, t/t0 10000: 0.4240 (0.4085 to 0.4420)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 warm_10_rescaled, median, matched, t/t0 10000: 0.4239 (0.4085 to 0.4419)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 warm_10_rescaled, constant, matched, t/t0 10000: 0.3965 (0.3791 to 0.4146)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 warm_20_renewed, law, matched, t/t0 10000: 0.4060 (0.3914 to 0.4238)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 warm_20_renewed, median, matched, t/t0 10000: 0.4069 (0.3917 to 0.4248)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 warm_20_renewed, constant, matched, t/t0 10000: 0.3813 (0.3654 to 0.3997)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 cold_20_renewed, law, matched, t/t0 10000: 0.4210 (0.4071 to 0.4364)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 cold_20_renewed, median, matched, t/t0 10000: 0.4258 (0.4116 to 0.4417)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 cold_20_renewed, constant, matched, t/t0 10000: 0.3536 (0.3368 to 0.3784)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 together, law, matched, t/t0 10000: 0.3602 (0.3447 to 0.3765)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 together, median, matched, t/t0 10000: 0.3641 (0.3481 to 0.3801)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 together, constant, matched, t/t0 10000: 0.3228 (0.3066 to 0.3414)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 together, law_own, matched_own, t/t0 10000: 0.3588 (0.3430 to 0.3747)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 together, median, matched_own, t/t0 10000: 0.3640 (0.3486 to 0.3799)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.1 together, constant, matched_own, t/t0 10000: 0.3223 (0.3061 to 0.3411)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 noise_05, law, matched, t/t0 10000: 0.4368 (0.4209 to 0.4555)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 noise_05, median, matched, t/t0 10000: 0.4411 (0.4254 to 0.4590)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 noise_05, constant, matched, t/t0 10000: 0.4045 (0.3878 to 0.4246)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 noise_1, law, matched, t/t0 10000: 0.4200 (0.3981 to 0.4414)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 noise_1, median, matched, t/t0 10000: 0.4266 (0.4095 to 0.4457)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 noise_1, constant, matched, t/t0 10000: 0.4078 (0.3913 to 0.4266)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 line_5, law, matched, t/t0 10000: 0.4499 (0.4354 to 0.4678)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 line_5, median, matched, t/t0 10000: 0.4508 (0.4352 to 0.4685)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 line_5, constant, matched, t/t0 10000: 0.4090 (0.3920 to 0.4290)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 line_10, law, matched, t/t0 10000: 0.4554 (0.4408 to 0.4735)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 line_10, median, matched, t/t0 10000: 0.4563 (0.4411 to 0.4736)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 line_10, constant, matched, t/t0 10000: 0.4155 (0.3991 to 0.4356)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 together, law, matched, t/t0 10000: 0.4528 (0.4375 to 0.4710)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 together, median, matched, t/t0 10000: 0.4572 (0.4416 to 0.4748)
+[2026-12-30 22:25:34 JST] INFO nine faults, E16.2 together, constant, matched, t/t0 10000: 0.4174 (0.4001 to 0.4382)
+[2026-12-30 22:25:34 JST] INFO nine faults, images dim, law, matched, t/t0 10000: 0.4356 (0.4203 to 0.4524)
+[2026-12-30 22:25:34 JST] INFO nine faults, images dim, median, matched, t/t0 10000: 0.4359 (0.4209 to 0.4534)
+[2026-12-30 22:25:34 JST] INFO nine faults, images dim, constant, matched, t/t0 10000: 0.3972 (0.3794 to 0.4177)
+[2026-12-30 22:25:34 JST] INFO nine faults, images bright, law, matched, t/t0 10000: 0.4401 (0.4257 to 0.4570)
+[2026-12-30 22:25:34 JST] INFO nine faults, images bright, median, matched, t/t0 10000: 0.4400 (0.4256 to 0.4566)
+[2026-12-30 22:25:34 JST] INFO nine faults, images bright, constant, matched, t/t0 10000: 0.3922 (0.3757 to 0.4137)
+[2026-12-30 22:25:34 JST] INFO nine faults, images noisy, law, matched, t/t0 10000: 0.2713 (0.2473 to 0.3007)
+[2026-12-30 22:25:34 JST] INFO nine faults, images noisy, median, matched, t/t0 10000: 0.2725 (0.2474 to 0.3030)
+[2026-12-30 22:25:34 JST] INFO nine faults, images noisy, constant, matched, t/t0 10000: 0.2692 (0.2463 to 0.2986)
+[2026-12-30 22:25:34 JST] INFO P1 largest over the ages of the healthy windows reported over the network, minus 0.01: hermes2 of E16.1, width median, limits quarter: -0.0061 (-0.0076 to -0.0031), p at most 0.0020, Holm 0.0120
+[2026-12-30 22:25:34 JST] INFO P2 largest over the ages of the healthy windows reported over the network, minus 0.01: shared of E16.1, width median, limits quarter: -0.0060 (-0.0074 to -0.0028), p at most 0.0020, Holm 0.0120
+[2026-12-30 22:25:34 JST] INFO P3 largest over the ages of the healthy windows reported over the network, minus 0.01: warm_20_renewed of E16.1, width median, limits quarter: -0.0064 (-0.0077 to -0.0036), p at most 0.0020, Holm 0.0120
+[2026-12-30 22:25:34 JST] INFO P4 largest over the ages of the healthy windows reported over the network, minus 0.01: cold_20_renewed of E16.1, width median, limits quarter: -0.0058 (-0.0072 to -0.0027), p at most 0.0020, Holm 0.0120
+[2026-12-30 22:25:34 JST] INFO P5 largest over the ages of the healthy windows reported over the network, minus 0.01: noise_05 of E16.2, width median, limits quarter: -0.0077 (-0.0086 to -0.0056), p at most 0.0020, Holm 0.0120
+[2026-12-30 22:25:34 JST] INFO P6 largest over the ages of the healthy windows reported over the network, minus 0.01: offset_05_zero of E16.1, width median, limits quarter: -0.0063 (-0.0077 to -0.0036), p at most 0.0020, Holm 0.0120
+[2026-12-30 22:25:38 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-30 22:25:38 JST] INFO E18.7 run 20261230_2141 finished (2656 s)

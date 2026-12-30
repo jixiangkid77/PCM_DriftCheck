@@ -35,4 +35,43 @@ Plan: `experiments/E18.7/E18_7_config.py`; code: `experiments/E18.7/E18_7_depart
 - Smoke run (every tenth tile, nine of all four kinds, one chip, t0 and 10^4 t0), `median` with `quarter`: the conditions of the claims 0.18 to 0.48 %, `offset_05` 0.4 %, `warm_10_rescaled` 0.5 %, `noisy` 3.0 %.
 
 ## Record
-- Pending.
+- Formal run `20261230_2141` (frozen at commit 7b99575), one segment, 2656 s. Outputs in `results/E18.7/20261230_2141/`, log `logs/E18.7/E18.7_20261230_2141.log`. The smoke run of the code and its check passed.
+- R0: the development arrays of one tile equal E18; under `base` the mean squares are equal and the windows equal within the rounding to 16 bits (4.9e-4). R2 PASS. R4 PASS. R3 (`e187_check.py`): PASS.
+
+| P (largest of the four ages, `median`, `quarter`, minus 1 %; Holm over the six) | estimate (points) | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 `hermes2` | -0.61 | -0.76 to -0.31 | 0.012 |
+| P2 `shared` | -0.60 | -0.74 to -0.28 | 0.012 |
+| P3 `warm_20_renewed` | -0.64 | -0.77 to -0.36 | 0.012 |
+| P4 `cold_20_renewed` | -0.58 | -0.72 to -0.27 | 0.012 |
+| P5 `noise_05` | -0.77 | -0.86 to -0.56 | 0.012 |
+| P6 `offset_05_zero` | -0.63 | -0.77 to -0.36 | 0.012 |
+
+| healthy windows of the network reported (%), `quarter`, largest of the four ages | `law` | `median` | `constant` | `nine`, `matched`, 10^4 t0: `law`; `median`; `constant` |
+|---|---|---|---|---|
+| `base` | 0.36 (0.23 to 0.63), kept | 0.34 (0.21 to 0.61), kept | 0.16 (0.11 to 0.28), kept | 0.445; 0.445; 0.403 |
+| `hermes2` | 1.08 (0.76 to 1.70), open | 0.39 (0.24 to 0.69), kept | 0.20 (0.12 to 0.40), kept | 0.512; 0.512; 0.459 |
+| `pcmlike` | 2.28 (1.65 to 3.34), exceeded | 0.47 (0.31 to 0.82), kept | 0.23 (0.16 to 0.40), kept | 0.491; 0.492; 0.490 |
+| `shared` | 0.49 (0.32 to 0.82), kept | 0.40 (0.26 to 0.72), kept | 0.15 (0.11 to 0.30), kept | 0.433; 0.434; 0.358 |
+| `gain` | 0.36 (0.23 to 0.63), kept | 0.34 (0.21 to 0.61), kept | 0.16 (0.11 to 0.28), kept | 0.445; 0.444; 0.402 |
+| `offset_05` | 1.28 (0.87 to 2.13), open | 1.11 (0.75 to 1.90), open | 0.23 (0.15 to 0.45), kept | 0.338; 0.343; 0.333 |
+| `offset_05_zero` | 0.37 (0.24 to 0.67), kept | 0.37 (0.23 to 0.64), kept | 0.16 (0.11 to 0.29), kept | 0.441; 0.441; 0.401 |
+| `warm_10_rescaled` | 0.45 (0.30 to 0.77), kept | 0.43 (0.29 to 0.75), kept | 0.43 (0.30 to 0.69), kept | 0.424; 0.424; 0.397 |
+| `warm_20_renewed` | 0.94 (0.64 to 1.53), open | 0.36 (0.23 to 0.64), kept | 1.31 (0.94 to 2.00), open | 0.406; 0.407; 0.381 |
+| `cold_20_renewed` | 0.83 (0.54 to 1.35), open | 0.42 (0.28 to 0.73), kept | 0.16 (0.09 to 0.34), kept | 0.421; 0.426; 0.354 |
+| `together` of E16.1 | 1.41 (1.04 to 2.08), exceeded | 0.38 (0.26 to 0.63), kept | 1.85 (1.40 to 2.54), exceeded | 0.360; 0.364; 0.323 |
+| `noise_05` | 0.33 (0.21 to 0.60), kept | 0.23 (0.14 to 0.44), kept | 0.13 (0.09 to 0.23), kept | 0.437; 0.441; 0.405 |
+| `noise_1` | 0.33 (0.20 to 0.59), kept | 0.13 (0.07 to 0.25), kept | 0.08 (0.05 to 0.15), kept | 0.420; 0.427; 0.408 |
+| `line_5` | 0.36 (0.23 to 0.64), kept | 0.35 (0.21 to 0.62), kept | 0.16 (0.11 to 0.28), kept | 0.450; 0.451; 0.409 |
+| `line_10` | 0.36 (0.22 to 0.63), kept | 0.35 (0.22 to 0.63), kept | 0.16 (0.11 to 0.29), kept | 0.455; 0.456; 0.415 |
+| `together` of E16.2 | 0.27 (0.16 to 0.50), kept | 0.18 (0.10 to 0.37), kept | 0.10 (0.06 to 0.18), kept | 0.453; 0.457; 0.417 |
+| `dim` | 0.50 (0.32 to 0.85), kept | 0.47 (0.30 to 0.81), kept | 0.16 (0.11 to 0.29), kept | 0.436; 0.436; 0.397 |
+| `bright` | 0.40 (0.24 to 0.73), kept | 0.39 (0.23 to 0.71), kept | 0.18 (0.12 to 0.32), kept | 0.440; 0.440; 0.392 |
+| `noisy` | 3.82 (2.91 to 5.38), exceeded | 3.67 (2.79 to 5.21), exceeded | 1.34 (1.01 to 2.08), exceeded | 0.271; 0.273; 0.269 |
+
+- **With the median width and a quarter of the share the transformer keeps 1 % under 17 of the 19 conditions** (`base` counted). Open is only `offset_05`, where the offsets of the converters move after the renewal and are not read again; exceeded only `noisy`, under which the network itself classifies 0.15 of the images right at t0.
+- **The law of another device does not.** With `law` 1 % is kept under twelve conditions, open under four and exceeded under three: devices of `pcmlike`, all departures of E16.1 together, and `noisy`. With its own law and limits set on its own devices `pcmlike` is kept (0.20 %), `together` is not (1.40 %), since that law knows neither the common deviations nor the changed temperature. This is the result of the ResNet-18 (E16.5).
+- 10 K warmer in use without a renewal is kept with every width here (0.43 to 0.45 %); in the ResNet-18 it exceeds 1 %.
+- A constant tolerance keeps 1 % under sixteen conditions, because it is too wide in this network, and finds less at equal rates, by 0.01 to 0.08; with `pcmlike` and `noisy` it finds as much. After a renewal at 20 K more it is open and under `together` of E16.1 exceeded.
+- At equal rates `law` and `median` find the same faults within 0.01 under every condition. `nine` falls most with moved offsets (0.34 in place of 0.44) and with `noisy` (0.27).
+- Limits: the inputs of the arrays come from the network on the undisturbed chip. Accuracy under the conditions of the arrays was not measured; with `dim` images it falls from 0.74 to 0.66 at 10^4 t0, with `bright` ones to 0.72.
