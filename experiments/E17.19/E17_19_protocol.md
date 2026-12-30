@@ -32,4 +32,40 @@ Plan: `experiments/E17.19/E17_19_config.py`; code: `experiments/E17.19/E17_19_ch
 - Smoke run (every tenth tile, one chip), 10^4 t0: `nine` with `matched` 0.67, 0.73, 0.71 and 0.74 for c = 1 to 4 in the ResNet-18, 0.43, 0.52, 0.55 and 0.55 in the transformer. A stuck checksum device falls from 0.67 to 0.46, 0.25 and 0.17 and from 0.70 to 0.36, 0.17 and 0.12, so P7 and P8 are expected below zero.
 
 ## Record
-- Pending.
+- Formal run `20261230_2108` (frozen at commit f0f133f), one segment, 1445 s. Outputs in `results/E17.19/20261230_2108/`, log `logs/E17.19/E17.19_20261230_2108.log`. The smoke run of the code and its check passed.
+- R0: with c = 1 the windows, with and without a fault, the mean squares and the development arrays equal E17, E17.2, E17.6 and E18; the factors of the law to 4.4e-16. R2 PASS. R4 PASS.
+- R3 (`e1719_check.py`): PASS. Its first report (`independent_check_first.txt`) failed one item: the range of one of 672 tiles and scales (transformer, c = 4) was 1.0017 of that of the data columns in the run and 1 in the check. The largest of the 512 design inputs decides this, and it moves by up to 1.8 % between two orders of summation; the check had measured this scatter after raising the range to 1, where it is zero. No record and no table changed.
+
+| P (`law`; Holm over the eight) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, `nine`, `matched`, 10^4 t0, c = 2 minus 1 | +0.064 | 0.059 to 0.072 | 0.016 |
+| P2 transformer, the same | +0.074 | 0.070 to 0.078 | 0.016 |
+| P3 ResNet-18, c = 3 minus 1 | +0.093 | 0.083 to 0.103 | 0.016 |
+| P4 transformer, the same | +0.102 | 0.097 to 0.107 | 0.016 |
+| P5 ResNet-18, healthy windows reported, `quarter`, c = 3, largest of the ages, minus 1 % | -0.62 points | -0.76 to -0.32 | 0.016 |
+| P6 transformer, the same | -0.67 points | -0.79 to -0.41 | 0.016 |
+| P7 ResNet-18, `checksum_device_stuck`, `matched`, 10^4 t0, c = 2 minus 1 | -0.296 | -0.315 to -0.277 | 0.016 |
+| P8 transformer, the same | -0.406 | -0.428 to -0.377 | 0.016 |
+
+| `law`: ResNet-18; transformer | c = 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| healthy windows reported (%), `quarter`, t0 | 0.26; 0.14 | 0.24; 0.14 | 0.24; 0.13 | 0.22; 0.16 |
+| 10^4 t0 | 0.42; 0.20 | 0.33; 0.20 | 0.27; 0.21 | 0.21; 0.22 |
+| 10^6 t0 | 0.54; 0.36 | 0.43; 0.33 | 0.38; 0.33 | 0.30; 0.34 |
+| `nine`, `quarter`, 10^4 t0 | 0.587; 0.342 | 0.639; 0.423 | 0.659; 0.451 | 0.648; 0.462 |
+| `nine`, `matched`, 10^4 t0 | 0.639; 0.445 | 0.703; 0.519 | 0.732; 0.547 | 0.738; 0.556 |
+| bit 6 at 1, `quarter` | 0.87; 0.51 | 0.93; 0.77 | 0.93; 0.84 | 0.89; 0.87 |
+| bit 5 at 1, `quarter` | 0.42; 0.06 | 0.55; 0.14 | 0.59; 0.18 | 0.56; 0.21 |
+| data line open, `quarter` | 0.28; 0.00 | 0.35; 0.00 | 0.41; 0.01 | 0.42; 0.01 |
+| checksum line open, `quarter` | 1.00; 0.44 | 0.99; 0.57 | 0.99; 0.64 | 0.99; 0.67 |
+| checksum device stuck, `quarter` | 0.65; 0.56 | 0.32; 0.18 | 0.11; 0.06 | 0.02; 0.02 |
+| one data device stuck, `matched` | 0.01; 0.01 | 0.01; 0.01 | 0.01; 0.01 | 0.01; 0.01 |
+| checksum values clipped (%), largest part | 0; 0 | 0.06; 0.02 | 1.3; 0.4 | 5.0; 2.4 |
+| tiles with a wider range (%), largest part | 0; 0 | 0; 0 | 40; 0 | 85; 4 |
+
+- **A checksum column that stores twice the mean finds more faults of the data columns at every age and in both networks, and reports no more healthy windows.** It costs nothing in the array: with c = 2 at most 0.06 % of the checksum values of a part are clipped and no converter needs a wider range.
+- With c = 3 the gain is larger, and c = 4 adds little: 5 % of the values are clipped in the ResNet-18, and most of its tiles need a wider range.
+- The price is a stuck device of the checksum column, which is found less than half as often with c = 2. It does not change an output of the network. An open checksum line and stuck bits of its converter are found as before.
+- One data device stays hidden at every scale.
+- All other experiments with the networks have c = 1. Their shares of detected faults of the data columns are therefore on the low side of what the checksum column can do.
+- `median` behaves the same (`rates.csv`, `nine.csv`); its rates with c = 2 to 4 are at or below those with `law` in the ResNet-18.

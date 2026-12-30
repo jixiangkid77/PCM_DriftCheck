@@ -1,0 +1,240 @@
+[2026-12-30 21:08:40 JST] INFO E17.19 run 20261230_2108 starting (smoke=False, 4 scales, 19 faults, 3 ages, both networks)
+[2026-12-30 21:09:42 JST] INFO networks, law and design inputs ready: 61 tiles x 16 chips of the resnet, 84 tiles x 8 chips of the vit (63 s)
+[2026-12-30 21:09:44 JST] INFO job resnet_c1_dev_10 done (0 s); 10 of 1196, 64 s since the start
+[2026-12-30 21:09:46 JST] INFO job resnet_c1_dev_20 done (0 s); 20 of 1196, 67 s since the start
+[2026-12-30 21:09:49 JST] INFO job resnet_c1_dev_29 done (1 s); 30 of 1196, 69 s since the start
+[2026-12-30 21:09:51 JST] INFO job resnet_c1_dev_40 done (0 s); 40 of 1196, 72 s since the start
+[2026-12-30 21:09:54 JST] INFO job resnet_c1_dev_49 done (1 s); 50 of 1196, 74 s since the start
+[2026-12-30 21:09:58 JST] INFO job resnet_c1_dev_58 done (1 s); 60 of 1196, 78 s since the start
+[2026-12-30 21:10:01 JST] INFO job resnet_c1_dev_69 done (1 s); 70 of 1196, 82 s since the start
+[2026-12-30 21:10:05 JST] INFO job resnet_c2_dev_9 done (1 s); 80 of 1196, 86 s since the start
+[2026-12-30 21:10:10 JST] INFO job resnet_c2_dev_19 done (1 s); 90 of 1196, 90 s since the start
+[2026-12-30 21:10:15 JST] INFO job resnet_c2_dev_29 done (1 s); 100 of 1196, 95 s since the start
+[2026-12-30 21:10:20 JST] INFO job resnet_c2_dev_39 done (1 s); 110 of 1196, 100 s since the start
+[2026-12-30 21:10:25 JST] INFO job resnet_c2_dev_50 done (1 s); 120 of 1196, 106 s since the start
+[2026-12-30 21:10:30 JST] INFO job resnet_c2_dev_60 done (1 s); 130 of 1196, 111 s since the start
+[2026-12-30 21:10:35 JST] INFO job resnet_c3_dev_0 done (1 s); 140 of 1196, 116 s since the start
+[2026-12-30 21:10:39 JST] INFO job resnet_c3_dev_9 done (1 s); 150 of 1196, 119 s since the start
+[2026-12-30 21:10:42 JST] INFO job resnet_c3_dev_18 done (1 s); 160 of 1196, 123 s since the start
+[2026-12-30 21:10:45 JST] INFO job resnet_c3_dev_28 done (1 s); 170 of 1196, 126 s since the start
+[2026-12-30 21:10:49 JST] INFO job resnet_c3_dev_39 done (1 s); 180 of 1196, 129 s since the start
+[2026-12-30 21:10:53 JST] INFO job resnet_c3_dev_49 done (1 s); 190 of 1196, 133 s since the start
+[2026-12-30 21:10:57 JST] INFO job resnet_c3_dev_59 done (1 s); 200 of 1196, 138 s since the start
+[2026-12-30 21:11:01 JST] INFO job resnet_c4_dev_0 done (0 s); 210 of 1196, 141 s since the start
+[2026-12-30 21:11:03 JST] INFO job resnet_c4_dev_9 done (0 s); 220 of 1196, 143 s since the start
+[2026-12-30 21:11:06 JST] INFO job resnet_c4_dev_18 done (1 s); 230 of 1196, 146 s since the start
+[2026-12-30 21:11:09 JST] INFO job resnet_c4_dev_29 done (1 s); 240 of 1196, 150 s since the start
+[2026-12-30 21:11:13 JST] INFO job resnet_c4_dev_39 done (1 s); 250 of 1196, 154 s since the start
+[2026-12-30 21:11:19 JST] INFO job resnet_c4_dev_50 done (1 s); 260 of 1196, 159 s since the start
+[2026-12-30 21:11:24 JST] INFO job resnet_c4_dev_60 done (1 s); 270 of 1196, 164 s since the start
+[2026-12-30 21:11:29 JST] INFO job vit_c1_dev_0 done (1 s); 280 of 1196, 169 s since the start
+[2026-12-30 21:11:34 JST] INFO job vit_c1_dev_9 done (1 s); 290 of 1196, 174 s since the start
+[2026-12-30 21:11:39 JST] INFO job vit_c1_dev_20 done (1 s); 300 of 1196, 180 s since the start
+[2026-12-30 21:11:44 JST] INFO job vit_c1_dev_29 done (1 s); 310 of 1196, 184 s since the start
+[2026-12-30 21:11:48 JST] INFO job vit_c1_dev_39 done (1 s); 320 of 1196, 189 s since the start
+[2026-12-30 21:11:53 JST] INFO job vit_c1_dev_49 done (1 s); 330 of 1196, 194 s since the start
+[2026-12-30 21:11:58 JST] INFO job vit_c1_dev_59 done (1 s); 340 of 1196, 198 s since the start
+[2026-12-30 21:12:02 JST] INFO job vit_c1_dev_69 done (1 s); 350 of 1196, 203 s since the start
+[2026-12-30 21:12:06 JST] INFO job vit_c1_dev_79 done (0 s); 360 of 1196, 206 s since the start
+[2026-12-30 21:12:10 JST] INFO job vit_c2_dev_5 done (1 s); 370 of 1196, 211 s since the start
+[2026-12-30 21:12:14 JST] INFO job vit_c2_dev_15 done (1 s); 380 of 1196, 214 s since the start
+[2026-12-30 21:12:18 JST] INFO job vit_c2_dev_25 done (1 s); 390 of 1196, 218 s since the start
+[2026-12-30 21:12:22 JST] INFO job vit_c2_dev_35 done (1 s); 400 of 1196, 222 s since the start
+[2026-12-30 21:12:26 JST] INFO job vit_c2_dev_45 done (1 s); 410 of 1196, 227 s since the start
+[2026-12-30 21:12:31 JST] INFO job vit_c2_dev_55 done (1 s); 420 of 1196, 231 s since the start
+[2026-12-30 21:12:36 JST] INFO job vit_c2_dev_65 done (1 s); 430 of 1196, 236 s since the start
+[2026-12-30 21:12:39 JST] INFO job vit_c2_dev_75 done (1 s); 440 of 1196, 239 s since the start
+[2026-12-30 21:12:43 JST] INFO job vit_c3_dev_0 done (1 s); 450 of 1196, 243 s since the start
+[2026-12-30 21:12:47 JST] INFO job vit_c3_dev_10 done (1 s); 460 of 1196, 247 s since the start
+[2026-12-30 21:12:50 JST] INFO job vit_c3_dev_21 done (1 s); 470 of 1196, 250 s since the start
+[2026-12-30 21:12:53 JST] INFO job vit_c3_dev_32 done (1 s); 480 of 1196, 254 s since the start
+[2026-12-30 21:12:57 JST] INFO job vit_c3_dev_40 done (1 s); 490 of 1196, 257 s since the start
+[2026-12-30 21:13:01 JST] INFO job vit_c3_dev_51 done (1 s); 500 of 1196, 261 s since the start
+[2026-12-30 21:13:05 JST] INFO job vit_c3_dev_61 done (1 s); 510 of 1196, 265 s since the start
+[2026-12-30 21:13:09 JST] INFO job vit_c3_dev_72 done (1 s); 520 of 1196, 269 s since the start
+[2026-12-30 21:13:13 JST] INFO job vit_c3_dev_81 done (1 s); 530 of 1196, 274 s since the start
+[2026-12-30 21:13:17 JST] INFO job vit_c4_dev_7 done (1 s); 540 of 1196, 278 s since the start
+[2026-12-30 21:13:21 JST] INFO job vit_c4_dev_17 done (1 s); 550 of 1196, 281 s since the start
+[2026-12-30 21:13:24 JST] INFO job vit_c4_dev_27 done (1 s); 560 of 1196, 285 s since the start
+[2026-12-30 21:13:28 JST] INFO job vit_c4_dev_37 done (1 s); 570 of 1196, 289 s since the start
+[2026-12-30 21:13:31 JST] INFO job vit_c4_dev_47 done (1 s); 580 of 1196, 292 s since the start
+[2026-12-30 21:13:35 JST] INFO job vit_c4_dev_56 done (1 s); 590 of 1196, 295 s since the start
+[2026-12-30 21:13:39 JST] INFO job vit_c4_dev_67 done (1 s); 600 of 1196, 300 s since the start
+[2026-12-30 21:13:44 JST] INFO job vit_c4_dev_78 done (1 s); 610 of 1196, 304 s since the start
+[2026-12-30 21:13:55 JST] INFO job resnet_c1_use_3 done (4 s); 620 of 1196, 316 s since the start
+[2026-12-30 21:14:19 JST] INFO job resnet_c1_use_12 done (4 s); 630 of 1196, 339 s since the start
+[2026-12-30 21:14:48 JST] INFO job resnet_c1_use_23 done (6 s); 640 of 1196, 368 s since the start
+[2026-12-30 21:15:17 JST] INFO job resnet_c1_use_33 done (7 s); 650 of 1196, 397 s since the start
+[2026-12-30 21:15:46 JST] INFO job resnet_c1_use_43 done (3 s); 660 of 1196, 426 s since the start
+[2026-12-30 21:16:00 JST] INFO job resnet_c1_use_53 done (3 s); 670 of 1196, 441 s since the start
+[2026-12-30 21:16:14 JST] INFO job resnet_c2_use_2 done (2 s); 680 of 1196, 454 s since the start
+[2026-12-30 21:16:26 JST] INFO job resnet_c2_use_12 done (3 s); 690 of 1196, 466 s since the start
+[2026-12-30 21:16:41 JST] INFO job resnet_c2_use_22 done (4 s); 700 of 1196, 482 s since the start
+[2026-12-30 21:16:56 JST] INFO job resnet_c2_use_32 done (3 s); 710 of 1196, 497 s since the start
+[2026-12-30 21:17:12 JST] INFO job resnet_c2_use_42 done (3 s); 720 of 1196, 512 s since the start
+[2026-12-30 21:17:31 JST] INFO job resnet_c2_use_52 done (4 s); 730 of 1196, 532 s since the start
+[2026-12-30 21:17:47 JST] INFO job resnet_c3_use_1 done (2 s); 740 of 1196, 548 s since the start
+[2026-12-30 21:18:00 JST] INFO job resnet_c3_use_11 done (3 s); 750 of 1196, 560 s since the start
+[2026-12-30 21:18:15 JST] INFO job resnet_c3_use_21 done (3 s); 760 of 1196, 575 s since the start
+[2026-12-30 21:18:33 JST] INFO job resnet_c3_use_31 done (3 s); 770 of 1196, 593 s since the start
+[2026-12-30 21:18:49 JST] INFO job resnet_c3_use_41 done (3 s); 780 of 1196, 610 s since the start
+[2026-12-30 21:19:09 JST] INFO job resnet_c3_use_51 done (5 s); 790 of 1196, 629 s since the start
+[2026-12-30 21:19:28 JST] INFO job resnet_c3_use_60 done (4 s); 800 of 1196, 648 s since the start
+[2026-12-30 21:19:43 JST] INFO job resnet_c4_use_10 done (3 s); 810 of 1196, 664 s since the start
+[2026-12-30 21:20:02 JST] INFO job resnet_c4_use_20 done (5 s); 820 of 1196, 683 s since the start
+[2026-12-30 21:20:24 JST] INFO job resnet_c4_use_30 done (5 s); 830 of 1196, 704 s since the start
+[2026-12-30 21:20:43 JST] INFO job resnet_c4_use_40 done (3 s); 840 of 1196, 723 s since the start
+[2026-12-30 21:21:03 JST] INFO job resnet_c4_use_50 done (5 s); 850 of 1196, 743 s since the start
+[2026-12-30 21:21:24 JST] INFO job vit_c1_use_0 done (2 s); 860 of 1196, 764 s since the start
+[2026-12-30 21:21:35 JST] INFO job vit_c1_use_9 done (2 s); 870 of 1196, 775 s since the start
+[2026-12-30 21:21:48 JST] INFO job vit_c1_use_19 done (3 s); 880 of 1196, 789 s since the start
+[2026-12-30 21:21:59 JST] INFO job vit_c1_use_29 done (2 s); 890 of 1196, 800 s since the start
+[2026-12-30 21:22:10 JST] INFO job vit_c1_use_39 done (2 s); 900 of 1196, 811 s since the start
+[2026-12-30 21:22:22 JST] INFO job vit_c1_use_49 done (2 s); 910 of 1196, 823 s since the start
+[2026-12-30 21:22:33 JST] INFO job vit_c1_use_59 done (3 s); 920 of 1196, 834 s since the start
+[2026-12-30 21:22:44 JST] INFO job vit_c1_use_69 done (3 s); 930 of 1196, 844 s since the start
+[2026-12-30 21:22:55 JST] INFO job vit_c1_use_79 done (2 s); 940 of 1196, 855 s since the start
+[2026-12-30 21:23:04 JST] INFO job vit_c2_use_5 done (2 s); 950 of 1196, 864 s since the start
+[2026-12-30 21:23:13 JST] INFO job vit_c2_use_15 done (2 s); 960 of 1196, 874 s since the start
+[2026-12-30 21:23:24 JST] INFO job vit_c2_use_25 done (2 s); 970 of 1196, 884 s since the start
+[2026-12-30 21:23:33 JST] INFO job vit_c2_use_35 done (2 s); 980 of 1196, 893 s since the start
+[2026-12-30 21:23:43 JST] INFO job vit_c2_use_45 done (2 s); 990 of 1196, 904 s since the start
+[2026-12-30 21:23:54 JST] INFO job vit_c2_use_55 done (2 s); 1000 of 1196, 914 s since the start
+[2026-12-30 21:24:04 JST] INFO job vit_c2_use_65 done (2 s); 1010 of 1196, 924 s since the start
+[2026-12-30 21:24:14 JST] INFO job vit_c2_use_75 done (2 s); 1020 of 1196, 934 s since the start
+[2026-12-30 21:24:24 JST] INFO job vit_c3_use_1 done (2 s); 1030 of 1196, 944 s since the start
+[2026-12-30 21:24:33 JST] INFO job vit_c3_use_11 done (2 s); 1040 of 1196, 953 s since the start
+[2026-12-30 21:24:44 JST] INFO job vit_c3_use_21 done (2 s); 1050 of 1196, 965 s since the start
+[2026-12-30 21:24:54 JST] INFO job vit_c3_use_31 done (2 s); 1060 of 1196, 974 s since the start
+[2026-12-30 21:25:04 JST] INFO job vit_c3_use_41 done (3 s); 1070 of 1196, 985 s since the start
+[2026-12-30 21:25:16 JST] INFO job vit_c3_use_51 done (2 s); 1080 of 1196, 996 s since the start
+[2026-12-30 21:25:28 JST] INFO job vit_c3_use_61 done (3 s); 1090 of 1196, 1009 s since the start
+[2026-12-30 21:25:39 JST] INFO job vit_c3_use_71 done (2 s); 1100 of 1196, 1020 s since the start
+[2026-12-30 21:25:51 JST] INFO job vit_c3_use_80 done (3 s); 1110 of 1196, 1032 s since the start
+[2026-12-30 21:26:02 JST] INFO job vit_c4_use_7 done (2 s); 1120 of 1196, 1043 s since the start
+[2026-12-30 21:26:13 JST] INFO job vit_c4_use_17 done (3 s); 1130 of 1196, 1054 s since the start
+[2026-12-30 21:26:24 JST] INFO job vit_c4_use_27 done (2 s); 1140 of 1196, 1065 s since the start
+[2026-12-30 21:26:35 JST] INFO job vit_c4_use_37 done (2 s); 1150 of 1196, 1075 s since the start
+[2026-12-30 21:26:46 JST] INFO job vit_c4_use_47 done (2 s); 1160 of 1196, 1087 s since the start
+[2026-12-30 21:26:56 JST] INFO job vit_c4_use_57 done (2 s); 1170 of 1196, 1097 s since the start
+[2026-12-30 21:27:06 JST] INFO job vit_c4_use_66 done (2 s); 1180 of 1196, 1107 s since the start
+[2026-12-30 21:27:20 JST] INFO job vit_c4_use_77 done (3 s); 1190 of 1196, 1120 s since the start
+[2026-12-30 21:27:27 JST] INFO job vit_c4_use_83 done (2 s); 1196 of 1196, 1128 s since the start
+[2026-12-30 21:27:29 JST] INFO R0: scale 1 of the resnet against the earlier runs, largest difference: windows 0.0e+00, with a fault 0.0e+00, mean squares (relative) 0.0e+00, factor of the law (relative) 4.4e-16, development arrays of a tile 0.0e+00
+[2026-12-30 21:27:30 JST] INFO R0: scale 1 of the vit against the earlier runs, largest difference: windows 0.0e+00, with a fault 0.0e+00, mean squares (relative) 0.0e+00, factor of the law (relative) 0.0e+00, development arrays of a tile 0.0e+00
+[2026-12-30 21:27:32 JST] INFO R2: one tile with the scale 3 computed again, every record equal: True
+[2026-12-30 21:32:38 JST] INFO job table_vit_c4 done (72 s); 8 of 8, 1439 s since the start
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 1, part layer1, tiles 16, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 1, part layer2, tiles 7, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 1, part layer3, tiles 18, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 1, part layer4, tiles 20, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 2, part layer1, tiles 16, checksum_values_clipped 0.0006104, largest_tile 0.005859, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 2, part layer2, tiles 7, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 2, part layer3, tiles 18, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 2, part layer4, tiles 20, checksum_values_clipped 0.0003418, largest_tile 0.00293, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 3, part layer1, tiles 16, checksum_values_clipped 0.01306, largest_tile 0.03906, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 2.441e-07, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 3, part layer2, tiles 7, checksum_values_clipped 0.008231, largest_tile 0.01758, tiles_with_wider_range 0.1429, largest_full_scale_over_data 1.154, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 3.348e-06, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 3, part layer3, tiles 18, checksum_values_clipped 0.005914, largest_tile 0.01562, tiles_with_wider_range 0.3889, largest_full_scale_over_data 1.406, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 4.883e-07, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 3, part layer4, tiles 20, checksum_values_clipped 0.01064, largest_tile 0.0293, tiles_with_wider_range 0.4, largest_full_scale_over_data 1.198, codes_at_end_probe_1 0.0003906, codes_at_end_test_1 9.155e-06, codes_at_end_use_1 2.93e-06, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 4.883e-08
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 4, part layer1, tiles 16, checksum_values_clipped 0.04468, largest_tile 0.1152, tiles_with_wider_range 0.0625, largest_full_scale_over_data 1.264, codes_at_end_probe_1 0, codes_at_end_test_1 3.815e-06, codes_at_end_use_1 3.052e-06, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 4, part layer2, tiles 7, checksum_values_clipped 0.03474, largest_tile 0.04297, tiles_with_wider_range 0.5714, largest_full_scale_over_data 1.465, codes_at_end_probe_1 0, codes_at_end_test_1 1.308e-05, codes_at_end_use_1 1.144e-05, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 4, part layer3, tiles 18, checksum_values_clipped 0.03456, largest_tile 0.07031, tiles_with_wider_range 0.8333, largest_full_scale_over_data 1.831, codes_at_end_probe_1 0, codes_at_end_test_1 3.391e-06, codes_at_end_use_1 3.635e-06, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network resnet, scale 4, part layer4, tiles 20, checksum_values_clipped 0.05015, largest_tile 0.09375, tiles_with_wider_range 0.85, largest_full_scale_over_data 1.546, codes_at_end_probe_1 0.0003906, codes_at_end_test_1 2.594e-05, codes_at_end_use_1 1.06e-05, codes_at_end_probe_10000 0, codes_at_end_test_10000 7.629e-06, codes_at_end_use_10000 2.051e-06, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 4.578e-06, codes_at_end_use_1e+06 9.766e-07
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 1, part qkv, tiles 24, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 1, part proj, tiles 12, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 1, part fc1, tiles 24, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 1, part fc2, tiles 24, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 2, part qkv, tiles 24, checksum_values_clipped 4.069e-05, largest_tile 0.0009766, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 2, part proj, tiles 12, checksum_values_clipped 0, largest_tile 0, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 2, part fc1, tiles 24, checksum_values_clipped 0.0001628, largest_tile 0.001953, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 2, part fc2, tiles 24, checksum_values_clipped 4.069e-05, largest_tile 0.0009766, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 3, part qkv, tiles 24, checksum_values_clipped 0.001912, largest_tile 0.007812, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 3, part proj, tiles 12, checksum_values_clipped 0.001058, largest_tile 0.00293, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 3, part fc1, tiles 24, checksum_values_clipped 0.004354, largest_tile 0.007812, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 3, part fc2, tiles 24, checksum_values_clipped 0.001465, largest_tile 0.003906, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 4, part qkv, tiles 24, checksum_values_clipped 0.01583, largest_tile 0.02539, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 1.628e-07, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 4, part proj, tiles 12, checksum_values_clipped 0.01115, largest_tile 0.01758, tiles_with_wider_range 0, largest_full_scale_over_data 1, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 1.628e-07, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 4, part fc1, tiles 24, checksum_values_clipped 0.02348, largest_tile 0.03809, tiles_with_wider_range 0.04167, largest_full_scale_over_data 1.002, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 0, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO range: network vit, scale 4, part fc2, tiles 24, checksum_values_clipped 0.01221, largest_tile 0.01953, tiles_with_wider_range 0.04167, largest_full_scale_over_data 1.065, codes_at_end_probe_1 0, codes_at_end_test_1 0, codes_at_end_use_1 8.138e-08, codes_at_end_probe_10000 0, codes_at_end_test_10000 0, codes_at_end_use_10000 0, codes_at_end_probe_1e+06 0, codes_at_end_test_1e+06 0, codes_at_end_use_1e+06 0
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 1, width law, t_rel 1, limits quarter, part network, windows_reported 0.002566, lo 0.001608, hi 0.004827
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 1, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.004238, lo 0.002816, hi 0.007598
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 1, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.005432, lo 0.003635, hi 0.008921
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 2, width law, t_rel 1, limits quarter, part network, windows_reported 0.002421, lo 0.001557, hi 0.005085
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 2, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.003328, lo 0.002174, hi 0.006187
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 2, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.004285, lo 0.002818, hi 0.007597
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 3, width law, t_rel 1, limits quarter, part network, windows_reported 0.002357, lo 0.001451, hi 0.00463
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 3, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.002734, lo 0.001794, hi 0.005292
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 3, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.003761, lo 0.002423, hi 0.006831
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 4, width law, t_rel 1, limits quarter, part network, windows_reported 0.002201, lo 0.001295, hi 0.004314
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 4, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.002072, lo 0.001322, hi 0.004403
+[2026-12-30 21:32:38 JST] INFO rates: network resnet, scale 4, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.002958, lo 0.001749, hi 0.005767
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 1, width law, t_rel 1, limits quarter, part network, windows_reported 0.001446, lo 0.0009128, hi 0.002748
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 1, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.002014, lo 0.001233, hi 0.003654
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 1, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.003579, lo 0.002189, hi 0.006327
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 2, width law, t_rel 1, limits quarter, part network, windows_reported 0.001365, lo 0.0008426, hi 0.002644
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 2, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.001957, lo 0.001218, hi 0.003727
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 2, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.003325, lo 0.002009, hi 0.005817
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 3, width law, t_rel 1, limits quarter, part network, windows_reported 0.001346, lo 0.0008144, hi 0.002698
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 3, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.00209, lo 0.001308, hi 0.003936
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 3, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.00334, lo 0.002086, hi 0.005922
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 4, width law, t_rel 1, limits quarter, part network, windows_reported 0.001621, lo 0.000961, hi 0.002923
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 4, width law, t_rel 1e+04, limits quarter, part network, windows_reported 0.002181, lo 0.001357, hi 0.003991
+[2026-12-30 21:32:38 JST] INFO rates: network vit, scale 4, width law, t_rel 1e+06, limits quarter, part network, windows_reported 0.003368, lo 0.002178, hi 0.005944
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 1, width law, t_rel 1, limits quarter, nine_tiles 0.524, lo 0.4767, hi 0.5646
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 1, width law, t_rel 1, limits matched, nine_tiles 0.6028, lo 0.5749, hi 0.6294
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 1, width law, t_rel 1e+04, limits quarter, nine_tiles 0.5875, lo 0.5433, hi 0.6252
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 1, width law, t_rel 1e+04, limits matched, nine_tiles 0.639, lo 0.6191, hi 0.6598
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 1, width law, t_rel 1e+06, limits quarter, nine_tiles 0.5839, lo 0.5397, hi 0.6251
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 1, width law, t_rel 1e+06, limits matched, nine_tiles 0.6154, lo 0.5964, hi 0.6355
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 2, width law, t_rel 1, limits quarter, nine_tiles 0.6202, lo 0.5858, hi 0.6677
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 2, width law, t_rel 1, limits matched, nine_tiles 0.7016, lo 0.6729, hi 0.7274
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 2, width law, t_rel 1e+04, limits quarter, nine_tiles 0.6392, lo 0.6044, hi 0.6862
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 2, width law, t_rel 1e+04, limits matched, nine_tiles 0.7032, lo 0.6836, hi 0.7252
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 2, width law, t_rel 1e+06, limits quarter, nine_tiles 0.6229, lo 0.5855, hi 0.6698
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 2, width law, t_rel 1e+06, limits matched, nine_tiles 0.6778, lo 0.6587, hi 0.6989
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 3, width law, t_rel 1, limits quarter, nine_tiles 0.6561, lo 0.6234, hi 0.7009
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 3, width law, t_rel 1, limits matched, nine_tiles 0.7363, lo 0.7083, hi 0.7639
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 3, width law, t_rel 1e+04, limits quarter, nine_tiles 0.6589, lo 0.626, hi 0.7031
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 3, width law, t_rel 1e+04, limits matched, nine_tiles 0.7315, lo 0.7089, hi 0.7534
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 3, width law, t_rel 1e+06, limits quarter, nine_tiles 0.634, lo 0.5972, hi 0.6815
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 3, width law, t_rel 1e+06, limits matched, nine_tiles 0.6933, lo 0.676, hi 0.7139
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 4, width law, t_rel 1, limits quarter, nine_tiles 0.6296, lo 0.5885, hi 0.6836
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 4, width law, t_rel 1, limits matched, nine_tiles 0.7157, lo 0.6815, hi 0.7513
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 4, width law, t_rel 1e+04, limits quarter, nine_tiles 0.6479, lo 0.6148, hi 0.6943
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 4, width law, t_rel 1e+04, limits matched, nine_tiles 0.738, lo 0.7151, hi 0.7627
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 4, width law, t_rel 1e+06, limits quarter, nine_tiles 0.6194, lo 0.5854, hi 0.6683
+[2026-12-30 21:32:38 JST] INFO nine: network resnet, scale 4, width law, t_rel 1e+06, limits matched, nine_tiles 0.6978, lo 0.6807, hi 0.7187
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 1, width law, t_rel 1, limits quarter, nine_tiles 0.2291, lo 0.2091, hi 0.2576
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 1, width law, t_rel 1, limits matched, nine_tiles 0.3349, lo 0.3176, hi 0.3559
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 1, width law, t_rel 1e+04, limits quarter, nine_tiles 0.3421, lo 0.3213, hi 0.3738
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 1, width law, t_rel 1e+04, limits matched, nine_tiles 0.4449, lo 0.4298, hi 0.4618
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 1, width law, t_rel 1e+06, limits quarter, nine_tiles 0.3632, lo 0.3414, hi 0.3936
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 1, width law, t_rel 1e+06, limits matched, nine_tiles 0.4364, lo 0.4236, hi 0.4495
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 2, width law, t_rel 1, limits quarter, nine_tiles 0.3336, lo 0.3111, hi 0.3667
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 2, width law, t_rel 1, limits matched, nine_tiles 0.4519, lo 0.4326, hi 0.4719
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 2, width law, t_rel 1e+04, limits quarter, nine_tiles 0.4231, lo 0.4027, hi 0.4533
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 2, width law, t_rel 1e+04, limits matched, nine_tiles 0.519, lo 0.5032, hi 0.537
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 2, width law, t_rel 1e+06, limits quarter, nine_tiles 0.4285, lo 0.4075, hi 0.4588
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 2, width law, t_rel 1e+06, limits matched, nine_tiles 0.5019, lo 0.4899, hi 0.5165
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 3, width law, t_rel 1, limits quarter, nine_tiles 0.3835, lo 0.3614, hi 0.4181
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 3, width law, t_rel 1, limits matched, nine_tiles 0.4975, lo 0.4783, hi 0.5186
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 3, width law, t_rel 1e+04, limits quarter, nine_tiles 0.4511, lo 0.4312, hi 0.483
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 3, width law, t_rel 1e+04, limits matched, nine_tiles 0.5465, lo 0.53, hi 0.5667
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 3, width law, t_rel 1e+06, limits quarter, nine_tiles 0.4514, lo 0.431, hi 0.4836
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 3, width law, t_rel 1e+06, limits matched, nine_tiles 0.5257, lo 0.5129, hi 0.5398
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 4, width law, t_rel 1, limits quarter, nine_tiles 0.4074, lo 0.3828, hi 0.4386
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 4, width law, t_rel 1, limits matched, nine_tiles 0.5148, lo 0.4947, hi 0.5374
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 4, width law, t_rel 1e+04, limits quarter, nine_tiles 0.4617, lo 0.4397, hi 0.4905
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 4, width law, t_rel 1e+04, limits matched, nine_tiles 0.556, lo 0.5398, hi 0.5756
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 4, width law, t_rel 1e+06, limits quarter, nine_tiles 0.4566, lo 0.4342, hi 0.4856
+[2026-12-30 21:32:38 JST] INFO nine: network vit, scale 4, width law, t_rel 1e+06, limits matched, nine_tiles 0.5279, lo 0.5154, hi 0.5421
+[2026-12-30 21:32:38 JST] INFO primary: id P1, claim resnet: nine faults at 1% of the healthy windows, scale 2 minus 1, law, t/t0 = 10000, estimate 0.0642, lo 0.05903, hi 0.07154, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:32:38 JST] INFO primary: id P2, claim vit: nine faults at 1% of the healthy windows, scale 2 minus 1, law, t/t0 = 10000, estimate 0.07414, lo 0.07043, hi 0.07762, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:32:38 JST] INFO primary: id P3, claim resnet: nine faults at 1% of the healthy windows, scale 3 minus 1, law, t/t0 = 10000, estimate 0.09256, lo 0.08327, hi 0.1029, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:32:38 JST] INFO primary: id P4, claim vit: nine faults at 1% of the healthy windows, scale 3 minus 1, law, t/t0 = 10000, estimate 0.1017, lo 0.09677, hi 0.1073, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:32:38 JST] INFO primary: id P5, claim resnet: healthy windows reported over the network, scale 3, law, limits quarter, largest of the ages, minus 0.01, estimate -0.006239, lo -0.007567, hi -0.003169, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:32:38 JST] INFO primary: id P6, claim vit: healthy windows reported over the network, scale 3, law, limits quarter, largest of the ages, minus 0.01, estimate -0.00666, lo -0.007914, hi -0.004078, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:32:38 JST] INFO primary: id P7, claim resnet: checksum device stuck at 1% of the healthy windows, scale 2 minus 1, law, t/t0 = 10000, estimate -0.2965, lo -0.3148, hi -0.2767, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:32:38 JST] INFO primary: id P8, claim vit: checksum device stuck at 1% of the healthy windows, scale 2 minus 1, law, t/t0 = 10000, estimate -0.4057, lo -0.428, hi -0.3772, p_at_most 0.002, p_holm 0.016
+[2026-12-30 21:32:44 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-30 21:32:44 JST] INFO E17.19 run 20261230_2108 finished (1445 s)

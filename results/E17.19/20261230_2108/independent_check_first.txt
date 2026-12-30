@@ -1,0 +1,53 @@
+A plan: seed, ages, margins of the range, shares, replicates; scales, widths, shares of the limits, faults, correlation, runs        15 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               512 values, 0 differ PASS
+A records: tiles of every scale                                                                                               16 values, 0 differ PASS
+A records: names, shapes, finite values                                                                                     1196 values, 0 differ PASS
+A group with the fault of every array and scale                                                                             6592 values, 0 differ PASS
+A chips                                                                                                                        4 values, 0 differ PASS
+B resnet, development arrays: range of the checksum converter over that of the data columns                                   70 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+B resnet, development arrays: share of clipped checksum values                                                                70 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+B resnet, development arrays: checksum codes at the ends of the range, number of codes                                       420 values, largest difference 0.0e+00, 0 differ [counts] PASS
+B resnet, development arrays: healthy windows                                                                              39680 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet, arrays of the evaluation: range of the checksum converter over that of the data columns                             61 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+B resnet, arrays of the evaluation: share of clipped checksum values                                                          61 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+B resnet, arrays of the evaluation: checksum codes at the ends of the range, number of codes                                1098 values, largest difference 0.0e+00, 0 differ [counts] PASS
+B resnet, arrays of the evaluation: healthy windows                                                                       203520 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet, arrays of the evaluation: mean squares of the test inferences                                                     1272 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+B resnet, arrays of the evaluation: windows with every fault                                                              556320 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet, arrays of the evaluation: factor of the law                                                                        183 values, largest difference 2.9e-15, 0 differ [1e-09 allowed] PASS
+B vit, development arrays: share of clipped checksum values                                                                   84 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+B vit, development arrays: checksum codes at the ends of the range, number of codes                                          504 values, largest difference 0.0e+00, 0 differ [counts] PASS
+B vit, development arrays: healthy windows                                                                                 53760 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit, arrays of the evaluation: share of clipped checksum values                                                             84 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+B vit, arrays of the evaluation: checksum codes at the ends of the range, number of codes                                   1512 values, largest difference 0.0e+00, 0 differ [counts] PASS
+B vit, arrays of the evaluation: healthy windows                                                                          322560 values, largest difference 6.0e-08, 0 differ [1e-06 allowed] PASS
+B vit, arrays of the evaluation: mean squares of the test inferences                                                        2016 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+B vit, arrays of the evaluation: windows with every fault                                                                 766080 values, largest difference 6.0e-08, 0 differ [1e-06 allowed] PASS
+B vit, arrays of the evaluation: factor of the law                                                                           252 values, largest difference 2.6e-15, 0 differ [1e-09 allowed] PASS
+C vit: range of the checksum converter of every tile and scale from the network without devices                              672 values, largest difference 1.7e-03, 1 differ [2 wider than that of the data columns, the most that a tile needs 1.065 of it; between two orders of summation 0.0e+00, design inputs 0.99 of the tiles] FAIL
+C resnet, scale 1: healthy windows against the records of E17, E17.2 and E17.6                                           3256320 values, largest difference 0.0e+00, 0 differ [1e-06 allowed] PASS
+C resnet, scale 1: windows with the 13 faults of E15 against the records of E17, E17.2 and E17.6                         6090240 values, largest difference 0.0e+00, 0 differ [1e-06 allowed] PASS
+C resnet, scale 1: mean squares against the records of E17, E17.2 and E17.6                                                20352 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+C resnet, scale 1: factor of the law against the records of E17, E17.2 and E17.6                                            2928 values, largest difference 4.4e-16, 0 differ [1e-09 allowed] PASS
+C resnet, scale 1: windows of the development arrays against the records of E17, E17.2 and E17.6                          317440 values, largest difference 0.0e+00, 0 differ [1e-06 allowed] PASS
+C vit, scale 1: healthy windows against the records of E18                                                               2580480 values, largest difference 0.0e+00, 0 differ [1e-06 allowed] PASS
+C vit, scale 1: windows with the 13 faults of E15 against the records of E18                                             4193280 values, largest difference 0.0e+00, 0 differ [1e-06 allowed] PASS
+C vit, scale 1: mean squares against the records of E18                                                                    16128 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+C vit, scale 1: factor of the law against the records of E18                                                                2016 values, largest difference 0.0e+00, 0 differ [1e-09 allowed] PASS
+C vit, scale 1: windows of the development arrays against the records of E18                                              430080 values, largest difference 0.0e+00, 0 differ [1e-06 allowed] PASS
+D limits.csv: every row once                                                                                                  64 values, 0 differ PASS
+D limits.csv                                                                                                                 128 values, largest difference 0.0e+00, 0 differ PASS
+D range.csv: every row once                                                                                                   32 values, 0 differ PASS
+D range.csv: columns                                                                                                          14 values, 0 differ PASS
+D range.csv                                                                                                                  448 values, largest difference 0.0e+00, 0 differ PASS
+D rates.csv: every row once                                                                                                  480 values, 0 differ PASS
+D rates.csv with its intervals                                                                                              1440 values, largest difference 3.5e-18, 0 differ PASS
+D detection.csv: every row once                                                                                             2736 values, 0 differ PASS
+D detection.csv with its intervals                                                                                          8208 values, largest difference 2.3e-05, 0 differ [5 from a window at its limit] PASS
+D nine.csv: every row once                                                                                                   144 values, 0 differ PASS
+D nine.csv with its intervals                                                                                                432 values, largest difference 1.0e-07, 0 differ [3 from a window at its limit] PASS
+D primary.csv: every claim once, in order                                                                                      8 values, 0 differ PASS
+D primary.csv: estimates and intervals                                                                                        24 values, largest difference 8.7e-19, 0 differ PASS
+D primary.csv: p values, Holm                                                                                                 16 values, largest difference 0.0e+00, 0 differ PASS
+(202 s)
+OVERALL FAIL

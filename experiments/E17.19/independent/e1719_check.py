@@ -281,7 +281,8 @@ def main():
                     mine.append([needed(V, c, q, p, v[s][b], e) for v in both])
                     rec.append([w[0], w.min(), w.max()])
     mine, rec = np.array(mine), np.array(rec)
-    a, o = np.abs(np.maximum(mine[:, 0], 1) / rec[:, 0] - 1), np.abs(np.maximum(mine[:, 0], 1) / np.maximum(mine[:, 1], 1) - 1)
+    # scatter of the needed range before it is raised to 1: at 1 the two orders agree, whatever the inputs
+    a, o = np.abs(np.maximum(mine[:, 0], 1) / rec[:, 0] - 1), np.abs(mine[:, 0] / mine[:, 1] - 1)
     log.item("C vit: range of the checksum converter of every tile and scale from the network without devices", a.size, int((~(a <= max(TWICE * o.max(), EXACT))).sum()) + int((rec[:, 1] != rec[:, 2]).sum()), float(a.max()),
              f"{int((rec[:, 0] > 1).sum())} wider than that of the data columns, the most that a tile needs {mine[:, 0].max():.3f} of it; between two orders of summation {o.max():.1e}, design inputs {np.mean([np.abs(x - y).max() > 0 for u, v in zip(*both) for x, y in zip(u, v)]):.2f} of the tiles")
     i172 = [T172.index(t) for t in T]
