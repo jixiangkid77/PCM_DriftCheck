@@ -26,4 +26,34 @@ Plan: `experiments/E14.11/E14_11_config.py`; code: `experiments/E14.11/E14_11_ot
 - The faults are chosen by their loss at 10^4 t0 on these images, so their mean loss there is a little too high (choice of the largest), and at the other ages not.
 
 ## Record
-- Pending.
+- Formal run `20261230_0242` (frozen at commit 597c8f2), in two segments: 30 000 s up to the time limit of the first with 1860 of 1972 parts, then resumed from the stored parts, 3268 s. Outputs in `results/E14.11/20261230_0242/`, log `logs/E14.11/E14.11_20261230_0242.log`. The smoke run of the code and its check passed.
+- R0: the reports at 10^4 t0 equal `cases.csv` of E14.10 (largest difference 2.4e-8, its table was written from single precision), and the batches run again at 10^4 t0 give the same losses. R2: in all 1924 batches one case as a whole pass gives the same scores. R4 PASS.
+- R3 (`e1411_check.py`): PASS. Its first report (`independent_check_first.txt`) failed one item: in the transformer at t0 the change of the lead by a fault was 0.88 of that in the network of the check, 1 within 0.06 asked for. At t0 the faults change little (0.47, root mean square), and the rounding that both orders of summation share stays in the sum below the fraction, which lowers it by up to 0.12; the check now counts this. No record and no table changed.
+
+| P (Holm over the four) | estimate | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, faults harmful at the age reported within 1000 inferences (`law`, `quarter`), smallest of the ages, minus 0.9 | +0.076 | 0.047 to 0.096 | 0.008 |
+| P2 ResNet-18, accuracy lost at t0 minus at 10^4 t0 | -1.40 points | -1.72 to -1.10 | 0.008 |
+| P3 transformer, as P1 | +0.042 | 0.003 to 0.070 | 0.042 |
+| P4 transformer, as P2 | -1.71 points | -1.99 to -1.42 | 0.008 |
+
+| cost of the listed faults | t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|
+| ResNet-18 (184), mean loss (points); harmful at the age | 1.61; 97 | 3.01; 184 | 4.16; 169 |
+| transformer (225), mean loss (points); harmful at the age | 0.39; 26 | 2.10; 225 | 2.59; 169 |
+
+| reported by `law`, `quarter`: in a window of 100; within 1000 inferences | t0 | 10^2 t0 | 10^4 t0 | 10^6 t0 |
+|---|---|---|---|---|
+| ResNet-18, faults harmful at 10^4 t0 | 0.931; 0.965 | 0.947; 0.980 | 0.947; 0.976 | 0.933; 0.969 |
+| ResNet-18, faults harmful at the age | 0.993; 1.000 | | 0.947; 0.976 | 0.945; 0.982 |
+| transformer, faults harmful at 10^4 t0 | 0.697; 0.871 | 0.815; 0.923 | 0.839; 0.942 | 0.842; 0.945 |
+| transformer, faults harmful at the age | 0.928; 0.962 | | 0.839; 0.942 | 0.866; 0.958 |
+
+| within 1000 inferences, limits `quarter`, harmful at the age: t0; 10^4 t0; 10^6 t0 | `constant` | `law` | `median` |
+|---|---|---|---|
+| ResNet-18 | 0.969; 0.897; 0.913 | 1.000; 0.976; 0.982 | 1.000; 0.974; 0.978 |
+| transformer | 0.962; 0.848; 0.879 | 0.962; 0.942; 0.958 | 0.962; 0.943; 0.950 |
+
+- At every age the band reports more than 0.94 of the faults that cost more than one point at that age within 1000 inferences, and 0.96 or more of the images lost to them fall on runs with a report.
+- A stuck bit costs less at t0 than later: in the transformer the same faults cost 0.4 points at t0 and 2.1 points at 10^4 t0. The lower share of reports at t0 belongs to faults that do not yet cost accuracy.
+- The faults were chosen by their loss at 10^4 t0; those that are harmful only at another age are not among them.

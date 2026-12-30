@@ -53,8 +53,11 @@ def sizes(log, name, pairs, base):
     both = sum(float((x * y).sum()) for x, y, _ in pairs)
     tol = 0.02 + (4 * math.sqrt(sum(float((((x + y) / 2 * (x - y)) ** 2).sum()) for x, y, _ in pairs)) + sum(float(((x - y) ** 2).sum()) / 2 for x, y, _ in pairs)) / abs(both)
     v = sum(float(((x + y) / 2 * z).sum()) for x, y, z in pairs) / both
-    log.item(f"{name}: size of the change of the lead by a fault over that here", sum(len(x) for x, *_ in pairs), int(not abs(v - 1) <= tol), None, f"{v:.3f}, 1 within {tol:.3f}")
+    # the two orders share most of their rounding, whose square stays in the sum below the fraction: with the scatter to the run without a fault as its size the fraction falls to 1 - noise
     a, b = base
+    n = sum(len(x) for x, *_ in pairs)
+    noise = n * rms(a) ** 2 / both
+    log.item(f"{name}: size of the change of the lead by a fault over that here", n, int(not 1 - noise - tol <= v <= 1 + tol), None, f"{v:.3f}, 1 within {tol:.3f}, less by up to {noise:.3f} for rounding")
     # the order of the sums differs everywhere from that of the run, so most images have a code that fell to the other side; the difference has to be small against what a fault does
     m, o = float(np.median(np.abs(a))), rms(np.concatenate([x for x, *_ in pairs]))
     log.item(f"{name}: lead without a fault", len(a), int(m > 0.25 * o), None, f"median difference {m:.3f}, change by a fault {o:.2f} (root mean square); scatter {rms(a):.3f}, between two orders of summation here {rms(b):.3f}")

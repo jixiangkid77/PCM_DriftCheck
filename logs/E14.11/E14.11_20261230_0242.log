@@ -1,0 +1,463 @@
+[2026-12-30 02:42:15 JST] INFO E14.11 run 20261230_0242 starting (smoke=False, 4 ages, 2000 images)
+[2026-12-30 02:44:41 JST] INFO networks and law ready: 184 harmful faults in 31 tiles of the resnet, 225 harmful faults in 47 tiles of the vit (145 s)
+[2026-12-30 02:47:00 JST] INFO job own_resnet_0_17_0 done (25 s); 10 of 1972, 284 s since the start
+[2026-12-30 02:49:02 JST] INFO job own_resnet_1_11_0 done (26 s); 20 of 1972, 407 s since the start
+[2026-12-30 02:51:10 JST] INFO job own_resnet_1_21_0 done (19 s); 30 of 1972, 534 s since the start
+[2026-12-30 02:53:31 JST] INFO job own_resnet_3_15_0 done (35 s); 40 of 1972, 676 s since the start
+[2026-12-30 02:57:04 JST] INFO job loss_resnet_0_8_1 done (89 s); 50 of 1972, 889 s since the start
+[2026-12-30 03:03:15 JST] INFO job loss_resnet_0_8_11 done (78 s); 60 of 1972, 1260 s since the start
+[2026-12-30 03:08:58 JST] INFO job loss_resnet_0_8_21 done (67 s); 70 of 1972, 1602 s since the start
+[2026-12-30 03:14:45 JST] INFO job loss_resnet_0_8_31 done (75 s); 80 of 1972, 1950 s since the start
+[2026-12-30 03:20:05 JST] INFO job loss_resnet_0_9_1 done (52 s); 90 of 1972, 2270 s since the start
+[2026-12-30 03:24:04 JST] INFO job loss_resnet_0_9_11 done (47 s); 100 of 1972, 2509 s since the start
+[2026-12-30 03:28:49 JST] INFO job loss_resnet_0_9_21 done (62 s); 110 of 1972, 2794 s since the start
+[2026-12-30 03:32:31 JST] INFO job loss_resnet_0_9_31 done (41 s); 120 of 1972, 3016 s since the start
+[2026-12-30 03:36:25 JST] INFO job loss_resnet_0_10_1 done (70 s); 130 of 1972, 3250 s since the start
+[2026-12-30 03:42:53 JST] INFO job loss_resnet_0_10_11 done (66 s); 140 of 1972, 3638 s since the start
+[2026-12-30 03:49:03 JST] INFO job loss_resnet_0_10_21 done (73 s); 150 of 1972, 4008 s since the start
+[2026-12-30 03:54:06 JST] INFO job loss_resnet_0_10_31 done (44 s); 160 of 1972, 4311 s since the start
+[2026-12-30 03:57:36 JST] INFO job loss_resnet_0_11_1 done (40 s); 170 of 1972, 4520 s since the start
+[2026-12-30 04:00:48 JST] INFO job loss_resnet_0_11_11 done (36 s); 180 of 1972, 4713 s since the start
+[2026-12-30 04:04:03 JST] INFO job loss_resnet_0_11_21 done (38 s); 190 of 1972, 4908 s since the start
+[2026-12-30 04:07:04 JST] INFO job loss_resnet_0_11_31 done (38 s); 200 of 1972, 5089 s since the start
+[2026-12-30 04:10:21 JST] INFO job loss_resnet_0_12_1 done (33 s); 210 of 1972, 5285 s since the start
+[2026-12-30 04:12:37 JST] INFO job loss_resnet_0_12_11 done (28 s); 220 of 1972, 5422 s since the start
+[2026-12-30 04:14:47 JST] INFO job loss_resnet_0_12_21 done (27 s); 230 of 1972, 5552 s since the start
+[2026-12-30 04:17:06 JST] INFO job loss_resnet_0_12_31 done (31 s); 240 of 1972, 5690 s since the start
+[2026-12-30 04:19:27 JST] INFO job loss_resnet_0_13_1 done (31 s); 250 of 1972, 5832 s since the start
+[2026-12-30 04:22:05 JST] INFO job loss_resnet_0_13_11 done (32 s); 260 of 1972, 5990 s since the start
+[2026-12-30 04:24:51 JST] INFO job loss_resnet_0_13_21 done (35 s); 270 of 1972, 6156 s since the start
+[2026-12-30 04:27:31 JST] INFO job loss_resnet_0_13_31 done (34 s); 280 of 1972, 6315 s since the start
+[2026-12-30 04:30:23 JST] INFO job loss_resnet_0_14_1 done (38 s); 290 of 1972, 6488 s since the start
+[2026-12-30 04:33:39 JST] INFO job loss_resnet_0_14_11 done (37 s); 300 of 1972, 6684 s since the start
+[2026-12-30 04:36:47 JST] INFO job loss_resnet_0_14_21 done (41 s); 310 of 1972, 6872 s since the start
+[2026-12-30 04:39:51 JST] INFO job loss_resnet_0_14_31 done (35 s); 320 of 1972, 7056 s since the start
+[2026-12-30 04:43:06 JST] INFO job loss_resnet_0_15_1 done (35 s); 330 of 1972, 7251 s since the start
+[2026-12-30 04:46:02 JST] INFO job loss_resnet_0_15_11 done (33 s); 340 of 1972, 7427 s since the start
+[2026-12-30 04:48:50 JST] INFO job loss_resnet_0_15_21 done (33 s); 350 of 1972, 7595 s since the start
+[2026-12-30 04:51:40 JST] INFO job loss_resnet_0_15_31 done (35 s); 360 of 1972, 7765 s since the start
+[2026-12-30 04:54:37 JST] INFO job loss_resnet_0_16_1 done (32 s); 370 of 1972, 7942 s since the start
+[2026-12-30 04:57:17 JST] INFO job loss_resnet_0_16_11 done (31 s); 380 of 1972, 8102 s since the start
+[2026-12-30 04:59:59 JST] INFO job loss_resnet_0_16_21 done (36 s); 390 of 1972, 8263 s since the start
+[2026-12-30 05:02:45 JST] INFO job loss_resnet_0_16_31 done (33 s); 400 of 1972, 8429 s since the start
+[2026-12-30 05:06:00 JST] INFO job loss_resnet_0_17_0 done (51 s); 410 of 1972, 8625 s since the start
+[2026-12-30 05:09:35 JST] INFO job loss_resnet_0_17_11 done (48 s); 420 of 1972, 8840 s since the start
+[2026-12-30 05:13:32 JST] INFO job loss_resnet_0_17_21 done (47 s); 430 of 1972, 9077 s since the start
+[2026-12-30 05:17:26 JST] INFO job loss_resnet_0_17_31 done (50 s); 440 of 1972, 9311 s since the start
+[2026-12-30 05:21:05 JST] INFO job loss_resnet_0_18_1 done (29 s); 450 of 1972, 9529 s since the start
+[2026-12-30 05:23:32 JST] INFO job loss_resnet_0_18_11 done (31 s); 460 of 1972, 9676 s since the start
+[2026-12-30 05:25:43 JST] INFO job loss_resnet_0_18_21 done (29 s); 470 of 1972, 9808 s since the start
+[2026-12-30 05:27:57 JST] INFO job loss_resnet_0_18_31 done (25 s); 480 of 1972, 9942 s since the start
+[2026-12-30 05:30:09 JST] INFO job loss_resnet_0_19_1 done (28 s); 490 of 1972, 10074 s since the start
+[2026-12-30 05:32:34 JST] INFO job loss_resnet_0_19_11 done (29 s); 500 of 1972, 10219 s since the start
+[2026-12-30 05:35:08 JST] INFO job loss_resnet_0_19_21 done (32 s); 510 of 1972, 10373 s since the start
+[2026-12-30 05:37:54 JST] INFO job loss_resnet_0_19_31 done (29 s); 520 of 1972, 10538 s since the start
+[2026-12-30 05:40:25 JST] INFO job loss_resnet_0_20_1 done (26 s); 530 of 1972, 10689 s since the start
+[2026-12-30 05:42:27 JST] INFO job loss_resnet_0_20_11 done (25 s); 540 of 1972, 10811 s since the start
+[2026-12-30 05:44:25 JST] INFO job loss_resnet_0_20_21 done (23 s); 550 of 1972, 10930 s since the start
+[2026-12-30 05:46:25 JST] INFO job loss_resnet_0_20_31 done (24 s); 560 of 1972, 11049 s since the start
+[2026-12-30 05:48:27 JST] INFO job loss_resnet_0_21_1 done (27 s); 570 of 1972, 11172 s since the start
+[2026-12-30 05:50:44 JST] INFO job loss_resnet_0_21_11 done (27 s); 580 of 1972, 11309 s since the start
+[2026-12-30 05:53:01 JST] INFO job loss_resnet_0_21_21 done (29 s); 590 of 1972, 11446 s since the start
+[2026-12-30 05:55:20 JST] INFO job loss_resnet_0_21_31 done (30 s); 600 of 1972, 11585 s since the start
+[2026-12-30 05:57:43 JST] INFO job loss_resnet_0_22_1 done (35 s); 610 of 1972, 11728 s since the start
+[2026-12-30 06:00:39 JST] INFO job loss_resnet_0_22_11 done (38 s); 620 of 1972, 11904 s since the start
+[2026-12-30 06:03:56 JST] INFO job loss_resnet_0_22_21 done (39 s); 630 of 1972, 12101 s since the start
+[2026-12-30 06:07:00 JST] INFO job loss_resnet_0_22_31 done (39 s); 640 of 1972, 12284 s since the start
+[2026-12-30 06:09:56 JST] INFO job loss_resnet_0_23_1 done (26 s); 650 of 1972, 12460 s since the start
+[2026-12-30 06:12:09 JST] INFO job loss_resnet_0_23_11 done (27 s); 660 of 1972, 12594 s since the start
+[2026-12-30 06:14:25 JST] INFO job loss_resnet_0_23_21 done (29 s); 670 of 1972, 12730 s since the start
+[2026-12-30 06:16:49 JST] INFO job loss_resnet_0_23_31 done (31 s); 680 of 1972, 12874 s since the start
+[2026-12-30 06:19:32 JST] INFO job loss_vit_0_0_1 done (44 s); 690 of 1972, 13036 s since the start
+[2026-12-30 06:23:31 JST] INFO job loss_vit_0_0_11 done (52 s); 700 of 1972, 13276 s since the start
+[2026-12-30 06:27:45 JST] INFO job loss_vit_0_0_21 done (48 s); 710 of 1972, 13530 s since the start
+[2026-12-30 06:31:37 JST] INFO job loss_vit_0_0_31 done (43 s); 720 of 1972, 13762 s since the start
+[2026-12-30 06:35:33 JST] INFO job loss_vit_0_1_1 done (54 s); 730 of 1972, 13997 s since the start
+[2026-12-30 06:40:24 JST] INFO job loss_vit_0_1_11 done (64 s); 740 of 1972, 14289 s since the start
+[2026-12-30 06:45:38 JST] INFO job loss_vit_0_1_21 done (71 s); 750 of 1972, 14603 s since the start
+[2026-12-30 06:51:27 JST] INFO job loss_vit_0_1_31 done (66 s); 760 of 1972, 14952 s since the start
+[2026-12-30 06:56:25 JST] INFO job loss_vit_0_2_1 done (68 s); 770 of 1972, 15250 s since the start
+[2026-12-30 07:02:03 JST] INFO job loss_vit_0_2_11 done (71 s); 780 of 1972, 15588 s since the start
+[2026-12-30 07:07:57 JST] INFO job loss_vit_0_2_21 done (71 s); 790 of 1972, 15942 s since the start
+[2026-12-30 07:14:04 JST] INFO job loss_vit_0_2_31 done (70 s); 800 of 1972, 16309 s since the start
+[2026-12-30 07:19:03 JST] INFO job loss_vit_0_3_1 done (30 s); 810 of 1972, 16607 s since the start
+[2026-12-30 07:21:43 JST] INFO job loss_vit_0_3_11 done (33 s); 820 of 1972, 16768 s since the start
+[2026-12-30 07:24:43 JST] INFO job loss_vit_0_3_21 done (33 s); 830 of 1972, 16948 s since the start
+[2026-12-30 07:27:20 JST] INFO job loss_vit_0_3_31 done (33 s); 840 of 1972, 17105 s since the start
+[2026-12-30 07:30:18 JST] INFO job loss_vit_0_4_1 done (38 s); 850 of 1972, 17283 s since the start
+[2026-12-30 07:33:08 JST] INFO job loss_vit_0_4_11 done (33 s); 860 of 1972, 17453 s since the start
+[2026-12-30 07:35:55 JST] INFO job loss_vit_0_4_21 done (39 s); 870 of 1972, 17619 s since the start
+[2026-12-30 07:39:06 JST] INFO job loss_vit_0_4_31 done (38 s); 880 of 1972, 17811 s since the start
+[2026-12-30 07:42:11 JST] INFO job loss_vit_0_5_1 done (33 s); 890 of 1972, 17996 s since the start
+[2026-12-30 07:45:17 JST] INFO job loss_vit_0_5_11 done (38 s); 900 of 1972, 18182 s since the start
+[2026-12-30 07:48:12 JST] INFO job loss_vit_0_5_21 done (31 s); 910 of 1972, 18357 s since the start
+[2026-12-30 07:50:43 JST] INFO job loss_vit_0_5_31 done (31 s); 920 of 1972, 18508 s since the start
+[2026-12-30 07:54:51 JST] INFO job loss_vit_0_6_1 done (98 s); 930 of 1972, 18756 s since the start
+[2026-12-30 08:02:18 JST] INFO job loss_vit_0_6_11 done (94 s); 940 of 1972, 19203 s since the start
+[2026-12-30 08:09:38 JST] INFO job loss_vit_0_6_20 done (92 s); 950 of 1972, 19643 s since the start
+[2026-12-30 08:17:04 JST] INFO job loss_vit_0_6_31 done (90 s); 960 of 1972, 20089 s since the start
+[2026-12-30 08:23:12 JST] INFO job loss_vit_0_7_1 done (50 s); 970 of 1972, 20457 s since the start
+[2026-12-30 08:26:51 JST] INFO job loss_vit_0_7_11 done (43 s); 980 of 1972, 20676 s since the start
+[2026-12-30 08:30:46 JST] INFO job loss_vit_0_7_21 done (47 s); 990 of 1972, 20911 s since the start
+[2026-12-30 08:35:03 JST] INFO job loss_vit_0_7_31 done (46 s); 1000 of 1972, 21167 s since the start
+[2026-12-30 08:38:49 JST] INFO job loss_resnet_2_8_1 done (36 s); 1010 of 1972, 21394 s since the start
+[2026-12-30 08:41:45 JST] INFO job loss_resnet_3_8_7 done (34 s); 1020 of 1972, 21570 s since the start
+[2026-12-30 08:44:46 JST] INFO job loss_resnet_3_8_17 done (39 s); 1030 of 1972, 21751 s since the start
+[2026-12-30 08:47:44 JST] INFO job loss_resnet_3_8_27 done (34 s); 1040 of 1972, 21929 s since the start
+[2026-12-30 08:50:33 JST] INFO job loss_resnet_3_8_37 done (31 s); 1050 of 1972, 22098 s since the start
+[2026-12-30 08:53:05 JST] INFO job loss_resnet_3_9_7 done (29 s); 1060 of 1972, 22249 s since the start
+[2026-12-30 08:55:29 JST] INFO job loss_resnet_3_9_17 done (27 s); 1070 of 1972, 22394 s since the start
+[2026-12-30 08:58:09 JST] INFO job loss_resnet_3_9_26 done (31 s); 1080 of 1972, 22554 s since the start
+[2026-12-30 09:00:44 JST] INFO job loss_resnet_3_9_36 done (34 s); 1090 of 1972, 22709 s since the start
+[2026-12-30 09:04:13 JST] INFO job loss_resnet_3_10_7 done (48 s); 1100 of 1972, 22918 s since the start
+[2026-12-30 09:06:57 JST] INFO job loss_resnet_3_10_17 done (28 s); 1110 of 1972, 23082 s since the start
+[2026-12-30 09:10:14 JST] INFO job loss_resnet_3_10_27 done (42 s); 1120 of 1972, 23279 s since the start
+[2026-12-30 09:13:40 JST] INFO job loss_resnet_3_10_37 done (42 s); 1130 of 1972, 23485 s since the start
+[2026-12-30 09:16:48 JST] INFO job loss_resnet_3_11_7 done (34 s); 1140 of 1972, 23673 s since the start
+[2026-12-30 09:19:13 JST] INFO job loss_resnet_3_11_17 done (17 s); 1150 of 1972, 23818 s since the start
+[2026-12-30 09:21:52 JST] INFO job loss_resnet_3_11_27 done (33 s); 1160 of 1972, 23977 s since the start
+[2026-12-30 09:24:35 JST] INFO job loss_resnet_3_11_37 done (32 s); 1170 of 1972, 24140 s since the start
+[2026-12-30 09:26:51 JST] INFO job loss_resnet_3_12_7 done (24 s); 1180 of 1972, 24276 s since the start
+[2026-12-30 09:29:13 JST] INFO job loss_resnet_3_12_17 done (27 s); 1190 of 1972, 24418 s since the start
+[2026-12-30 09:31:30 JST] INFO job loss_resnet_3_12_27 done (24 s); 1200 of 1972, 24555 s since the start
+[2026-12-30 09:32:34 JST] INFO job loss_resnet_3_12_37 done (12 s); 1210 of 1972, 24619 s since the start
+[2026-12-30 09:33:52 JST] INFO job loss_resnet_3_13_7 done (14 s); 1220 of 1972, 24697 s since the start
+[2026-12-30 09:35:14 JST] INFO job loss_resnet_3_13_17 done (16 s); 1230 of 1972, 24779 s since the start
+[2026-12-30 09:36:43 JST] INFO job loss_resnet_3_13_27 done (18 s); 1240 of 1972, 24867 s since the start
+[2026-12-30 09:38:16 JST] INFO job loss_resnet_3_13_37 done (17 s); 1250 of 1972, 24961 s since the start
+[2026-12-30 09:39:49 JST] INFO job loss_resnet_3_14_7 done (17 s); 1260 of 1972, 25054 s since the start
+[2026-12-30 09:41:20 JST] INFO job loss_resnet_3_14_17 done (17 s); 1270 of 1972, 25145 s since the start
+[2026-12-30 09:42:39 JST] INFO job loss_resnet_3_14_27 done (16 s); 1280 of 1972, 25224 s since the start
+[2026-12-30 09:44:04 JST] INFO job loss_resnet_3_14_37 done (17 s); 1290 of 1972, 25309 s since the start
+[2026-12-30 09:45:23 JST] INFO job loss_resnet_3_15_7 done (15 s); 1300 of 1972, 25387 s since the start
+[2026-12-30 09:46:41 JST] INFO job loss_resnet_3_15_17 done (16 s); 1310 of 1972, 25466 s since the start
+[2026-12-30 09:47:55 JST] INFO job loss_resnet_3_15_27 done (14 s); 1320 of 1972, 25540 s since the start
+[2026-12-30 09:49:06 JST] INFO job loss_resnet_3_15_37 done (13 s); 1330 of 1972, 25611 s since the start
+[2026-12-30 09:50:15 JST] INFO job loss_resnet_3_16_7 done (14 s); 1340 of 1972, 25680 s since the start
+[2026-12-30 09:51:30 JST] INFO job loss_resnet_3_16_17 done (16 s); 1350 of 1972, 25754 s since the start
+[2026-12-30 09:52:49 JST] INFO job loss_resnet_3_16_27 done (16 s); 1360 of 1972, 25834 s since the start
+[2026-12-30 09:54:09 JST] INFO job loss_resnet_3_16_37 done (15 s); 1370 of 1972, 25914 s since the start
+[2026-12-30 09:55:37 JST] INFO job loss_resnet_3_17_7 done (18 s); 1380 of 1972, 26001 s since the start
+[2026-12-30 09:57:03 JST] INFO job loss_resnet_3_17_17 done (17 s); 1390 of 1972, 26088 s since the start
+[2026-12-30 09:58:28 JST] INFO job loss_resnet_3_17_27 done (17 s); 1400 of 1972, 26173 s since the start
+[2026-12-30 10:00:00 JST] INFO job loss_resnet_3_17_37 done (20 s); 1410 of 1972, 26265 s since the start
+[2026-12-30 10:01:06 JST] INFO job loss_resnet_3_18_7 done (12 s); 1420 of 1972, 26331 s since the start
+[2026-12-30 10:02:07 JST] INFO job loss_resnet_3_18_17 done (12 s); 1430 of 1972, 26392 s since the start
+[2026-12-30 10:03:10 JST] INFO job loss_resnet_3_18_27 done (13 s); 1440 of 1972, 26455 s since the start
+[2026-12-30 10:04:07 JST] INFO job loss_resnet_3_18_37 done (10 s); 1450 of 1972, 26511 s since the start
+[2026-12-30 10:05:06 JST] INFO job loss_resnet_3_19_7 done (13 s); 1460 of 1972, 26571 s since the start
+[2026-12-30 10:06:05 JST] INFO job loss_resnet_3_19_17 done (12 s); 1470 of 1972, 26630 s since the start
+[2026-12-30 10:07:09 JST] INFO job loss_resnet_3_19_27 done (15 s); 1480 of 1972, 26694 s since the start
+[2026-12-30 10:08:15 JST] INFO job loss_resnet_3_19_37 done (13 s); 1490 of 1972, 26760 s since the start
+[2026-12-30 10:09:12 JST] INFO job loss_resnet_3_20_7 done (11 s); 1500 of 1972, 26817 s since the start
+[2026-12-30 10:10:07 JST] INFO job loss_resnet_3_20_17 done (11 s); 1510 of 1972, 26872 s since the start
+[2026-12-30 10:11:09 JST] INFO job loss_resnet_3_20_27 done (13 s); 1520 of 1972, 26933 s since the start
+[2026-12-30 10:12:15 JST] INFO job loss_resnet_3_20_37 done (12 s); 1530 of 1972, 27000 s since the start
+[2026-12-30 10:13:24 JST] INFO job loss_resnet_3_21_7 done (14 s); 1540 of 1972, 27069 s since the start
+[2026-12-30 10:14:38 JST] INFO job loss_resnet_3_21_17 done (14 s); 1550 of 1972, 27143 s since the start
+[2026-12-30 10:15:43 JST] INFO job loss_resnet_3_21_27 done (12 s); 1560 of 1972, 27208 s since the start
+[2026-12-30 10:16:53 JST] INFO job loss_resnet_3_21_37 done (18 s); 1570 of 1972, 27278 s since the start
+[2026-12-30 10:18:15 JST] INFO job loss_resnet_3_22_7 done (17 s); 1580 of 1972, 27360 s since the start
+[2026-12-30 10:19:44 JST] INFO job loss_resnet_3_22_17 done (19 s); 1590 of 1972, 27449 s since the start
+[2026-12-30 10:21:14 JST] INFO job loss_resnet_3_22_27 done (18 s); 1600 of 1972, 27539 s since the start
+[2026-12-30 10:22:46 JST] INFO job loss_resnet_3_22_37 done (19 s); 1610 of 1972, 27630 s since the start
+[2026-12-30 10:23:57 JST] INFO job loss_resnet_3_23_7 done (12 s); 1620 of 1972, 27702 s since the start
+[2026-12-30 10:25:07 JST] INFO job loss_resnet_3_23_17 done (14 s); 1630 of 1972, 27771 s since the start
+[2026-12-30 10:26:11 JST] INFO job loss_resnet_3_23_28 done (14 s); 1640 of 1972, 27836 s since the start
+[2026-12-30 10:27:19 JST] INFO job loss_resnet_3_23_37 done (14 s); 1650 of 1972, 27904 s since the start
+[2026-12-30 10:28:55 JST] INFO job loss_vit_3_0_7 done (19 s); 1660 of 1972, 28000 s since the start
+[2026-12-30 10:30:29 JST] INFO job loss_vit_3_0_17 done (18 s); 1670 of 1972, 28094 s since the start
+[2026-12-30 10:32:06 JST] INFO job loss_vit_3_0_27 done (17 s); 1680 of 1972, 28190 s since the start
+[2026-12-30 10:33:34 JST] INFO job loss_vit_3_0_37 done (17 s); 1690 of 1972, 28278 s since the start
+[2026-12-30 10:35:16 JST] INFO job loss_vit_3_1_7 done (23 s); 1700 of 1972, 28381 s since the start
+[2026-12-30 10:37:11 JST] INFO job loss_vit_3_1_17 done (23 s); 1710 of 1972, 28495 s since the start
+[2026-12-30 10:39:03 JST] INFO job loss_vit_3_1_27 done (22 s); 1720 of 1972, 28607 s since the start
+[2026-12-30 10:40:55 JST] INFO job loss_vit_3_1_37 done (22 s); 1730 of 1972, 28720 s since the start
+[2026-12-30 10:43:12 JST] INFO job loss_vit_3_2_7 done (30 s); 1740 of 1972, 28857 s since the start
+[2026-12-30 10:45:53 JST] INFO job loss_vit_3_2_17 done (31 s); 1750 of 1972, 29018 s since the start
+[2026-12-30 10:48:28 JST] INFO job loss_vit_3_2_27 done (30 s); 1760 of 1972, 29173 s since the start
+[2026-12-30 10:50:51 JST] INFO job loss_vit_3_2_37 done (29 s); 1770 of 1972, 29316 s since the start
+[2026-12-30 10:52:26 JST] INFO job loss_vit_3_3_7 done (17 s); 1780 of 1972, 29411 s since the start
+[2026-12-30 10:53:39 JST] INFO job loss_vit_3_3_17 done (14 s); 1790 of 1972, 29484 s since the start
+[2026-12-30 10:54:52 JST] INFO job loss_vit_3_3_27 done (14 s); 1800 of 1972, 29557 s since the start
+[2026-12-30 10:56:01 JST] INFO job loss_vit_3_3_37 done (13 s); 1810 of 1972, 29626 s since the start
+[2026-12-30 10:57:09 JST] INFO job loss_vit_3_4_7 done (13 s); 1820 of 1972, 29694 s since the start
+[2026-12-30 10:58:13 JST] INFO job loss_vit_3_4_17 done (13 s); 1830 of 1972, 29757 s since the start
+[2026-12-30 10:59:22 JST] INFO job loss_vit_3_4_27 done (15 s); 1840 of 1972, 29827 s since the start
+[2026-12-30 11:00:35 JST] INFO job loss_vit_3_4_37 done (14 s); 1850 of 1972, 29900 s since the start
+[2026-12-30 11:01:48 JST] INFO job loss_vit_3_5_7 done (15 s); 1860 of 1972, 29973 s since the start
+[2026-12-30 11:02:31 JST] INFO E14.11 run 20261230_0242 resumed
+[2026-12-30 11:03:41 JST] INFO networks and law ready: 184 harmful faults in 31 tiles of the resnet, 225 harmful faults in 47 tiles of the vit (70 s)
+[2026-12-30 11:03:41 JST] INFO job own_resnet_0_17_0 done (0 s); 10 of 1972, 70 s since the start
+[2026-12-30 11:03:41 JST] INFO job own_resnet_1_11_0 done (0 s); 20 of 1972, 70 s since the start
+[2026-12-30 11:03:42 JST] INFO job own_resnet_1_21_0 done (0 s); 30 of 1972, 70 s since the start
+[2026-12-30 11:03:42 JST] INFO job own_resnet_3_15_0 done (0 s); 40 of 1972, 70 s since the start
+[2026-12-30 11:03:42 JST] INFO job loss_resnet_0_8_1 done (0 s); 50 of 1972, 71 s since the start
+[2026-12-30 11:03:42 JST] INFO job loss_resnet_0_8_11 done (0 s); 60 of 1972, 71 s since the start
+[2026-12-30 11:03:42 JST] INFO job loss_resnet_0_8_21 done (0 s); 70 of 1972, 71 s since the start
+[2026-12-30 11:03:42 JST] INFO job loss_resnet_0_8_31 done (0 s); 80 of 1972, 71 s since the start
+[2026-12-30 11:03:42 JST] INFO job loss_resnet_0_9_1 done (0 s); 90 of 1972, 71 s since the start
+[2026-12-30 11:03:42 JST] INFO job loss_resnet_0_9_11 done (0 s); 100 of 1972, 71 s since the start
+[2026-12-30 11:03:42 JST] INFO job loss_resnet_0_9_21 done (0 s); 110 of 1972, 71 s since the start
+[2026-12-30 11:03:42 JST] INFO job loss_resnet_0_9_31 done (0 s); 120 of 1972, 71 s since the start
+[2026-12-30 11:03:43 JST] INFO job loss_resnet_0_10_1 done (0 s); 130 of 1972, 71 s since the start
+[2026-12-30 11:03:43 JST] INFO job loss_resnet_0_10_11 done (0 s); 140 of 1972, 71 s since the start
+[2026-12-30 11:03:43 JST] INFO job loss_resnet_0_10_21 done (0 s); 150 of 1972, 72 s since the start
+[2026-12-30 11:03:43 JST] INFO job loss_resnet_0_10_31 done (0 s); 160 of 1972, 72 s since the start
+[2026-12-30 11:03:43 JST] INFO job loss_resnet_0_11_1 done (0 s); 170 of 1972, 72 s since the start
+[2026-12-30 11:03:43 JST] INFO job loss_resnet_0_11_11 done (0 s); 180 of 1972, 72 s since the start
+[2026-12-30 11:03:43 JST] INFO job loss_resnet_0_11_21 done (0 s); 190 of 1972, 72 s since the start
+[2026-12-30 11:03:43 JST] INFO job loss_resnet_0_11_31 done (0 s); 200 of 1972, 72 s since the start
+[2026-12-30 11:03:43 JST] INFO job loss_resnet_0_12_1 done (0 s); 210 of 1972, 72 s since the start
+[2026-12-30 11:03:43 JST] INFO job loss_resnet_0_12_11 done (0 s); 220 of 1972, 72 s since the start
+[2026-12-30 11:03:44 JST] INFO job loss_resnet_0_12_21 done (0 s); 230 of 1972, 72 s since the start
+[2026-12-30 11:03:44 JST] INFO job loss_resnet_0_12_31 done (0 s); 240 of 1972, 72 s since the start
+[2026-12-30 11:03:44 JST] INFO job loss_resnet_0_13_1 done (0 s); 250 of 1972, 73 s since the start
+[2026-12-30 11:03:44 JST] INFO job loss_resnet_0_13_11 done (0 s); 260 of 1972, 73 s since the start
+[2026-12-30 11:03:44 JST] INFO job loss_resnet_0_13_21 done (0 s); 270 of 1972, 73 s since the start
+[2026-12-30 11:03:44 JST] INFO job loss_resnet_0_13_31 done (0 s); 280 of 1972, 73 s since the start
+[2026-12-30 11:03:44 JST] INFO job loss_resnet_0_14_2 done (0 s); 290 of 1972, 73 s since the start
+[2026-12-30 11:03:44 JST] INFO job loss_resnet_0_14_10 done (0 s); 300 of 1972, 73 s since the start
+[2026-12-30 11:03:44 JST] INFO job loss_resnet_0_14_21 done (0 s); 310 of 1972, 73 s since the start
+[2026-12-30 11:03:44 JST] INFO job loss_resnet_0_14_31 done (0 s); 320 of 1972, 73 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_15_1 done (0 s); 330 of 1972, 73 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_15_11 done (0 s); 340 of 1972, 73 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_15_21 done (0 s); 350 of 1972, 73 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_15_31 done (0 s); 360 of 1972, 74 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_16_1 done (0 s); 370 of 1972, 74 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_16_11 done (0 s); 380 of 1972, 74 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_16_21 done (0 s); 390 of 1972, 74 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_16_31 done (0 s); 400 of 1972, 74 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_17_1 done (0 s); 410 of 1972, 74 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_17_11 done (0 s); 420 of 1972, 74 s since the start
+[2026-12-30 11:03:45 JST] INFO job loss_resnet_0_17_21 done (0 s); 430 of 1972, 74 s since the start
+[2026-12-30 11:03:46 JST] INFO job loss_resnet_0_17_31 done (0 s); 440 of 1972, 74 s since the start
+[2026-12-30 11:03:46 JST] INFO job loss_resnet_0_18_1 done (0 s); 450 of 1972, 74 s since the start
+[2026-12-30 11:03:46 JST] INFO job loss_resnet_0_18_11 done (0 s); 460 of 1972, 75 s since the start
+[2026-12-30 11:03:46 JST] INFO job loss_resnet_0_18_21 done (0 s); 470 of 1972, 75 s since the start
+[2026-12-30 11:03:46 JST] INFO job loss_resnet_0_18_31 done (0 s); 480 of 1972, 75 s since the start
+[2026-12-30 11:03:46 JST] INFO job loss_resnet_0_19_1 done (0 s); 490 of 1972, 75 s since the start
+[2026-12-30 11:03:46 JST] INFO job loss_resnet_0_19_11 done (0 s); 500 of 1972, 75 s since the start
+[2026-12-30 11:03:46 JST] INFO job loss_resnet_0_19_21 done (0 s); 510 of 1972, 75 s since the start
+[2026-12-30 11:03:46 JST] INFO job loss_resnet_0_19_31 done (0 s); 520 of 1972, 75 s since the start
+[2026-12-30 11:03:46 JST] INFO job loss_resnet_0_20_1 done (0 s); 530 of 1972, 75 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_20_11 done (0 s); 540 of 1972, 75 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_20_21 done (0 s); 550 of 1972, 75 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_20_31 done (0 s); 560 of 1972, 76 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_21_1 done (0 s); 570 of 1972, 76 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_21_11 done (0 s); 580 of 1972, 76 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_21_21 done (0 s); 590 of 1972, 76 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_21_31 done (0 s); 600 of 1972, 76 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_22_1 done (0 s); 610 of 1972, 76 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_22_11 done (0 s); 620 of 1972, 76 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_22_21 done (0 s); 630 of 1972, 76 s since the start
+[2026-12-30 11:03:47 JST] INFO job loss_resnet_0_22_31 done (0 s); 640 of 1972, 76 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_resnet_0_23_1 done (0 s); 650 of 1972, 76 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_resnet_0_23_11 done (0 s); 660 of 1972, 76 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_resnet_0_23_21 done (0 s); 670 of 1972, 77 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_resnet_0_23_31 done (0 s); 680 of 1972, 77 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_vit_0_0_1 done (0 s); 690 of 1972, 77 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_vit_0_0_11 done (0 s); 700 of 1972, 77 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_vit_0_0_21 done (0 s); 710 of 1972, 77 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_vit_0_0_31 done (0 s); 720 of 1972, 77 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_vit_0_1_1 done (0 s); 730 of 1972, 77 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_vit_0_1_11 done (0 s); 740 of 1972, 77 s since the start
+[2026-12-30 11:03:48 JST] INFO job loss_vit_0_1_21 done (0 s); 750 of 1972, 77 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_1_31 done (0 s); 760 of 1972, 77 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_2_1 done (0 s); 770 of 1972, 77 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_2_11 done (0 s); 780 of 1972, 77 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_2_21 done (0 s); 790 of 1972, 78 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_2_31 done (0 s); 800 of 1972, 78 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_3_1 done (0 s); 810 of 1972, 78 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_3_11 done (0 s); 820 of 1972, 78 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_3_21 done (0 s); 830 of 1972, 78 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_3_31 done (0 s); 840 of 1972, 78 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_4_1 done (0 s); 850 of 1972, 78 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_4_11 done (0 s); 860 of 1972, 78 s since the start
+[2026-12-30 11:03:49 JST] INFO job loss_vit_0_4_21 done (0 s); 870 of 1972, 78 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_4_31 done (0 s); 880 of 1972, 78 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_5_1 done (0 s); 890 of 1972, 78 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_5_11 done (0 s); 900 of 1972, 79 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_5_21 done (0 s); 910 of 1972, 79 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_5_31 done (0 s); 920 of 1972, 79 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_6_1 done (0 s); 930 of 1972, 79 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_6_11 done (0 s); 940 of 1972, 79 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_6_20 done (0 s); 950 of 1972, 79 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_6_31 done (0 s); 960 of 1972, 79 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_7_1 done (0 s); 970 of 1972, 79 s since the start
+[2026-12-30 11:03:50 JST] INFO job loss_vit_0_7_11 done (0 s); 980 of 1972, 79 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_vit_0_7_21 done (0 s); 990 of 1972, 79 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_vit_0_7_31 done (0 s); 1000 of 1972, 79 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_resnet_2_8_1 done (0 s); 1010 of 1972, 79 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_resnet_3_8_7 done (0 s); 1020 of 1972, 80 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_resnet_3_8_17 done (0 s); 1030 of 1972, 80 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_resnet_3_8_27 done (0 s); 1040 of 1972, 80 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_resnet_3_8_37 done (0 s); 1050 of 1972, 80 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_resnet_3_9_7 done (0 s); 1060 of 1972, 80 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_resnet_3_9_17 done (0 s); 1070 of 1972, 80 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_resnet_3_9_27 done (0 s); 1080 of 1972, 80 s since the start
+[2026-12-30 11:03:51 JST] INFO job loss_resnet_3_9_37 done (0 s); 1090 of 1972, 80 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_10_7 done (0 s); 1100 of 1972, 80 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_10_17 done (0 s); 1110 of 1972, 80 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_10_27 done (0 s); 1120 of 1972, 80 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_10_37 done (0 s); 1130 of 1972, 81 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_11_7 done (0 s); 1140 of 1972, 81 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_11_17 done (0 s); 1150 of 1972, 81 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_11_27 done (0 s); 1160 of 1972, 81 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_11_37 done (0 s); 1170 of 1972, 81 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_12_7 done (0 s); 1180 of 1972, 81 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_12_17 done (0 s); 1190 of 1972, 81 s since the start
+[2026-12-30 11:03:52 JST] INFO job loss_resnet_3_12_28 done (0 s); 1200 of 1972, 81 s since the start
+[2026-12-30 11:03:53 JST] INFO job loss_resnet_3_12_37 done (0 s); 1210 of 1972, 81 s since the start
+[2026-12-30 11:03:53 JST] INFO job loss_resnet_3_13_7 done (0 s); 1220 of 1972, 81 s since the start
+[2026-12-30 11:03:53 JST] INFO job loss_resnet_3_13_17 done (0 s); 1230 of 1972, 82 s since the start
+[2026-12-30 11:03:53 JST] INFO job loss_resnet_3_13_27 done (0 s); 1240 of 1972, 82 s since the start
+[2026-12-30 11:03:53 JST] INFO job loss_resnet_3_13_37 done (0 s); 1250 of 1972, 82 s since the start
+[2026-12-30 11:03:53 JST] INFO job loss_resnet_3_14_7 done (0 s); 1260 of 1972, 82 s since the start
+[2026-12-30 11:03:53 JST] INFO job loss_resnet_3_14_17 done (0 s); 1270 of 1972, 82 s since the start
+[2026-12-30 11:03:53 JST] INFO job loss_resnet_3_14_27 done (0 s); 1280 of 1972, 82 s since the start
+[2026-12-30 11:03:53 JST] INFO job loss_resnet_3_14_37 done (0 s); 1290 of 1972, 82 s since the start
+[2026-12-30 11:03:53 JST] INFO job loss_resnet_3_15_7 done (0 s); 1300 of 1972, 82 s since the start
+[2026-12-30 11:03:54 JST] INFO job loss_resnet_3_15_17 done (0 s); 1310 of 1972, 82 s since the start
+[2026-12-30 11:03:54 JST] INFO job loss_resnet_3_15_27 done (0 s); 1320 of 1972, 82 s since the start
+[2026-12-30 11:03:54 JST] INFO job loss_resnet_3_15_37 done (0 s); 1330 of 1972, 83 s since the start
+[2026-12-30 11:03:54 JST] INFO job loss_resnet_3_16_7 done (0 s); 1340 of 1972, 83 s since the start
+[2026-12-30 11:03:54 JST] INFO job loss_resnet_3_16_17 done (0 s); 1350 of 1972, 83 s since the start
+[2026-12-30 11:03:54 JST] INFO job loss_resnet_3_16_27 done (0 s); 1360 of 1972, 83 s since the start
+[2026-12-30 11:03:54 JST] INFO job loss_resnet_3_16_37 done (0 s); 1370 of 1972, 83 s since the start
+[2026-12-30 11:03:54 JST] INFO job loss_resnet_3_17_7 done (0 s); 1380 of 1972, 83 s since the start
+[2026-12-30 11:03:54 JST] INFO job loss_resnet_3_17_17 done (0 s); 1390 of 1972, 83 s since the start
+[2026-12-30 11:03:54 JST] INFO job loss_resnet_3_17_27 done (0 s); 1400 of 1972, 83 s since the start
+[2026-12-30 11:03:55 JST] INFO job loss_resnet_3_17_37 done (0 s); 1410 of 1972, 83 s since the start
+[2026-12-30 11:03:55 JST] INFO job loss_resnet_3_18_7 done (0 s); 1420 of 1972, 83 s since the start
+[2026-12-30 11:03:55 JST] INFO job loss_resnet_3_18_17 done (0 s); 1430 of 1972, 84 s since the start
+[2026-12-30 11:03:55 JST] INFO job loss_resnet_3_18_27 done (0 s); 1440 of 1972, 84 s since the start
+[2026-12-30 11:03:55 JST] INFO job loss_resnet_3_18_37 done (0 s); 1450 of 1972, 84 s since the start
+[2026-12-30 11:03:55 JST] INFO job loss_resnet_3_19_7 done (0 s); 1460 of 1972, 84 s since the start
+[2026-12-30 11:03:55 JST] INFO job loss_resnet_3_19_17 done (0 s); 1470 of 1972, 84 s since the start
+[2026-12-30 11:03:55 JST] INFO job loss_resnet_3_19_27 done (0 s); 1480 of 1972, 84 s since the start
+[2026-12-30 11:03:55 JST] INFO job loss_resnet_3_19_37 done (0 s); 1490 of 1972, 84 s since the start
+[2026-12-30 11:03:55 JST] INFO job loss_resnet_3_20_7 done (0 s); 1500 of 1972, 84 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_20_17 done (0 s); 1510 of 1972, 84 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_20_27 done (0 s); 1520 of 1972, 84 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_20_37 done (0 s); 1530 of 1972, 84 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_21_7 done (0 s); 1540 of 1972, 85 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_21_17 done (0 s); 1550 of 1972, 85 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_21_27 done (0 s); 1560 of 1972, 85 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_21_37 done (0 s); 1570 of 1972, 85 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_22_7 done (0 s); 1580 of 1972, 85 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_22_17 done (0 s); 1590 of 1972, 85 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_22_27 done (0 s); 1600 of 1972, 85 s since the start
+[2026-12-30 11:03:56 JST] INFO job loss_resnet_3_22_37 done (0 s); 1610 of 1972, 85 s since the start
+[2026-12-30 11:03:57 JST] INFO job loss_resnet_3_23_7 done (0 s); 1620 of 1972, 85 s since the start
+[2026-12-30 11:03:57 JST] INFO job loss_resnet_3_23_17 done (0 s); 1630 of 1972, 85 s since the start
+[2026-12-30 11:03:57 JST] INFO job loss_resnet_3_23_27 done (0 s); 1640 of 1972, 86 s since the start
+[2026-12-30 11:03:57 JST] INFO job loss_resnet_3_23_37 done (0 s); 1650 of 1972, 86 s since the start
+[2026-12-30 11:03:57 JST] INFO job loss_vit_3_0_7 done (0 s); 1660 of 1972, 86 s since the start
+[2026-12-30 11:03:57 JST] INFO job loss_vit_3_0_17 done (0 s); 1670 of 1972, 86 s since the start
+[2026-12-30 11:03:57 JST] INFO job loss_vit_3_0_27 done (0 s); 1680 of 1972, 86 s since the start
+[2026-12-30 11:03:57 JST] INFO job loss_vit_3_0_37 done (0 s); 1690 of 1972, 86 s since the start
+[2026-12-30 11:03:57 JST] INFO job loss_vit_3_1_7 done (0 s); 1700 of 1972, 86 s since the start
+[2026-12-30 11:03:58 JST] INFO job loss_vit_3_1_17 done (0 s); 1710 of 1972, 86 s since the start
+[2026-12-30 11:03:58 JST] INFO job loss_vit_3_1_27 done (0 s); 1720 of 1972, 86 s since the start
+[2026-12-30 11:03:58 JST] INFO job loss_vit_3_1_37 done (0 s); 1730 of 1972, 87 s since the start
+[2026-12-30 11:03:58 JST] INFO job loss_vit_3_2_7 done (0 s); 1740 of 1972, 87 s since the start
+[2026-12-30 11:03:58 JST] INFO job loss_vit_3_2_17 done (0 s); 1750 of 1972, 87 s since the start
+[2026-12-30 11:03:58 JST] INFO job loss_vit_3_2_27 done (0 s); 1760 of 1972, 87 s since the start
+[2026-12-30 11:03:58 JST] INFO job loss_vit_3_2_37 done (0 s); 1770 of 1972, 87 s since the start
+[2026-12-30 11:03:58 JST] INFO job loss_vit_3_3_7 done (0 s); 1780 of 1972, 87 s since the start
+[2026-12-30 11:03:58 JST] INFO job loss_vit_3_3_17 done (0 s); 1790 of 1972, 87 s since the start
+[2026-12-30 11:03:59 JST] INFO job loss_vit_3_3_27 done (0 s); 1800 of 1972, 87 s since the start
+[2026-12-30 11:03:59 JST] INFO job loss_vit_3_3_37 done (0 s); 1810 of 1972, 87 s since the start
+[2026-12-30 11:03:59 JST] INFO job loss_vit_3_4_7 done (0 s); 1820 of 1972, 88 s since the start
+[2026-12-30 11:03:59 JST] INFO job loss_vit_3_4_17 done (0 s); 1830 of 1972, 88 s since the start
+[2026-12-30 11:03:59 JST] INFO job loss_vit_3_4_27 done (0 s); 1840 of 1972, 88 s since the start
+[2026-12-30 11:03:59 JST] INFO job loss_vit_3_4_37 done (0 s); 1850 of 1972, 88 s since the start
+[2026-12-30 11:03:59 JST] INFO job loss_vit_3_5_7 done (0 s); 1860 of 1972, 88 s since the start
+[2026-12-30 11:05:51 JST] INFO job loss_vit_3_5_17 done (27 s); 1870 of 1972, 200 s since the start
+[2026-12-30 11:08:16 JST] INFO job loss_vit_3_5_27 done (29 s); 1880 of 1972, 345 s since the start
+[2026-12-30 11:10:48 JST] INFO job loss_vit_3_5_37 done (31 s); 1890 of 1972, 497 s since the start
+[2026-12-30 11:17:02 JST] INFO job loss_vit_3_6_7 done (79 s); 1900 of 1972, 870 s since the start
+[2026-12-30 11:24:02 JST] INFO job loss_vit_3_6_17 done (82 s); 1910 of 1972, 1291 s since the start
+[2026-12-30 11:31:02 JST] INFO job loss_vit_3_6_27 done (88 s); 1920 of 1972, 1710 s since the start
+[2026-12-30 11:37:53 JST] INFO job loss_vit_3_6_37 done (91 s); 1930 of 1972, 2122 s since the start
+[2026-12-30 11:42:08 JST] INFO job loss_vit_3_7_7 done (41 s); 1940 of 1972, 2377 s since the start
+[2026-12-30 11:46:10 JST] INFO job loss_vit_3_7_17 done (50 s); 1950 of 1972, 2619 s since the start
+[2026-12-30 11:50:03 JST] INFO job loss_vit_3_7_27 done (44 s); 1960 of 1972, 2852 s since the start
+[2026-12-30 11:54:21 JST] INFO job loss_vit_3_7_37 done (49 s); 1970 of 1972, 3110 s since the start
+[2026-12-30 11:54:57 JST] INFO job loss_vit_3_7_39 done (36 s); 1972 of 1972, 3146 s since the start
+[2026-12-30 11:54:58 JST] INFO R2: a pass from the matrix with the fault equals a whole pass in 1924 of 1924 batches
+[2026-12-30 11:55:02 JST] INFO R0: resnet, 10000 t0, images lost in the batches run again against the earlier runs: 12 faults, largest difference 0
+[2026-12-30 11:55:11 JST] INFO R0: resnet, constant, full, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:55:12 JST] INFO R0: resnet, constant, full, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:55:19 JST] INFO R0: resnet, constant, quarter, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:55:20 JST] INFO R0: resnet, constant, quarter, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:55:29 JST] INFO R0: resnet, law, full, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:55:30 JST] INFO R0: resnet, law, full, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:55:36 JST] INFO R0: resnet, law, quarter, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:55:36 JST] INFO R0: resnet, law, quarter, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:55:43 JST] INFO R0: resnet, median, full, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:55:44 JST] INFO R0: resnet, median, full, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:55:50 JST] INFO R0: resnet, median, quarter, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:55:51 JST] INFO R0: resnet, median, quarter, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:55:56 JST] INFO R0: vit, 10000 t0, images lost in the batches run again against the earlier runs: 20 faults, largest difference 0
+[2026-12-30 11:56:05 JST] INFO R0: vit, constant, full, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:56:06 JST] INFO R0: vit, constant, full, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:56:15 JST] INFO R0: vit, constant, quarter, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:56:15 JST] INFO R0: vit, constant, quarter, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:56:26 JST] INFO R0: vit, law, full, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:56:28 JST] INFO R0: vit, law, full, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:56:36 JST] INFO R0: vit, law, quarter, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:56:37 JST] INFO R0: vit, law, quarter, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:56:46 JST] INFO R0: vit, median, full, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:56:47 JST] INFO R0: vit, median, full, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:56:56 JST] INFO R0: vit, median, quarter, 100 inferences: reports against cases.csv of E14.10, largest difference 2.4e-08
+[2026-12-30 11:56:57 JST] INFO R0: vit, median, quarter, 1000 inferences: reports against cases.csv of E14.10, largest difference 0.0e+00
+[2026-12-30 11:56:59 JST] INFO network resnet, t_rel 1, cases 184, accuracy_without 0.924, lost_mean 0.0161, lo 0.01362, hi 0.01849, lost_median 0.011, above_half_a_point 142, harmful 97, harmful_share 0.5272, harmful_share_lo 0.4467, harmful_share_hi 0.6072
+[2026-12-30 11:56:59 JST] INFO network resnet, t_rel 1e+04, cases 184, accuracy_without 0.9055, lost_mean 0.03007, lo 0.02665, hi 0.03384, lost_median 0.01975, above_half_a_point 184, harmful 184, harmful_share 1, harmful_share_lo 1, harmful_share_hi 1
+[2026-12-30 11:56:59 JST] INFO network resnet, t_rel 1e+06, cases 184, accuracy_without 0.8745, lost_mean 0.04155, lo 0.03459, hi 0.04927, lost_median 0.03075, above_half_a_point 180, harmful 169, harmful_share 0.9185, harmful_share_lo 0.8817, harmful_share_hi 0.9524
+[2026-12-30 11:56:59 JST] INFO network vit, t_rel 1, cases 225, accuracy_without 0.802, lost_mean 0.003929, lo 0.002568, hi 0.005041, lost_median 0.003, above_half_a_point 66, harmful 26, harmful_share 0.1156, harmful_share_lo 0.04705, harmful_share_hi 0.1709
+[2026-12-30 11:56:59 JST] INFO network vit, t_rel 1e+04, cases 225, accuracy_without 0.7078, lost_mean 0.02103, lo 0.01723, hi 0.02459, lost_median 0.015, above_half_a_point 225, harmful 225, harmful_share 1, harmful_share_lo 1, harmful_share_hi 1
+[2026-12-30 11:56:59 JST] INFO network vit, t_rel 1e+06, cases 225, accuracy_without 0.5066, lost_mean 0.02586, lo 0.02086, hi 0.02988, lost_median 0.0205, above_half_a_point 201, harmful 169, harmful_share 0.7511, harmful_share_lo 0.6492, harmful_share_hi 0.8083
+[2026-12-30 11:56:59 JST] INFO network resnet, rule constant, limits quarter, inferences 100, t_rel 1, harmful at this age, cases 97, reported 0.946, lo 0.8985, hi 0.9851, every_time 73, less_than_half 3, loss_reported 0.9613
+[2026-12-30 11:56:59 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, t_rel 1, harmful at this age, cases 97, reported 0.9691, lo 0.931, hi 1, every_time 93, less_than_half 3, loss_reported 0.9776
+[2026-12-30 11:56:59 JST] INFO network resnet, rule constant, limits quarter, inferences 100, t_rel 1e+04, harmful at this age, cases 184, reported 0.8476, lo 0.8, hi 0.9055, every_time 111, less_than_half 23, loss_reported 0.9018
+[2026-12-30 11:56:59 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, t_rel 1e+04, harmful at this age, cases 184, reported 0.8974, lo 0.8529, hi 0.9501, every_time 160, less_than_half 18, loss_reported 0.941
+[2026-12-30 11:56:59 JST] INFO network resnet, rule constant, limits quarter, inferences 100, t_rel 1e+06, harmful at this age, cases 169, reported 0.8536, lo 0.8059, hi 0.9082, every_time 99, less_than_half 21, loss_reported 0.907
+[2026-12-30 11:56:59 JST] INFO network resnet, rule constant, limits quarter, inferences 1000, t_rel 1e+06, harmful at this age, cases 169, reported 0.9127, lo 0.8732, hi 0.9549, every_time 149, less_than_half 14, loss_reported 0.948
+[2026-12-30 11:56:59 JST] INFO network resnet, rule law, limits quarter, inferences 100, t_rel 1, harmful at this age, cases 97, reported 0.9933, lo 0.9822, hi 0.9989, every_time 85, less_than_half 0, loss_reported 0.9955
+[2026-12-30 11:56:59 JST] INFO network resnet, rule law, limits quarter, inferences 1000, t_rel 1, harmful at this age, cases 97, reported 1, lo 1, hi 1, every_time 97, less_than_half 0, loss_reported 1
+[2026-12-30 11:56:59 JST] INFO network resnet, rule law, limits quarter, inferences 100, t_rel 1e+04, harmful at this age, cases 184, reported 0.9469, lo 0.9151, hi 0.9764, every_time 137, less_than_half 8, loss_reported 0.974
+[2026-12-30 11:56:59 JST] INFO network resnet, rule law, limits quarter, inferences 1000, t_rel 1e+04, harmful at this age, cases 184, reported 0.9755, lo 0.948, hi 0.9958, every_time 177, less_than_half 4, loss_reported 0.9902
+[2026-12-30 11:56:59 JST] INFO network resnet, rule law, limits quarter, inferences 100, t_rel 1e+06, harmful at this age, cases 169, reported 0.9447, lo 0.9144, hi 0.9759, every_time 121, less_than_half 7, loss_reported 0.9714
+[2026-12-30 11:56:59 JST] INFO network resnet, rule law, limits quarter, inferences 1000, t_rel 1e+06, harmful at this age, cases 169, reported 0.9822, lo 0.9549, hi 0.9995, every_time 162, less_than_half 2, loss_reported 0.9922
+[2026-12-30 11:56:59 JST] INFO network resnet, rule median, limits quarter, inferences 100, t_rel 1, harmful at this age, cases 97, reported 0.9933, lo 0.9822, hi 0.9989, every_time 85, less_than_half 0, loss_reported 0.9955
+[2026-12-30 11:56:59 JST] INFO network resnet, rule median, limits quarter, inferences 1000, t_rel 1, harmful at this age, cases 97, reported 1, lo 1, hi 1, every_time 97, less_than_half 0, loss_reported 1
+[2026-12-30 11:56:59 JST] INFO network resnet, rule median, limits quarter, inferences 100, t_rel 1e+04, harmful at this age, cases 184, reported 0.9444, lo 0.9119, hi 0.9748, every_time 137, less_than_half 10, loss_reported 0.9706
+[2026-12-30 11:56:59 JST] INFO network resnet, rule median, limits quarter, inferences 1000, t_rel 1e+04, harmful at this age, cases 184, reported 0.9742, lo 0.9438, hi 0.9951, every_time 175, less_than_half 5, loss_reported 0.9884
+[2026-12-30 11:56:59 JST] INFO network resnet, rule median, limits quarter, inferences 100, t_rel 1e+06, harmful at this age, cases 169, reported 0.9385, lo 0.902, hi 0.9717, every_time 118, less_than_half 9, loss_reported 0.9682
+[2026-12-30 11:56:59 JST] INFO network resnet, rule median, limits quarter, inferences 1000, t_rel 1e+06, harmful at this age, cases 169, reported 0.9778, lo 0.95, hi 0.9982, every_time 163, less_than_half 4, loss_reported 0.9894
+[2026-12-30 11:56:59 JST] INFO network vit, rule constant, limits quarter, inferences 100, t_rel 1, harmful at this age, cases 26, reported 0.9216, lo 0.8584, hi 1, every_time 16, less_than_half 1, loss_reported 0.9294
+[2026-12-30 11:56:59 JST] INFO network vit, rule constant, limits quarter, inferences 1000, t_rel 1, harmful at this age, cases 26, reported 0.9615, lo 0.9111, hi 1, every_time 25, less_than_half 1, loss_reported 0.9651
+[2026-12-30 11:56:59 JST] INFO network vit, rule constant, limits quarter, inferences 100, t_rel 1e+04, harmful at this age, cases 225, reported 0.6713, lo 0.6256, hi 0.7286, every_time 60, less_than_half 63, loss_reported 0.7342
+[2026-12-30 11:56:59 JST] INFO network vit, rule constant, limits quarter, inferences 1000, t_rel 1e+04, harmful at this age, cases 225, reported 0.8478, lo 0.8081, hi 0.8928, every_time 180, less_than_half 32, loss_reported 0.8891
+[2026-12-30 11:56:59 JST] INFO network vit, rule constant, limits quarter, inferences 100, t_rel 1e+06, harmful at this age, cases 169, reported 0.7156, lo 0.6664, hi 0.7765, every_time 44, less_than_half 38, loss_reported 0.7654
+[2026-12-30 11:56:59 JST] INFO network vit, rule constant, limits quarter, inferences 1000, t_rel 1e+06, harmful at this age, cases 169, reported 0.8794, lo 0.834, hi 0.9233, every_time 140, less_than_half 17, loss_reported 0.9145
+[2026-12-30 11:56:59 JST] INFO network vit, rule law, limits quarter, inferences 100, t_rel 1, harmful at this age, cases 26, reported 0.9284, lo 0.86, hi 1, every_time 16, less_than_half 1, loss_reported 0.9342
+[2026-12-30 11:56:59 JST] INFO network vit, rule law, limits quarter, inferences 1000, t_rel 1, harmful at this age, cases 26, reported 0.9615, lo 0.9062, hi 1, every_time 25, less_than_half 1, loss_reported 0.9651
+[2026-12-30 11:56:59 JST] INFO network vit, rule law, limits quarter, inferences 100, t_rel 1e+04, harmful at this age, cases 225, reported 0.8395, lo 0.7989, hi 0.8834, every_time 110, less_than_half 28, loss_reported 0.8812
+[2026-12-30 11:56:59 JST] INFO network vit, rule law, limits quarter, inferences 1000, t_rel 1e+04, harmful at this age, cases 225, reported 0.9417, lo 0.9135, hi 0.9731, every_time 201, less_than_half 12, loss_reported 0.9599
+[2026-12-30 11:56:59 JST] INFO network vit, rule law, limits quarter, inferences 100, t_rel 1e+06, harmful at this age, cases 169, reported 0.8659, lo 0.822, hi 0.916, every_time 84, less_than_half 19, loss_reported 0.8951
+[2026-12-30 11:56:59 JST] INFO network vit, rule law, limits quarter, inferences 1000, t_rel 1e+06, harmful at this age, cases 169, reported 0.9578, lo 0.9294, hi 0.9833, every_time 159, less_than_half 7, loss_reported 0.9733
+[2026-12-30 11:56:59 JST] INFO network vit, rule median, limits quarter, inferences 100, t_rel 1, harmful at this age, cases 26, reported 0.9284, lo 0.86, hi 1, every_time 16, less_than_half 1, loss_reported 0.9342
+[2026-12-30 11:56:59 JST] INFO network vit, rule median, limits quarter, inferences 1000, t_rel 1, harmful at this age, cases 26, reported 0.9615, lo 0.9062, hi 1, every_time 25, less_than_half 1, loss_reported 0.9651
+[2026-12-30 11:56:59 JST] INFO network vit, rule median, limits quarter, inferences 100, t_rel 1e+04, harmful at this age, cases 225, reported 0.8371, lo 0.7964, hi 0.8809, every_time 104, less_than_half 33, loss_reported 0.8816
+[2026-12-30 11:56:59 JST] INFO network vit, rule median, limits quarter, inferences 1000, t_rel 1e+04, harmful at this age, cases 225, reported 0.9428, lo 0.9144, hi 0.9712, every_time 204, less_than_half 12, loss_reported 0.9649
+[2026-12-30 11:56:59 JST] INFO network vit, rule median, limits quarter, inferences 100, t_rel 1e+06, harmful at this age, cases 169, reported 0.8721, lo 0.8334, hi 0.9168, every_time 87, less_than_half 17, loss_reported 0.9058
+[2026-12-30 11:56:59 JST] INFO network vit, rule median, limits quarter, inferences 1000, t_rel 1e+06, harmful at this age, cases 169, reported 0.9504, lo 0.9244, hi 0.9798, every_time 158, less_than_half 8, loss_reported 0.9686
+[2026-12-30 11:56:59 JST] INFO id P1, claim resnet: smallest share over the ages of the faults harmful at the age that are reported within 1000 inferences (law, quarter), minus 0.9, estimate 0.07554, lo 0.04674, hi 0.09556, p_at_most 0.002, p_holm 0.008
+[2026-12-30 11:56:59 JST] INFO id P2, claim resnet: accuracy lost to the faults at t0 minus at 10000 t0, estimate -0.01396, lo -0.01722, hi -0.01096, p_at_most 0.002, p_holm 0.008
+[2026-12-30 11:56:59 JST] INFO id P3, claim vit: smallest share over the ages of the faults harmful at the age that are reported within 1000 inferences (law, quarter), minus 0.9, estimate 0.04167, lo 0.003226, hi 0.07, p_at_most 0.042, p_holm 0.042
+[2026-12-30 11:56:59 JST] INFO id P4, claim vit: accuracy lost to the faults at t0 minus at 10000 t0, estimate -0.0171, lo -0.0199, hi -0.01417, p_at_most 0.002, p_holm 0.008
+[2026-12-30 11:56:59 JST] INFO R4 input files unchanged during the run: PASS
+[2026-12-30 11:56:59 JST] INFO E14.11 run 20261230_0242 finished (3268 s)

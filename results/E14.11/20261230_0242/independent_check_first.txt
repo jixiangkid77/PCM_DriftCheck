@@ -1,0 +1,102 @@
+A plan: seed, ages, images, replicates, rules, shares, spans, faults, runs                                                    16 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                                55 values, 0 differ PASS
+A batches of images, own tiles                                                                                              1924 values, 0 differ PASS
+B chip 8, 1 t0:                                                                                                                1 values, 0 differ PASS
+B own tiles, 8 on 1 chips: converter steps                                                                                    16 values, 0 differ [largest difference 1.8e-07] PASS
+B own tiles, 8 on 1 chips: groups with the fault                                                                               8 values, 0 differ [largest difference 0.0e+00] PASS
+B own tiles, 8 on 1 chips: mean squares at both renewals                                                                     192 values, 0 differ [largest difference 3.6e-07] PASS
+B own tiles, 8 on 1 chips: factor of the law                                                                                  16 values, 0 differ [largest difference 0.0e+00] PASS
+B own tiles, 8 on 1 chips: window sums of the healthy groups                                                               15360 values, 0 differ [largest difference 1.8e-02, 11 from a sum at an edge] PASS
+B own tiles, 8 on 1 chips: window sums of the group with a fault                                                           23040 values, 0 differ [largest difference 8.3e-03, 35 from a sum at an edge] PASS
+B probe inputs of the own tiles                                                                                             3584 values, 0 differ [0 at the edge between two codes, taken as in the run] PASS
+B own tiles: codes of the data columns against those of this network                                                     6144000 values, 0 differ [2 at an edge] PASS
+B own tiles: number of codes, and of checksum codes at the end of the range                                                   16 values, 0 differ PASS
+B chip 8, 100 t0:                                                                                                              1 values, 0 differ PASS
+B own tiles, 8 on 1 chips: converter steps                                                                                    16 values, 0 differ [largest difference 1.8e-07] PASS
+B own tiles, 8 on 1 chips: groups with the fault                                                                               8 values, 0 differ [largest difference 0.0e+00] PASS
+B own tiles, 8 on 1 chips: mean squares at both renewals                                                                     192 values, 0 differ [largest difference 3.6e-07] PASS
+B own tiles, 8 on 1 chips: factor of the law                                                                                  16 values, 0 differ [largest difference 1.6e-05] PASS
+B own tiles, 8 on 1 chips: window sums of the healthy groups                                                               15360 values, 0 differ [largest difference 2.0e-02, 20 from a sum at an edge] PASS
+B own tiles, 8 on 1 chips: window sums of the group with a fault                                                           23040 values, 0 differ [largest difference 4.8e-03, 36 from a sum at an edge] PASS
+B probe inputs of the own tiles                                                                                             3584 values, 0 differ [0 at the edge between two codes, taken as in the run] PASS
+B own tiles: codes of the data columns against those of this network                                                     6144000 values, 0 differ [10 at an edge] PASS
+B own tiles: number of codes, and of checksum codes at the end of the range                                                   16 values, 0 differ PASS
+B chip 8, 1e+06 t0:                                                                                                            1 values, 0 differ PASS
+B own tiles, 8 on 1 chips: converter steps                                                                                    16 values, 0 differ [largest difference 1.8e-07] PASS
+B own tiles, 8 on 1 chips: groups with the fault                                                                               8 values, 0 differ [largest difference 0.0e+00] PASS
+B own tiles, 8 on 1 chips: mean squares at both renewals                                                                     192 values, 0 differ [largest difference 3.6e-07] PASS
+B own tiles, 8 on 1 chips: factor of the law                                                                                  16 values, 0 differ [largest difference 4.8e-05] PASS
+B own tiles, 8 on 1 chips: window sums of the healthy groups                                                               15360 values, 0 differ [largest difference 5.2e-03, 4 from a sum at an edge] PASS
+B own tiles, 8 on 1 chips: window sums of the group with a fault                                                           23040 values, 0 differ [largest difference 4.2e-07] PASS
+B probe inputs of the own tiles                                                                                             3584 values, 0 differ [0 at the edge between two codes, taken as in the run] PASS
+B own tiles: codes of the data columns against those of this network                                                     6144000 values, 0 differ [4 at an edge] PASS
+B own tiles: number of codes, and of checksum codes at the end of the range                                                   16 values, 0 differ PASS
+B chip 23, 1 t0:                                                                                                               1 values, 0 differ PASS
+B own tiles, 6 on 1 chips: converter steps                                                                                    12 values, 0 differ [largest difference 1.4e-07] PASS
+B own tiles, 6 on 1 chips: groups with the fault                                                                               6 values, 0 differ [largest difference 0.0e+00] PASS
+B own tiles, 6 on 1 chips: mean squares at both renewals                                                                     128 values, 0 differ [largest difference 2.8e-07] PASS
+B own tiles, 6 on 1 chips: factor of the law                                                                                  12 values, 0 differ [largest difference 0.0e+00] PASS
+B own tiles, 6 on 1 chips: window sums of the healthy groups                                                               10240 values, 0 differ [largest difference 7.4e-03, 4 from a sum at an edge] PASS
+B own tiles, 6 on 1 chips: window sums of the group with a fault                                                           17280 values, 0 differ [largest difference 3.3e-07] PASS
+B probe inputs of the own tiles                                                                                             2432 values, 0 differ [0 at the edge between two codes, taken as in the run] PASS
+B own tiles: codes of the data columns against those of this network                                                     4096000 values, 0 differ [3 at an edge] PASS
+B own tiles: number of codes, and of checksum codes at the end of the range                                                   12 values, 0 differ PASS
+B chip 23, 100 t0:                                                                                                             1 values, 0 differ PASS
+B own tiles, 6 on 1 chips: converter steps                                                                                    12 values, 0 differ [largest difference 1.4e-07] PASS
+B own tiles, 6 on 1 chips: groups with the fault                                                                               6 values, 0 differ [largest difference 0.0e+00] PASS
+B own tiles, 6 on 1 chips: mean squares at both renewals                                                                     128 values, 0 differ [largest difference 2.8e-07] PASS
+B own tiles, 6 on 1 chips: factor of the law                                                                                  12 values, 0 differ [largest difference 5.2e-05] PASS
+B own tiles, 6 on 1 chips: window sums of the healthy groups                                                               10240 values, 0 differ [largest difference 3.3e-07] PASS
+B own tiles, 6 on 1 chips: window sums of the group with a fault                                                           17280 values, 0 differ [largest difference 3.3e-07] PASS
+B probe inputs of the own tiles                                                                                             2432 values, 0 differ [0 at the edge between two codes, taken as in the run] PASS
+B own tiles: codes of the data columns against those of this network                                                     4096000 values, 0 differ [1 at an edge] PASS
+B own tiles: number of codes, and of checksum codes at the end of the range                                                   12 values, 0 differ PASS
+B chip 23, 1e+06 t0:                                                                                                           1 values, 0 differ PASS
+B own tiles, 6 on 1 chips: converter steps                                                                                    12 values, 0 differ [largest difference 1.4e-07] PASS
+B own tiles, 6 on 1 chips: groups with the fault                                                                               6 values, 0 differ [largest difference 0.0e+00] PASS
+B own tiles, 6 on 1 chips: mean squares at both renewals                                                                     128 values, 0 differ [largest difference 2.8e-07] PASS
+B own tiles, 6 on 1 chips: factor of the law                                                                                  12 values, 0 differ [largest difference 1.2e-04] PASS
+B own tiles, 6 on 1 chips: window sums of the healthy groups                                                               10240 values, 0 differ [largest difference 2.5e-03, 3 from a sum at an edge] PASS
+B own tiles, 6 on 1 chips: window sums of the group with a fault                                                           17280 values, 0 differ [largest difference 3.3e-07] PASS
+B probe inputs of the own tiles                                                                                             2432 values, 0 differ [0 at the edge between two codes, taken as in the run] PASS
+B own tiles: codes of the data columns against those of this network                                                     4096000 values, 0 differ [4 at an edge] PASS
+B own tiles: number of codes, and of checksum codes at the end of the range                                                   12 values, 0 differ PASS
+C resnet, chip 16, 1 t0: labels                                                                                               50 values, 0 differ PASS
+C resnet, chip 16, 1 t0: size of the change of the lead by a fault over that here                                            600 values, 0 differ [1.002, 1 within 0.025] PASS
+C resnet, chip 16, 1 t0: lead without a fault                                                                                 50 values, 0 differ [median difference 0.085, change by a fault 2.52 (root mean square); scatter 0.118, between two orders of summation here 0.038] PASS
+C resnet, chip 16, 1 t0: classes without a fault and with 12                                                                 650 values, 0 differ [5 other, up to 10 % allowed] PASS
+C vit, chip 4, 1 t0: labels                                                                                                   50 values, 0 differ PASS
+C vit, chip 4, 1 t0: size of the change of the lead by a fault over that here                                                600 values, 1 differ [0.881, 1 within 0.061] FAIL
+C vit, chip 4, 1 t0: lead without a fault                                                                                     50 values, 0 differ [median difference 0.105, change by a fault 0.47 (root mean square); scatter 0.163, between two orders of summation here 0.065] PASS
+C vit, chip 4, 1 t0: classes without a fault and with 12                                                                     650 values, 0 differ [16 other, up to 10 % allowed] PASS
+C resnet, chip 16, 1e+06 t0: labels                                                                                           50 values, 0 differ PASS
+C resnet, chip 16, 1e+06 t0: size of the change of the lead by a fault over that here                                        600 values, 0 differ [0.998, 1 within 0.023] PASS
+C resnet, chip 16, 1e+06 t0: lead without a fault                                                                             50 values, 0 differ [median difference 0.042, change by a fault 2.44 (root mean square); scatter 0.049, between two orders of summation here 0.029] PASS
+C resnet, chip 16, 1e+06 t0: classes without a fault and with 12                                                             650 values, 0 differ [3 other, up to 10 % allowed] PASS
+C vit, chip 4, 1e+06 t0: labels                                                                                               50 values, 0 differ PASS
+C vit, chip 4, 1e+06 t0: size of the change of the lead by a fault over that here                                            600 values, 0 differ [0.977, 1 within 0.039] PASS
+C vit, chip 4, 1e+06 t0: lead without a fault                                                                                 50 values, 0 differ [median difference 0.107, change by a fault 1.02 (root mean square); scatter 0.229, between two orders of summation here 0.038] PASS
+C vit, chip 4, 1e+06 t0: classes without a fault and with 12                                                                 650 values, 0 differ [47 other, up to 10 % allowed] PASS
+D resnet, 10000 t0: every fault on every batch of images                                                                     184 values, 0 differ PASS
+D resnet, 1 t0: every fault on every batch of images                                                                         184 values, 0 differ PASS
+D resnet, 1e+06 t0: every fault on every batch of images                                                                     184 values, 0 differ PASS
+D resnet: losses at 10000 t0 are those of E14.10                                                                             184 values, 0 differ PASS
+D vit, 10000 t0: every fault on every batch of images                                                                        225 values, 0 differ PASS
+D vit, 1 t0: every fault on every batch of images                                                                            225 values, 0 differ PASS
+D vit, 1e+06 t0: every fault on every batch of images                                                                        225 values, 0 differ PASS
+D vit: losses at 10000 t0 are those of E14.10                                                                                225 values, 0 differ PASS
+C coverage.csv: every row once                                                                                               168 values, 0 differ PASS
+C coverage.csv with its intervals                                                                                            504 values, largest difference 0.0e+00, 0 differ PASS
+D coverage.csv: numbers of faults                                                                                            504 values, 0 differ PASS
+D coverage.csv: share of the loss only where it was measured                                                                 168 values, 0 differ PASS
+D coverage.csv: share of the loss                                                                                            144 values, largest difference 0.0e+00, 0 differ PASS
+D cost.csv: every row once                                                                                                     6 values, 0 differ PASS
+D cost.csv: values and intervals                                                                                              66 values, largest difference 0.0e+00, 0 differ PASS
+D cases.csv: every row once                                                                                                 1636 values, 0 differ PASS
+D cases.csv: reports                                                                                                        1636 values, largest difference 0.0e+00, 0 differ PASS
+D cases.csv: images lost                                                                                                    1227 values, 0 differ PASS
+C primary.csv: every claim once, in order                                                                                      4 values, 0 differ PASS
+C primary.csv: estimates and intervals                                                                                        12 values, largest difference 0.0e+00, 0 differ PASS
+C primary.csv: p values, Holm                                                                                                  8 values, largest difference 0.0e+00, 0 differ PASS
+(656 s)
+OVERALL FAIL
