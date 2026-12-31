@@ -1,15 +1,79 @@
 # PCM_DriftCheck
 
-Reproduction package for the study of **concurrent error detection on drifting
-phase change memory crossbars**: a time-dependent tolerance band derived from
-the fault-free statistics of column-group checksum residuals.
+Simulation of **concurrent error detection on drifting phase change memory
+crossbars**: a checksum column watches a group of columns while the crossbar
+computes, and a tolerance band that follows the drift decides when a deviation
+is an error.
 
-Under power-law conductance drift the classical checksum invariant of
-algorithm-based fault tolerance survives on the crossbar, but its *decision
-rule* does not: exact equality alarms on lawful drift, and a constant tolerance
-loses its false-positive budget within one decade of retention. This repository
-holds the experiments that quantify the failure, derive the replacement rule
-`f(t) = theta0_hat * rho(t)`, and characterise where it stops working.
+## The experiment
+
+**Question.** A crossbar computes matrix-vector products with weights stored as
+conductances of phase change memory. The conductances fall with a power law of
+the time since programming, and every device has its own exponent. The checksum
+column of a group therefore no longer equals the scaled sum of the columns, even
+without a fault. How large may the difference be before it counts as an error,
+how does this limit move over the years, and which faults are found with it?
+
+**Setup.**
+
+- *Devices*: programming error, drift and 1/f read noise from published fits to
+  measured arrays (three device models, `measured_model.py`), used in E3.3, E6.3, E6.5 to
+  E6.9 and all runs from E9 on. The other runs of the first series sweep assumed
+  parameters over a grid.
+- *Arrays*: 128 x 128 weights as differential pairs, 16 data columns and one
+  checksum column per group, 8-bit converters for the data and 10-bit converters
+  for the checksum, 8-bit inputs.
+- *Workloads*: synthetic arrays with normal weights, a ResNet-18 on CIFAR-10 and
+  a vision transformer on CIFAR-100, both retrained with weight noise. In E17 and
+  E18 the whole network runs on simulated chips, so the inputs of an array come
+  from layers that drift themselves.
+- *Time*: from t0 = 200 s after programming to 10^6 t0, about 6.3 years.
+
+**Rule.** The residual of a group is the checksum output minus the scaled sum of
+its data columns. The band has a centre and a width. A probe input that is read
+whenever the age has doubled gives the centre. The width is
+`f(t) = theta0_hat * rho(t)`: one number per group, calibrated at t0, times a
+growth factor that a variance law computes from the device statistics and the
+stored weights. Two sums over 100 inferences are compared with limits that are
+set once at t0.
+
+**Order of the runs.**
+
+1. E1 to E5, E2.1, E3.1 to E3.3, E5.1, E5.2: the residual without a fault, the
+   variance law, detection of single faults, reference cells, error of the clock.
+2. E8 to E8.4: exact equality, a constant tolerance and online thresholds on the
+   same arrays and faults.
+3. E9 to E11, E13: the same questions with measured device statistics, other
+   encodings and codes, a bound for every rule on the residuals, deviations that
+   devices share.
+4. E14 to E14.13: faults in the two networks and what they cost in accuracy.
+5. E15 to E17.19: the final rule, chosen on development arrays and tested on
+   other chips and images. E16 to E16.5 change devices, temperature, converters
+   and images.
+6. E18 to E18.7: the second network.
+7. E12 to E12.11: time and verifications until a fault is found, against test
+   reads with as many conversions.
+8. E6 to E6.9: the checker as a circuit, synthesized with an open 130 nm library.
+
+**Results in short.**
+
+| result | ResNet-18 | transformer | run |
+|---|---|---|---|
+| largest share of healthy windows reported from t0 to 10^6 t0, band | 0.52 % | 0.29 % | E17.17 |
+| the same, constant tolerance | 1.95 % | 0.18 % | E17.17 |
+| mean detection of nine column faults at 10^4 t0, band | 0.57 | 0.32 | E17.17 |
+| the same, constant tolerance | 0.43 | 0.19 | E17.17 |
+| faults that cost more than one point of accuracy, reported within 1000 inferences, band | 0.98 | 0.94 | E14.10 |
+| the same, constant tolerance | 0.90 | 0.85 | E14.10 |
+| conditions of E16.5 and E18.7 under which the rate stays below 1 %, width from the law | 18 of 31 | 14 of 19 | E16.5, E18.7 |
+| the same, width from the median of the array | 22 of 31 | 17 of 19 | E16.5, E18.7 |
+
+A single deviating data device stays below the limit of detection at every age
+(E10): with 16 columns a rule on the residuals needs a deviation of 3.6
+conductance ranges at t0 and of 2.1 at 10^6 t0. A fault that is present when the
+probe is read enters the centre. Reads of single rows and 32 stored test
+inferences at the renewal find most of these faults (E14.6, E17.9, E17.18). The checker takes 1342
+gate equivalents per group (E6.9).
 
 ## Repository layout
 
@@ -31,7 +95,6 @@ PCM_DriftCheck/
 │                        sums, E8.2 online estimators (cost reference)
 ├── tb/<id>/             testbenches and vectors of the same designs
 ├── synth/<id>/          yosys and OpenSTA scripts; netlists and timing reports in out/
-├── figures/             make_paper_figs.py and the figures it produces
 ├── src/pcm_drift/       shared library: drift_model, devices, measured_model, crossbar,
 │                        encodings, checksum, faults, metrics, model, io_utils, provenance
 └── third_party/         unmodified aihwkit 1.2.0 noise-model files (MIT), read by the E9 check G1
@@ -185,7 +248,7 @@ E8 reproduces the E4 rows bit for bit (gates G1, G2) and the E3 encoding-a band
 rows (gate G4); its gate verdicts are in its log. E7 is a reserved number
 (online parameter estimation) and has not been run.
 
-The last column identifies the run each reported number came from.
+The last column of the table names the formal run of each experiment.
 
 ## Reproducing
 
@@ -250,23 +313,6 @@ yosys and OpenSTA; E6.8: Icarus Verilog; E8.2: Icarus Verilog and yosys, called 
 `sky130_fd_sc_hd__tt_025C_1v80.lib` is **not** included here; take it from the
 open sky130 PDK and place it in `synth/`. On Windows these tools
 were invoked through WSL2 (`--eda auto` resolves this).
-
-The figure generator reads the record directories, so run the experiments
-first; the paths below are the ones the six runs above produced:
-
-```bash
-python figures/make_paper_figs.py \
-  --e1 results/E1/20260829_1239 --e2 results/E2/20260829_1344 \
-  --e3 results/E3/20260830_0124 --e4 results/E4/20260830_0150 \
-  --e5 results/E5/20260830_0349 --e6 results/E6/20260830_1309 \
-  --e81 results/E8.1/20261220_0233 --out figures
-```
-
-A single figure, e.g. the construction schematic, which needs no record:
-
-```bash
-python figures/make_paper_figs.py --only fig1_construction
-```
 
 ## Notes on reproducibility
 
