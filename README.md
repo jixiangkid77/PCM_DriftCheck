@@ -65,12 +65,13 @@ set once at t0.
 | the same, constant tolerance | 0.43 | 0.19 | E17.17 |
 | faults that cost more than one point of accuracy, reported within 1000 inferences, band | 0.98 | 0.94 | E14.10 |
 | the same, constant tolerance | 0.90 | 0.85 | E14.10 |
-| conditions of E16.5 and E18.7 under which the rate stays below 1 %, width from the law | 18 of 31 | 14 of 19 | E16.5, E18.7 |
-| the same, width from the median of the array | 22 of 31 | 17 of 19 | E16.5, E18.7 |
+| changes of devices, converters, temperature and images under which the rate stays below 1 %, width from the law | 17 of 30 | 13 of 18 | E16.5, E18.7 |
+| the same, width from the median of the array | 21 of 30 | 16 of 18 | E16.5, E18.7 |
+| the same, constant tolerance | 2 of 30 | 15 of 18 | E16.5, E18.7 |
 
 A single deviating data device stays below the limit of detection at every age
 (E10): with 16 columns a rule on the residuals needs a deviation of 3.6
-conductance ranges at t0 and of 2.1 at 10^6 t0. A fault that is present when the
+times the largest conductance at t0 and of 2.1 times at 10^6 t0. A fault that is present when the
 probe is read enters the centre. Reads of single rows and 32 stored test
 inferences at the renewal find most of these faults (E14.6, E17.9, E17.18). The checker takes 1342
 gate equivalents per group (E6.9).
