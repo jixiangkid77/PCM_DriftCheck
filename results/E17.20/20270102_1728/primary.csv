@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"resnet: arrays with one stuck device found by the row reads, noise of one step, mean of 16 reads minus one read, t/t0 = 10000",0.1500636826783115,0.030883951982281457,0.24353099454681143,0.004,0.016
+P2,"vit: arrays with one stuck device found by the row reads, noise of one step, mean of 16 reads minus one read, t/t0 = 10000",0.04105392156862753,-0.003079044117647034,0.11151960784313719,0.06,0.06
+P3,"resnet: nine faults of a column found by both, noise of one step, one read, t/t0 = 10000, minus 0.9",0.09903970564450915,0.09816762236111418,0.09994169529812352,0.002,0.012
+P4,"vit: nine faults of a column found by both, noise of one step, one read, t/t0 = 10000, minus 0.9",0.0997957516339869,0.0991830065359477,0.09999999999999998,0.002,0.012
+P5,"resnet: arrays with one stuck device found by the row reads, ideal converters, t/t0 = 10000, minus 0.5",0.22320778748180492,0.08464978598603591,0.27823098987126366,0.004,0.016
+P6,"vit: arrays with one stuck device found by the row reads, ideal converters, t/t0 = 10000, minus 0.5",0.1390931372549019,0.09681372549019607,0.20589767156862748,0.016,0.032

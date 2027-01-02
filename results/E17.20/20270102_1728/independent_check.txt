@@ -1,0 +1,45 @@
+A plan: seed, ages, shares, claims, replicates; faults, converter models, values, compared, zero reads, share of the band, correlation, runs        23 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               805 values, 0 differ PASS
+A records: tiles                                                                                                               4 values, 0 differ PASS
+A records: names, shapes, finite values                                                                                      299 values, 0 differ [not in the protocol: away, n_windows] PASS
+A group with the fault of every array                                                                                       1648 values, 0 differ PASS
+A chips                                                                                                                        2 values, 0 differ PASS
+B resnet: value `row` of the row reads                                                                                    144448 values, largest difference 6.0e-08, 0 differ [1e-06 allowed] PASS
+B resnet: value `cell` of the row reads                                                                                   144448 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: value `column` of the row reads                                                                                 144448 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: value `zero` of the row reads                                                                                   144448 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: level of the group of the site                                                                                  144448 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet: largest level                                                                                                   144448 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B resnet, development arrays: levels at t0                                                                                 15872 values, largest difference 2.6e-15, 0 differ [1e-09 allowed] PASS
+B resnet, new development arrays: values of the row reads                                                                  17920 values, largest difference 5.8e-08, 0 differ [1e-06 allowed] PASS
+B vit: value `row` of the row reads                                                                                       198912 values, largest difference 6.0e-08, 0 differ [1e-06 allowed] PASS
+B vit: value `cell` of the row reads                                                                                      198912 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit: value `column` of the row reads                                                                                    198912 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit: value `zero` of the row reads                                                                                      198912 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit: level of the group of the site                                                                                     198912 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit: largest level                                                                                                      198912 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B vit: reported windows of the band, fault after and before the renewal                                                    99456 values, largest difference 0.0e+00, 0 differ [counts] PASS
+B vit, development arrays: levels at t0                                                                                    21504 values, largest difference 1.2e-15, 0 differ [1e-09 allowed] PASS
+B vit, new development arrays: values of the row reads                                                                     21504 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+B arrays by age and case: a sum at the edge between two codes does not count as a difference                               89536 values, 0 differ [381 have one] PASS
+C resnet: levels without a fault, ideal converters, against E17.18                                                          7808 values, largest difference 5.9e-08, 0 differ [1e-06 allowed] PASS
+C resnet: levels with the 13 faults of E17.18, ideal converters                                                           101504 values, largest difference 0.0e+00, 0 differ [1e-06 allowed] PASS
+C vit: levels without a fault, ideal converters, against E17.18                                                             5376 values, largest difference 5.7e-08, 0 differ [1e-06 allowed] PASS
+C vit: levels with the 13 faults of E17.18, ideal converters                                                               69888 values, largest difference 0.0e+00, 0 differ [1e-06 allowed] PASS
+C vit: reported windows of the band, without a fault, against E18                                                           2688 values, largest difference 0.0e+00, 0 differ [counts] PASS
+C vit: reported windows of the band, 13 faults after the renewal, against E18                                              34944 values, largest difference 0.0e+00, 0 differ [counts] PASS
+C vit: reported windows of the band, 13 faults before the renewal, against E17.15                                          34944 values, largest difference 0.0e+00, 0 differ [counts] PASS
+C vit: reported windows of the band, faults of a row after the renewal, chips 0 to 5, against E18.5                        10080 values, largest difference 0.0e+00, 0 differ [counts] PASS
+D limits.csv: every row once                                                                                                 128 values, 0 differ PASS
+D limits.csv                                                                                                                 896 values, largest difference 0.0e+00, 0 differ PASS
+D healthy.csv: every row once                                                                                                224 values, 0 differ PASS
+D healthy.csv with its intervals                                                                                             672 values, largest difference 0.0e+00, 0 differ PASS
+D reads.csv: every row once                                                                                                 8288 values, 0 differ PASS
+D reads.csv with its intervals                                                                                             24864 values, largest difference 0.0e+00, 0 differ PASS
+D band.csv: every row once                                                                                                   304 values, 0 differ PASS
+D band.csv with its intervals                                                                                                912 values, largest difference 6.7e-16, 0 differ PASS
+D primary.csv: every claim once, in order                                                                                      6 values, 0 differ PASS
+D primary.csv: estimates and intervals                                                                                        18 values, largest difference 0.0e+00, 0 differ PASS
+D primary.csv: p values, Holm                                                                                                 12 values, largest difference 0.0e+00, 0 differ PASS
+(1168 s)
+OVERALL PASS

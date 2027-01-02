@@ -1,0 +1,512 @@
+[2027-01-02 17:28:37 JST] INFO E17.20 run 20270102_1728 starting (smoke=False, 36 faults, 4 ages, 4 converter models, both networks)
+[2027-01-02 17:29:12 JST] INFO networks ready: 61 tiles x 16 chips, 70 development tiles x 8 of the resnet, 84 tiles x 8 chips, 84 development tiles x 8 of the vit (35 s)
+[2027-01-02 17:29:27 JST] INFO job resnet_dev_9 done (3 s); 10 of 299, 49 s since the start
+[2027-01-02 17:29:45 JST] INFO job resnet_dev_19 done (4 s); 20 of 299, 68 s since the start
+[2027-01-02 17:29:59 JST] INFO job resnet_dev_29 done (3 s); 30 of 299, 82 s since the start
+[2027-01-02 17:30:13 JST] INFO job resnet_dev_39 done (3 s); 40 of 299, 96 s since the start
+[2027-01-02 17:30:37 JST] INFO job resnet_dev_49 done (5 s); 50 of 299, 120 s since the start
+[2027-01-02 17:30:55 JST] INFO job resnet_dev_59 done (3 s); 60 of 299, 137 s since the start
+[2027-01-02 17:31:11 JST] INFO job resnet_dev_69 done (5 s); 70 of 299, 153 s since the start
+[2027-01-02 17:31:47 JST] INFO job vit_dev_9 done (5 s); 80 of 299, 190 s since the start
+[2027-01-02 17:32:09 JST] INFO job vit_dev_19 done (6 s); 90 of 299, 212 s since the start
+[2027-01-02 17:32:49 JST] INFO job vit_dev_29 done (8 s); 100 of 299, 252 s since the start
+[2027-01-02 17:33:29 JST] INFO job vit_dev_39 done (8 s); 110 of 299, 292 s since the start
+[2027-01-02 17:34:11 JST] INFO job vit_dev_49 done (9 s); 120 of 299, 334 s since the start
+[2027-01-02 17:34:52 JST] INFO job vit_dev_59 done (8 s); 130 of 299, 374 s since the start
+[2027-01-02 17:35:31 JST] INFO job vit_dev_69 done (8 s); 140 of 299, 414 s since the start
+[2027-01-02 17:36:11 JST] INFO job vit_dev_79 done (9 s); 150 of 299, 454 s since the start
+[2027-01-02 17:37:06 JST] INFO job resnet_use_5 done (12 s); 160 of 299, 508 s since the start
+[2027-01-02 17:37:53 JST] INFO job resnet_use_15 done (6 s); 170 of 299, 556 s since the start
+[2027-01-02 17:39:20 JST] INFO job resnet_use_25 done (22 s); 180 of 299, 642 s since the start
+[2027-01-02 17:40:18 JST] INFO job resnet_use_34 done (14 s); 190 of 299, 700 s since the start
+[2027-01-02 17:41:49 JST] INFO job resnet_use_45 done (22 s); 200 of 299, 792 s since the start
+[2027-01-02 17:42:49 JST] INFO job resnet_use_55 done (11 s); 210 of 299, 851 s since the start
+[2027-01-02 17:43:47 JST] INFO job vit_use_4 done (12 s); 220 of 299, 910 s since the start
+[2027-01-02 17:44:47 JST] INFO job vit_use_14 done (12 s); 230 of 299, 970 s since the start
+[2027-01-02 17:45:51 JST] INFO job vit_use_24 done (13 s); 240 of 299, 1033 s since the start
+[2027-01-02 17:46:52 JST] INFO job vit_use_34 done (13 s); 250 of 299, 1094 s since the start
+[2027-01-02 17:47:52 JST] INFO job vit_use_43 done (12 s); 260 of 299, 1155 s since the start
+[2027-01-02 17:48:57 JST] INFO job vit_use_54 done (13 s); 270 of 299, 1219 s since the start
+[2027-01-02 17:49:59 JST] INFO job vit_use_64 done (12 s); 280 of 299, 1282 s since the start
+[2027-01-02 17:50:58 JST] INFO job vit_use_74 done (13 s); 290 of 299, 1341 s since the start
+[2027-01-02 17:51:57 JST] INFO job vit_use_83 done (13 s); 299 of 299, 1400 s since the start
+[2027-01-02 17:52:10 JST] INFO R2: one tile of the transformer computed again, every record equal: True
+[2027-01-02 17:52:31 JST] INFO R0: resnet, levels of the 32 test inferences with ideal converters against E17.18, without a fault and with one in a group, largest relative difference 5.9e-08 and 0.0e+00
+[2027-01-02 17:52:47 JST] INFO R0: windows with the faults of E15 after the renewal against E18, largest difference 7.2e-06
+[2027-01-02 17:52:49 JST] INFO R0: vit, levels of the 32 test inferences with ideal converters against E17.18, without a fault and with one in a group, largest relative difference 5.7e-08 and 0.0e+00
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 1, compared rows, arrays 0.01456, lo 0.0005155, hi 0.04062
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 1, compared inferences, arrays 0.01142, lo 0.001314, hi 0.04097
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 1, compared both, arrays 0.02597, lo 0.006094, hi 0.06394
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 100, compared rows, arrays 0.01542, lo 0.005024, hi 0.04259
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 100, compared inferences, arrays 0.03166, lo 0.0119, hi 0.09991
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 100, compared both, arrays 0.04708, lo 0.02541, hi 0.1223
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared rows, arrays 0.01037, lo 0.004413, hi 0.05177
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared inferences, arrays 0.1076, lo 0.06704, hi 0.221
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, arrays 0.118, lo 0.07971, hi 0.241
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 1e+06, compared rows, arrays 0.004549, lo 0.001893, hi 0.05129
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 1e+06, compared inferences, arrays 0.1883, lo 0.1122, hi 0.3723
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters ideal, reads_per_row 1, t_rel 1e+06, compared both, arrays 0.1923, lo 0.1216, hi 0.3862
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 1, compared rows, arrays 0.01838, lo 0.004573, hi 0.03615
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 1, compared inferences, arrays 0.01656, lo 0.004916, hi 0.04034
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 1, compared both, arrays 0.03493, lo 0.017, hi 0.06457
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 100, compared rows, arrays 0.007096, lo 0.002434, hi 0.02318
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 100, compared inferences, arrays 0.04981, lo 0.02249, hi 0.08884
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 100, compared both, arrays 0.05691, lo 0.031, hi 0.1017
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared rows, arrays 0.008279, lo 0.00289, hi 0.05614
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared inferences, arrays 0.1279, lo 0.08217, hi 0.2088
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, arrays 0.1361, lo 0.09171, hi 0.2289
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+06, compared rows, arrays 0.004958, lo 0.0008612, hi 0.03697
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+06, compared inferences, arrays 0.2276, lo 0.1566, hi 0.3584
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+06, compared both, arrays 0.2324, lo 0.1662, hi 0.3779
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 1, compared rows, arrays 0.01028, lo 0.0002798, hi 0.04152
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 1, compared inferences, arrays 0.01656, lo 0.004916, hi 0.04034
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 1, compared both, arrays 0.02684, lo 0.009664, hi 0.07162
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 100, compared rows, arrays 0.01019, lo 0.002633, hi 0.0425
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 100, compared inferences, arrays 0.04981, lo 0.02249, hi 0.08884
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 100, compared both, arrays 0.06, lo 0.03118, hi 0.115
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared rows, arrays 0.01037, lo 0.003841, hi 0.05505
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared inferences, arrays 0.1279, lo 0.08217, hi 0.2088
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, arrays 0.1382, lo 0.0937, hi 0.2388
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+06, compared rows, arrays 0.007414, lo 0.001161, hi 0.04914
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+06, compared inferences, arrays 0.2276, lo 0.1566, hi 0.3584
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+06, compared both, arrays 0.2315, lo 0.1647, hi 0.3728
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 1, compared rows, arrays 0.007005, lo 0.0002044, hi 0.03523
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 1, compared inferences, arrays 0.01656, lo 0.004916, hi 0.04034
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 1, compared both, arrays 0.02356, lo 0.009389, hi 0.06641
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 100, compared rows, arrays 0.01069, lo 0.003818, hi 0.05002
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 100, compared inferences, arrays 0.04981, lo 0.02249, hi 0.08884
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 100, compared both, arrays 0.0605, lo 0.0332, hi 0.1135
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared rows, arrays 0.01201, lo 0.004123, hi 0.05372
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared inferences, arrays 0.1279, lo 0.08217, hi 0.2088
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, arrays 0.1366, lo 0.09201, hi 0.2292
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+06, compared rows, arrays 0.008552, lo 0.002009, hi 0.04858
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+06, compared inferences, arrays 0.2276, lo 0.1566, hi 0.3584
+[2027-01-02 17:52:49 JST] INFO healthy: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+06, compared both, arrays 0.2306, lo 0.1631, hi 0.3708
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 1, compared rows, arrays 0.01164, lo 0.003064, hi 0.02575
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 1, compared inferences, arrays 0.001225, lo 0, hi 0.04229
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 1, compared both, arrays 0.01287, lo 0.004902, hi 0.06005
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 100, compared rows, arrays 0.01409, lo 0.004902, hi 0.04779
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 100, compared inferences, arrays 0.01654, lo 0.004289, hi 0.08028
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 100, compared both, arrays 0.02819, lo 0.01469, hi 0.09865
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared rows, arrays 0.004289, lo 0, hi 0.05147
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared inferences, arrays 0.05208, lo 0.02451, hi 0.1489
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, arrays 0.05637, lo 0.03185, hi 0.1581
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 1e+06, compared rows, arrays 0.00674, lo 0.0006127, hi 0.05763
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 1e+06, compared inferences, arrays 0.07353, lo 0.04412, hi 0.1974
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters ideal, reads_per_row 1, t_rel 1e+06, compared both, arrays 0.08027, lo 0.05267, hi 0.2102
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 1, compared rows, arrays 0.01103, lo 0.004902, hi 0.02512
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 1, compared inferences, arrays 0.001225, lo 0, hi 0.03002
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 1, compared both, arrays 0.01225, lo 0.006127, hi 0.0435
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 100, compared rows, arrays 0.01654, lo 0.005515, hi 0.03615
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 100, compared inferences, arrays 0.02083, lo 0.004887, hi 0.06987
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 100, compared both, arrays 0.03309, lo 0.01348, hi 0.08886
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared rows, arrays 0.007966, lo 0.001838, hi 0.05637
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared inferences, arrays 0.05025, lo 0.01469, hi 0.133
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, arrays 0.05821, lo 0.02204, hi 0.1434
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 1e+06, compared rows, arrays 0.01164, lo 0.001823, hi 0.0723
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 1e+06, compared inferences, arrays 0.1091, lo 0.05208, hi 0.1967
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 1, t_rel 1e+06, compared both, arrays 0.1207, lo 0.06373, hi 0.209
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 1, compared rows, arrays 0.008578, lo 0.003676, hi 0.02328
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 1, compared inferences, arrays 0.001225, lo 0, hi 0.03002
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 1, compared both, arrays 0.009804, lo 0.005515, hi 0.04475
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 100, compared rows, arrays 0.01654, lo 0.005515, hi 0.0472
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 100, compared inferences, arrays 0.02083, lo 0.004887, hi 0.06987
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 100, compared both, arrays 0.03431, lo 0.01654, hi 0.09315
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared rows, arrays 0.009804, lo 0.002451, hi 0.05392
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared inferences, arrays 0.05025, lo 0.01469, hi 0.133
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, arrays 0.06005, lo 0.02451, hi 0.1458
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 1e+06, compared rows, arrays 0.008578, lo 0.001225, hi 0.0674
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 1e+06, compared inferences, arrays 0.1091, lo 0.05208, hi 0.1967
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 4, t_rel 1e+06, compared both, arrays 0.1176, lo 0.06126, hi 0.2059
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 1, compared rows, arrays 0.01042, lo 0.003676, hi 0.02451
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 1, compared inferences, arrays 0.001225, lo 0, hi 0.03002
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 1, compared both, arrays 0.01164, lo 0.005515, hi 0.04597
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 100, compared rows, arrays 0.01164, lo 0.003676, hi 0.04415
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 100, compared inferences, arrays 0.02083, lo 0.004887, hi 0.06987
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 100, compared both, arrays 0.03002, lo 0.01471, hi 0.09131
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared rows, arrays 0.007966, lo 0.001838, hi 0.05453
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared inferences, arrays 0.05025, lo 0.01469, hi 0.133
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, arrays 0.05821, lo 0.02267, hi 0.1458
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 1e+06, compared rows, arrays 0.004902, lo 0.001225, hi 0.05884
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 1e+06, compared inferences, arrays 0.1091, lo 0.05208, hi 0.1967
+[2027-01-02 17:52:49 JST] INFO healthy: network vit, converters noise_1, reads_per_row 16, t_rel 1e+06, compared both, arrays 0.114, lo 0.06005, hi 0.2071
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_line_open, arrays 0.9952, lo 0.9882, hi 0.9997
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_line_half, arrays 0.8706, lo 0.842, hi 0.9168
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_pair_open, arrays 0.9887, lo 0.9734, hi 0.9959
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_dead, arrays 0.9887, lo 0.9734, hi 0.9959
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_short, arrays 0.9665, lo 0.9499, hi 0.9969
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_device_stuck, arrays 0.732, lo 0.6049, hi 0.7898
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_group8_stuck, arrays 0.9982, lo 0.9837, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_5_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_4_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_4_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault offset_1, arrays 0.02556, lo 0.0154, hi 0.06954
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault offset_2, arrays 0.1674, lo 0.127, hi 0.4084
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault offset_4, arrays 0.9476, lo 0.8348, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault offset_8, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault gain_5, arrays 0.02347, lo 0.01391, hi 0.07135
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault gain_20, arrays 0.02529, lo 0.01448, hi 0.07183
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_line_open, arrays 0.9415, lo 0.9106, hi 0.9809
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_pair_open, arrays 0.9063, lo 0.8776, hi 0.9462
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_device_stuck, arrays 0.9743, lo 0.8873, hi 0.9887
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_9_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_8_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault word_line_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault word_line_break, arrays 0.02347, lo 0.01391, hi 0.07199
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault dac_7_1, arrays 0.9999, lo 0.9997, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault dac_7_0, arrays 0.9993, lo 0.9984, hi 0.9998
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault two_lines_open, arrays 0.9999, lo 0.9997, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault line_and_adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault dac_6_0, arrays 0.7443, lo 0.6554, hi 0.8867
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault dac_6_1, arrays 0.997, lo 0.9945, hi 0.9988
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault nine, arrays 0.9995, lo 0.9987, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_line_open, arrays 0.9914, lo 0.9835, hi 0.9995
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_line_half, arrays 0.8671, lo 0.8375, hi 0.9105
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_pair_open, arrays 0.9869, lo 0.9756, hi 0.9948
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_dead, arrays 0.9739, lo 0.9592, hi 0.9924
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_short, arrays 0.9751, lo 0.9599, hi 0.9923
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_device_stuck, arrays 0.5786, lo 0.4896, hi 0.7129
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_group8_stuck, arrays 0.9673, lo 0.9293, hi 0.9931
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_5_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_4_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_4_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault offset_1, arrays 0.02429, lo 0.0134, hi 0.07533
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault offset_2, arrays 0.1468, lo 0.1119, hi 0.2907
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault offset_4, arrays 0.9803, lo 0.9419, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault offset_8, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault gain_5, arrays 0.02384, lo 0.01309, hi 0.07561
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault gain_20, arrays 0.02556, lo 0.01407, hi 0.0803
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_line_open, arrays 0.8955, lo 0.8613, hi 0.946
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_pair_open, arrays 0.7903, lo 0.745, hi 0.8572
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_device_stuck, arrays 0.8362, lo 0.7227, hi 0.9381
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_9_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_8_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault word_line_open, arrays 0.9996, lo 0.9988, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault word_line_break, arrays 0.02384, lo 0.01316, hi 0.07529
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault dac_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault dac_7_0, arrays 0.9967, lo 0.9936, hi 0.9985
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault two_lines_open, arrays 0.9999, lo 0.9997, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault line_and_adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault dac_6_0, arrays 0.6697, lo 0.5701, hi 0.8434
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault dac_6_1, arrays 0.9976, lo 0.9955, hi 0.9993
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault nine, arrays 0.999, lo 0.9982, hi 0.9999
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_line_open, arrays 0.9914, lo 0.9836, hi 0.9995
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_line_half, arrays 0.8683, lo 0.8394, hi 0.9153
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_pair_open, arrays 0.9844, lo 0.9757, hi 0.9953
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_dead, arrays 0.9839, lo 0.9732, hi 0.9945
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_short, arrays 0.9663, lo 0.9517, hi 0.997
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_device_stuck, arrays 0.7072, lo 0.6301, hi 0.7673
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_group8_stuck, arrays 0.9995, lo 0.9889, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_5_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_4_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_4_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault offset_1, arrays 0.02693, lo 0.01511, hi 0.07735
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault offset_2, arrays 0.1654, lo 0.1287, hi 0.4041
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault offset_4, arrays 0.9574, lo 0.884, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault offset_8, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault gain_5, arrays 0.0292, lo 0.01565, hi 0.08078
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault gain_20, arrays 0.03093, lo 0.01676, hi 0.08504
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault checksum_line_open, arrays 0.8953, lo 0.8609, hi 0.9458
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault checksum_pair_open, arrays 0.7916, lo 0.7496, hi 0.861
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault checksum_device_stuck, arrays 0.9566, lo 0.9082, hi 0.9811
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault ckadc_9_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault ckadc_8_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault ckadc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault ckadc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault word_line_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault word_line_break, arrays 0.02593, lo 0.01433, hi 0.07975
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault dac_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault dac_7_0, arrays 0.9983, lo 0.9967, hi 0.9995
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault two_lines_open, arrays 1, lo 0.9998, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault line_and_adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault dac_6_0, arrays 0.7876, lo 0.6338, hi 0.8948
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault dac_6_1, arrays 0.9977, lo 0.9956, hi 0.9993
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault nine, arrays 0.999, lo 0.9982, hi 0.9999
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_line_open, arrays 0.9915, lo 0.9836, hi 0.9995
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_line_half, arrays 0.8684, lo 0.8401, hi 0.9171
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_pair_open, arrays 0.9878, lo 0.9768, hi 0.9955
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_dead, arrays 0.9878, lo 0.9742, hi 0.9954
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_short, arrays 0.9697, lo 0.9545, hi 0.9963
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_device_stuck, arrays 0.7191, lo 0.6518, hi 0.7786
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_group8_stuck, arrays 0.9977, lo 0.9897, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_5_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_4_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_4_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault offset_1, arrays 0.03061, lo 0.01565, hi 0.07294
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault offset_2, arrays 0.1749, lo 0.1298, hi 0.4103
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault offset_4, arrays 0.9476, lo 0.8556, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault offset_8, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault gain_5, arrays 0.02757, lo 0.01348, hi 0.07315
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault gain_20, arrays 0.02929, lo 0.01486, hi 0.08035
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault checksum_line_open, arrays 0.8954, lo 0.8609, hi 0.9459
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault checksum_pair_open, arrays 0.7903, lo 0.7429, hi 0.8585
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault checksum_device_stuck, arrays 0.9643, lo 0.9282, hi 0.988
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault ckadc_9_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault ckadc_8_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault ckadc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault ckadc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault word_line_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault word_line_break, arrays 0.02757, lo 0.01367, hi 0.07354
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault dac_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault dac_7_0, arrays 0.9995, lo 0.9987, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault two_lines_open, arrays 0.9999, lo 0.9997, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault line_and_adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault dac_6_0, arrays 0.7556, lo 0.6455, hi 0.877
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault dac_6_1, arrays 0.9978, lo 0.9958, hi 0.9993
+[2027-01-02 17:52:49 JST] INFO reads: network resnet, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault nine, arrays 0.9991, lo 0.9982, hi 0.9999
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_line_open, arrays 0.9939, lo 0.9798, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_line_half, arrays 0.7359, lo 0.6225, hi 0.9266
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_pair_open, arrays 0.9982, lo 0.9945, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_dead, arrays 0.9982, lo 0.9945, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_short, arrays 0.9761, lo 0.9485, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_device_stuck, arrays 0.6409, lo 0.5999, hi 0.7108
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault data_group8_stuck, arrays 0.9994, lo 0.9975, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_5_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_4_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault adc_4_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault offset_1, arrays 0.01287, lo 0.005515, hi 0.06435
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault offset_2, arrays 0.01287, lo 0.005515, hi 0.06497
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault offset_4, arrays 0.05086, lo 0.02696, hi 0.1759
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault offset_8, arrays 0.7892, lo 0.7334, hi 0.9087
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault gain_5, arrays 0.01409, lo 0.005515, hi 0.06495
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault gain_20, arrays 0.01287, lo 0.006127, hi 0.06618
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_line_open, arrays 0.3725, lo 0.3327, hi 0.497
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_pair_open, arrays 0.3272, lo 0.2984, hi 0.6183
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_device_stuck, arrays 0.9381, lo 0.8946, hi 0.9743
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_9_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_8_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault word_line_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault word_line_break, arrays 0.01164, lo 0.005515, hi 0.06311
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault dac_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault dac_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault two_lines_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault line_and_adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault dac_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault dac_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters ideal, reads_per_row 1, t_rel 1e+04, compared both, fault nine, arrays 0.9993, lo 0.9978, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_line_open, arrays 0.9982, lo 0.9926, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_line_half, arrays 0.8431, lo 0.7298, hi 0.9437
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_pair_open, arrays 0.9982, lo 0.9945, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_dead, arrays 0.9975, lo 0.9939, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_short, arrays 0.9963, lo 0.9853, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_device_stuck, arrays 0.6091, lo 0.5103, hi 0.6722
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault data_group8_stuck, arrays 0.9926, lo 0.9558, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_5_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_4_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault adc_4_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault offset_1, arrays 0.01348, lo 0.004289, hi 0.06924
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault offset_2, arrays 0.01348, lo 0.004887, hi 0.06803
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault offset_4, arrays 0.0625, lo 0.01961, hi 0.163
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault offset_8, arrays 0.8284, lo 0.7279, hi 0.9241
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault gain_5, arrays 0.01348, lo 0.004289, hi 0.06805
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault gain_20, arrays 0.01348, lo 0.004902, hi 0.07047
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_line_open, arrays 0.2935, lo 0.1881, hi 0.4075
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_pair_open, arrays 0.2408, lo 0.1875, hi 0.4253
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault checksum_device_stuck, arrays 0.8842, lo 0.777, hi 0.9381
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_9_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_8_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault ckadc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault word_line_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault word_line_break, arrays 0.01348, lo 0.004289, hi 0.0674
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault dac_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault dac_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault two_lines_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault line_and_adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault dac_6_0, arrays 0.9994, lo 0.9982, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault dac_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 1, t_rel 1e+04, compared both, fault nine, arrays 0.9998, lo 0.9992, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_line_open, arrays 0.9963, lo 0.9853, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_line_half, arrays 0.8186, lo 0.6746, hi 0.9406
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_pair_open, arrays 0.9982, lo 0.9945, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_dead, arrays 0.9982, lo 0.9945, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_short, arrays 0.9908, lo 0.9614, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_device_stuck, arrays 0.6513, lo 0.5624, hi 0.7096
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault data_group8_stuck, arrays 0.9975, lo 0.9902, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_5_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_4_0, arrays 1, lo 0.9982, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault adc_4_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault offset_1, arrays 0.01532, lo 0.005515, hi 0.06679
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault offset_2, arrays 0.01532, lo 0.005515, hi 0.06679
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault offset_4, arrays 0.06127, lo 0.02022, hi 0.1648
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault offset_8, arrays 0.829, lo 0.7279, hi 0.9241
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault gain_5, arrays 0.01532, lo 0.005515, hi 0.06679
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault gain_20, arrays 0.01532, lo 0.006127, hi 0.06558
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault checksum_line_open, arrays 0.2953, lo 0.193, hi 0.4087
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault checksum_pair_open, arrays 0.2414, lo 0.1893, hi 0.4314
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault checksum_device_stuck, arrays 0.9277, lo 0.8358, hi 0.9682
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault ckadc_9_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault ckadc_8_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault ckadc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault ckadc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault word_line_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault word_line_break, arrays 0.01532, lo 0.005515, hi 0.06619
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault dac_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault dac_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault two_lines_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault line_and_adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault dac_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault dac_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 4, t_rel 1e+04, compared both, fault nine, arrays 0.9996, lo 0.9984, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_line_open, arrays 0.9945, lo 0.9835, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_line_half, arrays 0.7751, lo 0.6342, hi 0.9412
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_pair_open, arrays 0.9982, lo 0.9945, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_dead, arrays 0.9982, lo 0.9945, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_short, arrays 0.9835, lo 0.9577, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_device_stuck, arrays 0.6483, lo 0.5925, hi 0.7065
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault data_group8_stuck, arrays 1, lo 0.9963, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_5_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_4_0, arrays 1, lo 0.9963, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault adc_4_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault offset_1, arrays 0.01348, lo 0.004902, hi 0.06558
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault offset_2, arrays 0.01287, lo 0.004902, hi 0.06618
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault offset_4, arrays 0.06189, lo 0.01961, hi 0.1642
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault offset_8, arrays 0.829, lo 0.7279, hi 0.9241
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault gain_5, arrays 0.01471, lo 0.004289, hi 0.06679
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault gain_20, arrays 0.01471, lo 0.004902, hi 0.06621
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault checksum_line_open, arrays 0.2935, lo 0.1917, hi 0.4075
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault checksum_pair_open, arrays 0.2396, lo 0.19, hi 0.4308
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault checksum_device_stuck, arrays 0.932, lo 0.875, hi 0.9706
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault ckadc_9_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault ckadc_8_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault ckadc_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault ckadc_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault word_line_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault word_line_break, arrays 0.01348, lo 0.004289, hi 0.06437
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault dac_7_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault dac_7_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault two_lines_open, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault line_and_adc_5_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault dac_6_0, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault dac_6_1, arrays 1, lo 1, hi 1
+[2027-01-02 17:52:49 JST] INFO reads: network vit, converters noise_1, reads_per_row 16, t_rel 1e+04, compared both, fault nine, arrays 0.9994, lo 0.998, hi 1
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault none, group_windows 0.002007, lo 0.001134, hi 0.003225
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault data_line_open, group_windows 0.002742, lo 0.001777, hi 0.003861
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault data_line_half, group_windows 0.002305, lo 0.001501, hi 0.003141
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault data_pair_open, group_windows 0.003676, lo 0.00255, hi 0.004948
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault data_dead, group_windows 0.003676, lo 0.00255, hi 0.004948
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault data_short, group_windows 0.001991, lo 0.001134, hi 0.003164
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault data_device_stuck, group_windows 0.002137, lo 0.001278, hi 0.003156
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault data_group8_stuck, group_windows 0.003837, lo 0.002466, hi 0.005645
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault adc_7_0, group_windows 0.9537, lo 0.9431, hi 0.9637
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault adc_7_1, group_windows 0.9632, lo 0.952, hi 0.9729
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault adc_6_0, group_windows 0.5174, lo 0.4736, hi 0.5655
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault adc_6_1, group_windows 0.5055, lo 0.4566, hi 0.5571
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault adc_5_0, group_windows 0.06078, lo 0.04264, hi 0.08301
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault adc_5_1, group_windows 0.06054, lo 0.03513, hi 0.08959
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault adc_4_0, group_windows 0.006556, lo 0.004434, hi 0.009322
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault adc_4_1, group_windows 0.008065, lo 0.003171, hi 0.0142
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault offset_1, group_windows 0.001915, lo 0.00108, hi 0.003141
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault offset_2, group_windows 0.002099, lo 0.001225, hi 0.003279
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault offset_4, group_windows 0.002374, lo 0.001356, hi 0.0036
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault offset_8, group_windows 0.004963, lo 0.002627, hi 0.007607
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault gain_5, group_windows 0.001953, lo 0.001126, hi 0.00308
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault gain_20, group_windows 0.001854, lo 0.001103, hi 0.002896
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault checksum_line_open, group_windows 0.4426, lo 0.3966, hi 0.4878
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault checksum_pair_open, group_windows 0.4222, lo 0.3939, hi 0.4487
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault checksum_device_stuck, group_windows 0.5635, lo 0.5341, hi 0.5927
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault ckadc_9_1, group_windows 0.9895, lo 0.9825, hi 0.9952
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault ckadc_8_1, group_windows 0.9895, lo 0.9825, hi 0.9952
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault ckadc_7_1, group_windows 0.9884, lo 0.9808, hi 0.9944
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault ckadc_6_1, group_windows 0.9732, lo 0.9564, hi 0.9869
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault word_line_open, group_windows 0.001854, lo 0.001126, hi 0.002658
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault word_line_break, group_windows 0.00206, lo 0.001255, hi 0.003018
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault dac_7_1, group_windows 0.005767, lo 0.003163, hi 0.0089
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault dac_7_0, group_windows 0.0159, lo 0.01073, hi 0.02169
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault two_lines_open, group_windows 0.01525, lo 0.01016, hi 0.02097
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault line_and_adc_5_1, group_windows 0.07713, lo 0.0535, hi 0.1047
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault dac_6_0, group_windows 0.003699, lo 0.002336, hi 0.005423
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault dac_6_1, group_windows 0.002834, lo 0.001539, hi 0.004749
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present after, t_rel 1e+04, fault nine, group_windows 0.3421, lo 0.3272, hi 0.3579
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault none, group_windows 0.002007, lo 0.001134, hi 0.003225
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault data_line_open, group_windows 0.002328, lo 0.001417, hi 0.003378
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault data_line_half, group_windows 0.002206, lo 0.001394, hi 0.003094
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault data_pair_open, group_windows 0.002918, lo 0.002014, hi 0.003899
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault data_dead, group_windows 0.002918, lo 0.002014, hi 0.003899
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault data_short, group_windows 0.002014, lo 0.001156, hi 0.003126
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault data_device_stuck, group_windows 0.002083, lo 0.00121, hi 0.003072
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault data_group8_stuck, group_windows 0.003608, lo 0.002328, hi 0.005294
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault adc_7_0, group_windows 0.9476, lo 0.9365, hi 0.959
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault adc_7_1, group_windows 0.958, lo 0.9459, hi 0.9688
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault adc_6_0, group_windows 0.4269, lo 0.381, hi 0.478
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault adc_6_1, group_windows 0.4271, lo 0.3733, hi 0.4842
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault adc_5_0, group_windows 0.04011, lo 0.02641, hi 0.05769
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault adc_5_1, group_windows 0.04246, lo 0.02575, hi 0.06349
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault adc_4_0, group_windows 0.005461, lo 0.003476, hi 0.007891
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault adc_4_1, group_windows 0.004948, lo 0.002512, hi 0.008012
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault offset_1, group_windows 0.001892, lo 0.001042, hi 0.003102
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault offset_2, group_windows 0.001984, lo 0.001149, hi 0.003172
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault offset_4, group_windows 0.002122, lo 0.001203, hi 0.00334
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault offset_8, group_windows 0.003209, lo 0.001815, hi 0.005032
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault gain_5, group_windows 0.001945, lo 0.001103, hi 0.003072
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault gain_20, group_windows 0.001892, lo 0.001118, hi 0.002918
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault checksum_line_open, group_windows 0.2304, lo 0.1974, hi 0.2679
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault checksum_pair_open, group_windows 0.3672, lo 0.3446, hi 0.3908
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault checksum_device_stuck, group_windows 0.5481, lo 0.5181, hi 0.5765
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault ckadc_9_1, group_windows 0.9897, lo 0.9826, hi 0.9954
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault ckadc_8_1, group_windows 0.9897, lo 0.9826, hi 0.9954
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault ckadc_7_1, group_windows 0.9886, lo 0.981, hi 0.9947
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault ckadc_6_1, group_windows 0.9734, lo 0.9567, hi 0.9872
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault word_line_open, group_windows 0.001846, lo 0.001126, hi 0.002643
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault word_line_break, group_windows 0.001968, lo 0.001172, hi 0.002934
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault dac_7_1, group_windows 0.004611, lo 0.002481, hi 0.007407
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault dac_7_0, group_windows 0.01177, lo 0.007635, hi 0.01645
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault two_lines_open, group_windows 0.004305, lo 0.002795, hi 0.006059
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault line_and_adc_5_1, group_windows 0.04812, lo 0.02891, hi 0.07057
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault dac_6_0, group_windows 0.003202, lo 0.001907, hi 0.004879
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault dac_6_1, group_windows 0.002773, lo 0.001501, hi 0.004642
+[2027-01-02 17:52:49 JST] INFO band: network vit, fault_present before, t_rel 1e+04, fault nine, group_windows 0.3172, lo 0.302, hi 0.3335
+[2027-01-02 17:52:49 JST] INFO primary: id P1, claim resnet: arrays with one stuck device found by the row reads, noise of one step, mean of 16 reads minus one read, t/t0 = 10000, estimate 0.1501, lo 0.03088, hi 0.2435, p_at_most 0.004, p_holm 0.016
+[2027-01-02 17:52:49 JST] INFO primary: id P2, claim vit: arrays with one stuck device found by the row reads, noise of one step, mean of 16 reads minus one read, t/t0 = 10000, estimate 0.04105, lo -0.003079, hi 0.1115, p_at_most 0.06, p_holm 0.06
+[2027-01-02 17:52:49 JST] INFO primary: id P3, claim resnet: nine faults of a column found by both, noise of one step, one read, t/t0 = 10000, minus 0.9, estimate 0.09904, lo 0.09817, hi 0.09994, p_at_most 0.002, p_holm 0.012
+[2027-01-02 17:52:49 JST] INFO primary: id P4, claim vit: nine faults of a column found by both, noise of one step, one read, t/t0 = 10000, minus 0.9, estimate 0.0998, lo 0.09918, hi 0.1, p_at_most 0.002, p_holm 0.012
+[2027-01-02 17:52:49 JST] INFO primary: id P5, claim resnet: arrays with one stuck device found by the row reads, ideal converters, t/t0 = 10000, minus 0.5, estimate 0.2232, lo 0.08465, hi 0.2782, p_at_most 0.004, p_holm 0.016
+[2027-01-02 17:52:49 JST] INFO primary: id P6, claim vit: arrays with one stuck device found by the row reads, ideal converters, t/t0 = 10000, minus 0.5, estimate 0.1391, lo 0.09681, hi 0.2059, p_at_most 0.016, p_holm 0.032
+[2027-01-02 17:52:54 JST] INFO R4 input files unchanged during the run: PASS
+[2027-01-02 17:52:54 JST] INFO E17.20 run 20270102_1728 finished (1457 s)
