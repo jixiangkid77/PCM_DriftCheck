@@ -12,7 +12,8 @@ devices, tiles, laws and limits are those of the checks of E14.12, E17, E17.2, E
   D  healthy.csv and primary.csv from the records, with intervals, p values and Holm
 
 What rounding can move is counted apart. The inputs of the first layer and of the patch embedding, code over 127, enter the products as numbers of 32 bits; with 64 bits a
-few windows would not meet the records. A sum within 1e-9 steps of the edge between two converter codes can fall to either side. An input of the patch embedding
+few windows would not meet the records. A sum within 1e-9 steps of the edge between two converter codes can fall to either side, in the first layer within 1e-5 steps, because
+its inputs come from images and can differ by one rounding of 32 bits with the order of the operations. An input of the patch embedding
 comes from an image in 32 bits: if it lies within 3e-5 of the edge between two codes and a value differs, the other code is tried, and it has to give the recorded
 value. A window within rounding of its limit can fall to either side. In the pass through the network every layer hands such steps on, so its codes are compared by
 their mean difference, which may be three times that between two orders of summation. Not rebuilt: the codes at 10^6 t0 of the other chips and images.
@@ -73,6 +74,7 @@ N_STORED, N_FIRST, N_FURTHER, PART = 128, 500, 2000, 50                      # i
 SINGLE = 1e-6                                                                # shares of windows kept in 32 bits; the other tables have 64 (1e-9)
 ROUND, LAW_TOL = 1e-5, 2e-4                                                  # windows kept in 32 bits; two integrations of the law (check of E14.12)
 EDGE, IN_EDGE, MOST = 1e-9, 3e-5, 12                                         # a sum and an input at the edge between two codes, in steps; inputs at an edge that are tried together
+FIRST_EDGE = 1e-5                                                            # a sum of the first layer, whose inputs are rounded to 32 bits (check of E14.12)
 THRICE = 3.0                                                                 # a pass through a network against two orders of summation (check of E17.17)
 
 
@@ -84,7 +86,7 @@ class Array(c1412.Tile):
         """Residual of every group and the sums at the edge between two codes, inference x group."""
         y, C = x @ (S[0] - S[1]), self.C
         q = np.r_[np.full(C, self.q), np.full(C // M, self.q / 4)]
-        e = np.abs(y / q % 1 - 0.5) < EDGE
+        e = np.abs(y / q % 1 - 0.5) < self.edge
         return self.residual(adc(y[:, :C], self.q, 8), adc(y[:, C:], self.q / 4, 10)), e[:, :C].reshape(len(x), -1, M).any(axis=2) | e[:, C:]
 
     def renew(self, k):
@@ -179,7 +181,9 @@ class Setup:
             V, q, p = self.net.V[n], self.R.q[n][t][c], self.R.p[n]
         else:
             V, q, p = self.vit.V[n], self.D[n + ".step"][t, c], self.D[n + ".probe"] / 127.0
-        return Array(V[r:r + nr, c:c + nc], None, None, float(q), p[r:r + nr], seq, seeds, i != 1, self.T)
+        A = Array(V[r:r + nr, c:c + nc], None, None, float(q), p[r:r + nr], seq, seeds, i != 1, self.T)
+        A.edge = EDGE if i else FIRST_EDGE
+        return A
 
     def law(self, i, b):
         """Variance law of a tile, over the ages of the run."""

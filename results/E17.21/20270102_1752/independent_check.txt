@@ -1,0 +1,37 @@
+A plan: seed, ages, replicates, level, arrays, matrices, rules, shares, correlation, runs                                     13 values, 0 differ PASS
+A arrays of the plan: sets x arrays per tile and set x tiles                                                                   4 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               180 values, 0 differ PASS
+A the plan, the development arrays and the codes of E14.12 are among the hashed inputs                                        78 values, 0 differ PASS
+A sets of inputs in the records                                                                                               88 values, 0 differ PASS
+A records: names, shapes (age, centre, array, group, window, sum), finite values                                              88 values, 0 differ PASS
+A input codes of the classifiers after 10^4 t0 in partial/: one file per chip                                                 16 values, 0 differ PASS
+B ResNet-18, chip 15, 1e+06 t0: input codes of the classifier by a pass through the network                                    3 values, 0 differ [three times 50 images, 76800 codes; mean difference for stored, used and further images 0.26, 0.29, 0.30 codes; two orders of summation 0.19, 0.19, 0.18; the codes of t0 13.68, 11.57, 12.37] PASS
+B transformer, chip 7, 1e+06 t0: input codes of the classifier by a pass through the network                                   3 values, 0 differ [three times 50 images, 28800 codes; mean difference for stored, used and further images 1.16, 1.18, 1.16 codes; two orders of summation 1.08, 1.15, 1.10; the codes of t0 9.94, 10.88, 10.20] PASS
+B first layer: variance of the law                                                                                           192 values, largest difference 2.3e-06, 0 differ PASS
+B first layer: mean squares of the test inferences                                                                         12288 values, largest difference 2.2e-08, 0 differ PASS
+B first layer: window sums of the healthy groups, both centres                                                           1966080 values, largest difference 2.0e-06, 0 differ [101 from a sum at an edge] PASS
+B classifier of the ResNet-18: variance of the law                                                                            96 values, largest difference 1.4e-05, 0 differ PASS
+B classifier of the ResNet-18: mean squares of the test inferences                                                          3072 values, largest difference 0.0e+00, 0 differ PASS
+B classifier of the ResNet-18: window sums of the healthy groups, both centres                                            491520 values, largest difference 6.0e-08, 0 differ PASS
+B patch embedding: variance of the law                                                                                       288 values, largest difference 9.2e-05, 0 differ PASS
+B patch embedding: mean squares of the test inferences                                                                     20736 values, largest difference 0.0e+00, 0 differ PASS
+B patch embedding: window sums of the healthy groups, both centres                                                       3317760 values, largest difference 6.0e-08, 0 differ PASS
+B classifier of the transformer: variance of the law                                                                          48 values, largest difference 2.9e-05, 0 differ PASS
+B classifier of the transformer: mean squares of the test inferences                                                       21504 values, largest difference 0.0e+00, 0 differ PASS
+B classifier of the transformer: window sums of the healthy groups, both centres                                         3440640 values, largest difference 6.0e-08, 0 differ PASS
+  inputs of the patch embedding at the edge between two codes, all tiles and sets: 5468; the run has the other code in 0
+B classifiers: sets and ages without input codes, not rebuilt                                                                 48 values, 0 differ PASS
+C limits.csv: every row once                                                                                                  16 values, 0 differ PASS
+C limits.csv: limits and number of windows from the development records of E14.12 and of the first stage                      48 values, largest difference 0.0e+00, 0 differ PASS
+C limits.csv: limits `quarter`, centre at the probe, in the log of E14.12                                                     12 values, 0 differ PASS
+C rows of the table of E14.12, windows of 100 inferences                                                                      48 values, 0 differ PASS
+C records of E14.12 with the limits of limits.csv: healthy windows as in its table                                            48 values, largest difference 1.4e-17, 0 differ PASS
+D healthy.csv: every row once                                                                                                 96 values, 0 differ PASS
+D healthy.csv: arrays and groups                                                                                             192 values, largest difference 0.0e+00, 0 differ PASS
+D arrays of every matrix as in the protocol                                                                                    4 values, 0 differ PASS
+D healthy.csv: healthy windows reported with their intervals                                                                 288 values, largest difference 3.3e-16, 0 differ PASS
+D primary.csv: every claim once, in order, with its matrix, width, limits and ages                                             4 values, 0 differ PASS
+D primary.csv: estimates and intervals                                                                                        12 values, largest difference 2.8e-17, 0 differ PASS
+D primary.csv: p values, Holm                                                                                                  8 values, largest difference 0.0e+00, 0 differ PASS
+(155 s)
+OVERALL PASS

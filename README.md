@@ -47,7 +47,7 @@ set once at t0.
    encodings and codes, a bound for every rule on the residuals, deviations that
    devices share.
 4. E14 to E14.13: faults in the two networks and what they cost in accuracy.
-5. E15 to E17.19: the final rule, chosen on development arrays and tested on
+5. E15 to E17.21: the final rule, chosen on development arrays and tested on
    other chips and images. E16 to E16.5 change devices, temperature, converters
    and images.
 6. E18 to E18.7: the second network.
@@ -73,8 +73,12 @@ A single deviating data device stays below the limit of detection at every age
 (E10): with 16 columns a rule on the residuals needs a deviation of 3.6
 times the largest conductance at t0 and of 2.1 times at 10^6 t0. A fault that is present when the
 probe is read enters the centre. Reads of single rows and 32 stored test
-inferences at the renewal find most of these faults (E14.6, E17.9, E17.18). The checker takes 1342
-gate equivalents per group (E6.9).
+inferences at the renewal find most of these faults (E14.6, E17.9, E17.18), one
+stuck data device at 10^4 t0 in 0.73 of the arrays of the ResNet-18 and in 0.64
+of those of the transformer (E17.20). The last matrix of each network reports
+more healthy windows than the others, 3.0 % and 7.4 % at 10^6 t0 (E17.21), and
+has less than 0.01 % of the checks of an image. The checker takes 1342 gate
+equivalents per group (E6.9).
 
 ## Repository layout
 
@@ -217,6 +221,8 @@ git history.
 | [E17.17](experiments/E17.17) | [`E17_17_whole_setting.py`](experiments/E17.17/E17_17_whole_setting.py) | the recommended setting as a whole, fixed beforehand, on new chips and images and every shape of tile: 32 test inferences, limits at a quarter, moving centre and width, comparison with known products, just after a renewal, in the middle and at the end of the interval, both networks | `20261230_2024`: [tables](results/E17.17/20261230_2024), [log](logs/E17.17/E17.17_20261230_2024.log) |
 | [E17.18](experiments/E17.18) | [`E17_18_shared_check.py`](experiments/E17.18/E17_18_shared_check.py) | a converter that serves many columns, there at a renewal or since t0: the comparison of the test inferences with their products over the median of the tile, over a size kept from t0 and over a computed one, and the band with both widths, both networks | `20261230_2002`: [tables](results/E17.18/20261230_2002), [log](logs/E17.18/E17.18_20261230_2002.log) |
 | [E17.19](experiments/E17.19) | [`E17_19_checksum_scale.py`](experiments/E17.19/E17_19_checksum_scale.py) | the scale of the checksum column: one to four times the mean of its columns, with the clipped values, the range of its converter, false reports and faults of both kinds of column, both networks | `20261230_2108`: [tables](results/E17.19/20261230_2108), [log](logs/E17.19/E17.19_20261230_2108.log) |
+| [E17.20](experiments/E17.20) | [`E17_20_renewal_reads.py`](experiments/E17.20/E17_20_renewal_reads.py) | the reads of a renewal, single rows and 32 test inferences, against 34 fault classes and bit 6 of an input in both networks, with ideal converters and with noise of one step and 1, 4 or 16 reads of every row; the band against all classes in the transformer | `20270102_1728`: [tables](results/E17.20/20270102_1728), [log](logs/E17.20/E17.20_20270102_1728.log) |
+| [E17.21](experiments/E17.21) | [`E17_21_first_and_last.py`](experiments/E17.21/E17_21_first_and_last.py) | healthy windows reported in the first and the last matrix of both networks on 512 to 576 arrays each, at three ages, with the width from the law, from the median and with a constant one | `20270102_1752`: [tables](results/E17.21/20270102_1752), [log](logs/E17.21/E17.21_20270102_1752.log) |
 | [E18](experiments/E18) | [`E18_second_network.py`](experiments/E18/E18_second_network.py) | the check in a second network, a vision transformer on CIFAR-100 whose inputs have both signs: false reports and detection of the band, of a constant width and of three factors for the probe at four ages, and the limits of the ResNet-18 on its windows | `20261228_0318`: [tables](results/E18/20261228_0318), [log](logs/E18/E18_20261228_0318.log) |
 | [E18.1](experiments/E18.1) | [`E18_1_fault_cost.py`](experiments/E18.1/E18_1_fault_cost.py) | what one fault costs in the vision transformer: accuracy lost to 6048 single faults on eight chips, those with more than one point measured on 2000 further images, and the share of them that the band, a constant width and the median report | `20261228_0551`: [tables](results/E18.1/20261228_0551), [log](logs/E18.1/E18.1_20261228_0551.log) |
 | [E18.2](experiments/E18.2) | [`E18_2_input_signs.py`](experiments/E18.2/E18_2_input_signs.py) | the inputs of the ResNet-18 with random signs, those of the transformer without their signs or with the positive ones only, and inputs and stored values of the two networks exchanged: which way a constant width fails, and when an open data line is found | `20261228_0516`: [tables](results/E18.2/20261228_0516), [log](logs/E18.2/E18.2_20261228_0516.log) |
@@ -273,8 +279,8 @@ The header of each later script (E1.1, E2.1, E3.1 and on) gives its commands,
 with `--smoke` for a short pipeline check where there is one. What a script
 reads from earlier runs is in the release `run-records`, whose text says where
 each archive unpacks: per-array records in `results/<id>/<run>/records/`, the
-network weights and the test set of E14 to E17.19 in `data/E14/`, those of E18 to E18.7 in `data/E18/`
-(the second also for E12.10, E12.11, E14.10 to E14.13 and E17.13 to E17.19). A check reads the
+network weights and the test set of E14 to E17.21 in `data/E14/`, those of E18 to E18.7 in `data/E18/`
+(the second also for E12.10, E12.11, E14.10 to E14.13 and E17.13 to E17.21). A check reads the
 tables and records of its run:
 
 ```bash
@@ -303,12 +309,12 @@ E17.4 and E17.8. That of E17.11 reads the records of E17, E17.2, E17.6 and E18; 
 that of E17.13 its own `records/`, the records of E17, E17.2, E17.6, E17.9 and E18 and the codes of E17.2 and E17.6, that of E9.6 only tables. Those of E17.14 and E17.15 read their own `records/`, the codes and records of E17, E17.2, E17.6 and E18, and
 E17.15 the records of E17.9; that of E17.16 its own `records/`, the records of E17, E17.2, E17.6 and E18 and the design of E18. That of E14.11 reads its own `partial/` and `records/`,
 `partial/` of E14.7, E14.8, E14.10 and E18.1, the records of E14.8 and E14.10 and the codes and records of E17, E17.2, E17.6 and E18. That of E18.5 reads its own `partial/` and `records/` and the records of E18, that of E18.6 its own
-`records/`, and both the codes of E18. Those of E12.10, E12.11, E14.12, E14.13, E17.17 to E17.19 and E18.7 read their own records and the codes and records of the runs that their `config.json` names.
+`records/`, and both the codes of E18. Those of E12.10, E12.11, E14.12, E14.13, E17.17 to E17.21 and E18.7 read their own records and the codes and records of the runs that their `config.json` names.
 The script of E17.9 joins its new arrays with the records of the earlier runs again when it is started with `--resume`. Codes
 computed again can differ where an activation lies on a rounding limit, and the check then
 reports differences.
 
-E14.7 compiles one file, which E14.8 to E14.13 use too, and E18 another one, which E12.10, E12.11, E14.10 to E14.13, E17.13 to E17.19 and E18.1 to E18.7 use; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.9 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
+E14.7 compiles one file, which E14.8 to E14.13 use too, and E18 another one, which E12.10, E12.11, E14.10 to E14.13, E17.13 to E17.21 and E18.1 to E18.7 use; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.9 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
 yosys and OpenSTA; E6.8: Icarus Verilog; E8.2: Icarus Verilog and yosys, called directly). With yosys 0.33 the E6 netlist
 `synth/E6/out/drift_checker_8_4_c1.v` is reproduced byte for byte. The liberty file
 `sky130_fd_sc_hd__tt_025C_1v80.lib` is **not** included here; take it from the

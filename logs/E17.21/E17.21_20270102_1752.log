@@ -1,0 +1,81 @@
+[2027-01-02 17:52:59 JST] INFO E17.21 run 20270102_1752 starting (smoke=False, healthy arrays of the first and the last matrix of both networks)
+[2027-01-02 17:53:55 JST] INFO networks and laws ready: conv1 1 tiles, 64 sets of inputs x 8 arrays; linear 4 tiles, 8 sets of inputs x 16 arrays; patch_embed.proj 12 tiles, 8 sets of inputs x 6 arrays; head 2 tiles, 8 sets of inputs x 32 arrays (56 s)
+[2027-01-02 18:01:23 JST] INFO job free_vit_1_1_2 done (86 s); 10 of 16, 504 s since the start
+[2027-01-02 18:05:51 JST] INFO job free_vit_1_7_2 done (90 s); 16 of 16, 772 s since the start
+[2027-01-02 18:05:55 JST] INFO job m0_1009 done (1 s); 10 of 88, 776 s since the start
+[2027-01-02 18:06:00 JST] INFO job m0_1019 done (1 s); 20 of 88, 781 s since the start
+[2027-01-02 18:06:03 JST] INFO job m0_1030 done (0 s); 30 of 88, 784 s since the start
+[2027-01-02 18:06:08 JST] INFO job m0_1039 done (1 s); 40 of 88, 789 s since the start
+[2027-01-02 18:06:12 JST] INFO job m0_1049 done (1 s); 50 of 88, 793 s since the start
+[2027-01-02 18:06:17 JST] INFO job m0_1059 done (1 s); 60 of 88, 798 s since the start
+[2027-01-02 18:06:28 JST] INFO job m1_13 done (4 s); 70 of 88, 809 s since the start
+[2027-01-02 18:07:12 JST] INFO job m2_7 done (9 s); 80 of 88, 853 s since the start
+[2027-01-02 18:07:54 JST] INFO job m3_7 done (10 s); 88 of 88, 895 s since the start
+[2027-01-02 18:07:54 JST] INFO R0: classifier of the transformer on chip 0 as in E14.12, windows at t0 and 10^4 t0, every record equal: True
+[2027-01-02 18:07:55 JST] INFO R2: first set of the classifier of the ResNet-18 computed again, every record equal: True
+[2027-01-02 18:08:01 JST] INFO tables: conv1
+[2027-01-02 18:08:04 JST] INFO tables: linear
+[2027-01-02 18:08:15 JST] INFO tables: patch_embed.proj
+[2027-01-02 18:08:26 JST] INFO tables: head
+[2027-01-02 18:08:26 JST] INFO limits: network resnet, matrix conv1, centre probe, limits quarter, windows 20480, running_sum 2.706, sum_of_squares 8.55
+[2027-01-02 18:08:26 JST] INFO limits: network resnet, matrix conv1, centre zero, limits quarter, windows 20480, running_sum 2.518, sum_of_squares 7.349
+[2027-01-02 18:08:26 JST] INFO limits: network resnet, matrix linear, centre probe, limits quarter, windows 40960, running_sum 1.286, sum_of_squares 3.452
+[2027-01-02 18:08:26 JST] INFO limits: network resnet, matrix linear, centre zero, limits quarter, windows 40960, running_sum 1.363, sum_of_squares 3.134
+[2027-01-02 18:08:26 JST] INFO limits: network vit, matrix patch_embed.proj, centre probe, limits quarter, windows 46080, running_sum 3.231, sum_of_squares 19.61
+[2027-01-02 18:08:26 JST] INFO limits: network vit, matrix patch_embed.proj, centre zero, limits quarter, windows 46080, running_sum 2.205, sum_of_squares 9.362
+[2027-01-02 18:08:26 JST] INFO limits: network vit, matrix head, centre probe, limits quarter, windows 35840, running_sum 0.7506, sum_of_squares 2.127
+[2027-01-02 18:08:26 JST] INFO limits: network vit, matrix head, centre zero, limits quarter, windows 35840, running_sum 0.9771, sum_of_squares 2.176
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel 1, rule constant, limits quarter, arrays 512, groups 2048, reported 0.009827, lo 0.004962, hi 0.03336
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel 1e+04, rule constant, limits quarter, arrays 512, groups 2048, reported 0.003094, lo 0.001404, hi 0.01212
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel 1e+06, rule constant, limits quarter, arrays 512, groups 2048, reported 0.004187, lo 0.001739, hi 0.01389
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel largest, rule constant, limits quarter, arrays 512, groups 2048, reported 0.009827, lo 0.004962, hi 0.03336
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel 1, rule law, limits quarter, arrays 512, groups 2048, reported 0.01308, lo 0.006158, hi 0.03319
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel 1e+04, rule law, limits quarter, arrays 512, groups 2048, reported 0.01619, lo 0.008331, hi 0.03987
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel 1e+06, rule law, limits quarter, arrays 512, groups 2048, reported 0.01306, lo 0.006449, hi 0.03388
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel largest, rule law, limits quarter, arrays 512, groups 2048, reported 0.01619, lo 0.008331, hi 0.03987
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel 1, rule median, limits quarter, arrays 512, groups 2048, reported 0.01308, lo 0.006158, hi 0.03319
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel 1e+04, rule median, limits quarter, arrays 512, groups 2048, reported 0.01176, lo 0.005719, hi 0.03109
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel 1e+06, rule median, limits quarter, arrays 512, groups 2048, reported 0.006836, lo 0.002929, hi 0.02019
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix conv1, t_rel largest, rule median, limits quarter, arrays 512, groups 2048, reported 0.01308, lo 0.006774, hi 0.03425
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel 1, rule constant, limits quarter, arrays 512, groups 512, reported 0.006128, lo 9.705e-05, hi 0.02039
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel 1e+04, rule constant, limits quarter, arrays 512, groups 512, reported 0.6999, lo 0.6422, hi 0.7596
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel 1e+06, rule constant, limits quarter, arrays 512, groups 512, reported 0.8964, lo 0.8542, hi 0.9387
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel largest, rule constant, limits quarter, arrays 512, groups 512, reported 0.8964, lo 0.8542, hi 0.9387
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel 1, rule law, limits quarter, arrays 512, groups 512, reported 0.002563, lo 0.0001221, hi 0.008793
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel 1e+04, rule law, limits quarter, arrays 512, groups 512, reported 0.02346, lo 0.0125, hi 0.03987
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel 1e+06, rule law, limits quarter, arrays 512, groups 512, reported 0.02952, lo 0.0144, hi 0.0545
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel largest, rule law, limits quarter, arrays 512, groups 512, reported 0.02952, lo 0.01601, hi 0.0545
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel 1, rule median, limits quarter, arrays 512, groups 512, reported 0.002563, lo 0.0001221, hi 0.008793
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel 1e+04, rule median, limits quarter, arrays 512, groups 512, reported 0.01013, lo 0.002465, hi 0.02244
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel 1e+06, rule median, limits quarter, arrays 512, groups 512, reported 0.00332, lo 0.000293, hi 0.01097
+[2027-01-02 18:08:26 JST] INFO healthy: network resnet, matrix linear, t_rel largest, rule median, limits quarter, arrays 512, groups 512, reported 0.01013, lo 0.003416, hi 0.02244
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel 1, rule constant, limits quarter, arrays 576, groups 3456, reported 0.001591, lo 0.0003252, hi 0.004727
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel 1e+04, rule constant, limits quarter, arrays 576, groups 3456, reported 0.003707, lo 0.0007265, hi 0.009052
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel 1e+06, rule constant, limits quarter, arrays 576, groups 3456, reported 0.005816, lo 0.001196, hi 0.01208
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel largest, rule constant, limits quarter, arrays 576, groups 3456, reported 0.005816, lo 0.001196, hi 0.01208
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel 1, rule law, limits quarter, arrays 576, groups 3456, reported 0.001758, lo 0.0005859, hi 0.004724
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel 1e+04, rule law, limits quarter, arrays 576, groups 3456, reported 0.002116, lo 0.000839, hi 0.00556
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel 1e+06, rule law, limits quarter, arrays 576, groups 3456, reported 0.0008861, lo 0.0002532, hi 0.003097
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel largest, rule law, limits quarter, arrays 576, groups 3456, reported 0.002116, lo 0.0008788, hi 0.005585
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel 1, rule median, limits quarter, arrays 576, groups 3456, reported 0.001758, lo 0.0005859, hi 0.004724
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel 1e+04, rule median, limits quarter, arrays 576, groups 3456, reported 0.0009006, lo 0.0002676, hi 0.003071
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel 1e+06, rule median, limits quarter, arrays 576, groups 3456, reported 0.0003508, lo 6.872e-05, hi 0.001266
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix patch_embed.proj, t_rel largest, rule median, limits quarter, arrays 576, groups 3456, reported 0.001758, lo 0.0006, hi 0.004724
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel 1, rule constant, limits quarter, arrays 512, groups 3584, reported 0.002612, lo 0.001262, hi 0.005626
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel 1e+04, rule constant, limits quarter, arrays 512, groups 3584, reported 6.975e-06, lo 0, hi 4.194e-05
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel 1e+06, rule constant, limits quarter, arrays 512, groups 3584, reported 0.0003697, lo 1.046e-05, hi 0.001392
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel largest, rule constant, limits quarter, arrays 512, groups 3584, reported 0.002612, lo 0.001262, hi 0.005626
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel 1, rule law, limits quarter, arrays 512, groups 3584, reported 0.002494, lo 0.001308, hi 0.005281
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel 1e+04, rule law, limits quarter, arrays 512, groups 3584, reported 0.02038, lo 0.01262, hi 0.0381
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel 1e+06, rule law, limits quarter, arrays 512, groups 3584, reported 0.07374, lo 0.05623, hi 0.1033
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel largest, rule law, limits quarter, arrays 512, groups 3584, reported 0.07374, lo 0.05623, hi 0.1033
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel 1, rule median, limits quarter, arrays 512, groups 3584, reported 0.002494, lo 0.001308, hi 0.005281
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel 1e+04, rule median, limits quarter, arrays 512, groups 3584, reported 0.02034, lo 0.01288, hi 0.03836
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel 1e+06, rule median, limits quarter, arrays 512, groups 3584, reported 0.07633, lo 0.05763, hi 0.1066
+[2027-01-02 18:08:26 JST] INFO healthy: network vit, matrix head, t_rel largest, rule median, limits quarter, arrays 512, groups 3584, reported 0.07633, lo 0.05763, hi 0.1066
+[2027-01-02 18:08:26 JST] INFO primary: id P1, claim resnet, conv1: healthy windows reported, width median, limits quarter, largest of the ages, minus 0.01, estimate 0.00308, lo -0.003226, hi 0.02425, p_at_most 0.412, p_holm 0.412
+[2027-01-02 18:08:26 JST] INFO primary: id P2, claim resnet, linear: healthy windows reported, width law, limits quarter, largest of the ages, minus 0.01, estimate 0.01952, lo 0.00601, hi 0.0445, p_at_most 0.002, p_holm 0.008
+[2027-01-02 18:08:26 JST] INFO primary: id P3, claim vit, patch_embed.proj: healthy windows reported, width law, limits quarter, largest of the ages, minus 0.01, estimate -0.007884, lo -0.009121, hi -0.004415, p_at_most 0.002, p_holm 0.008
+[2027-01-02 18:08:26 JST] INFO primary: id P4, claim vit, head: healthy windows reported, width law, limits quarter, largest of the ages, minus 0.01, estimate 0.06374, lo 0.04623, hi 0.09327, p_at_most 0.002, p_holm 0.008
+[2027-01-02 18:08:26 JST] INFO R4 input files unchanged during the run: PASS
+[2027-01-02 18:08:26 JST] INFO E17.21 run 20270102_1752 finished (927 s)

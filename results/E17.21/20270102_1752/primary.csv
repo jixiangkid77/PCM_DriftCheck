@@ -1,0 +1,5 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"resnet, conv1: healthy windows reported, width median, limits quarter, largest of the ages, minus 0.01",0.0030798339843750005,-0.0032260131835937494,0.024251251220703113,0.412,0.412
+P2,"resnet, linear: healthy windows reported, width law, limits quarter, largest of the ages, minus 0.01",0.0195166015625,0.006010131835937503,0.0444970703125,0.002,0.008
+P3,"vit, patch_embed.proj: healthy windows reported, width law, limits quarter, largest of the ages, minus 0.01",-0.007884114583333334,-0.009121184172453703,-0.004414966724537038,0.002,0.008
+P4,"vit, head: healthy windows reported, width law, limits quarter, largest of the ages, minus 0.01",0.06374441964285714,0.046234654017857146,0.09326974051339285,0.002,0.008
