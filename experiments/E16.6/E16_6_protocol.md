@@ -24,3 +24,43 @@ Plan: `experiments/E16.6/E16_6_config.py`; code: `experiments/E16.6/E16_6_late_d
 ## Known before the run
 - E16.5 and E18.7, `base` with `quarter`, largest of the four ages: `law` 0.53 % and 0.36 %, `median` 0.47 % and 0.34 %, `constant` 2.87 % and 0.16 %.
 - Smoke run (two tiles of every stage and two chips, every tenth tile of the transformer and one chip, t0 and 10^4 t0): R0 and R2 pass.
+
+## Record
+- Formal run `20270102_1918` (frozen at commit e677fc7), one segment, 626 s. Outputs in `results/E16.6/20270102_1918/`, log `logs/E16.6/E16.6_20270102_1918.log`. The smoke run of the code and its check passed. The first trial had read states of a renewal without the correlation of E16.1, which R0 showed; no formal run was made with it.
+- R0: `base` equals E16.5 and E18.7 exactly. R2 PASS. R4 PASS. R3 (`e166_check.py`): PASS.
+
+| P (largest of the four ages, `median`, `quarter`, minus 1 %; Holm over the six) | estimate (points) | 95 % interval | p (Holm) |
+|---|---|---|---|
+| P1 ResNet-18, `stops` | -0.50 | -0.66 to -0.23 | 0.012 |
+| P2 ResNet-18, `faster` | -0.52 | -0.66 to -0.24 | 0.012 |
+| P3 ResNet-18, `new` | -0.43 | -0.60 to -0.11 | 0.012 |
+| P4 transformer, `stops` | -0.64 | -0.76 to -0.36 | 0.012 |
+| P5 transformer, `faster` | -0.65 | -0.78 to -0.35 | 0.012 |
+| P6 transformer, `new` | -0.62 | -0.75 to -0.33 | 0.012 |
+
+| healthy windows of the network reported (%), `quarter`, largest of the four ages | `law` | `median` | `constant` |
+|---|---|---|---|
+| ResNet-18, `base` | 0.53 (0.36 to 0.84), kept | 0.47 (0.33 to 0.74), kept | 2.87 (1.59 to 5.38), exceeded |
+| ResNet-18, `stops` | 1.01 (0.69 to 1.56), open | 0.50 (0.34 to 0.77), kept | 0.86 (0.50 to 1.77), open |
+| ResNet-18, `faster` | 0.49 (0.32 to 0.79), kept | 0.48 (0.34 to 0.76), kept | 3.56 (2.00 to 6.41), exceeded |
+| ResNet-18, `new` | 0.39 (0.26 to 0.70), kept | 0.57 (0.40 to 0.89), kept | 2.32 (1.20 to 4.59), exceeded |
+| transformer, `base` | 0.36 (0.23 to 0.65), kept | 0.34 (0.22 to 0.63), kept | 0.16 (0.11 to 0.29), kept |
+| transformer, `stops` | 1.13 (0.79 to 1.85), open | 0.36 (0.24 to 0.64), kept | 0.16 (0.11 to 0.29), kept |
+| transformer, `faster` | 0.26 (0.16 to 0.49), kept | 0.35 (0.22 to 0.65), kept | 0.16 (0.11 to 0.29), kept |
+| transformer, `new` | 0.17 (0.12 to 0.35), kept | 0.38 (0.25 to 0.67), kept | 0.16 (0.11 to 0.29), kept |
+
+| `nine`, `quarter`, 10^4 t0; 10^6 t0 | `law` | `median` | `constant` |
+|---|---|---|---|
+| ResNet-18, `base` | 0.590; 0.589 | 0.587; 0.587 | 0.431; 0.442 |
+| ResNet-18, `stops` | 0.607; 0.626 | 0.579; 0.574 | 0.429; 0.437 |
+| ResNet-18, `faster` | 0.584; 0.578 | 0.588; 0.586 | 0.433; 0.443 |
+| ResNet-18, `new` | 0.585; 0.580 | 0.603; 0.616 | 0.425; 0.434 |
+| transformer, `base` | 0.342; 0.363 | 0.337; 0.362 | 0.200; 0.197 |
+| transformer, `stops` | 0.350; 0.381 | 0.315; 0.312 | 0.203; 0.203 |
+| transformer, `faster` | 0.340; 0.360 | 0.346; 0.378 | 0.199; 0.196 |
+| transformer, `new` | 0.336; 0.354 | 0.354; 0.397 | 0.197; 0.193 |
+
+- **With the median width the band keeps 1 % in both networks under all three changes (P1 to P6).** Its largest rate is 0.57 %, against 0.47 % without a change.
+- With the width of the fitted law the rate roughly doubles in the ResNet-18 and triples in the transformer if the drift stops, to 1.0 % and 1.1 %, and it falls or stays under the other two changes. If the drift stops, the residual no longer shrinks with the outputs, and the law computes too narrow a width.
+- The detection of the nine faults changes by at most 0.05 with the median width and by at most 0.04 with the law.
+- Limits: one change, the same for every device of an array, at one time. The inputs are those of the network without the change, and its accuracy was not measured.

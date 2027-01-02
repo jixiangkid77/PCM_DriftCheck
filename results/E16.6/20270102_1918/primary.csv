@@ -1,0 +1,7 @@
+id,claim,estimate,lo,hi,p_at_most,p_holm
+P1,"resnet, stops: largest over the ages of the healthy windows reported over the network, minus 0.01, width median, limits quarter",-0.005034061834332508,-0.006599981662644457,-0.002290666113943179,0.002,0.012
+P2,"resnet, faster: largest over the ages of the healthy windows reported over the network, minus 0.01, width median, limits quarter",-0.005157094496368941,-0.00664318888989966,-0.0024403391490165228,0.002,0.012
+P3,"resnet, new: largest over the ages of the healthy windows reported over the network, minus 0.01, width median, limits quarter",-0.004258638186695142,-0.006012541720952289,-0.001138228957616082,0.004,0.012
+P4,"vit, stops: largest over the ages of the healthy windows reported over the network, minus 0.01, width median, limits quarter",-0.006386718750000001,-0.007607514352509469,-0.0035789166074810617,0.002,0.012
+P5,"vit, faster: largest over the ages of the healthy windows reported over the network, minus 0.01, width median, limits quarter",-0.0065087890625,-0.007771532463304923,-0.0035294596354166667,0.002,0.012
+P6,"vit, new: largest over the ages of the healthy windows reported over the network, minus 0.01, width median, limits quarter",-0.006201763731060606,-0.007526892459753787,-0.0032843017578125,0.002,0.012

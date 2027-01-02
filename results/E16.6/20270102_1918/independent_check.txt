@@ -1,0 +1,69 @@
+A plan: numbers, first day, conditions, shares, widths, claims, runs                                                          14 values, 0 differ PASS
+A hashed inputs of the run equal the files or a version of them in the history                                               446 values, 0 differ PASS
+A ResNet-18: files of the records, every tile, and no others                                                                  61 values, 0 differ PASS
+A ResNet-18: names, shapes (condition, age, chip, ...) and finite values of the records, group with the fault                 61 values, 0 differ PASS
+A transformer: files of the records, every tile, and no others                                                                89 values, 0 differ PASS
+A transformer: names, shapes (condition, age, chip, ...) and finite values of the records, group with the fault               84 values, 0 differ PASS
+B ResNet-18, every record: ages before the end of the first day and the width of t0 equal to `base`                      7652340 values, largest difference 0.0e+00, 0 differ PASS
+B transformer, every record: ages before the end of the first day and the width of t0 equal to `base`                   27191808 values, largest difference 0.0e+00, 0 differ PASS
+  (7 s)
+B ResNet-18, 549 arrays: mean squares that set the width of t0, every condition                                            30528 values, largest difference 2.9e-15, 0 differ PASS
+B ResNet-18, 549 arrays, `base` at t0 and after the first day: mean squares of the test inferences                         22896 values, largest difference 3.7e-15, 0 differ PASS
+B ResNet-18, 549 arrays, `base` at t0 and after the first day: windows of the healthy groups, both centres               3663360 values, largest difference 0.0e+00, 0 differ PASS
+B ResNet-18, 549 arrays, `base` at t0 and after the first day: shares of the windows with every fault, every setting      128466 values, largest difference 0.0e+00, 0 differ PASS
+B ResNet-18, 549 arrays, `stops` after the first day: mean squares of the test inferences                                  15264 values, largest difference 2.8e-15, 0 differ PASS
+B ResNet-18, 549 arrays, `stops` after the first day: windows of the healthy groups, both centres                        2442240 values, largest difference 0.0e+00, 0 differ PASS
+B ResNet-18, 549 arrays, `stops` after the first day: shares of the windows with every fault, every setting                85644 values, largest difference 0.0e+00, 0 differ PASS
+B ResNet-18, 549 arrays, `faster` after the first day: mean squares of the test inferences                                 15264 values, largest difference 3.3e-15, 0 differ PASS
+B ResNet-18, 549 arrays, `faster` after the first day: windows of the healthy groups, both centres                       2442240 values, largest difference 0.0e+00, 0 differ PASS
+B ResNet-18, 549 arrays, `faster` after the first day: shares of the windows with every fault, every setting               85644 values, largest difference 0.0e+00, 0 differ PASS
+B ResNet-18, 549 arrays, `new` after the first day: mean squares of the test inferences                                    15264 values, largest difference 2.9e-15, 0 differ PASS
+B ResNet-18, 549 arrays, `new` after the first day: windows of the healthy groups, both centres                          2442240 values, largest difference 0.0e+00, 0 differ PASS
+B ResNet-18, 549 arrays, `new` after the first day: shares of the windows with every fault, every setting                  85644 values, largest difference 0.0e+00, 0 differ PASS
+B transformer, 672 arrays: mean squares that set the width of t0, every condition                                          43008 values, largest difference 4.5e-15, 0 differ PASS
+B transformer, 672 arrays, `base` at t0 and after the first day: mean squares of the test inferences                       32256 values, largest difference 4.5e-15, 0 differ PASS
+B transformer, 672 arrays, `base` at t0 and after the first day: windows of the healthy groups, both centres             5160960 values, largest difference 0.0e+00, 0 differ PASS
+B transformer, 672 arrays, `base` at t0 and after the first day: windows of the group with every fault                   8386560 values, largest difference 0.0e+00, 0 differ PASS
+B transformer, 672 arrays, `stops` after the first day: mean squares of the test inferences                                21504 values, largest difference 4.1e-15, 0 differ PASS
+B transformer, 672 arrays, `stops` after the first day: windows of the healthy groups, both centres                      3440640 values, largest difference 0.0e+00, 0 differ PASS
+B transformer, 672 arrays, `stops` after the first day: windows of the group with every fault                            5591040 values, largest difference 0.0e+00, 0 differ PASS
+B transformer, 672 arrays, `faster` after the first day: mean squares of the test inferences                               21504 values, largest difference 3.8e-15, 0 differ PASS
+B transformer, 672 arrays, `faster` after the first day: windows of the healthy groups, both centres                     3440640 values, largest difference 0.0e+00, 0 differ PASS
+B transformer, 672 arrays, `faster` after the first day: windows of the group with every fault                           5591040 values, largest difference 0.0e+00, 0 differ PASS
+B transformer, 672 arrays, `new` after the first day: mean squares of the test inferences                                  21504 values, largest difference 3.8e-15, 0 differ PASS
+B transformer, 672 arrays, `new` after the first day: windows of the healthy groups, both centres                        3440640 values, largest difference 0.0e+00, 0 differ PASS
+B transformer, 672 arrays, `new` after the first day: windows of the group with every fault                              5591040 values, largest difference 0.0e+00, 0 differ PASS
+  (248 s)
+C ResNet-18, `base` of every record against E16.5: windows of the healthy groups                                         4884480 values, largest difference 0.0e+00, 0 differ PASS
+C ResNet-18, `base` of every record against E16.5: mean squares at the renewals                                            30528 values, largest difference 0.0e+00, 0 differ PASS
+C ResNet-18, `base` of every record against E16.5: mean squares that set the width of t0                                    7632 values, largest difference 0.0e+00, 0 differ PASS
+C ResNet-18, `base` of every record against E16.5: shares of the windows with every fault                                 171288 values, largest difference 0.0e+00, 0 differ PASS
+C ResNet-18, `base` of every record against E16.5: width of the law                                                         2196 values, largest difference 0.0e+00, 0 differ PASS
+C transformer, `base` of every record against E18.7: windows of the healthy groups                                       6881280 values, largest difference 0.0e+00, 0 differ PASS
+C transformer, `base` of every record against E18.7: mean squares at the renewals                                          43008 values, largest difference 0.0e+00, 0 differ PASS
+C transformer, `base` of every record against E18.7: mean squares that set the width of t0                                 10752 values, largest difference 0.0e+00, 0 differ PASS
+C transformer, `base` of every record against E18.7: windows of the group with every fault                              11182080 values, largest difference 0.0e+00, 0 differ PASS
+D rates.csv: every row once                                                                                                  960 values, 0 differ PASS
+D rates.csv, ResNet-18: estimates and intervals                                                                             1440 values, largest difference 1.4e-17, 0 differ PASS
+D rates.csv, transformer: estimates and intervals                                                                           1440 values, largest difference 3.5e-18, 0 differ PASS
+D detection.csv: every row once                                                                                             3120 values, 0 differ PASS
+D detection.csv, ResNet-18: estimates and intervals                                                                         3744 values, largest difference 3.9e-08, 0 differ PASS
+D detection.csv, transformer: estimates and intervals                                                                       5616 values, largest difference 0.0e+00, 0 differ PASS
+D nine.csv: every row once                                                                                                   240 values, 0 differ PASS
+D nine.csv, ResNet-18: estimates and intervals                                                                               288 values, largest difference 4.1e-08, 0 differ PASS
+D nine.csv, transformer: estimates and intervals                                                                             432 values, largest difference 0.0e+00, 0 differ PASS
+D kept.csv: every row once                                                                                                   240 values, 0 differ PASS
+D kept.csv, ResNet-18: estimates and intervals, age of the largest rate                                                      480 values, largest difference 1.4e-17, 0 differ PASS
+D kept.csv, transformer: estimates and intervals, age of the largest rate                                                    480 values, largest difference 1.7e-18, 0 differ PASS
+D kept.csv: what holds over every age and at each of them                                                                   1200 values, 0 differ PASS
+C ResNet-18, `base` of kept.csv: the rows of E16.5                                                                            30 values, 0 differ PASS
+C ResNet-18, `base` of kept.csv against E16.5: largest rates and their ages                                                   60 values, largest difference 0.0e+00, 0 differ PASS
+C transformer, `base` of kept.csv: the rows of E18.7                                                                          30 values, 0 differ PASS
+C transformer, `base` of kept.csv against E18.7: largest rates and their ages                                                 60 values, largest difference 0.0e+00, 0 differ PASS
+D transformer, replicates that the run keeps: largest rate over the network, nine faults                                  168168 values, largest difference 1.4e-17, 0 differ PASS
+D transformer, limits of every replicate that the run keeps                                                               672672 values, largest difference 0.0e+00, 0 differ PASS
+D primary.csv: every claim once, in order, with its network, condition, width and limits                                       6 values, 0 differ PASS
+D primary.csv: estimates and intervals                                                                                        18 values, largest difference 8.7e-19, 0 differ PASS
+D primary.csv: p values, Holm over the six                                                                                    12 values, largest difference 0.0e+00, 0 differ PASS
+(265 s)
+OVERALL PASS

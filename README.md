@@ -48,8 +48,8 @@ set once at t0.
    devices share.
 4. E14 to E14.13: faults in the two networks and what they cost in accuracy.
 5. E15 to E17.21: the final rule, chosen on development arrays and tested on
-   other chips and images. E16 to E16.5 change devices, temperature, converters
-   and images.
+   other chips and images. E16 to E16.6 change devices, drift, temperature,
+   converters and images.
 6. E18 to E18.7: the second network.
 7. E12 to E12.11: time and verifications until a fault is found, against test
    reads with as many conversions.
@@ -65,9 +65,9 @@ set once at t0.
 | the same, constant tolerance | 0.43 | 0.19 | E17.17 |
 | faults that cost more than one point of accuracy, reported within 1000 inferences, band | 0.98 | 0.94 | E14.10 |
 | the same, constant tolerance | 0.90 | 0.85 | E14.10 |
-| changes of devices, converters, temperature and images under which the rate stays below 1 %, width from the law | 17 of 30 | 13 of 18 | E16.5, E18.7 |
-| the same, width from the median of the array | 21 of 30 | 16 of 18 | E16.5, E18.7 |
-| the same, constant tolerance | 2 of 30 | 15 of 18 | E16.5, E18.7 |
+| changes of devices, drift, converters, temperature and images under which the rate stays below 1 %, width from the law | 19 of 33 | 15 of 21 | E16.5, E16.6, E18.7 |
+| the same, width from the median of the array | 24 of 33 | 19 of 21 | E16.5, E16.6, E18.7 |
+| the same, constant tolerance | 3 of 33 | 18 of 21 | E16.5, E16.6, E18.7 |
 
 A single deviating data device stays below the limit of detection at every age
 (E10): with 16 columns a rule on the residuals needs a deviation of 3.6
@@ -201,6 +201,7 @@ git history.
 | [E16.3](experiments/E16.3) | [`E16_3_computed_width.py`](experiments/E16.3/E16_3_computed_width.py) | the departures of E16.1 and E16.2 with the width of the band from the variance law in place of the one measured at every renewal, and with the law of the device in use | `20261225_1625`: [tables](results/E16.3/20261225_1625), [log](logs/E16.3/E16.3_20261225_1625.log) |
 | [E16.4](experiments/E16.4) | [`E16_4_read_noise.py`](experiments/E16.4/E16_4_read_noise.py) | none, half or all of the read noise new in every input, with the limits and the variance law unchanged | `20261225_1722`: [tables](results/E16.4/20261225_1722), [log](logs/E16.4/E16.4_20261225_1722.log) |
 | [E16.5](experiments/E16.5) | [`E16_5_more_arrays.py`](experiments/E16.5/E16_5_more_arrays.py) | under which of 31 departures of arrays, converters, temperature and images the band keeps 1 % at every age: 549 arrays, limits at the full, half and quarter share, the width from the law, the median and the measured spread, a constant tolerance, and law and limits of the changed devices | `20261227_1700`: [tables](results/E16.5/20261227_1700), [log](logs/E16.5/E16.5_20261227_1700.log) |
+| [E16.6](experiments/E16.6) | [`E16_6_late_drift.py`](experiments/E16.6/E16_6_late_drift.py) | drift that leaves the fitted power law after the first day, in both networks: it stops, it is half as fast again, or every device gets a new exponent, with the limits and the law of the fitted devices | `20270102_1918`: [tables](results/E16.6/20270102_1918), [log](logs/E16.6/E16.6_20270102_1918.log) |
 | [E17](experiments/E17) | [`E17_running_network.py`](experiments/E17/E17_running_network.py) | the check in the running network: tile inputs from the drifting chip, layer gains from a probe read, limits per stage of the network, test inferences right after the probe, and errors of a single inference | `20261224_2358`: [tables](results/E17/20261224_2358), [log](logs/E17/E17_20261224_2358.log) |
 | [E17.1](experiments/E17.1) | [`E17_1_window.py`](experiments/E17.1/E17_1_window.py) | the window of the decision with the check of E17: ten windows of 100 inferences, one of 1000, or both, at the same share of healthy groups reported | `20261225_0409`: [tables](results/E17.1/20261225_0409), [log](logs/E17.1/E17.1_20261225_0409.log) |
 | [E17.2](experiments/E17.2) | [`E17_2_band_width.py`](experiments/E17.2/E17_2_band_width.py) | centre and width of the tolerance band in the running network, on eight new chips: centre at zero or at a probe, width of t0, from the variance law or measured at the last renewal | `20261225_1413`: [tables](results/E17.2/20261225_1413), [log](logs/E17.2/E17.2_20261225_1413.log) |
@@ -280,7 +281,7 @@ with `--smoke` for a short pipeline check where there is one. What a script
 reads from earlier runs is in the release `run-records`, whose text says where
 each archive unpacks: per-array records in `results/<id>/<run>/records/`, the
 network weights and the test set of E14 to E17.21 in `data/E14/`, those of E18 to E18.7 in `data/E18/`
-(the second also for E12.10, E12.11, E14.10 to E14.13 and E17.13 to E17.21). A check reads the
+(the second also for E12.10, E12.11, E14.10 to E14.13, E16.6 and E17.13 to E17.21). A check reads the
 tables and records of its run:
 
 ```bash
@@ -309,12 +310,12 @@ E17.4 and E17.8. That of E17.11 reads the records of E17, E17.2, E17.6 and E18; 
 that of E17.13 its own `records/`, the records of E17, E17.2, E17.6, E17.9 and E18 and the codes of E17.2 and E17.6, that of E9.6 only tables. Those of E17.14 and E17.15 read their own `records/`, the codes and records of E17, E17.2, E17.6 and E18, and
 E17.15 the records of E17.9; that of E17.16 its own `records/`, the records of E17, E17.2, E17.6 and E18 and the design of E18. That of E14.11 reads its own `partial/` and `records/`,
 `partial/` of E14.7, E14.8, E14.10 and E18.1, the records of E14.8 and E14.10 and the codes and records of E17, E17.2, E17.6 and E18. That of E18.5 reads its own `partial/` and `records/` and the records of E18, that of E18.6 its own
-`records/`, and both the codes of E18. Those of E12.10, E12.11, E14.12, E14.13, E17.17 to E17.21 and E18.7 read their own records and the codes and records of the runs that their `config.json` names.
+`records/`, and both the codes of E18. Those of E12.10, E12.11, E14.12, E14.13, E16.6, E17.17 to E17.21 and E18.7 read their own records and the codes and records of the runs that their `config.json` names.
 The script of E17.9 joins its new arrays with the records of the earlier runs again when it is started with `--resume`. Codes
 computed again can differ where an activation lies on a rounding limit, and the check then
 reports differences.
 
-E14.7 compiles one file, which E14.8 to E14.13 use too, and E18 another one, which E12.10, E12.11, E14.10 to E14.13, E17.13 to E17.21 and E18.1 to E18.7 use; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.9 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
+E14.7 compiles one file, which E14.8 to E14.13 use too, and E18 another one, which E12.10, E12.11, E14.10 to E14.13, E16.6, E17.13 to E17.21 and E18.1 to E18.7 use; they need a C compiler (`cc`). E6, E6.1, E6.3, E6.5 to E6.9 and E8.2 also need Icarus Verilog, yosys and OpenSTA (E6.1:
 yosys and OpenSTA; E6.8: Icarus Verilog; E8.2: Icarus Verilog and yosys, called directly). With yosys 0.33 the E6 netlist
 `synth/E6/out/drift_checker_8_4_c1.v` is reproduced byte for byte. The liberty file
 `sky130_fd_sc_hd__tt_025C_1v80.lib` is **not** included here; take it from the
